@@ -28,3 +28,30 @@ test('returning to the page throttles aggregate reads and refreshes after five m
  h.advance(5*60*1000);await h.refresh();assert.equal(h.requests(),2);
  await h.switchAccount(null,false);assert.equal(h.requests(),3);
 });
+
+test('saved-event plan button opens the current plan screen with saved events and branch choices',async()=>{
+ const h=setup({initialSaved:true});await tick();
+ const html=h.c.saved(),tag=html.match(/<button[^>]*data-pass-from-saved[^>]*>/)?.[0];
+ assert.ok(tag,'saved events expose a plan creation button');
+ const destination=tag.match(/data-nav="([^"]+)"/)[1];
+ const planSource=fs.readFileSync(__dirname+'/../../busan-drop/integration/shopping-pass.js','utf8');
+ const app=fs.readFileSync(__dirname+'/../../busan-drop/app.js','utf8');
+ let capture,persisted=0,rendered;
+ let selection={selected:[],order:[],branches:{},completed:false};
+ const c={state:{screen:'saved'},plan:{},demo:false,historyStack:[],
+  selection:()=>selection,resetDraft:()=>{selection={selected:[],order:[],branches:{}};},
+  ensureTripDates(){},ensureAnalyticsDraft(){},persistPass(){persisted++;},
+  social:()=>({saved:[{eventId:'event',storeId:'branch-2'}]}),
+  rawData:()=>({candidates:[{campaign:{id:'event'},branches:[{id:'branch-1'},{id:'branch-2'}]}]}),
+  render(){rendered=c.state.screen;assert.equal(rendered,'dropplan','destination must be a renderable current screen');},
+  $:()=>({innerHTML:'',scrollTop:0}),document:{addEventListener:(name,fn,useCapture)=>{if(name==='click'&&useCapture)capture=fn;}}};
+ vm.createContext(c);
+ vm.runInContext(planSource.slice(planSource.indexOf(' function selectSavedEvents('),planSource.indexOf(" window.addEventListener('busan-saves-updated'")),c);
+ vm.runInContext(app.slice(app.indexOf('function nav('),app.indexOf('function toast(')),c);
+ const button={dataset:{nav:destination}};
+ capture({target:{closest:selector=>selector==='[data-pass-from-saved]'?button:null}});
+ c.nav(button.dataset.nav);
+ assert.equal(rendered,'dropplan');assert.equal(selection.step,1);
+ assert.deepEqual(Array.from(selection.selected),['event']);
+ assert.equal(selection.branches.event,'branch-2');assert.equal(persisted,1);
+});

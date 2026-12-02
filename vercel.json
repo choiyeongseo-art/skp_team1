@@ -37,12 +37,12 @@
   "redirects": [
     {
       "source": "/",
-      "destination": "/busandrop/login",
+      "destination": "/busandrop/login?bd_entry=launch",
       "permanent": false
     },
     {
       "source": "/busandrop",
-      "destination": "/busandrop/login",
+      "destination": "/busandrop/login?bd_entry=launch",
       "permanent": false
     },
     {
@@ -101,11 +101,19 @@
       "destination": "/busandrop/index.html"
     },
     {
+      "source": "/busandrop/dropplan",
+      "destination": "/busandrop/index.html"
+    },
+    {
       "source": "/busandrop/drop-plan",
       "destination": "/busandrop/index.html"
     },
     {
       "source": "/busandrop/saved",
+      "destination": "/busandrop/index.html"
+    },
+    {
+      "source": "/busandrop/profile",
       "destination": "/busandrop/index.html"
     },
     {
@@ -120,6 +128,37 @@
   "headers": [
     {
       "source": "/api/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
+    {
+      "source": "/busandrop/index.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
+      ]
+    },
+    {
+      "source": "/busandrop/login",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
+    {
+      "source": "/busandrop/home",
       "headers": [
         {
           "key": "Cache-Control",

@@ -1,0 +1,29 @@
+{
+  "research_files": [
+    "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261126_리락쿠마_스미코구라시_전체필드검토/busandrop_리락쿠마_스미코구라시_전체필드_리서치.md",
+    "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261126_리락쿠마_스미코구라시_전체필드검토/offline-review/draft.json",
+    "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261126_리락쿠마_스미코구라시_전체필드검토/offline-review/preview.md",
+    "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261126_리락쿠마_스미코구라시_전체필드검토/offline-review/validation.json",
+    "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261126_리락쿠마_스미코구라시_전체필드검토/research.json",
+    "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261126_리락쿠마_스미코구라시_전체필드검토/review-model.json",
+    "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261126_리락쿠마_스미코구라시_전체필드검토/sources-catalog.json",
+    "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261126_리락쿠마_스미코구라시_전체필드검토/validation-ready.json",
+    "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261126_리락쿠마_스미코구라시_전체필드검토/validation.json",
+    "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261126_리락쿠마_스미코구라시_전체필드검토/조사집계.json",
+    "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261126_리락쿠마_스미코구라시_전체필드검토/첨부이미지_판독근거/736-1.jpg",
+    "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261126_리락쿠마_스미코구라시_전체필드검토/첨부이미지_판독근거/736-2.jpg",
+    "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261126_리락쿠마_스미코구라시_전체필드검토/첨부이미지_판독근거/736-3.jpg",
+    "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261126_리락쿠마_스미코구라시_전체필드검토/첨부이미지_판독근거/738-1.jpg",
+    "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261126_리락쿠마_스미코구라시_전체필드검토/첨부이미지_판독근거/738-2.jpg",
+    "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261126_리락쿠마_스미코구라시_전체필드검토/첨부이미지_판독근거/739-1.jpg",
+    "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261126_리락쿠마_스미코구라시_전체필드검토/첨부이미지_판독근거/739-2.jpg"
+  ],
+  "review_report": "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/개발/busandrop/reports/sanx-full-fields-20261126/화면검수.md",
+  "preview_url": "http://127.0.0.1:5002/busandrop/stores",
+  "event_id": "sanx-busan-202610",
+  "venue_id": "sanx-popup-2026",
+  "local_input": true,
+  "db_save": false,
+  "deploy": false,
+  "translation_scope": "Korean full-field review; complete five-language review not performed"
+}

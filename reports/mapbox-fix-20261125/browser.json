@@ -1,0 +1,795 @@
+{
+  "date": "2026-11-25",
+  "store": {
+    "expectedIds": [
+      "uniqlo-4",
+      "uniqlo-1",
+      "uniqlo-5",
+      "uniqlo-0",
+      "uniqlo-6",
+      "uniqlo-7",
+      "uniqlo-8",
+      "uniqlo-2",
+      "uniqlo-3",
+      "zara-14970",
+      "zara-9302",
+      "zara-16694",
+      "tiffany-centum",
+      "mugiwara-popup-202611",
+      "sanx-popup-2026",
+      "signiel-busan",
+      "harrypotter-popup-2026",
+      "bexco-exhibition-center-1",
+      "bexco-exhibition-center-1-hall-2",
+      "busan-cinema-center-outdoor",
+      "f1963-seokcheon-moonlight",
+      "caplab-samjung-202611-venue",
+      "no-bad-vibes-samjung-202611-venue",
+      "lafeuille-centum-mochi-venue",
+      "teenieping-connect-busan-202611-venue",
+      "haeundae-light-2026-venue",
+      "gwangbok-street-dec-2026-venue",
+      "busan-bridge-marathon-2026-venue",
+      "kpet-busan-dec-2026-venue",
+      "moif-centum-nov-2026-venue",
+      "food-fair-busan-nov-2026-venue",
+      "busan-wine-spirits-2026-venue",
+      "paradise-christmas-cake-2026-venue",
+      "lotte-pusan-in-busan-2026-venue",
+      "moca-reading-world-202612-venue",
+      "millak-luce-festa-2026-venue",
+      "nte-animate-busan-202612-venue",
+      "rinimochi-gwangbok-202611-venue",
+      "myeongga-busan-202611-venue",
+      "haeundae-santa-run-20261206-venue",
+      "bimf-christmas-2026-cinema",
+      "bimf-christmas-2026-citizen"
+    ],
+    "markers": [
+      {
+        "coord": [
+          128.963936,
+          35.090635
+        ],
+        "ids": [
+          "uniqlo-4"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          129.036618,
+          35.098187
+        ],
+        "ids": [
+          "uniqlo-1",
+          "rinimochi-gwangbok-202611-venue"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          129.064212,
+          35.137
+        ],
+        "ids": [
+          "uniqlo-5"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          129.059606,
+          35.1528
+        ],
+        "ids": [
+          "uniqlo-0",
+          "caplab-samjung-202611-venue",
+          "no-bad-vibes-samjung-202611-venue"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          129.056003,
+          35.156642
+        ],
+        "ids": [
+          "uniqlo-6",
+          "nte-animate-busan-202612-venue"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          129.01302,
+          35.235173
+        ],
+        "ids": [
+          "uniqlo-7"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          129.077249,
+          35.211842
+        ],
+        "ids": [
+          "uniqlo-8"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          129.131135,
+          35.169801
+        ],
+        "ids": [
+          "uniqlo-2"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          129.212909,
+          35.192088
+        ],
+        "ids": [
+          "uniqlo-3"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          129.131306,
+          35.16923
+        ],
+        "ids": [
+          "zara-14970"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          129.060927,
+          35.155406
+        ],
+        "ids": [
+          "zara-9302"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          129.2130237,
+          35.1920423
+        ],
+        "ids": [
+          "zara-16694"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          129.1295233,
+          35.1688179
+        ],
+        "ids": [
+          "tiffany-centum",
+          "lafeuille-centum-mochi-venue",
+          "moif-centum-nov-2026-venue"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          129.0566158,
+          35.1568527
+        ],
+        "ids": [
+          "mugiwara-popup-202611",
+          "sanx-popup-2026",
+          "harrypotter-popup-2026",
+          "lotte-pusan-in-busan-2026-venue",
+          "myeongga-busan-202611-venue"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          129.16961,
+          35.1598
+        ],
+        "ids": [
+          "signiel-busan"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          129.13616,
+          35.16894
+        ],
+        "ids": [
+          "bexco-exhibition-center-1",
+          "bexco-exhibition-center-1-hall-2",
+          "busan-bridge-marathon-2026-venue",
+          "food-fair-busan-nov-2026-venue",
+          "busan-wine-spirits-2026-venue"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          129.126944,
+          35.171111
+        ],
+        "ids": [
+          "busan-cinema-center-outdoor",
+          "bimf-christmas-2026-cinema"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          129.115485,
+          35.176745
+        ],
+        "ids": [
+          "f1963-seokcheon-moonlight"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          129.058589,
+          35.141309
+        ],
+        "ids": [
+          "teenieping-connect-busan-202611-venue"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          129.161536547468,
+          35.1592056511321
+        ],
+        "ids": [
+          "haeundae-light-2026-venue"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          129.03138096050412,
+          35.099300968948874
+        ],
+        "ids": [
+          "gwangbok-street-dec-2026-venue"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          129.13504,
+          35.1657
+        ],
+        "ids": [
+          "kpet-busan-dec-2026-venue"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          129.1655116,
+          35.1602456
+        ],
+        "ids": [
+          "paradise-christmas-cake-2026-venue"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          128.942746,
+          35.109277
+        ],
+        "ids": [
+          "moca-reading-world-202612-venue"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          129.1344204,
+          35.1554869
+        ],
+        "ids": [
+          "millak-luce-festa-2026-venue"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          129.15375,
+          35.15661
+        ],
+        "ids": [
+          "haeundae-santa-run-20261206-venue"
+        ],
+        "inView": true
+      },
+      {
+        "coord": [
+          129.065168546966,
+          35.1387624107975
+        ],
+        "ids": [
+          "bimf-christmas-2026-citizen"
+        ],
+        "inView": true
+      }
+    ],
+    "styleLoaded": true,
+    "tilesLoaded": true,
+    "total": 70,
+    "coordinateCount": 61,
+    "missing": [],
+    "duplicateCoverage": 0
+  },
+  "groupTests": [
+    {
+      "expected": [
+        "uniqlo-1",
+        "rinimochi-gwangbok-202611-venue"
+      ],
+      "choices": [
+        "uniqlo-1",
+        "rinimochi-gwangbok-202611-venue"
+      ],
+      "match": true
+    },
+    {
+      "expected": [
+        "uniqlo-0",
+        "caplab-samjung-202611-venue",
+        "no-bad-vibes-samjung-202611-venue"
+      ],
+      "choices": [
+        "uniqlo-0",
+        "caplab-samjung-202611-venue",
+        "no-bad-vibes-samjung-202611-venue"
+      ],
+      "match": true
+    },
+    {
+      "expected": [
+        "uniqlo-6",
+        "nte-animate-busan-202612-venue"
+      ],
+      "choices": [
+        "uniqlo-6",
+        "nte-animate-busan-202612-venue"
+      ],
+      "match": true
+    },
+    {
+      "expected": [
+        "tiffany-centum",
+        "lafeuille-centum-mochi-venue",
+        "moif-centum-nov-2026-venue"
+      ],
+      "choices": [
+        "tiffany-centum",
+        "lafeuille-centum-mochi-venue",
+        "moif-centum-nov-2026-venue"
+      ],
+      "match": true
+    },
+    {
+      "expected": [
+        "mugiwara-popup-202611",
+        "sanx-popup-2026",
+        "harrypotter-popup-2026",
+        "lotte-pusan-in-busan-2026-venue",
+        "myeongga-busan-202611-venue"
+      ],
+      "choices": [
+        "mugiwara-popup-202611",
+        "sanx-popup-2026",
+        "harrypotter-popup-2026",
+        "lotte-pusan-in-busan-2026-venue",
+        "myeongga-busan-202611-venue"
+      ],
+      "match": true
+    },
+    {
+      "expected": [
+        "bexco-exhibition-center-1",
+        "bexco-exhibition-center-1-hall-2",
+        "busan-bridge-marathon-2026-venue",
+        "food-fair-busan-nov-2026-venue",
+        "busan-wine-spirits-2026-venue"
+      ],
+      "choices": [
+        "bexco-exhibition-center-1",
+        "bexco-exhibition-center-1-hall-2",
+        "busan-bridge-marathon-2026-venue",
+        "food-fair-busan-nov-2026-venue",
+        "busan-wine-spirits-2026-venue"
+      ],
+      "match": true
+    },
+    {
+      "expected": [
+        "busan-cinema-center-outdoor",
+        "bimf-christmas-2026-cinema"
+      ],
+      "choices": [
+        "busan-cinema-center-outdoor",
+        "bimf-christmas-2026-cinema"
+      ],
+      "match": true
+    }
+  ],
+  "openedChoice": {
+    "id": "busan-cinema-center-outdoor",
+    "title": "크리스마스 빌리지 부산 2026"
+  },
+  "details": [
+    {
+      "id": "oliveyoung-8",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "oliveyoung-0",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "oliveyoung-30",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "uniqlo-4",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "uniqlo-1",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "uniqlo-5",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "uniqlo-0",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "uniqlo-6",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "uniqlo-7",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "uniqlo-8",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "uniqlo-2",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "uniqlo-3",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "zara-14970",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "zara-9302",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "zara-16694",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "tiffany-centum",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "monchhichi-centum",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "wackywilly-busan-b1",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "tunaschool-gwangbok-b1",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "mugiwara-popup-202611",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "yjack-popup-202611",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "gelatopique-popup-202611",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "sanx-popup-2026",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "maplestory-popup-2026",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "signiel-busan",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "westin-josun-busan",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "grand-josun-busan",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "harrypotter-popup-2026",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "hinakuu-popup-2026",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "daldal-market-gwangbok",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "gwangalli-drone-beach",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "gstar-bexco-hall1",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "gstar-bexco-hall2",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "bexco-exhibition-center-1",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "bexco-exhibition-center-1-hall-2",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "busan-cinema-center-outdoor",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "f1963-seokcheon-moonlight",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "caplab-samjung-202611-venue",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "no-bad-vibes-samjung-202611-venue",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "lafeuille-centum-mochi-venue",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "teenieping-connect-busan-202611-venue",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "haeundae-light-2026-venue",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "gwangbok-street-dec-2026-venue",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "busan-bridge-marathon-2026-venue",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "kpet-busan-dec-2026-venue",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "moif-centum-nov-2026-venue",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "lancome-centum-holiday-2026-venue",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "labruket-centum-launch-2026-venue",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "food-fair-busan-nov-2026-venue",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "busan-wine-spirits-2026-venue",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "paradise-christmas-cake-2026-venue",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "lotte-pusan-in-busan-2026-venue",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "topten-black-friday-busan-2026-venue",
+      "hasMap": false,
+      "match": null
+    },
+    {
+      "id": "musinsa-standard-black-friday-busan-2026-venue",
+      "hasMap": false,
+      "match": null
+    },
+    {
+      "id": "moca-reading-world-202612-venue",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "millak-luce-festa-2026-venue",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "haeundae-polar-bear-40-2027-venue",
+      "hasMap": false,
+      "match": null
+    },
+    {
+      "id": "nte-animate-busan-202612-venue",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "rinimochi-gwangbok-202611-venue",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "myeongga-busan-202611-venue",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "oldgood-jeonpo-202611-venue",
+      "hasMap": false,
+      "match": null
+    },
+    {
+      "id": "kimhamzzi-centum-202611-venue",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "attack-on-titan-busan-202611-venue",
+      "hasMap": false,
+      "match": null
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-gwangbok",
+      "hasMap": false,
+      "match": null
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-sanbok",
+      "hasMap": false,
+      "match": null
+    },
+    {
+      "id": "seomyeon-light-2026-venue",
+      "hasMap": false,
+      "match": null
+    },
+    {
+      "id": "oncheoncheon-light-4-2026-venue",
+      "hasMap": false,
+      "match": null
+    },
+    {
+      "id": "haeundae-santa-run-20261206-venue",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "bimf-christmas-2026-cinema",
+      "hasMap": true,
+      "match": true
+    },
+    {
+      "id": "bimf-christmas-2026-citizen",
+      "hasMap": true,
+      "match": true
+    }
+  ],
+  "pageErrors": [],
+  "mapErrors": []
+}

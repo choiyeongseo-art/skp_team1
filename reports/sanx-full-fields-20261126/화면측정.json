@@ -1,0 +1,491 @@
+[
+  {
+    "width": 320,
+    "expanded": {
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "dialogWidth": 318,
+      "contentHeight": 17951,
+      "viewportHeight": 718,
+      "scrollWidth": 318,
+      "clientWidth": 318,
+      "screens": 25,
+      "unknownFields": 76,
+      "sections": [
+        {
+          "key": "intro",
+          "height": 707,
+          "width": 282,
+          "scrollWidth": 300
+        },
+        {
+          "key": "visit",
+          "height": 375,
+          "width": 282,
+          "scrollWidth": 282
+        },
+        {
+          "key": "alerts",
+          "height": 2215,
+          "width": 282,
+          "scrollWidth": 282
+        },
+        {
+          "key": "location",
+          "height": 1040,
+          "width": 282,
+          "scrollWidth": 282
+        },
+        {
+          "key": "admission",
+          "height": 821,
+          "width": 282,
+          "scrollWidth": 282
+        },
+        {
+          "key": "content",
+          "height": 1774,
+          "width": 282,
+          "scrollWidth": 282
+        },
+        {
+          "key": "products",
+          "height": 5591,
+          "width": 282,
+          "scrollWidth": 282
+        },
+        {
+          "key": "benefits",
+          "height": 2652,
+          "width": 282,
+          "scrollWidth": 282
+        },
+        {
+          "key": "international",
+          "height": 943,
+          "width": 282,
+          "scrollWidth": 282
+        },
+        {
+          "key": "trust",
+          "height": 1822,
+          "width": 282,
+          "scrollWidth": 282
+        }
+      ],
+      "checkpoints": 7,
+      "productCards": 5,
+      "benefitCards": 3,
+      "openDetails": 8
+    },
+    "collapsed": {
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "dialogWidth": 318,
+      "contentHeight": 12061,
+      "viewportHeight": 718,
+      "scrollWidth": 318,
+      "clientWidth": 318,
+      "screens": 16.8,
+      "unknownFields": 76,
+      "sections": [
+        {
+          "key": "intro",
+          "height": 707,
+          "width": 282,
+          "scrollWidth": 300
+        },
+        {
+          "key": "visit",
+          "height": 375,
+          "width": 282,
+          "scrollWidth": 282
+        },
+        {
+          "key": "alerts",
+          "height": 2215,
+          "width": 282,
+          "scrollWidth": 282
+        },
+        {
+          "key": "location",
+          "height": 1040,
+          "width": 282,
+          "scrollWidth": 282
+        },
+        {
+          "key": "admission",
+          "height": 821,
+          "width": 282,
+          "scrollWidth": 282
+        },
+        {
+          "key": "content",
+          "height": 1774,
+          "width": 282,
+          "scrollWidth": 282
+        },
+        {
+          "key": "products",
+          "height": 1542,
+          "width": 282,
+          "scrollWidth": 282
+        },
+        {
+          "key": "benefits",
+          "height": 811,
+          "width": 282,
+          "scrollWidth": 282
+        },
+        {
+          "key": "international",
+          "height": 943,
+          "width": 282,
+          "scrollWidth": 282
+        },
+        {
+          "key": "trust",
+          "height": 1822,
+          "width": 282,
+          "scrollWidth": 282
+        }
+      ],
+      "checkpoints": 7,
+      "productCards": 5,
+      "benefitCards": 3,
+      "openDetails": 0
+    },
+    "keyboard": "pass",
+    "pageErrors": []
+  },
+  {
+    "width": 390,
+    "expanded": {
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "dialogWidth": 388,
+      "contentHeight": 17049,
+      "viewportHeight": 718,
+      "scrollWidth": 388,
+      "clientWidth": 388,
+      "screens": 23.7,
+      "unknownFields": 76,
+      "sections": [
+        {
+          "key": "intro",
+          "height": 776,
+          "width": 344,
+          "scrollWidth": 366
+        },
+        {
+          "key": "visit",
+          "height": 375,
+          "width": 344,
+          "scrollWidth": 344
+        },
+        {
+          "key": "alerts",
+          "height": 2119,
+          "width": 344,
+          "scrollWidth": 344
+        },
+        {
+          "key": "location",
+          "height": 945,
+          "width": 344,
+          "scrollWidth": 344
+        },
+        {
+          "key": "admission",
+          "height": 755,
+          "width": 344,
+          "scrollWidth": 344
+        },
+        {
+          "key": "content",
+          "height": 1501,
+          "width": 344,
+          "scrollWidth": 344
+        },
+        {
+          "key": "products",
+          "height": 5444,
+          "width": 344,
+          "scrollWidth": 344
+        },
+        {
+          "key": "benefits",
+          "height": 2529,
+          "width": 344,
+          "scrollWidth": 344
+        },
+        {
+          "key": "international",
+          "height": 877,
+          "width": 344,
+          "scrollWidth": 344
+        },
+        {
+          "key": "trust",
+          "height": 1717,
+          "width": 344,
+          "scrollWidth": 344
+        }
+      ],
+      "checkpoints": 7,
+      "productCards": 5,
+      "benefitCards": 3,
+      "openDetails": 8
+    },
+    "collapsed": {
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "dialogWidth": 388,
+      "contentHeight": 11488,
+      "viewportHeight": 718,
+      "scrollWidth": 388,
+      "clientWidth": 388,
+      "screens": 16,
+      "unknownFields": 76,
+      "sections": [
+        {
+          "key": "intro",
+          "height": 776,
+          "width": 344,
+          "scrollWidth": 366
+        },
+        {
+          "key": "visit",
+          "height": 375,
+          "width": 344,
+          "scrollWidth": 344
+        },
+        {
+          "key": "alerts",
+          "height": 2119,
+          "width": 344,
+          "scrollWidth": 344
+        },
+        {
+          "key": "location",
+          "height": 945,
+          "width": 344,
+          "scrollWidth": 344
+        },
+        {
+          "key": "admission",
+          "height": 755,
+          "width": 344,
+          "scrollWidth": 344
+        },
+        {
+          "key": "content",
+          "height": 1501,
+          "width": 344,
+          "scrollWidth": 344
+        },
+        {
+          "key": "products",
+          "height": 1600,
+          "width": 344,
+          "scrollWidth": 344
+        },
+        {
+          "key": "benefits",
+          "height": 811,
+          "width": 344,
+          "scrollWidth": 344
+        },
+        {
+          "key": "international",
+          "height": 877,
+          "width": 344,
+          "scrollWidth": 344
+        },
+        {
+          "key": "trust",
+          "height": 1717,
+          "width": 344,
+          "scrollWidth": 344
+        }
+      ],
+      "checkpoints": 7,
+      "productCards": 5,
+      "benefitCards": 3,
+      "openDetails": 0
+    },
+    "keyboard": "pass",
+    "pageErrors": []
+  },
+  {
+    "width": 1200,
+    "expanded": {
+      "viewport": {
+        "width": 1200,
+        "height": 900
+      },
+      "dialogWidth": 428,
+      "contentHeight": 16834,
+      "viewportHeight": 718,
+      "scrollWidth": 428,
+      "clientWidth": 428,
+      "screens": 23.4,
+      "unknownFields": 76,
+      "sections": [
+        {
+          "key": "intro",
+          "height": 826,
+          "width": 384,
+          "scrollWidth": 406
+        },
+        {
+          "key": "visit",
+          "height": 375,
+          "width": 384,
+          "scrollWidth": 384
+        },
+        {
+          "key": "alerts",
+          "height": 2119,
+          "width": 384,
+          "scrollWidth": 384
+        },
+        {
+          "key": "location",
+          "height": 927,
+          "width": 384,
+          "scrollWidth": 384
+        },
+        {
+          "key": "admission",
+          "height": 755,
+          "width": 384,
+          "scrollWidth": 384
+        },
+        {
+          "key": "content",
+          "height": 1477,
+          "width": 384,
+          "scrollWidth": 384
+        },
+        {
+          "key": "products",
+          "height": 5510,
+          "width": 384,
+          "scrollWidth": 384
+        },
+        {
+          "key": "benefits",
+          "height": 2338,
+          "width": 384,
+          "scrollWidth": 384
+        },
+        {
+          "key": "international",
+          "height": 877,
+          "width": 384,
+          "scrollWidth": 384
+        },
+        {
+          "key": "trust",
+          "height": 1619,
+          "width": 384,
+          "scrollWidth": 384
+        }
+      ],
+      "checkpoints": 7,
+      "productCards": 5,
+      "benefitCards": 3,
+      "openDetails": 8
+    },
+    "collapsed": {
+      "viewport": {
+        "width": 1200,
+        "height": 900
+      },
+      "dialogWidth": 428,
+      "contentHeight": 11415,
+      "viewportHeight": 718,
+      "scrollWidth": 428,
+      "clientWidth": 428,
+      "screens": 15.9,
+      "unknownFields": 76,
+      "sections": [
+        {
+          "key": "intro",
+          "height": 826,
+          "width": 384,
+          "scrollWidth": 406
+        },
+        {
+          "key": "visit",
+          "height": 375,
+          "width": 384,
+          "scrollWidth": 384
+        },
+        {
+          "key": "alerts",
+          "height": 2119,
+          "width": 384,
+          "scrollWidth": 384
+        },
+        {
+          "key": "location",
+          "height": 927,
+          "width": 384,
+          "scrollWidth": 384
+        },
+        {
+          "key": "admission",
+          "height": 755,
+          "width": 384,
+          "scrollWidth": 384
+        },
+        {
+          "key": "content",
+          "height": 1477,
+          "width": 384,
+          "scrollWidth": 384
+        },
+        {
+          "key": "products",
+          "height": 1666,
+          "width": 384,
+          "scrollWidth": 384
+        },
+        {
+          "key": "benefits",
+          "height": 762,
+          "width": 384,
+          "scrollWidth": 384
+        },
+        {
+          "key": "international",
+          "height": 877,
+          "width": 384,
+          "scrollWidth": 384
+        },
+        {
+          "key": "trust",
+          "height": 1619,
+          "width": 384,
+          "scrollWidth": 384
+        }
+      ],
+      "checkpoints": 7,
+      "productCards": 5,
+      "benefitCards": 3,
+      "openDetails": 0
+    },
+    "keyboard": "pass",
+    "pageErrors": []
+  }
+]

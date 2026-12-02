@@ -1,0 +1,485 @@
+{
+  "results": [
+    {
+      "language": "ko",
+      "venueId": "haeundae-polar-bear-40-2027-venue",
+      "title": "제40회 해운대 북극곰축제",
+      "missing": [],
+      "overflow": 0,
+      "actions": "공식 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "gwangbok-sanbok-light-2026-gwangbok",
+      "title": "2026 광복로 겨울빛 트리축제 & 산복하늘 빛의 거리 · 운영계획",
+      "missing": [],
+      "overflow": 0,
+      "actions": "공식 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "gwangbok-sanbok-light-2026-sanbok",
+      "title": "2026 광복로 겨울빛 트리축제 & 산복하늘 빛의 거리 · 운영계획",
+      "missing": [],
+      "overflow": 0,
+      "actions": "공식 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "oncheoncheon-light-4-2026-venue",
+      "title": "제4회 온천천 빛축제 · 운영계획",
+      "missing": [],
+      "overflow": 0,
+      "actions": "공식 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "haeundae-santa-run-20261206-venue",
+      "title": "런 웨스틴: 해운대 산타런",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "bimf-christmas-2026-cinema",
+      "title": "매직프레젠트",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "bimf-christmas-2026-citizen",
+      "title": "버라이어티 판타지아",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "patiscrew-busan-202611-venue",
+      "title": "PATISCREW in Busan · 파티스크루 인 부산",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "ugg-wonyoung-busan-202610-venue",
+      "title": "UGG WITH WONYOUNG 팝업",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "vintagemuseum-centum-202609-venue",
+      "title": "빈티지뮤지엄 센텀시티 Pop-Up",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "apricite-centum-202611-venue",
+      "title": "아프리시테 센텀시티 팝업 · 공식 확인 필요",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n안내 출처 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "paulmuseum-busan-202611-venue",
+      "title": "폴뮤지엄 POP-UP STORE",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 안내 ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "haeundae-polar-bear-40-2027-venue",
+      "title": "40th Haeundae Polar Bear Festival",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Official information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "gwangbok-sanbok-light-2026-gwangbok",
+      "title": "2026 Gwangbok-ro Winter Tree Festival & Sanbok Sky Lights · Planned",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Official information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "gwangbok-sanbok-light-2026-sanbok",
+      "title": "2026 Gwangbok-ro Winter Tree Festival & Sanbok Sky Lights · Planned",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Official information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "oncheoncheon-light-4-2026-venue",
+      "title": "4th Oncheoncheon Light Festival · Planned",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Official information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "haeundae-santa-run-20261206-venue",
+      "title": "Run Westin: Haeundae Santa Run",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "bimf-christmas-2026-cinema",
+      "title": "Magic Present",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "bimf-christmas-2026-citizen",
+      "title": "Variety Fantasia",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "patiscrew-busan-202611-venue",
+      "title": "PATISCREW in Busan",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "ugg-wonyoung-busan-202610-venue",
+      "title": "UGG WITH WONYOUNG Pop-up",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "vintagemuseum-centum-202609-venue",
+      "title": "Vintage Museum Centum City Pop-up",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "apricite-centum-202611-venue",
+      "title": "APRICITÉ Centum City Pop-up · Official confirmation pending",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nInformation source ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "paulmuseum-busan-202611-venue",
+      "title": "Paul Museum POP-UP STORE",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial information ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "haeundae-polar-bear-40-2027-venue",
+      "title": "第40回海雲台北極グマ祭り",
+      "missing": [],
+      "overflow": 0,
+      "actions": "公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "gwangbok-sanbok-light-2026-gwangbok",
+      "title": "2026 光復路冬のツリー祭り＆山腹スカイライト通り・計画段階",
+      "missing": [],
+      "overflow": 0,
+      "actions": "公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "gwangbok-sanbok-light-2026-sanbok",
+      "title": "2026 光復路冬のツリー祭り＆山腹スカイライト通り・計画段階",
+      "missing": [],
+      "overflow": 0,
+      "actions": "公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "oncheoncheon-light-4-2026-venue",
+      "title": "第4回温泉川光祭り・計画段階",
+      "missing": [],
+      "overflow": 0,
+      "actions": "公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "haeundae-santa-run-20261206-venue",
+      "title": "Run Westin：海雲台サンタラン",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "bimf-christmas-2026-cinema",
+      "title": "マジックプレゼント",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "bimf-christmas-2026-citizen",
+      "title": "バラエティ・ファンタジア",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "patiscrew-busan-202611-venue",
+      "title": "PATISCREW in Busan・釜山",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "ugg-wonyoung-busan-202610-venue",
+      "title": "UGG WITH WONYOUNG ポップアップ",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "vintagemuseum-centum-202609-venue",
+      "title": "Vintage Museum センタムシティ ポップアップ",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "apricite-centum-202611-venue",
+      "title": "APRICITÉ センタムシティ ポップアップ・公式確認待ち",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n案内の出典 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "paulmuseum-busan-202611-venue",
+      "title": "Paul Museum ポップアップストア",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式案内 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "haeundae-polar-bear-40-2027-venue",
+      "title": "第40届海云台北极熊节",
+      "missing": [],
+      "overflow": 0,
+      "actions": "官方信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "gwangbok-sanbok-light-2026-gwangbok",
+      "title": "2026光复路冬日树灯节与山腹天空灯光街·计划",
+      "missing": [],
+      "overflow": 0,
+      "actions": "官方信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "gwangbok-sanbok-light-2026-sanbok",
+      "title": "2026光复路冬日树灯节与山腹天空灯光街·计划",
+      "missing": [],
+      "overflow": 0,
+      "actions": "官方信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "oncheoncheon-light-4-2026-venue",
+      "title": "第4届温泉川灯光节·计划",
+      "missing": [],
+      "overflow": 0,
+      "actions": "官方信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "haeundae-santa-run-20261206-venue",
+      "title": "Run Westin：海云台圣诞老人跑",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "bimf-christmas-2026-cinema",
+      "title": "魔术礼物",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "bimf-christmas-2026-citizen",
+      "title": "奇幻综艺",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "patiscrew-busan-202611-venue",
+      "title": "PATISCREW in Busan·釜山",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "ugg-wonyoung-busan-202610-venue",
+      "title": "UGG WITH WONYOUNG 快闪",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "vintagemuseum-centum-202609-venue",
+      "title": "Vintage Museum Centum City快闪店",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "apricite-centum-202611-venue",
+      "title": "APRICITÉ Centum City快闪·待官方确认",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n信息来源 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "paulmuseum-busan-202611-venue",
+      "title": "Paul Museum快闪店",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方信息 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "haeundae-polar-bear-40-2027-venue",
+      "title": "第40屆海雲臺北極熊節",
+      "missing": [],
+      "overflow": 0,
+      "actions": "官方資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "gwangbok-sanbok-light-2026-gwangbok",
+      "title": "2026光復路冬日樹燈節與山腹天空燈光街・計畫",
+      "missing": [],
+      "overflow": 0,
+      "actions": "官方資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "gwangbok-sanbok-light-2026-sanbok",
+      "title": "2026光復路冬日樹燈節與山腹天空燈光街・計畫",
+      "missing": [],
+      "overflow": 0,
+      "actions": "官方資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "oncheoncheon-light-4-2026-venue",
+      "title": "第4屆溫泉川燈光節・計畫",
+      "missing": [],
+      "overflow": 0,
+      "actions": "官方資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "haeundae-santa-run-20261206-venue",
+      "title": "Run Westin：海雲臺聖誕老人路跑",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "bimf-christmas-2026-cinema",
+      "title": "魔術禮物",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "bimf-christmas-2026-citizen",
+      "title": "奇幻綜藝",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "patiscrew-busan-202611-venue",
+      "title": "PATISCREW in Busan・釜山",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "ugg-wonyoung-busan-202610-venue",
+      "title": "UGG WITH WONYOUNG 快閃",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "vintagemuseum-centum-202609-venue",
+      "title": "Vintage Museum Centum City快閃店",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "apricite-centum-202611-venue",
+      "title": "APRICITÉ Centum City快閃・待官方確認",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n資訊來源 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "paulmuseum-busan-202611-venue",
+      "title": "Paul Museum快閃店",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方資訊 ↗"
+    }
+  ],
+  "errors": []
+}

@@ -42,7 +42,7 @@
 
 ## Apple 연결 해제 구현 — 2026-11-10
 
-- Apple Developer UI에서 Key ID 5P9WJX6X8Q / BUSAN DROP Sigh In / 생성 2026-11-08 / Team H3G2F2N2M4 확인.
+- Apple Developer UI에서 Key ID 5P9WJX6X8Q / busandrop Sigh In / 생성 2026-11-08 / Team H3G2F2N2M4 확인.
 - Supabase Apple Client ID: com.busandrop.web. 기존 OAuth 설정은 변경하지 않음.
 - 로컬 키 경로: /Users/manok2ne/Desktop/MANOK/AuthKey_5P9WJX6X8Q.p8. 키는 코드·문서·Git에 복사하지 않음.
 - 새 서버 API: POST /api/busandrop/apple-account-delete. Supabase getUser로 현재 사용자 확인 → Apple refresh token 검증 → Apple JWKS로 ID token 서명/issuer/audience/subject/expiry 검증 → revoke → 본인 삭제 SQL RPC.

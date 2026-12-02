@@ -1,0 +1,843 @@
+{
+  "title": "쥬얼스타 캐치! 티니핑 팝업스토어",
+  "description": "쥬얼스타 캐치! 티니핑 굿즈, 포토존, 캐릭터 포토타임과 게임존을 만나는 부산 팝업입니다.",
+  "venue": "커넥트현대 부산 지하 2층 행사장",
+  "start": "2026-11-26",
+  "end": "2026-12-13",
+  "image": "teenieping-official-20261127.jpg",
+  "imageSource": "https://imgprism.ehyundai.com/evntCrdInf/imgPath/202611/19/18d8fdbb-9507-4a81-98b1-98f6a4a9c54a.jpg",
+  "source": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+  "action": "공식 안내",
+  "notice": null,
+  "fee": null,
+  "bookingSummary": null,
+  "entry": null,
+  "phone": "1588-3650",
+  "phoneLabel": "현대백화점 대표전화",
+  "previsitChecklist": [
+    {
+      "title": "포토타임은 구매 고객 한정",
+      "text": "3만 원 이상 구매 고객이 대상이며, 회차별 선착순 60팀입니다. 시작 10분 전까지 현장에서 대기해 주세요.",
+      "sources": [
+        {
+          "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+          "kind": "official",
+          "checked_at": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "title": "상품별 출시 일정 상이",
+      "text": "상품은 순차적으로 공개·판매될 예정입니다. 공지에 나온 상품 모두가 방문일에 판매되거나 재고가 있다고 보장되지는 않습니다.",
+      "sources": [
+        {
+          "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+          "kind": "official",
+          "checked_at": "2026-11-27"
+        }
+      ]
+    }
+  ],
+  "detailReview": {
+    "showUnknown": true,
+    "expanded": false,
+    "sections": {
+      "intro": [],
+      "alerts": [
+        {
+          "kind": "checkpoints",
+          "items": [
+            {
+              "title": "포토타임은 구매 고객 한정",
+              "text": "3만 원 이상 구매 고객이 대상이며, 회차별 선착순 60팀입니다. 시작 10분 전까지 현장에서 대기해 주세요.",
+              "sources": [
+                {
+                  "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ]
+            },
+            {
+              "title": "상품별 출시 일정 상이",
+              "text": "상품은 순차적으로 공개·판매될 예정입니다. 공지에 나온 상품 모두가 방문일에 판매되거나 재고가 있다고 보장되지는 않습니다.",
+              "sources": [
+                {
+                  "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "location": [
+        {
+          "kind": "kv",
+          "fields": [
+            {
+              "label": "행사 위치",
+              "status": "confirmed",
+              "value": "커넥트현대 부산 지하 2층 행사장",
+              "sources": [
+                {
+                  "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ]
+            },
+            {
+              "label": "주소",
+              "status": "confirmed",
+              "value": "부산광역시 동구 범일로 125",
+              "sources": [
+                {
+                  "url": "https://www.ehyundai.com/newPortal/DP/WC/WC000000_V.do?branchCd=B00124000",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ]
+            },
+            {
+              "label": "찾아가기",
+              "status": "confirmed",
+              "value": "부산 지하철 1호선 범일역 7번 출구에서 지하 2층 매장으로 바로 연결됩니다.",
+              "sources": [
+                {
+                  "url": "https://www.ehyundai.com/newPortal/DP/WC/WC000000_V.do?branchCd=B00124000",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ]
+            }
+          ],
+          "mapNote": "지도는 기존 시설 건물 기준 위치입니다. 지하 2층 행사장 입구나 7층 포토타임 위치를 가리키지는 않습니다."
+        }
+      ],
+      "admission": [
+        {
+          "kind": "kv",
+          "fields": [
+            {
+              "label": "운영시간",
+              "status": "unknown",
+              "value": null,
+              "sources": [
+                {
+                  "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                },
+                {
+                  "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ],
+              "note": "팝업 운영시간은 별도 확인이 필요합니다."
+            },
+            {
+              "label": "마지막 입장",
+              "status": "unknown",
+              "value": null,
+              "sources": [
+                {
+                  "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                },
+                {
+                  "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ]
+            },
+            {
+              "label": "휴게시간",
+              "status": "unknown",
+              "value": null,
+              "sources": [
+                {
+                  "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                },
+                {
+                  "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ]
+            },
+            {
+              "label": "특별 운영",
+              "status": "unknown",
+              "value": null,
+              "sources": [
+                {
+                  "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                },
+                {
+                  "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "content": [
+        {
+          "kind": "programs",
+          "items": [
+            {
+              "title": "쥬얼스타 굿즈·포토존",
+              "description": "쥬얼스타 캐치! 티니핑 캐릭터 상품을 만나고 포토존에서 사진을 남길 수 있습니다.",
+              "fields": []
+            },
+            {
+              "title": "티니핑 포토타임",
+              "fields": [
+                {
+                  "label": "장소",
+                  "status": "confirmed",
+                  "value": "7층 에스컬레이터 옆",
+                  "sources": [
+                    {
+                      "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                      "kind": "official",
+                      "checked_at": "2026-11-27"
+                    }
+                  ]
+                },
+                {
+                  "label": "일정",
+                  "status": "confirmed",
+                  "value": "행사 기간 중 주말·공휴일",
+                  "sources": [
+                    {
+                      "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                      "kind": "official",
+                      "checked_at": "2026-11-27"
+                    }
+                  ]
+                },
+                {
+                  "label": "회차",
+                  "status": "confirmed",
+                  "value": "12:00, 13:00, 14:00, 15:00, 16:00, 17:00, 18:00",
+                  "sources": [
+                    {
+                      "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                      "kind": "official",
+                      "checked_at": "2026-11-27"
+                    }
+                  ]
+                }
+              ],
+              "image": "assets/events/teenieping-20261127/photo-time.jpg"
+            },
+            {
+              "title": "티니핑 매직 매치 게임존",
+              "description": "현장에서 게임을 설치하고 튜토리얼을 포함한 1스테이지를 클리어한 뒤, 완료 화면을 현장 스태프에게 직접 보여 주세요.",
+              "fields": [
+                {
+                  "label": "참여 방식",
+                  "status": "confirmed",
+                  "value": "팝업 현장 방문 및 인증이 필요합니다. 온라인 참여·수령은 불가합니다.",
+                  "sources": [
+                    {
+                      "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                      "kind": "official",
+                      "checked_at": "2026-11-27"
+                    }
+                  ]
+                }
+              ],
+              "image": "assets/events/teenieping-20261127/game.jpg"
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "kind": "products",
+          "items": [
+            {
+              "id": "teenieping-product-1",
+              "title": "티니핑7 로열핑 피규어",
+              "price": 18900,
+              "unit": "공식 표시 상품가",
+              "image": "assets/events/teenieping-20261127/md-list.jpg",
+              "imageRegion": {
+                "x": 560,
+                "y": 850,
+                "width": 470,
+                "height": 390,
+                "sourceWidth": 2250,
+                "sourceHeight": 2813
+              },
+              "fields": [
+                {
+                  "label": "종류",
+                  "status": "confirmed",
+                  "value": "하츄핑·체리핑·라임핑·레몬핑 4종 안내. 표시 가격은 개별 상품 기준이며 4종 세트 가격이 아닙니다.",
+                  "sources": [
+                    {
+                      "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                      "kind": "official",
+                      "checked_at": "2026-11-27"
+                    }
+                  ]
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ]
+            },
+            {
+              "id": "teenieping-product-2",
+              "title": "티니핑7 쥬얼스타 기차",
+              "price": 59900,
+              "unit": "공식 표시 상품가",
+              "image": "assets/events/teenieping-20261127/md-list.jpg",
+              "imageRegion": {
+                "x": 1185,
+                "y": 900,
+                "width": 490,
+                "height": 340,
+                "sourceWidth": 2250,
+                "sourceHeight": 2813
+              },
+              "fields": [],
+              "sources": [
+                {
+                  "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ]
+            },
+            {
+              "id": "teenieping-product-3",
+              "title": "티니핑7 하트샤인 로드",
+              "price": 37900,
+              "unit": "공식 표시 상품가",
+              "image": "assets/events/teenieping-20261127/md-list.jpg",
+              "imageRegion": {
+                "x": 690,
+                "y": 1430,
+                "width": 210,
+                "height": 340,
+                "sourceWidth": 2250,
+                "sourceHeight": 2813
+              },
+              "fields": [],
+              "sources": [
+                {
+                  "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ]
+            },
+            {
+              "id": "teenieping-product-4",
+              "title": "티니핑7 쥬얼스타폰",
+              "price": 99900,
+              "unit": "공식 표시 상품가",
+              "image": "assets/events/teenieping-20261127/md-list.jpg",
+              "imageRegion": {
+                "x": 1240,
+                "y": 1440,
+                "width": 390,
+                "height": 320,
+                "sourceWidth": 2250,
+                "sourceHeight": 2813
+              },
+              "fields": [],
+              "sources": [
+                {
+                  "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ]
+            },
+            {
+              "id": "teenieping-product-5",
+              "title": "티니핑7 쥬얼스타 호텔",
+              "price": 119900,
+              "unit": "공식 표시 상품가",
+              "image": "assets/events/teenieping-20261127/md-list.jpg",
+              "imageRegion": {
+                "x": 590,
+                "y": 1980,
+                "width": 410,
+                "height": 300,
+                "sourceWidth": 2250,
+                "sourceHeight": 2813
+              },
+              "fields": [],
+              "sources": [
+                {
+                  "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ]
+            },
+            {
+              "id": "teenieping-product-6",
+              "title": "티니핑7 타포린백",
+              "price": 4500,
+              "unit": "공식 표시 상품가",
+              "image": "assets/events/teenieping-20261127/md-list.jpg",
+              "imageRegion": {
+                "x": 1260,
+                "y": 1950,
+                "width": 345,
+                "height": 330,
+                "sourceWidth": 2250,
+                "sourceHeight": 2813
+              },
+              "fields": [],
+              "sources": [
+                {
+                  "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "kv",
+          "title": "상품 공통 조건",
+          "fields": [
+            {
+              "label": "출시·판매",
+              "status": "confirmed",
+              "value": "상품별 출시 일정이 다르며 순차적으로 공개·판매될 예정입니다.",
+              "sources": [
+                {
+                  "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ]
+            },
+            {
+              "label": "옵션·구매 제한",
+              "status": "unknown",
+              "value": null,
+              "sources": [
+                {
+                  "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                },
+                {
+                  "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ],
+              "note": "세부 옵션·구매 제한·현재 재고·교환 및 반품 조건은 미확인입니다."
+            }
+          ]
+        }
+      ],
+      "benefits": [
+        {
+          "kind": "benefitComparison",
+          "items": [
+            {
+              "title": "구매 사은품 1",
+              "fields": [
+                {
+                  "label": "참여·구매 조건",
+                  "status": "confirmed",
+                  "value": "1만 원 이상 구매",
+                  "sources": [
+                    {
+                      "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                      "kind": "official",
+                      "checked_at": "2026-11-27"
+                    }
+                  ]
+                },
+                {
+                  "label": "제공 혜택",
+                  "status": "confirmed",
+                  "value": "프린세스 하츄핑의 왕관젤리 2개",
+                  "sources": [
+                    {
+                      "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                      "kind": "official",
+                      "checked_at": "2026-11-27"
+                    }
+                  ]
+                }
+              ],
+              "image": "assets/events/teenieping-20261127/gifts.jpg",
+              "imageRegion": {
+                "x": 600,
+                "y": 850,
+                "width": 380,
+                "height": 320,
+                "sourceWidth": 2250,
+                "sourceHeight": 2813
+              }
+            },
+            {
+              "title": "구매 사은품 2",
+              "fields": [
+                {
+                  "label": "참여·구매 조건",
+                  "status": "confirmed",
+                  "value": "3만 원 이상 구매",
+                  "sources": [
+                    {
+                      "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                      "kind": "official",
+                      "checked_at": "2026-11-27"
+                    }
+                  ]
+                },
+                {
+                  "label": "제공 혜택",
+                  "status": "confirmed",
+                  "value": "프린세스 캐치! 티니핑 딸기&소금우유크림맛 팝콘 2개",
+                  "sources": [
+                    {
+                      "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                      "kind": "official",
+                      "checked_at": "2026-11-27"
+                    }
+                  ]
+                }
+              ],
+              "image": "assets/events/teenieping-20261127/gifts.jpg",
+              "imageRegion": {
+                "x": 1320,
+                "y": 850,
+                "width": 350,
+                "height": 310,
+                "sourceWidth": 2250,
+                "sourceHeight": 2813
+              }
+            },
+            {
+              "title": "SNS 인증 선물",
+              "fields": [
+                {
+                  "label": "참여·구매 조건",
+                  "status": "confirmed",
+                  "value": "티니핑 포토존 촬영 후 SNS 인증",
+                  "sources": [
+                    {
+                      "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                      "kind": "official",
+                      "checked_at": "2026-11-27"
+                    }
+                  ]
+                },
+                {
+                  "label": "제공 혜택",
+                  "status": "confirmed",
+                  "value": "쥬얼스타 캐치! 티니핑 기프트",
+                  "sources": [
+                    {
+                      "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                      "kind": "official",
+                      "checked_at": "2026-11-27"
+                    }
+                  ]
+                }
+              ],
+              "image": "assets/events/teenieping-20261127/gifts.jpg",
+              "imageRegion": {
+                "x": 840,
+                "y": 1670,
+                "width": 570,
+                "height": 400,
+                "sourceWidth": 2250,
+                "sourceHeight": 2813
+              }
+            },
+            {
+              "title": "게임 참여 혜택",
+              "fields": [
+                {
+                  "label": "참여·구매 조건",
+                  "status": "confirmed",
+                  "value": "매직 매치 게임존 현장 인증 완료",
+                  "sources": [
+                    {
+                      "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                      "kind": "official",
+                      "checked_at": "2026-11-27"
+                    }
+                  ]
+                },
+                {
+                  "label": "제공 혜택",
+                  "status": "confirmed",
+                  "value": "티니핑 매직 매치 VIP 패스권",
+                  "sources": [
+                    {
+                      "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                      "kind": "official",
+                      "checked_at": "2026-11-27"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "kv",
+          "title": "사은품 공통 조건",
+          "fields": [
+            {
+              "label": "적용 범위",
+              "status": "confirmed",
+              "value": "구매·SNS 사은품은 지하 2층 행사장에서 기간 중 1인 1회 증정하며, 한정 수량 소진 시 조기 종료될 수 있습니다.",
+              "sources": [
+                {
+                  "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ]
+            },
+            {
+              "label": "기프트 구성",
+              "status": "confirmed",
+              "value": "공식 이미지에 포스터와 엽서가 제시되어 있습니다. 모두 증정인지, 선택·랜덤인지와 지급 수량은 미확인입니다.",
+              "sources": [
+                {
+                  "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ]
+            },
+            {
+              "label": "중복·합산",
+              "status": "unknown",
+              "value": null,
+              "sources": [
+                {
+                  "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                },
+                {
+                  "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ],
+              "note": "금액대별 중복 수령, 영수증 합산·분할, 할인 전후 구매 금액 기준은 미확인입니다."
+            }
+          ]
+        }
+      ],
+      "international": [
+        {
+          "kind": "fieldTable",
+          "columns": [
+            "항목",
+            "이용 안내"
+          ],
+          "fields": [
+            {
+              "label": "참여·예약",
+              "status": "unknown",
+              "value": null,
+              "sources": [
+                {
+                  "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                },
+                {
+                  "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ]
+            },
+            {
+              "label": "결제 수단",
+              "status": "unknown",
+              "value": null,
+              "sources": [
+                {
+                  "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                },
+                {
+                  "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ]
+            },
+            {
+              "label": "택스 리펀",
+              "status": "unknown",
+              "value": null,
+              "sources": [
+                {
+                  "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                },
+                {
+                  "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ]
+            },
+            {
+              "label": "여권·증빙",
+              "status": "unknown",
+              "value": null,
+              "sources": [
+                {
+                  "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                },
+                {
+                  "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ]
+            },
+            {
+              "label": "언어 지원",
+              "status": "unknown",
+              "value": null,
+              "sources": [
+                {
+                  "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                },
+                {
+                  "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "trust": [
+        {
+          "kind": "fieldTable",
+          "columns": [
+            "문의 항목",
+            "연락처·안내"
+          ],
+          "fields": [
+            {
+              "label": "공식 SNS 계정",
+              "status": "confirmed",
+              "value": "Instagram · @connect_hyundai_busan",
+              "sources": [
+                {
+                  "url": "https://www.ehyundai.com/newPortal/DP/DP000000_V.do?branchCd=B00124000",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ],
+              "url": "https://www.instagram.com/connect_hyundai_busan/"
+            },
+            {
+              "label": "브랜드 공동 공지 계정",
+              "status": "confirmed",
+              "value": "Instagram · @the.teenieping",
+              "sources": [
+                {
+                  "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ],
+              "url": "https://www.instagram.com/the.teenieping/"
+            },
+            {
+              "label": "현대백화점 대표전화",
+              "status": "confirmed",
+              "value": "1588-3650",
+              "sources": [
+                {
+                  "url": "https://www.ehyundai.com/newPortal/DP/DP000000_V.do?branchCd=B00124000",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ],
+              "note": "행사 직통번호가 아닙니다."
+            },
+            {
+              "label": "행사 직통 문의",
+              "status": "unknown",
+              "value": null,
+              "sources": [
+                {
+                  "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                },
+                {
+                  "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                  "kind": "official",
+                  "checked_at": "2026-11-27"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "researchStatus": "partial-core-unknown",
+  "sources": [
+    {
+      "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+      "kind": "official",
+      "checked_at": "2026-11-27"
+    },
+    {
+      "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+      "kind": "official",
+      "checked_at": "2026-11-27"
+    },
+    {
+      "url": "https://www.ehyundai.com/newPortal/DP/WC/WC000000_V.do?branchCd=B00124000",
+      "kind": "official",
+      "checked_at": "2026-11-27"
+    }
+  ]
+}

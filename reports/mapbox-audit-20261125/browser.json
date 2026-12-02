@@ -1,0 +1,1205 @@
+{
+  "date": "2026-11-25",
+  "home": {
+    "maps": [
+      {
+        "container": "homeMapbox",
+        "styleLoaded": false,
+        "loaded": false
+      }
+    ],
+    "markers": [],
+    "errors": []
+  },
+  "records": [
+    {
+      "id": "oliveyoung-8",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.058589,
+        35.141309
+      ],
+      "expected": [
+        129.058589,
+        35.141309
+      ],
+      "center": [
+        129.058589,
+        35.141309
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 1
+    },
+    {
+      "id": "oliveyoung-0",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.0295,
+        35.0976
+      ],
+      "expected": [
+        129.0295,
+        35.0976
+      ],
+      "center": [
+        129.0295,
+        35.0976
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 2
+    },
+    {
+      "id": "oliveyoung-30",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.124,
+        35.1517
+      ],
+      "expected": [
+        129.124,
+        35.1517
+      ],
+      "center": [
+        129.124,
+        35.1517
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 3
+    },
+    {
+      "id": "uniqlo-4",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        128.963936,
+        35.090635
+      ],
+      "expected": [
+        128.963936,
+        35.090635
+      ],
+      "center": [
+        128.963936,
+        35.090635
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 4
+    },
+    {
+      "id": "uniqlo-1",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.036618,
+        35.098187
+      ],
+      "expected": [
+        129.036618,
+        35.098187
+      ],
+      "center": [
+        129.036618,
+        35.098187
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 5
+    },
+    {
+      "id": "uniqlo-5",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.064212,
+        35.137
+      ],
+      "expected": [
+        129.064212,
+        35.137
+      ],
+      "center": [
+        129.064212,
+        35.137
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 6
+    },
+    {
+      "id": "uniqlo-0",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.059606,
+        35.1528
+      ],
+      "expected": [
+        129.059606,
+        35.1528
+      ],
+      "center": [
+        129.059606,
+        35.1528
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 7
+    },
+    {
+      "id": "uniqlo-6",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.056003,
+        35.156642
+      ],
+      "expected": [
+        129.056003,
+        35.156642
+      ],
+      "center": [
+        129.056003,
+        35.156642
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 8
+    },
+    {
+      "id": "uniqlo-7",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.01302,
+        35.235173
+      ],
+      "expected": [
+        129.01302,
+        35.235173
+      ],
+      "center": [
+        129.01302,
+        35.235173
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 9
+    },
+    {
+      "id": "uniqlo-8",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.077249,
+        35.211842
+      ],
+      "expected": [
+        129.077249,
+        35.211842
+      ],
+      "center": [
+        129.077249,
+        35.211842
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 10
+    },
+    {
+      "id": "uniqlo-2",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.131135,
+        35.169801
+      ],
+      "expected": [
+        129.131135,
+        35.169801
+      ],
+      "center": [
+        129.131135,
+        35.169801
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 11
+    },
+    {
+      "id": "uniqlo-3",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.212909,
+        35.192088
+      ],
+      "expected": [
+        129.212909,
+        35.192088
+      ],
+      "center": [
+        129.212909,
+        35.192088
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 12
+    },
+    {
+      "id": "zara-14970",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.131306,
+        35.16923
+      ],
+      "expected": [
+        129.131306,
+        35.16923
+      ],
+      "center": [
+        129.131306,
+        35.16923
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 13
+    },
+    {
+      "id": "zara-9302",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.060927,
+        35.155406
+      ],
+      "expected": [
+        129.060927,
+        35.155406
+      ],
+      "center": [
+        129.060927,
+        35.155406
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 14
+    },
+    {
+      "id": "zara-16694",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.2130237,
+        35.1920423
+      ],
+      "expected": [
+        129.2130237,
+        35.1920423
+      ],
+      "center": [
+        129.2130237,
+        35.1920423
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 15
+    },
+    {
+      "id": "tiffany-centum",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.1295233,
+        35.1688179
+      ],
+      "expected": [
+        129.1295233,
+        35.1688179
+      ],
+      "center": [
+        129.1295233,
+        35.1688179
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 16
+    },
+    {
+      "id": "monchhichi-centum",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.1295233,
+        35.1688179
+      ],
+      "expected": [
+        129.1295233,
+        35.1688179
+      ],
+      "center": [
+        129.1295233,
+        35.1688179
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 17
+    },
+    {
+      "id": "wackywilly-busan-b1",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.056003,
+        35.156642
+      ],
+      "expected": [
+        129.056003,
+        35.156642
+      ],
+      "center": [
+        129.056003,
+        35.156642
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 18
+    },
+    {
+      "id": "tunaschool-gwangbok-b1",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.036618,
+        35.098187
+      ],
+      "expected": [
+        129.036618,
+        35.098187
+      ],
+      "center": [
+        129.036618,
+        35.098187
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 19
+    },
+    {
+      "id": "mugiwara-popup-202611",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.0566158,
+        35.1568527
+      ],
+      "expected": [
+        129.0566158,
+        35.1568527
+      ],
+      "center": [
+        129.0566158,
+        35.1568527
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 20
+    },
+    {
+      "id": "yjack-popup-202611",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.212635,
+        35.192687
+      ],
+      "expected": [
+        129.212635,
+        35.192687
+      ],
+      "center": [
+        129.212635,
+        35.192687
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 21
+    },
+    {
+      "id": "gelatopique-popup-202611",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.0566158,
+        35.1568527
+      ],
+      "expected": [
+        129.0566158,
+        35.1568527
+      ],
+      "center": [
+        129.0566158,
+        35.1568527
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 22
+    },
+    {
+      "id": "sanx-popup-2026",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.0566158,
+        35.1568527
+      ],
+      "expected": [
+        129.0566158,
+        35.1568527
+      ],
+      "center": [
+        129.0566158,
+        35.1568527
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 23
+    },
+    {
+      "id": "maplestory-popup-2026",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.2132,
+        35.19602
+      ],
+      "expected": [
+        129.2132,
+        35.19602
+      ],
+      "center": [
+        129.2132,
+        35.19602
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 24
+    },
+    {
+      "id": "signiel-busan",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.16961,
+        35.1598
+      ],
+      "expected": [
+        129.16961,
+        35.1598
+      ],
+      "center": [
+        129.16961,
+        35.1598
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 25
+    },
+    {
+      "id": "westin-josun-busan",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.15375,
+        35.15661
+      ],
+      "expected": [
+        129.15375,
+        35.15661
+      ],
+      "center": [
+        129.15375,
+        35.15661
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 26
+    },
+    {
+      "id": "grand-josun-busan",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.1632134,
+        35.1602163
+      ],
+      "expected": [
+        129.1632134,
+        35.1602163
+      ],
+      "center": [
+        129.1632134,
+        35.1602163
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 27
+    },
+    {
+      "id": "harrypotter-popup-2026",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.0566158,
+        35.1568527
+      ],
+      "expected": [
+        129.0566158,
+        35.1568527
+      ],
+      "center": [
+        129.0566158,
+        35.1568527
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 28
+    },
+    {
+      "id": "hinakuu-popup-2026",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.0566158,
+        35.1568527
+      ],
+      "expected": [
+        129.0566158,
+        35.1568527
+      ],
+      "center": [
+        129.0566158,
+        35.1568527
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 29
+    },
+    {
+      "id": "daldal-market-gwangbok",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.036618,
+        35.098187
+      ],
+      "expected": [
+        129.036618,
+        35.098187
+      ],
+      "center": [
+        129.036618,
+        35.098187
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 30
+    },
+    {
+      "id": "gwangalli-drone-beach",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.11898,
+        35.15319
+      ],
+      "expected": [
+        129.11898,
+        35.15319
+      ],
+      "center": [
+        129.11898,
+        35.15319
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 31
+    },
+    {
+      "id": "gstar-bexco-hall1",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.13616,
+        35.16894
+      ],
+      "expected": [
+        129.13616,
+        35.16894
+      ],
+      "center": [
+        129.13616,
+        35.16894
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 32
+    },
+    {
+      "id": "gstar-bexco-hall2",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.13504,
+        35.1657
+      ],
+      "expected": [
+        129.13504,
+        35.1657
+      ],
+      "center": [
+        129.13504,
+        35.1657
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 33
+    },
+    {
+      "id": "bexco-exhibition-center-1",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.13616,
+        35.16894
+      ],
+      "expected": [
+        129.13616,
+        35.16894
+      ],
+      "center": [
+        129.13616,
+        35.16894
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 34
+    },
+    {
+      "id": "bexco-exhibition-center-1-hall-2",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.13616,
+        35.16894
+      ],
+      "expected": [
+        129.13616,
+        35.16894
+      ],
+      "center": [
+        129.13616,
+        35.16894
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 35
+    },
+    {
+      "id": "busan-cinema-center-outdoor",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.126944,
+        35.171111
+      ],
+      "expected": [
+        129.126944,
+        35.171111
+      ],
+      "center": [
+        129.126944,
+        35.171111
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 36
+    },
+    {
+      "id": "f1963-seokcheon-moonlight",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.115485,
+        35.176745
+      ],
+      "expected": [
+        129.115485,
+        35.176745
+      ],
+      "center": [
+        129.115485,
+        35.176745
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 37
+    },
+    {
+      "id": "caplab-samjung-202611-venue",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.059606,
+        35.1528
+      ],
+      "expected": [
+        129.059606,
+        35.1528
+      ],
+      "center": [
+        129.059606,
+        35.1528
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 38
+    },
+    {
+      "id": "no-bad-vibes-samjung-202611-venue",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.059606,
+        35.1528
+      ],
+      "expected": [
+        129.059606,
+        35.1528
+      ],
+      "center": [
+        129.059606,
+        35.1528
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 39
+    },
+    {
+      "id": "lafeuille-centum-mochi-venue",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.1295233,
+        35.1688179
+      ],
+      "expected": [
+        129.1295233,
+        35.1688179
+      ],
+      "center": [
+        129.1295233,
+        35.1688179
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 40
+    },
+    {
+      "id": "teenieping-connect-busan-202611-venue",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.058589,
+        35.141309
+      ],
+      "expected": [
+        129.058589,
+        35.141309
+      ],
+      "center": [
+        129.058589,
+        35.141309
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 41
+    },
+    {
+      "id": "haeundae-light-2026-venue",
+      "hasMap": false,
+      "finite": false
+    },
+    {
+      "id": "gwangbok-street-dec-2026-venue",
+      "hasMap": false,
+      "finite": false
+    },
+    {
+      "id": "busan-bridge-marathon-2026-venue",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.13616,
+        35.16894
+      ],
+      "expected": [
+        129.13616,
+        35.16894
+      ],
+      "center": [
+        129.13616,
+        35.16894
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 42
+    },
+    {
+      "id": "kpet-busan-dec-2026-venue",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.13504,
+        35.1657
+      ],
+      "expected": [
+        129.13504,
+        35.1657
+      ],
+      "center": [
+        129.13504,
+        35.1657
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 43
+    },
+    {
+      "id": "moif-centum-nov-2026-venue",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.1295233,
+        35.1688179
+      ],
+      "expected": [
+        129.1295233,
+        35.1688179
+      ],
+      "center": [
+        129.1295233,
+        35.1688179
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 44
+    },
+    {
+      "id": "lancome-centum-holiday-2026-venue",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.1295233,
+        35.1688179
+      ],
+      "expected": [
+        129.1295233,
+        35.1688179
+      ],
+      "center": [
+        129.1295233,
+        35.1688179
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 45
+    },
+    {
+      "id": "labruket-centum-launch-2026-venue",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.1295233,
+        35.1688179
+      ],
+      "expected": [
+        129.1295233,
+        35.1688179
+      ],
+      "center": [
+        129.1295233,
+        35.1688179
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 46
+    },
+    {
+      "id": "food-fair-busan-nov-2026-venue",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.13616,
+        35.16894
+      ],
+      "expected": [
+        129.13616,
+        35.16894
+      ],
+      "center": [
+        129.13616,
+        35.16894
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 47
+    },
+    {
+      "id": "busan-wine-spirits-2026-venue",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.13616,
+        35.16894
+      ],
+      "expected": [
+        129.13616,
+        35.16894
+      ],
+      "center": [
+        129.13616,
+        35.16894
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 48
+    },
+    {
+      "id": "paradise-christmas-cake-2026-venue",
+      "hasMap": false,
+      "finite": false
+    },
+    {
+      "id": "lotte-pusan-in-busan-2026-venue",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.0566158,
+        35.1568527
+      ],
+      "expected": [
+        129.0566158,
+        35.1568527
+      ],
+      "center": [
+        129.0566158,
+        35.1568527
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 49
+    },
+    {
+      "id": "topten-black-friday-busan-2026-venue",
+      "hasMap": false,
+      "finite": false
+    },
+    {
+      "id": "musinsa-standard-black-friday-busan-2026-venue",
+      "hasMap": false,
+      "finite": false
+    },
+    {
+      "id": "moca-reading-world-202612-venue",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        128.942746,
+        35.109277
+      ],
+      "expected": [
+        128.942746,
+        35.109277
+      ],
+      "center": [
+        128.942746,
+        35.109277
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 50
+    },
+    {
+      "id": "millak-luce-festa-2026-venue",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.1344204,
+        35.1554869
+      ],
+      "expected": [
+        129.1344204,
+        35.1554869
+      ],
+      "center": [
+        129.1344204,
+        35.1554869
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 51
+    },
+    {
+      "id": "haeundae-polar-bear-40-2027-venue",
+      "hasMap": false,
+      "finite": false
+    },
+    {
+      "id": "nte-animate-busan-202612-venue",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.056003,
+        35.156642
+      ],
+      "expected": [
+        129.056003,
+        35.156642
+      ],
+      "center": [
+        129.056003,
+        35.156642
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 52
+    },
+    {
+      "id": "rinimochi-gwangbok-202611-venue",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.036618,
+        35.098187
+      ],
+      "expected": [
+        129.036618,
+        35.098187
+      ],
+      "center": [
+        129.036618,
+        35.098187
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 53
+    },
+    {
+      "id": "myeongga-busan-202611-venue",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.0566158,
+        35.1568527
+      ],
+      "expected": [
+        129.0566158,
+        35.1568527
+      ],
+      "center": [
+        129.0566158,
+        35.1568527
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 54
+    },
+    {
+      "id": "oldgood-jeonpo-202611-venue",
+      "hasMap": false,
+      "finite": false
+    },
+    {
+      "id": "kimhamzzi-centum-202611-venue",
+      "finite": true,
+      "hasMap": true,
+      "marker": [
+        129.1295233,
+        35.1688179
+      ],
+      "expected": [
+        129.1295233,
+        35.1688179
+      ],
+      "center": [
+        129.1295233,
+        35.1688179
+      ],
+      "match": true,
+      "markerConnected": true,
+      "mapId": 55
+    },
+    {
+      "id": "attack-on-titan-busan-202611-venue",
+      "hasMap": false,
+      "finite": false
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-gwangbok",
+      "hasMap": false,
+      "finite": false
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-sanbok",
+      "hasMap": false,
+      "finite": false
+    },
+    {
+      "id": "seomyeon-light-2026-venue",
+      "hasMap": false,
+      "finite": false
+    },
+    {
+      "id": "oncheoncheon-light-4-2026-venue",
+      "hasMap": false,
+      "finite": false
+    },
+    {
+      "id": "haeundae-santa-run-20261206-venue",
+      "hasMap": false,
+      "finite": false
+    },
+    {
+      "id": "bimf-christmas-2026-cinema",
+      "hasMap": false,
+      "finite": false
+    },
+    {
+      "id": "bimf-christmas-2026-citizen",
+      "hasMap": false,
+      "finite": false
+    }
+  ],
+  "sample": {
+    "styleLoaded": true,
+    "loaded": true,
+    "tilesLoaded": true,
+    "center": [
+      129.0566158,
+      35.1568527
+    ],
+    "canvasWidth": 384,
+    "markerCount": 1
+  },
+  "pageErrors": [],
+  "failedRequests": [],
+  "mapErrors": []
+}

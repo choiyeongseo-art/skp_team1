@@ -1,0 +1,494 @@
+{
+  "home": {
+    "mapPresent": false,
+    "note": "최신 home-discovery 모듈이 홈을 카드 탐색 화면으로 대체함. 홈 지도는 현재 UI 검수 대상 아님."
+  },
+  "store": {
+    "brandNames": [
+      {
+        "name": "탑텐",
+        "active": false
+      },
+      {
+        "name": "올리브영",
+        "active": true
+      },
+      {
+        "name": "유니클로",
+        "active": true
+      },
+      {
+        "name": "자라",
+        "active": true
+      },
+      {
+        "name": "세상은 어떻게 읽히는가",
+        "active": true
+      },
+      {
+        "name": "밀락루체페스타",
+        "active": true
+      },
+      {
+        "name": "해운대 북극곰축제",
+        "active": true
+      },
+      {
+        "name": "이환 애니메이트 부산",
+        "active": true
+      },
+      {
+        "name": "해운대 빛축제",
+        "active": true
+      },
+      {
+        "name": "광복로 스트릿페스타",
+        "active": true
+      },
+      {
+        "name": "부산브릿지마라톤",
+        "active": true
+      },
+      {
+        "name": "케이펫페어 부산",
+        "active": true
+      },
+      {
+        "name": "모이프",
+        "active": true
+      },
+      {
+        "name": "랑콤",
+        "active": true
+      },
+      {
+        "name": "라부르켓",
+        "active": true
+      },
+      {
+        "name": "부산식품박람회",
+        "active": true
+      },
+      {
+        "name": "부산국제주류&와인박람회",
+        "active": true
+      },
+      {
+        "name": "파라다이스 부티크",
+        "active": true
+      },
+      {
+        "name": "롯데호텔 부산",
+        "active": true
+      },
+      {
+        "name": "탑텐 블랙프라이데이",
+        "active": true
+      },
+      {
+        "name": "무신사 스탠다드",
+        "active": true
+      },
+      {
+        "name": "부산 핸드메이드페어",
+        "active": true
+      },
+      {
+        "name": "부산국제아동도서전",
+        "active": true
+      },
+      {
+        "name": "크리스마스 빌리지 부산",
+        "active": true
+      },
+      {
+        "name": "오토니엘",
+        "active": true
+      },
+      {
+        "name": "라푀유",
+        "active": true
+      },
+      {
+        "name": "캐치! 티니핑",
+        "active": true
+      },
+      {
+        "name": "캡랩",
+        "active": true
+      },
+      {
+        "name": "노배드바이브스",
+        "active": true
+      },
+      {
+        "name": "몬치치",
+        "active": true
+      },
+      {
+        "name": "티파니앤코",
+        "active": true
+      },
+      {
+        "name": "와키윌리",
+        "active": true
+      },
+      {
+        "name": "참치학교",
+        "active": true
+      },
+      {
+        "name": "원피스 무기와라 스토어",
+        "active": true
+      },
+      {
+        "name": "와이잭",
+        "active": true
+      },
+      {
+        "name": "젤라또 피케",
+        "active": true
+      },
+      {
+        "name": "리락쿠마·스미코구라시",
+        "active": true
+      },
+      {
+        "name": "메이플스토리",
+        "active": true
+      },
+      {
+        "name": "시그니엘 부산",
+        "active": true
+      },
+      {
+        "name": "웨스틴 조선 부산",
+        "active": true
+      },
+      {
+        "name": "그랜드 조선 부산",
+        "active": true
+      },
+      {
+        "name": "해리포터 마호도코로",
+        "active": true
+      },
+      {
+        "name": "히나쿠우",
+        "active": true
+      },
+      {
+        "name": "달달더마켓",
+        "active": true
+      },
+      {
+        "name": "광안리 M 드론×레이저쇼",
+        "active": true
+      },
+      {
+        "name": "G-STAR",
+        "active": true
+      },
+      {
+        "name": "광복로·산복하늘 빛축제",
+        "active": true
+      },
+      {
+        "name": "서면 빛축제",
+        "active": true
+      },
+      {
+        "name": "온천천 빛축제",
+        "active": true
+      },
+      {
+        "name": "해운대 산타런",
+        "active": true
+      },
+      {
+        "name": "부산국제매직페스티벌 크리스마스",
+        "active": true
+      }
+    ],
+    "date": "2026-11-25",
+    "styleLoaded": true,
+    "tilesLoaded": true,
+    "markers": [
+      {
+        "coord": [
+          128.963936,
+          35.090635
+        ],
+        "label": "패션 · 유니클로 부산 사하점",
+        "id": "uniqlo-4"
+      },
+      {
+        "coord": [
+          129.036618,
+          35.098187
+        ],
+        "label": "패션 · 유니클로 롯데백화점 광복점",
+        "id": "uniqlo-1"
+      },
+      {
+        "coord": [
+          129.064212,
+          35.137
+        ],
+        "label": "패션 · 유니클로 부산 범일점",
+        "id": "uniqlo-5"
+      },
+      {
+        "coord": [
+          129.059606,
+          35.1528
+        ],
+        "label": "패션 · 유니클로 삼정타워점",
+        "id": "uniqlo-0"
+      },
+      {
+        "coord": [
+          129.056003,
+          35.156642
+        ],
+        "label": "패션 · 유니클로 롯데백화점 서면점",
+        "id": "uniqlo-6"
+      },
+      {
+        "coord": [
+          129.01302,
+          35.235173
+        ],
+        "label": "패션 · 유니클로 롯데마트 화명점",
+        "id": "uniqlo-7"
+      },
+      {
+        "coord": [
+          129.077249,
+          35.211842
+        ],
+        "label": "패션 · 유니클로 롯데마트 동래점",
+        "id": "uniqlo-8"
+      },
+      {
+        "coord": [
+          129.131135,
+          35.169801
+        ],
+        "label": "패션 · 유니클로 롯데백화점 센텀시티점",
+        "id": "uniqlo-2"
+      },
+      {
+        "coord": [
+          129.212909,
+          35.192088
+        ],
+        "label": "패션 · 유니클로 롯데몰 동부산점",
+        "id": "uniqlo-3"
+      },
+      {
+        "coord": [
+          129.131306,
+          35.16923
+        ],
+        "label": "패션 · 자라 롯데백화점 센텀시티점",
+        "id": "zara-14970"
+      },
+      {
+        "coord": [
+          129.060927,
+          35.155406
+        ],
+        "label": "패션 · 자라 서면점",
+        "id": "zara-9302"
+      },
+      {
+        "coord": [
+          129.2130237,
+          35.1920423
+        ],
+        "label": "패션 · 자라 롯데몰 동부산점",
+        "id": "zara-16694"
+      },
+      {
+        "coord": [
+          129.1295233,
+          35.1688179
+        ],
+        "label": "패션 · 티파니앤코 신세계백화점 센텀시티점",
+        "id": "tiffany-centum"
+      },
+      {
+        "coord": [
+          129.0566158,
+          35.1568527
+        ],
+        "label": "팝업 · 원피스 무기와라 스토어 부산 롯데 팝업",
+        "id": "mugiwara-popup-202611"
+      },
+      {
+        "coord": [
+          129.0566158,
+          35.1568527
+        ],
+        "label": "팝업 · 리락쿠마 스미코구라시 PLUS by San-X 부산 미니스토어",
+        "id": "sanx-popup-2026"
+      },
+      {
+        "coord": [
+          129.16961,
+          35.1598
+        ],
+        "label": "숙박 · 시그니엘 부산",
+        "id": "signiel-busan"
+      },
+      {
+        "coord": [
+          129.0566158,
+          35.1568527
+        ],
+        "label": "팝업 · 해리포터 마호도코로 부산본점 팝업스토어",
+        "id": "harrypotter-popup-2026"
+      },
+      {
+        "coord": [
+          129.13616,
+          35.16894
+        ],
+        "label": "부산 이벤트 · 벡스코(BEXCO) 제1전시장",
+        "id": "bexco-exhibition-center-1"
+      },
+      {
+        "coord": [
+          129.13616,
+          35.16894
+        ],
+        "label": "부산 이벤트 · 벡스코(BEXCO) 제1전시장 2홀",
+        "id": "bexco-exhibition-center-1-hall-2"
+      },
+      {
+        "coord": [
+          129.126944,
+          35.171111
+        ],
+        "label": "부산 이벤트 · 영화의전당 야외광장",
+        "id": "busan-cinema-center-outdoor"
+      },
+      {
+        "coord": [
+          129.115485,
+          35.176745
+        ],
+        "label": "부산 이벤트 · F1963 석천홀·달빛가든",
+        "id": "f1963-seokcheon-moonlight"
+      },
+      {
+        "coord": [
+          129.059606,
+          35.1528
+        ],
+        "label": "팝업 · 삼정타워 2층",
+        "id": "caplab-samjung-202611-venue"
+      },
+      {
+        "coord": [
+          129.059606,
+          35.1528
+        ],
+        "label": "팝업 · 삼정타워 1층",
+        "id": "no-bad-vibes-samjung-202611-venue"
+      },
+      {
+        "coord": [
+          129.1295233,
+          35.1688179
+        ],
+        "label": "디저트 · 신세계 센텀시티",
+        "id": "lafeuille-centum-mochi-venue"
+      },
+      {
+        "coord": [
+          129.058589,
+          35.141309
+        ],
+        "label": "팝업 · 커넥트현대 부산",
+        "id": "teenieping-connect-busan-202611-venue"
+      },
+      {
+        "coord": [
+          129.13616,
+          35.16894
+        ],
+        "label": "부산 이벤트 · 벡스코 제1전시장 3홀",
+        "id": "busan-bridge-marathon-2026-venue"
+      },
+      {
+        "coord": [
+          129.13504,
+          35.1657
+        ],
+        "label": "부산 이벤트 · 벡스코 제2전시장",
+        "id": "kpet-busan-dec-2026-venue"
+      },
+      {
+        "coord": [
+          129.1295233,
+          35.1688179
+        ],
+        "label": "팝업 · 신세계 센텀시티 백화점 지하2층",
+        "id": "moif-centum-nov-2026-venue"
+      },
+      {
+        "coord": [
+          129.13616,
+          35.16894
+        ],
+        "label": "푸드 · 벡스코",
+        "id": "food-fair-busan-nov-2026-venue"
+      },
+      {
+        "coord": [
+          129.13616,
+          35.16894
+        ],
+        "label": "푸드 · 벡스코 제1전시장 3홀",
+        "id": "busan-wine-spirits-2026-venue"
+      },
+      {
+        "coord": [
+          129.0566158,
+          35.1568527
+        ],
+        "label": "숙박 · 롯데호텔 부산",
+        "id": "lotte-pusan-in-busan-2026-venue"
+      },
+      {
+        "coord": [
+          128.942746,
+          35.109277
+        ],
+        "label": "부산 이벤트 · 부산현대미술관 전시실 2·3(B1), 전시실 4(1F)",
+        "id": "moca-reading-world-202612-venue"
+      },
+      {
+        "coord": [
+          129.1344204,
+          35.1554869
+        ],
+        "label": "부산 이벤트 · 민락수변공원 일원",
+        "id": "millak-luce-festa-2026-venue"
+      },
+      {
+        "coord": [
+          129.056003,
+          35.156642
+        ],
+        "label": "팝업 · 롯데백화점 부산본점 B1 애니메이트 부산점",
+        "id": "nte-animate-busan-202612-venue"
+      }
+    ],
+    "errorVisible": false
+  },
+  "pageErrors": [],
+  "mapErrors": []
+}

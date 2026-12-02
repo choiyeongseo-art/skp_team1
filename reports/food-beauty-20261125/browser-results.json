@@ -1,0 +1,1835 @@
+{
+  "cards": [
+    {
+      "id": "sunny-wool-centum-202611",
+      "text": "패션 · 벡스코\n써니양모 팝업 · 최대 70% 할인\n진행 중\n입장료 미확인\n2026.11.06 – 2026.12.10"
+    },
+    {
+      "id": "paradise-daniels-truth-202612",
+      "text": "뷰티 · 해운대\nSCENT YOUR PARADISE with DANIEL’S TRUTH\n진행 예정\n입장료 미확인\n2026.12.01 – 2027.02.28"
+    },
+    {
+      "id": "sanabi-aniplus-busan-202611",
+      "text": "푸드 · 서면\n산나비 3주년 콜라보 카페 · 부산 서면\n진행 중\n입장료 미확인\n2026.11.05 – 2026.12.20"
+    },
+    {
+      "id": "hyatt-place-yeonsan-cake-202612",
+      "text": "디저트 · 서면\n하얏트 플레이스 부산 연산 크리스마스 케이크\n진행 예정\n입장료 미확인\n2026.12.01 – 2026.12.31"
+    },
+    {
+      "id": "signiel-busan-202611",
+      "text": "숙박 · 해운대\n시그니엘 부산 · 숙박·다이닝·디저트\n진행 중\n입장료 미확인\n프로그램별 기간\n프로그램별 일정 상이"
+    },
+    {
+      "id": "westin-josun-busan-202611",
+      "text": "숙박 · 해운대\n웨스틴 조선 부산 · 연말 이벤트\n진행 예정\n입장료 미확인\n프로그램별 기간\n프로그램별 일정 상이"
+    },
+    {
+      "id": "paradise-christmas-cake-2026",
+      "text": "디저트 · 해운대\nTHE WONDER OF CHRISTMAS · 크리스마스 케이크\n진행 중\n입장료 미확인\n2026.11.16 – 2026.12.25"
+    }
+  ],
+  "details": [
+    {
+      "id": "sunny-wool-centum-202611-venue",
+      "width": 320,
+      "locale": "ko",
+      "title": "써니양모 팝업 · 최대 70% 할인",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-daniels-truth-202612-venue",
+      "width": 320,
+      "locale": "ko",
+      "title": "SCENT YOUR PARADISE with DANIEL’S TRUTH",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sanabi-aniplus-busan-202611-venue",
+      "width": 320,
+      "locale": "ko",
+      "title": "산나비 3주년 콜라보 카페 · 부산 서면",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "hyatt-place-yeonsan-cake-202612-venue",
+      "width": 320,
+      "locale": "ko",
+      "title": "하얏트 플레이스 부산 연산 크리스마스 케이크",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "signiel-busan",
+      "width": 320,
+      "locale": "ko",
+      "title": "시그니엘 부산 · 숙박·다이닝·디저트",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "westin-josun-busan",
+      "width": 320,
+      "locale": "ko",
+      "title": "웨스틴 조선 부산 · 연말 이벤트",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-christmas-cake-2026-venue",
+      "width": 320,
+      "locale": "ko",
+      "title": "THE WONDER OF CHRISTMAS · 크리스마스 케이크",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sunny-wool-centum-202611-venue",
+      "width": 320,
+      "locale": "en",
+      "title": "Sunny Wool pop-up · up to 70% off",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-daniels-truth-202612-venue",
+      "width": 320,
+      "locale": "en",
+      "title": "SCENT YOUR PARADISE with DANIEL’S TRUTH",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sanabi-aniplus-busan-202611-venue",
+      "width": 320,
+      "locale": "en",
+      "title": "SANABI 3rd Anniversary Cafe · Busan Seomyeon",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "hyatt-place-yeonsan-cake-202612-venue",
+      "width": 320,
+      "locale": "en",
+      "title": "Hyatt Place Busan Yeonsan Christmas cakes",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "signiel-busan",
+      "width": 320,
+      "locale": "en",
+      "title": "SIGNIEL BUSAN · Stays, dining & desserts",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "westin-josun-busan",
+      "width": 320,
+      "locale": "en",
+      "title": "The Westin Josun Busan · Year-end event",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-christmas-cake-2026-venue",
+      "width": 320,
+      "locale": "en",
+      "title": "THE WONDER OF CHRISTMAS · Christmas cakes",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sunny-wool-centum-202611-venue",
+      "width": 320,
+      "locale": "ja",
+      "title": "サニーウール ポップアップ・最大70%割引",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-daniels-truth-202612-venue",
+      "width": 320,
+      "locale": "ja",
+      "title": "SCENT YOUR PARADISE with DANIEL’S TRUTH",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sanabi-aniplus-busan-202611-venue",
+      "width": 320,
+      "locale": "ja",
+      "title": "SANABI 3周年コラボカフェ・釜山西面",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "hyatt-place-yeonsan-cake-202612-venue",
+      "width": 320,
+      "locale": "ja",
+      "title": "ハイアットプレイス釜山蓮山 クリスマスケーキ",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "signiel-busan",
+      "width": 320,
+      "locale": "ja",
+      "title": "シグニエル釜山・宿泊・ダイニング・デザート",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "westin-josun-busan",
+      "width": 320,
+      "locale": "ja",
+      "title": "ウェスティン朝鮮釜山・年末イベント",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-christmas-cake-2026-venue",
+      "width": 320,
+      "locale": "ja",
+      "title": "THE WONDER OF CHRISTMAS・クリスマスケーキ",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sunny-wool-centum-202611-venue",
+      "width": 320,
+      "locale": "zh",
+      "title": "Sunny羊毛快闪·最高减70%",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-daniels-truth-202612-venue",
+      "width": 320,
+      "locale": "zh",
+      "title": "SCENT YOUR PARADISE with DANIEL’S TRUTH",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sanabi-aniplus-busan-202611-venue",
+      "width": 320,
+      "locale": "zh",
+      "title": "SANABI三周年联名咖啡厅·釜山西面",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "hyatt-place-yeonsan-cake-202612-venue",
+      "width": 320,
+      "locale": "zh",
+      "title": "釜山莲山凯悦嘉轩圣诞蛋糕",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "signiel-busan",
+      "width": 320,
+      "locale": "zh",
+      "title": "SIGNIEL BUSAN·住宿、餐饮与甜点",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "westin-josun-busan",
+      "width": 320,
+      "locale": "zh",
+      "title": "釜山威斯汀朝鲜酒店·年末活动",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-christmas-cake-2026-venue",
+      "width": 320,
+      "locale": "zh",
+      "title": "THE WONDER OF CHRISTMAS·圣诞蛋糕",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sunny-wool-centum-202611-venue",
+      "width": 320,
+      "locale": "zh-TW",
+      "title": "Sunny羊毛快閃・最高減70%",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-daniels-truth-202612-venue",
+      "width": 320,
+      "locale": "zh-TW",
+      "title": "SCENT YOUR PARADISE with DANIEL’S TRUTH",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sanabi-aniplus-busan-202611-venue",
+      "width": 320,
+      "locale": "zh-TW",
+      "title": "SANABI三週年聯名咖啡廳・釜山西面",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "hyatt-place-yeonsan-cake-202612-venue",
+      "width": 320,
+      "locale": "zh-TW",
+      "title": "釜山蓮山凱悅嘉軒聖誕蛋糕",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "signiel-busan",
+      "width": 320,
+      "locale": "zh-TW",
+      "title": "SIGNIEL BUSAN・住宿、餐飲與甜點",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "westin-josun-busan",
+      "width": 320,
+      "locale": "zh-TW",
+      "title": "釜山威斯汀朝鮮酒店・年末活動",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-christmas-cake-2026-venue",
+      "width": 320,
+      "locale": "zh-TW",
+      "title": "THE WONDER OF CHRISTMAS・聖誕蛋糕",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sunny-wool-centum-202611-venue",
+      "width": 390,
+      "locale": "ko",
+      "title": "써니양모 팝업 · 최대 70% 할인",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-daniels-truth-202612-venue",
+      "width": 390,
+      "locale": "ko",
+      "title": "SCENT YOUR PARADISE with DANIEL’S TRUTH",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sanabi-aniplus-busan-202611-venue",
+      "width": 390,
+      "locale": "ko",
+      "title": "산나비 3주년 콜라보 카페 · 부산 서면",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "hyatt-place-yeonsan-cake-202612-venue",
+      "width": 390,
+      "locale": "ko",
+      "title": "하얏트 플레이스 부산 연산 크리스마스 케이크",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "signiel-busan",
+      "width": 390,
+      "locale": "ko",
+      "title": "시그니엘 부산 · 숙박·다이닝·디저트",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "westin-josun-busan",
+      "width": 390,
+      "locale": "ko",
+      "title": "웨스틴 조선 부산 · 연말 이벤트",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-christmas-cake-2026-venue",
+      "width": 390,
+      "locale": "ko",
+      "title": "THE WONDER OF CHRISTMAS · 크리스마스 케이크",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sunny-wool-centum-202611-venue",
+      "width": 390,
+      "locale": "en",
+      "title": "Sunny Wool pop-up · up to 70% off",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-daniels-truth-202612-venue",
+      "width": 390,
+      "locale": "en",
+      "title": "SCENT YOUR PARADISE with DANIEL’S TRUTH",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sanabi-aniplus-busan-202611-venue",
+      "width": 390,
+      "locale": "en",
+      "title": "SANABI 3rd Anniversary Cafe · Busan Seomyeon",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "hyatt-place-yeonsan-cake-202612-venue",
+      "width": 390,
+      "locale": "en",
+      "title": "Hyatt Place Busan Yeonsan Christmas cakes",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "signiel-busan",
+      "width": 390,
+      "locale": "en",
+      "title": "SIGNIEL BUSAN · Stays, dining & desserts",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "westin-josun-busan",
+      "width": 390,
+      "locale": "en",
+      "title": "The Westin Josun Busan · Year-end event",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-christmas-cake-2026-venue",
+      "width": 390,
+      "locale": "en",
+      "title": "THE WONDER OF CHRISTMAS · Christmas cakes",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sunny-wool-centum-202611-venue",
+      "width": 390,
+      "locale": "ja",
+      "title": "サニーウール ポップアップ・最大70%割引",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-daniels-truth-202612-venue",
+      "width": 390,
+      "locale": "ja",
+      "title": "SCENT YOUR PARADISE with DANIEL’S TRUTH",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sanabi-aniplus-busan-202611-venue",
+      "width": 390,
+      "locale": "ja",
+      "title": "SANABI 3周年コラボカフェ・釜山西面",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "hyatt-place-yeonsan-cake-202612-venue",
+      "width": 390,
+      "locale": "ja",
+      "title": "ハイアットプレイス釜山蓮山 クリスマスケーキ",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "signiel-busan",
+      "width": 390,
+      "locale": "ja",
+      "title": "シグニエル釜山・宿泊・ダイニング・デザート",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "westin-josun-busan",
+      "width": 390,
+      "locale": "ja",
+      "title": "ウェスティン朝鮮釜山・年末イベント",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-christmas-cake-2026-venue",
+      "width": 390,
+      "locale": "ja",
+      "title": "THE WONDER OF CHRISTMAS・クリスマスケーキ",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sunny-wool-centum-202611-venue",
+      "width": 390,
+      "locale": "zh",
+      "title": "Sunny羊毛快闪·最高减70%",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-daniels-truth-202612-venue",
+      "width": 390,
+      "locale": "zh",
+      "title": "SCENT YOUR PARADISE with DANIEL’S TRUTH",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sanabi-aniplus-busan-202611-venue",
+      "width": 390,
+      "locale": "zh",
+      "title": "SANABI三周年联名咖啡厅·釜山西面",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "hyatt-place-yeonsan-cake-202612-venue",
+      "width": 390,
+      "locale": "zh",
+      "title": "釜山莲山凯悦嘉轩圣诞蛋糕",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "signiel-busan",
+      "width": 390,
+      "locale": "zh",
+      "title": "SIGNIEL BUSAN·住宿、餐饮与甜点",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "westin-josun-busan",
+      "width": 390,
+      "locale": "zh",
+      "title": "釜山威斯汀朝鲜酒店·年末活动",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-christmas-cake-2026-venue",
+      "width": 390,
+      "locale": "zh",
+      "title": "THE WONDER OF CHRISTMAS·圣诞蛋糕",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sunny-wool-centum-202611-venue",
+      "width": 390,
+      "locale": "zh-TW",
+      "title": "Sunny羊毛快閃・最高減70%",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-daniels-truth-202612-venue",
+      "width": 390,
+      "locale": "zh-TW",
+      "title": "SCENT YOUR PARADISE with DANIEL’S TRUTH",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sanabi-aniplus-busan-202611-venue",
+      "width": 390,
+      "locale": "zh-TW",
+      "title": "SANABI三週年聯名咖啡廳・釜山西面",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "hyatt-place-yeonsan-cake-202612-venue",
+      "width": 390,
+      "locale": "zh-TW",
+      "title": "釜山蓮山凱悅嘉軒聖誕蛋糕",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "signiel-busan",
+      "width": 390,
+      "locale": "zh-TW",
+      "title": "SIGNIEL BUSAN・住宿、餐飲與甜點",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "westin-josun-busan",
+      "width": 390,
+      "locale": "zh-TW",
+      "title": "釜山威斯汀朝鮮酒店・年末活動",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-christmas-cake-2026-venue",
+      "width": 390,
+      "locale": "zh-TW",
+      "title": "THE WONDER OF CHRISTMAS・聖誕蛋糕",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sunny-wool-centum-202611-venue",
+      "width": 1280,
+      "locale": "ko",
+      "title": "써니양모 팝업 · 최대 70% 할인",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-daniels-truth-202612-venue",
+      "width": 1280,
+      "locale": "ko",
+      "title": "SCENT YOUR PARADISE with DANIEL’S TRUTH",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sanabi-aniplus-busan-202611-venue",
+      "width": 1280,
+      "locale": "ko",
+      "title": "산나비 3주년 콜라보 카페 · 부산 서면",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "hyatt-place-yeonsan-cake-202612-venue",
+      "width": 1280,
+      "locale": "ko",
+      "title": "하얏트 플레이스 부산 연산 크리스마스 케이크",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "signiel-busan",
+      "width": 1280,
+      "locale": "ko",
+      "title": "시그니엘 부산 · 숙박·다이닝·디저트",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "westin-josun-busan",
+      "width": 1280,
+      "locale": "ko",
+      "title": "웨스틴 조선 부산 · 연말 이벤트",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-christmas-cake-2026-venue",
+      "width": 1280,
+      "locale": "ko",
+      "title": "THE WONDER OF CHRISTMAS · 크리스마스 케이크",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sunny-wool-centum-202611-venue",
+      "width": 1280,
+      "locale": "en",
+      "title": "Sunny Wool pop-up · up to 70% off",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-daniels-truth-202612-venue",
+      "width": 1280,
+      "locale": "en",
+      "title": "SCENT YOUR PARADISE with DANIEL’S TRUTH",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sanabi-aniplus-busan-202611-venue",
+      "width": 1280,
+      "locale": "en",
+      "title": "SANABI 3rd Anniversary Cafe · Busan Seomyeon",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "hyatt-place-yeonsan-cake-202612-venue",
+      "width": 1280,
+      "locale": "en",
+      "title": "Hyatt Place Busan Yeonsan Christmas cakes",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "signiel-busan",
+      "width": 1280,
+      "locale": "en",
+      "title": "SIGNIEL BUSAN · Stays, dining & desserts",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "westin-josun-busan",
+      "width": 1280,
+      "locale": "en",
+      "title": "The Westin Josun Busan · Year-end event",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-christmas-cake-2026-venue",
+      "width": 1280,
+      "locale": "en",
+      "title": "THE WONDER OF CHRISTMAS · Christmas cakes",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sunny-wool-centum-202611-venue",
+      "width": 1280,
+      "locale": "ja",
+      "title": "サニーウール ポップアップ・最大70%割引",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-daniels-truth-202612-venue",
+      "width": 1280,
+      "locale": "ja",
+      "title": "SCENT YOUR PARADISE with DANIEL’S TRUTH",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sanabi-aniplus-busan-202611-venue",
+      "width": 1280,
+      "locale": "ja",
+      "title": "SANABI 3周年コラボカフェ・釜山西面",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "hyatt-place-yeonsan-cake-202612-venue",
+      "width": 1280,
+      "locale": "ja",
+      "title": "ハイアットプレイス釜山蓮山 クリスマスケーキ",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "signiel-busan",
+      "width": 1280,
+      "locale": "ja",
+      "title": "シグニエル釜山・宿泊・ダイニング・デザート",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "westin-josun-busan",
+      "width": 1280,
+      "locale": "ja",
+      "title": "ウェスティン朝鮮釜山・年末イベント",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-christmas-cake-2026-venue",
+      "width": 1280,
+      "locale": "ja",
+      "title": "THE WONDER OF CHRISTMAS・クリスマスケーキ",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sunny-wool-centum-202611-venue",
+      "width": 1280,
+      "locale": "zh",
+      "title": "Sunny羊毛快闪·最高减70%",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-daniels-truth-202612-venue",
+      "width": 1280,
+      "locale": "zh",
+      "title": "SCENT YOUR PARADISE with DANIEL’S TRUTH",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sanabi-aniplus-busan-202611-venue",
+      "width": 1280,
+      "locale": "zh",
+      "title": "SANABI三周年联名咖啡厅·釜山西面",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "hyatt-place-yeonsan-cake-202612-venue",
+      "width": 1280,
+      "locale": "zh",
+      "title": "釜山莲山凯悦嘉轩圣诞蛋糕",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "signiel-busan",
+      "width": 1280,
+      "locale": "zh",
+      "title": "SIGNIEL BUSAN·住宿、餐饮与甜点",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "westin-josun-busan",
+      "width": 1280,
+      "locale": "zh",
+      "title": "釜山威斯汀朝鲜酒店·年末活动",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-christmas-cake-2026-venue",
+      "width": 1280,
+      "locale": "zh",
+      "title": "THE WONDER OF CHRISTMAS·圣诞蛋糕",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sunny-wool-centum-202611-venue",
+      "width": 1280,
+      "locale": "zh-TW",
+      "title": "Sunny羊毛快閃・最高減70%",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-daniels-truth-202612-venue",
+      "width": 1280,
+      "locale": "zh-TW",
+      "title": "SCENT YOUR PARADISE with DANIEL’S TRUTH",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "sanabi-aniplus-busan-202611-venue",
+      "width": 1280,
+      "locale": "zh-TW",
+      "title": "SANABI三週年聯名咖啡廳・釜山西面",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "hyatt-place-yeonsan-cake-202612-venue",
+      "width": 1280,
+      "locale": "zh-TW",
+      "title": "釜山蓮山凱悅嘉軒聖誕蛋糕",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "signiel-busan",
+      "width": 1280,
+      "locale": "zh-TW",
+      "title": "SIGNIEL BUSAN・住宿、餐飲與甜點",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "westin-josun-busan",
+      "width": 1280,
+      "locale": "zh-TW",
+      "title": "釜山威斯汀朝鮮酒店・年末活動",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "paradise-christmas-cake-2026-venue",
+      "width": 1280,
+      "locale": "zh-TW",
+      "title": "THE WONDER OF CHRISTMAS・聖誕蛋糕",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    }
+  ],
+  "errors": []
+}

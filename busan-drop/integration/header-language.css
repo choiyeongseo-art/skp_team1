@@ -18,3 +18,7 @@
 @media(hover:hover) { .header-language-menu>button:hover { background:#ffffff0b; } }
 @media(max-width:350px) { .phone .app-head { padding-inline:16px; gap:6px; } .phone .app-head .wordmark { font-size:20px; } .phone .head-actions>.iconbtn { min-width:32px; width:32px; } .header-language summary { min-width:62px; padding-inline:7px; } }
 @media(prefers-reduced-motion:reduce) { .header-language .language-chevron { transition:none; } }
+
+#phone .header-language-menu>button{grid-template-columns:minmax(0,1fr) max-content 16px}#phone .header-language-menu>button>span:first-child,#phone .header-language-menu>button>small{white-space:nowrap;word-break:normal;overflow-wrap:normal}
+
+#phone .header-language-menu{width:180px}#phone .header-language-menu>button{grid-template-columns:minmax(0,1fr) 16px}

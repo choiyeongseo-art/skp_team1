@@ -4,3 +4,17 @@ node_modules
 .local
 public
 busan-drop/integration/mapbox-config.js
+
+# Native app projects and local admin are not deployed with the public web service
+ios
+android
+local-admin
+lib/local-admin.cjs
+
+# Local audit evidence and development-only material
+reports
+tests
+docs
+drafts
+.agents
+.DS_Store

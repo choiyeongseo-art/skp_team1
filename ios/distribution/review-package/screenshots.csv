@@ -1,0 +1,6 @@
+order,filename,screen,caption_ko,caption_en,target_px,status
+1,01-home-ko.png,홈,"부산 가기 전, 방문할 곳 찾기",Discover places before your trip,1320x2868,미촬영
+2,02-event-ko.png,이벤트 상세,관심 있는 이벤트를 한눈에,Explore events that interest you,1320x2868,미촬영
+3,03-map-ko.png,매장 지도,지도에서 방문할 매장 확인,Find stores on the map,1320x2868,미촬영
+4,04-plan-ko.png,드롭 플랜 작성,이벤트·관광지·맛집을 한 플랜에,Build your own Drop Plan,1320x2868,미촬영
+5,05-saved-plan-ko.png,저장 플랜,저장하고 방문 순서대로 둘러보기,Save your plan and follow your route,1320x2868,미촬영

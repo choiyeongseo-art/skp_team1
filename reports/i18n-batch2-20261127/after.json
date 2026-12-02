@@ -1,0 +1,2508 @@
+{
+  "events": [
+    {
+      "id": "busan-handmade-fair-winter-2026",
+      "brand": "부산 핸드메이드페어",
+      "title": "2026 부산 핸드메이드페어 윈터",
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://handmadefair.co.kr/about_the_exhibition",
+      "image": "handmade-winter-2026-official.webp",
+      "imageSource": "https://d2v5p8jgjm0j1e.cloudfront.net/613036a6ce1797564bcfb042/20260309-05h/05m34s/2026%20%E1%84%87%E1%85%AE%E1%84%92%E1%85%A2%E1%86%AB%E1%84%91%E1%85%A6%20%E1%84%91%E1%85%A9%E1%84%89%E1%85%B3%E1%84%90%E1%85%A5%20%E1%84%80%E1%85%B3%E1%84%85%E1%85%B5%E1%86%B7%E1%84%8C%E1%85%A1%28%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%B5%E1%84%92%E1%85%AC%20%E1%84%89%E1%85%A9%E1%84%80%E1%85%A2%29---997.0124999999999---3000.webp"
+    },
+    {
+      "id": "busan-international-childrens-book-fair-2026",
+      "brand": "부산국제아동도서전",
+      "title": "2026 부산국제아동도서전",
+      "start": "2026-12-03",
+      "end": "2026-12-06",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://bicbf.or.kr/page/61",
+      "image": "bicbf-2026-official.png",
+      "imageSource": "https://bicbf.or.kr/data/editor/2610/thumb-c2caab56789d44157bb7299170f65405_1791270086_2746_835x1181.png"
+    },
+    {
+      "id": "christmas-village-busan-2026",
+      "brand": "크리스마스 빌리지 부산",
+      "title": "크리스마스 빌리지 부산 2026",
+      "start": "2026-11-26",
+      "end": "2026-12-25",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://marketchango.com/CHRISTMAS_VILLAGE_BUSAN_2026",
+      "image": "christmas-village-2026-official.png",
+      "imageSource": "https://cdn.imweb.me/thumbnail/20261109/0f83742696c63.png"
+    },
+    {
+      "id": "othoniel-labyrinth-2026",
+      "brand": "오토니엘",
+      "title": "장-미셸 오토니엘 《사랑 안의 미로》",
+      "start": "2026-08-28",
+      "end": "2026-12-31",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://www.busan.go.kr/eng/bsevents/1750485",
+      "image": "othoniel-2026-official.jpg",
+      "imageSource": "https://tkfile.yes24.com/upload2/perfblog/202607/20260721/20260721-59314.jpg"
+    },
+    {
+      "id": "gwangbok-street-dec-2026",
+      "brand": "광복로 스트릿페스타",
+      "title": "12월 스트릿페스타 앤 발코니뮤직쇼",
+      "image": "gwangbok-street-dec-2026-official.png",
+      "category": "로컬",
+      "start": "2026-12-05",
+      "end": "2026-12-19",
+      "openDates": [
+        "2026-12-05",
+        "2026-12-12",
+        "2026-12-19"
+      ],
+      "dateDisplay": "2026.12.05 / 2026.12.12 / 2026.12.19",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6482&menuCd=DOM_000000204012000000"
+    },
+    {
+      "id": "busan-bridge-marathon-2026",
+      "brand": "부산브릿지마라톤",
+      "title": "2026 부산브릿지마라톤",
+      "image": "busan-bridge-marathon-2026-official.png",
+      "category": "로컬",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://www.busanmarathon.com/"
+    },
+    {
+      "id": "kpet-busan-dec-2026",
+      "brand": "케이펫페어 부산",
+      "title": "2026 케이펫페어 부산 시즌2",
+      "image": "kpet-busan-dec-2026-official.jpg",
+      "category": "로컬",
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://k-pet.co.kr/information/exhibition-scheduled-all/"
+    },
+    {
+      "id": "food-fair-busan-nov-2026",
+      "brand": "부산식품박람회",
+      "title": "2026 FOOD FAIR 부산 하반기",
+      "image": "food-fair-busan-nov-2026-official.jpg",
+      "category": "푸드",
+      "start": "2026-11-26",
+      "end": "2026-11-29",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://foodfair.co.kr/board/?id=sub31"
+    },
+    {
+      "id": "busan-wine-spirits-2026",
+      "brand": "부산국제주류&와인박람회",
+      "title": "2026 부산국제주류&와인박람회",
+      "image": "busan-wine-spirits-2026-official.jpg",
+      "category": "푸드",
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://busan.siwse.com/page/31"
+    },
+    {
+      "id": "moca-reading-world-202612",
+      "brand": "세상은 어떻게 읽히는가",
+      "title": "세상은 어떻게 읽히는가",
+      "image": "moca-official-logo.png",
+      "category": "로컬",
+      "start": "2026-12-11",
+      "end": "2027-03-28",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://www.busan.go.kr/moca/exhibition02/1714075"
+    }
+  ],
+  "venues": [
+    {
+      "eventId": "busan-handmade-fair-winter-2026",
+      "venueId": "bexco-exhibition-center-1",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-detail-banner\"><img src=\"assets/banners/home-20261105/handmade-winter-2026-official.webp\" alt=\"부산 핸드메이드페어 이벤트 일러스트\" width=\"1000\" height=\"1000\"></div><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">2026 부산 핸드메이드페어 윈터</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.12.11 — 2026.12.13</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">벡스코(BEXCO) 제1전시장</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value\">사전·현장 등록 안내가 있으며 적용 일정은 확인 전입니다.</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 해운대구 APEC로 55\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>벡스코(BEXCO) 제1전시장</dd></div><div><dt>주소</dt><dd>부산광역시 해운대구 APEC로 55</dd></div><div><dt>찾아가기</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"벡스코(BEXCO) 제1전시장 위치 지도\"></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>12.11~13  10:00~18:00 · 17:30 입장 마감</dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><div class=\"event-program-card\"><p>공예·디자인·생활용품을 둘러보고 구매하는 겨울 전시.</p></div></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td>공개 문의 번호 · <a href=\"tel:051-714-7116\">051-714-7116</a></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.16894,129.13616\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://handmadefair.co.kr/about_the_exhibition\" target=\"_blank\" rel=\"noopener noreferrer\">공식 이벤트 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "busan-international-childrens-book-fair-2026",
+      "venueId": "bexco-exhibition-center-1-hall-2",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-detail-banner\"><img src=\"assets/banners/home-20261105/bicbf-2026-official.png\" alt=\"부산국제아동도서전 이벤트 일러스트\" width=\"1000\" height=\"1000\"></div><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">2026 부산국제아동도서전</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.12.03 — 2026.12.06</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">벡스코(BEXCO) 제1전시장 2홀</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value\">사전등록 또는 현장등록 · 동반인도 개별 등록</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value\">수신 동의 시: 무료 (입장 등록 시 마케팅 정보 수신 동의)</span><span class=\"event-summary-value\">수신 미동의 시: 10,000원 (현장 결제)</span><span class=\"event-summary-value\">만 14세 미만: 무료 (현장 등록, 필요 시 나이 확인 자료 제시)</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"alerts\"><div class=\"event-checkpoint-heading\" aria-label=\"Check Point!\"><span class=\"event-checkpoint-original\" aria-hidden=\"true\">Check Point!</span><span class=\"event-checkpoint-fill\" aria-hidden=\"true\">Check Point!</span></div><ol class=\"event-numbered-checkpoints\"><li><span class=\"event-point-number\" aria-hidden=\"true\"><small>POINT</small><strong>01</strong></span><div><h4>동반인 개별 등록</h4><p>동반인도 각각 등록해야 하며, 강연·세미나는 별도 예약이 필요할 수 있습니다.</p></div></li></ol></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 해운대구 APEC로 55\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>벡스코(BEXCO) 제1전시장 2홀</dd></div><div><dt>주소</dt><dd>부산광역시 해운대구 APEC로 55</dd></div><div><dt>찾아가기</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"벡스코(BEXCO) 제1전시장 2홀 위치 지도\"></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>12.03~05  10:00~18:00 · 17:30 입장 마감\n12.06  10:00~17:00 · 16:30 입장 마감</dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><div class=\"event-program-card\"><p>그림책과 어린이 출판 콘텐츠, 작가 강연과 워크숍을 만나는 도서전.</p></div></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td>공개 문의 번호 · <a href=\"tel:02-733-84029927\">02-733-8402 (내선 9927)</a></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.16894,129.13616\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://bicbf.or.kr/page/61\" target=\"_blank\" rel=\"noopener noreferrer\">공식 이벤트 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "christmas-village-busan-2026",
+      "venueId": "busan-cinema-center-outdoor",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-detail-banner\"><img src=\"assets/banners/home-20261105/christmas-village-2026-official.png\" alt=\"크리스마스 빌리지 부산 이벤트 일러스트\" width=\"1000\" height=\"1000\"></div><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">크리스마스 빌리지 부산 2026</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">11.26~11.29</span><span class=\"event-summary-value\">12.03~12.06</span><span class=\"event-summary-value\">12.10~12.13</span><span class=\"event-summary-value\">12.17~12.25</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">영화의전당 야외광장</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value\">예매 QR 확인 후 입장 스탬프 수령</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value\">평일: 5,900원</span><span class=\"event-summary-value\">주말 주간: 5,900원</span><span class=\"event-summary-value\">주말 야간: 7,900원</span><span class=\"event-summary-value\">12월 24~25일 시즌권: 14,900원</span><span class=\"event-summary-value\">영유아: 무료 (36개월 미만, 생년월일 증빙 필요)</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><details class=\"event-closure-dates\"><summary><span class=\"event-summary-value event-closure-date\"><time datetime=\"2026-11-30\" translate=\"no\">11.30</time><span>(<span>월</span>)</span> <span>휴점</span></span><span class=\"event-closure-toggle\"><span>나머지 휴점일 보기</span> <span translate=\"no\">(8)</span><span class=\"event-closure-chevron\" aria-hidden=\"true\"></span></span></summary><div class=\"event-closure-remaining\"><span class=\"event-summary-value event-closure-date\"><time datetime=\"2026-12-01\" translate=\"no\">12.01</time><span>(<span>화</span>)</span> <span>휴점</span></span><span class=\"event-summary-value event-closure-date\"><time datetime=\"2026-12-02\" translate=\"no\">12.02</time><span>(<span>수</span>)</span> <span>휴점</span></span><span class=\"event-summary-value event-closure-date\"><time datetime=\"2026-12-07\" translate=\"no\">12.07</time><span>(<span>월</span>)</span> <span>휴점</span></span><span class=\"event-summary-value event-closure-date\"><time datetime=\"2026-12-08\" translate=\"no\">12.08</time><span>(<span>화</span>)</span> <span>휴점</span></span><span class=\"event-summary-value event-closure-date\"><time datetime=\"2026-12-09\" translate=\"no\">12.09</time><span>(<span>수</span>)</span> <span>휴점</span></span><span class=\"event-summary-value event-closure-date\"><time datetime=\"2026-12-14\" translate=\"no\">12.14</time><span>(<span>월</span>)</span> <span>휴점</span></span><span class=\"event-summary-value event-closure-date\"><time datetime=\"2026-12-15\" translate=\"no\">12.15</time><span>(<span>화</span>)</span> <span>휴점</span></span><span class=\"event-summary-value event-closure-date\"><time datetime=\"2026-12-16\" translate=\"no\">12.16</time><span>(<span>수</span>)</span> <span>휴점</span></span></div></details></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 해운대구 수영강변대로 120\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>영화의전당 야외광장</dd></div><div><dt>주소</dt><dd>부산광역시 해운대구 수영강변대로 120</dd></div><div><dt>찾아가기</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"영화의전당 야외광장 위치 지도\"></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>목·금 및 12.21~23  16:00~22:00 · 12.24~25 제외\n토·일 및 12.24~25  11:00~22:00</dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><div class=\"event-program-card\"><p>산타 퍼레이드와 공연, 겨울 먹거리와 선물 상점을 만나는 야외 축제.</p></div></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td>주관사 사이트에 해외 방문객용 티켓 안내가 있습니다.\n실제 예매 절차와 인증 조건은 확인 전.</td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td>공개 문의 번호 · <a href=\"tel:070-4680-1718\">070-4680-1718</a></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.171111,129.126944\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://m.ticket.yes24.com/Notice/Detail.aspx?bid=18701\" target=\"_blank\" rel=\"noopener noreferrer\">공식 티켓 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "othoniel-labyrinth-2026",
+      "venueId": "f1963-seokcheon-moonlight",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-detail-banner\"><img src=\"assets/banners/home-20261105/othoniel-2026-official.jpg\" alt=\"오토니엘 이벤트 일러스트\" width=\"1000\" height=\"1000\"></div><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">장-미셸 오토니엘 《사랑 안의 미로》</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.08.28 — 2026.12.31</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">F1963 석천홀·달빛가든</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value\">성인: 10,000원 (만 19세 이상)</span><span class=\"event-summary-value\">청소년: 8,000원 (만 13~18세)</span><span class=\"event-summary-value\">어린이: 6,000원 (만 3~12세)</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 수영구 구락로123번길 20\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>F1963 석천홀·달빛가든</dd></div><div><dt>주소</dt><dd>부산광역시 수영구 구락로123번길 20</dd></div><div><dt>찾아가기</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"F1963 석천홀·달빛가든 위치 지도\"></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>화~일  10:00~18:00 · 17:30 입장 마감 · 월요일 휴관 (전시 전문매체 기준)</dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><div class=\"event-program-card\"><p>유리 조형과 빛을 활용한 장-미셸 오토니엘의 개인전.</p></div></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.176745,129.115485\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://www.busan.go.kr/eng/bsevents/1750485\" target=\"_blank\" rel=\"noopener noreferrer\">공식 이벤트 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "gwangbok-street-dec-2026",
+      "venueId": "gwangbok-street-dec-2026-venue",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-detail-banner\"><img src=\"assets/banners/home-20261105/gwangbok-street-dec-2026-official.png\" alt=\"광복로 스트릿페스타 이벤트 일러스트\" width=\"1000\" height=\"1000\"></div><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">12월 스트릿페스타 앤 발코니뮤직쇼</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.12.05</span><span class=\"event-summary-value\">2026.12.12</span><span class=\"event-summary-value\">2026.12.19</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">중구 광복로 차 없는 거리</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 중구 광복로 차 없는 거리\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>중구 광복로 차 없는 거리</dd></div><div><dt>주소</dt><dd>부산광역시 중구 광복로 차 없는 거리</dd></div><div><dt>찾아가기</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"중구 광복로 차 없는 거리 위치 지도\"></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>2026.12.05  16:00–22:00\n2026.12.12  18:00–21:00\n2026.12.19  18:00–21:00</dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><div class=\"event-program-card\"><p>12월 5일은 퍼레이드·거리 공연·플리마켓, 12일과 19일은 발코니 라이브 공연이 열립니다.</p></div></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.099300968948874,129.03138096050412\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://visitbusan.net/schedule/view.do?boardId=BBS_0000009&amp;dataSid=6482&amp;menuCd=DOM_000000204012000000\" target=\"_blank\" rel=\"noopener noreferrer\">공식 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "busan-bridge-marathon-2026",
+      "venueId": "busan-bridge-marathon-2026-venue",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-detail-banner\"><img src=\"assets/banners/home-20261105/busan-bridge-marathon-2026-official.png\" alt=\"부산브릿지마라톤 이벤트 일러스트\" width=\"1000\" height=\"1000\"></div><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">2026 부산브릿지마라톤</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.12.06 — 2026.12.06</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">벡스코 제1전시장 3홀</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value\">사전 접수 필요</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 해운대구 APEC로 55\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>벡스코 제1전시장 3홀</dd></div><div><dt>주소</dt><dd>부산광역시 해운대구 APEC로 55</dd></div><div><dt>찾아가기</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"벡스코 제1전시장 3홀 위치 지도\"></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><div class=\"event-program-card\"><p>42.195km 풀코스와 10km 로드레이스입니다.\n총 모집 규모는 12,000명입니다.</p></div></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td>공개 문의 번호 · <a href=\"tel:070-7636-6119\">070-7636-6119</a></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.16894,129.13616\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://www.busanmarathon.com/\" target=\"_blank\" rel=\"noopener noreferrer\">공식 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "kpet-busan-dec-2026",
+      "venueId": "kpet-busan-dec-2026-venue",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-detail-banner\"><img src=\"assets/banners/home-20261105/kpet-busan-dec-2026-official.jpg\" alt=\"케이펫페어 부산 이벤트 일러스트\" width=\"1000\" height=\"1000\"></div><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">2026 케이펫페어 부산 시즌2</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.12.11 — 2026.12.13</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">벡스코 제2전시장</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value\">사전등록 또는 현장 입장</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value\">10,000원</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 해운대구 APEC로 30\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>벡스코 제2전시장</dd></div><div><dt>주소</dt><dd>부산광역시 해운대구 APEC로 30</dd></div><div><dt>찾아가기</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"벡스코 제2전시장 위치 지도\"></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>운영일  10:00–18:00 · 입장 마감 17:30</dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><div class=\"event-program-card\"><p>반려동물용품 박람회입니다.\n사전등록 또는 현장등록으로 입장할 수 있습니다.</p></div></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.1657,129.13504\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://k-pet.co.kr/registration/\" target=\"_blank\" rel=\"noopener noreferrer\">공식 예약 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "food-fair-busan-nov-2026",
+      "venueId": "food-fair-busan-nov-2026-venue",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">2026 부산식품박람회 &amp; 유기농·귀농귀촌 박람회</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.11.26 — 2026.11.29</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">부산 벡스코 제1전시장</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value\">사전등록 본인 무료 입장.</span><span class=\"event-summary-value\">이벤트 전날 카카오톡 QR 발송.</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value\">현장 5,000원 (카드만 가능)</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl><p class=\"event-section-note\">유기농전 사전등록 마감: 2026-11-23 12:00.\n외국 번호 알림톡 수신은 미확인.</p></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"alerts\"><div class=\"event-checkpoint-heading\" aria-label=\"Check Point!\"><span class=\"event-checkpoint-original\" aria-hidden=\"true\">Check Point!</span><span class=\"event-checkpoint-fill\" aria-hidden=\"true\">Check Point!</span></div><ol class=\"event-numbered-checkpoints\"><li><span class=\"event-point-number\" aria-hidden=\"true\"><small>POINT</small><strong>01</strong></span><div><h4>동시 개최전 입장 범위</h4><p>하나의 등록으로 동시 개최 모든 박람회에 입장할 수 있다고 단정할 수 없습니다.</p></div></li></ol></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 해운대구 APEC로 55\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>부산 벡스코 제1전시장</dd></div><div><dt>주소</dt><dd>부산광역시 해운대구 APEC로 55</dd></div><div><dt>찾아가기</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"벡스코 위치 지도\"></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>식품전  10:00–18:00<p class=\"event-section-note\">입장 마감 17:30.\n유기농전 운영시간은 별도 확인.</p></dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><div class=\"event-program-card\"><p>벡스코에서 열리는 식품·유기농·귀농귀촌 복합 박람회.\n사전등록 시 무료 입장.</p></div></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"benefits\"><h3>혜택·적용 조건</h3><div class=\"event-table-wrap event-benefit-comparison\"><table><thead><tr><th scope=\"col\">구매·참여 조건</th><th scope=\"col\">제공 혜택</th></tr></thead><tbody><tr><td>사전등록 안내</td><td>사전등록 본인은 무료 입장.\n이벤트 전날 카카오톡 QR 발송.\n유기농전 사전등록 마감: 2026-11-23 12:00.\n귀어 상담 완료 시 1만원 상당 커피 쿠폰 선착순 증정 (530번 부스, 조기 마감 가능).</td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td>공개 문의 번호 · <a href=\"tel:051-714-1736\">051-714-1736</a></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.16894,129.13616\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://www.foodfair.co.kr/?main=0\" target=\"_blank\" rel=\"noopener noreferrer\">부산식품박람회 공식 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "busan-wine-spirits-2026",
+      "venueId": "busan-wine-spirits-2026-venue",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-detail-banner\"><img src=\"assets/banners/home-20261105/busan-wine-spirits-2026-official.jpg\" alt=\"부산국제주류&amp;와인박람회 이벤트 일러스트\" width=\"1000\" height=\"1000\"></div><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">2026 부산국제주류&amp;와인박람회</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.12.11 — 2026.12.13</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">벡스코 제1전시장 3홀</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value\">사전등록 또는 현장 입장</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value\">20,000원</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"alerts\"><div class=\"event-checkpoint-heading\" aria-label=\"Check Point!\"><span class=\"event-checkpoint-original\" aria-hidden=\"true\">Check Point!</span><span class=\"event-checkpoint-fill\" aria-hidden=\"true\">Check Point!</span></div><ol class=\"event-numbered-checkpoints\"><li><span class=\"event-point-number\" aria-hidden=\"true\"><small>POINT</small><strong>01</strong></span><div><h4>성인만 입장</h4><p>미성년자는 입장할 수 없으며 신분증을 지참해야 합니다.</p></div></li></ol></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 해운대구 APEC로 55\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>벡스코 제1전시장 3홀</dd></div><div><dt>주소</dt><dd>부산광역시 해운대구 APEC로 55</dd></div><div><dt>찾아가기</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"벡스코 제1전시장 3홀 위치 지도\"></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>운영일  11:00–19:00</dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><div class=\"event-program-card\"><p>와인·맥주·전통주·증류주를 소개하는 박람회입니다.\n입장 시 신분증을 지참해야 합니다.</p></div></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td>공개 문의 번호 · <a href=\"tel:02-761-2564\">02-761-2564</a></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.16894,129.13616\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://ticket.siwse.com/busan2026/\" target=\"_blank\" rel=\"noopener noreferrer\">공식 예약 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "moca-reading-world-202612",
+      "venueId": "moca-reading-world-202612-venue",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-detail-banner\"><img src=\"assets/banners/home-20261105/moca-official-logo.png\" alt=\"세상은 어떻게 읽히는가 이벤트 일러스트\" width=\"1000\" height=\"1000\"></div><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">세상은 어떻게 읽히는가</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.12.11 — 2027.03.28</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">부산현대미술관 전시실 2·3(B1), 전시실 4(1F)</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"alerts\"><div class=\"event-checkpoint-heading\" aria-label=\"Check Point!\"><span class=\"event-checkpoint-original\" aria-hidden=\"true\">Check Point!</span><span class=\"event-checkpoint-fill\" aria-hidden=\"true\">Check Point!</span></div><ol class=\"event-numbered-checkpoints\"><li><span class=\"event-point-number\" aria-hidden=\"true\"><small>POINT</small><strong>01</strong></span><div><h4>단체 사전예약</h4><p>학교 등 단체는 미술관 일반 규정에 따라 사전예약이 필요합니다.</p></div></li></ol></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 사하구 낙동남로 1191\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>부산현대미술관 전시실 2·3(B1), 전시실 4(1F)</dd></div><div><dt>주소</dt><dd>부산광역시 사하구 낙동남로 1191</dd></div><div><dt>찾아가기</dt><dd>1호선 하단역 3번 출구에서 명지 방면 버스로 환승하여 부산현대미술관 정류소에서 하차하세요.</dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"부산현대미술관 전시실 2·3(B1), 전시실 4(1F) 위치 지도\"></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>화–일 · 미술관 일반 운영시간  10:00–18:00<p class=\"event-section-note\">입장 마감 17:30.\n월요일·1월 1일 휴관이며 공휴일 예외와 임시 운영은 방문 전 확인하세요.</p></dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><article class=\"event-program-card\"><h4>작품과 관람</h4><p>국내외 20명(팀)의 회화·영상·설치·아카이브·문학을 통해 관람과 해석을 탐구합니다.</p></article></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td>공개 문의 번호 · <a href=\"tel:051-220-7400\">051-220-7400</a></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.109277,128.942746\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://www.busan.go.kr/moca/exhibition02/1714075\" target=\"_blank\" rel=\"noopener noreferrer\">공식 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    }
+  ],
+  "rows": [
+    {
+      "source": "2026 부산 핸드메이드페어 윈터",
+      "events": [
+        "busan-handmade-fair-winter-2026"
+      ],
+      "translations": {
+        "ko": "2026 부산 핸드메이드페어 윈터",
+        "en": "2026 Busan Handmade Fair Winter",
+        "ja": "2026釜山ハンドメイドフェア 冬",
+        "zh": "2026釜山冬季手工艺博览会",
+        "zh-TW": "2026釜山冬季手工藝博覽會"
+      }
+    },
+    {
+      "source": "부산 핸드메이드페어",
+      "events": [
+        "busan-handmade-fair-winter-2026"
+      ],
+      "translations": {
+        "ko": "부산 핸드메이드페어",
+        "en": "Busan Handmade Fair",
+        "ja": "釜山ハンドメイドフェア",
+        "zh": "釜山手工艺博览会",
+        "zh-TW": "釜山手工藝博覽會"
+      }
+    },
+    {
+      "source": "벡스코(BEXCO) 제1전시장",
+      "events": [
+        "busan-handmade-fair-winter-2026"
+      ],
+      "translations": {
+        "ko": "벡스코(BEXCO) 제1전시장",
+        "en": "BEXCO Exhibition Center 1",
+        "ja": "BEXCO第1展示場",
+        "zh": "BEXCO第一展馆",
+        "zh-TW": "BEXCO 第一展館"
+      }
+    },
+    {
+      "source": "부산광역시 해운대구 APEC로 55",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "busan-bridge-marathon-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026"
+      ],
+      "translations": {
+        "ko": "부산광역시 해운대구 APEC로 55",
+        "en": "55 APEC-ro, Haeundae-gu, Busan",
+        "ja": "釜山広域市 海雲台区 APEC路55",
+        "zh": "釜山广域市海云台区APEC路55号",
+        "zh-TW": "釜山廣域市海雲臺區 APEC 路55號"
+      }
+    },
+    {
+      "source": "방문 요약",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "방문 요약",
+        "en": "Visit at a glance",
+        "ja": "訪問の概要",
+        "zh": "到访概览",
+        "zh-TW": "造訪概覽"
+      }
+    },
+    {
+      "source": "기간",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "기간",
+        "en": "Dates",
+        "ja": "開催期間",
+        "zh": "活动日期",
+        "zh-TW": "活動日期"
+      }
+    },
+    {
+      "source": "장소",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "장소",
+        "en": "Location",
+        "ja": "場所",
+        "zh": "地点",
+        "zh-TW": "地點"
+      }
+    },
+    {
+      "source": "예약",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "예약",
+        "en": "Reservation",
+        "ja": "予約",
+        "zh": "预约",
+        "zh-TW": "預約"
+      }
+    },
+    {
+      "source": "사전·현장 등록 안내가 있으며 적용 일정은 확인 전입니다.",
+      "events": [
+        "busan-handmade-fair-winter-2026"
+      ],
+      "translations": {
+        "ko": "사전·현장 등록 안내가 있으며 적용 일정은 확인 전입니다.",
+        "en": "Advance and on-site registration are listed. The applicable dates are pending confirmation.",
+        "ja": "事前・当日登録の案内があります。受付日程は確認中です。",
+        "zh": "有预先登记及现场登记说明，具体时间待确认。",
+        "zh-TW": "有預先登記與現場登記說明，具體時間待確認。"
+      }
+    },
+    {
+      "source": "입장료",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "입장료",
+        "en": "Entry fee",
+        "ja": "入場料",
+        "zh": "入场费",
+        "zh-TW": "入場費"
+      }
+    },
+    {
+      "source": "미확인",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "미확인",
+        "en": "Unconfirmed",
+        "ja": "未確認",
+        "zh": "未确认",
+        "zh-TW": "未確認"
+      }
+    },
+    {
+      "source": "휴점일",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "휴점일",
+        "en": "Closed days",
+        "ja": "休日",
+        "zh": "休息日",
+        "zh-TW": "休息日"
+      }
+    },
+    {
+      "source": "주소 복사 ⧉",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "주소 복사 ⧉",
+        "en": "Copy address ⧉",
+        "ja": "住所をコピー ⧉",
+        "zh": "复制地址 ⧉",
+        "zh-TW": "複製地址 ⧉"
+      }
+    },
+    {
+      "source": "행사 위치",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "행사 위치",
+        "en": "Event location",
+        "ja": "開催場所",
+        "zh": "活动地点",
+        "zh-TW": "活動地點"
+      }
+    },
+    {
+      "source": "주소",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "주소",
+        "en": "Address",
+        "ja": "住所",
+        "zh": "地址",
+        "zh-TW": "地址"
+      }
+    },
+    {
+      "source": "찾아가기",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "찾아가기",
+        "en": "Getting here",
+        "ja": "アクセス",
+        "zh": "交通指南",
+        "zh-TW": "交通指南"
+      }
+    },
+    {
+      "source": "운영 시간",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "운영 시간",
+        "en": "Operating hours",
+        "ja": "営業時間",
+        "zh": "营业时间",
+        "zh-TW": "營業時間"
+      }
+    },
+    {
+      "source": "운영시간",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "운영시간",
+        "en": "Hours",
+        "ja": "営業時間",
+        "zh": "开放时间",
+        "zh-TW": "開放時間"
+      }
+    },
+    {
+      "source": "12.11~13 10:00~18:00 · 17:30 입장 마감",
+      "events": [
+        "busan-handmade-fair-winter-2026"
+      ],
+      "translations": {
+        "ko": "12.11~13 10:00~18:00 · 17:30 입장 마감",
+        "en": "12/11–13 10:00–18:00 · Last entry 17:30",
+        "ja": "12月11–13日 10:00–18:00・最終入場17:30",
+        "zh": "12月11–13日10:00–18:00，最后入场17:30",
+        "zh-TW": "12月11–13日10:00–18:00，最後入場17:30"
+      }
+    },
+    {
+      "source": "마지막 입장",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "마지막 입장",
+        "en": "Last entry",
+        "ja": "最終入場",
+        "zh": "最后入场",
+        "zh-TW": "最後入場"
+      }
+    },
+    {
+      "source": "휴게시간",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "휴게시간",
+        "en": "Break time",
+        "ja": "休憩時間",
+        "zh": "休息时段",
+        "zh-TW": "休息時段"
+      }
+    },
+    {
+      "source": "특별 운영",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "특별 운영",
+        "en": "Special hours",
+        "ja": "特別営業",
+        "zh": "特别营业安排",
+        "zh-TW": "特別營業安排"
+      }
+    },
+    {
+      "source": "이벤트 내용·프로그램",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "이벤트 내용·프로그램",
+        "en": "Event experience & program",
+        "ja": "イベント内容・プログラム",
+        "zh": "活动内容与节目",
+        "zh-TW": "活動內容與節目"
+      }
+    },
+    {
+      "source": "공예·디자인·생활용품을 둘러보고 구매하는 겨울 전시.",
+      "events": [
+        "busan-handmade-fair-winter-2026"
+      ],
+      "translations": {
+        "ko": "공예·디자인·생활용품을 둘러보고 구매하는 겨울 전시.",
+        "en": "A winter fair for browsing and buying crafts, design goods and homewares.",
+        "ja": "工芸品、デザイン雑貨、生活用品を見て購入できる冬の展示会です。",
+        "zh": "冬季展会上可参观和购买手工艺品、设计商品及生活用品。",
+        "zh-TW": "冬季展會上可參觀與購買手工藝品、設計商品及生活用品。"
+      }
+    },
+    {
+      "source": "해외 방문객 안내",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "해외 방문객 안내",
+        "en": "International visitor information",
+        "ja": "海外からのお客様へ",
+        "zh": "外国游客指南",
+        "zh-TW": "外國旅客指南"
+      }
+    },
+    {
+      "source": "항목",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "항목",
+        "en": "Item",
+        "ja": "項目",
+        "zh": "项目",
+        "zh-TW": "項目"
+      }
+    },
+    {
+      "source": "이용 안내",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "이용 안내",
+        "en": "Visitor information",
+        "ja": "ご利用案内",
+        "zh": "使用说明",
+        "zh-TW": "使用說明"
+      }
+    },
+    {
+      "source": "참여·예약",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "참여·예약",
+        "en": "Participation and reservations",
+        "ja": "参加・予約",
+        "zh": "参与及预约",
+        "zh-TW": "參與及預約"
+      }
+    },
+    {
+      "source": "결제 수단",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "결제 수단",
+        "en": "Payment methods",
+        "ja": "支払方法",
+        "zh": "支付方式",
+        "zh-TW": "付款方式"
+      }
+    },
+    {
+      "source": "택스 리펀",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "택스 리펀",
+        "en": "Tax refund",
+        "ja": "免税・税金還付",
+        "zh": "退税",
+        "zh-TW": "退稅"
+      }
+    },
+    {
+      "source": "여권·증빙",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "여권·증빙",
+        "en": "Passport and documents",
+        "ja": "パスポート・証明書類",
+        "zh": "护照及证明材料",
+        "zh-TW": "護照及證明文件"
+      }
+    },
+    {
+      "source": "언어 지원",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "언어 지원",
+        "en": "Language support",
+        "ja": "対応言語",
+        "zh": "语言支持",
+        "zh-TW": "語言支援"
+      }
+    },
+    {
+      "source": "기타 안내",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "기타 안내",
+        "en": "Additional information",
+        "ja": "その他のご案内",
+        "zh": "其他信息",
+        "zh-TW": "其他資訊"
+      }
+    },
+    {
+      "source": "문의 항목",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "문의 항목",
+        "en": "Inquiry type",
+        "ja": "問い合わせ項目",
+        "zh": "咨询项目",
+        "zh-TW": "諮詢項目"
+      }
+    },
+    {
+      "source": "연락처·안내",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "연락처·안내",
+        "en": "Contact details and guidance",
+        "ja": "連絡先・ご案内",
+        "zh": "联系方式及说明",
+        "zh-TW": "聯絡方式及說明"
+      }
+    },
+    {
+      "source": "공식 SNS 계정",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "공식 SNS 계정",
+        "en": "Official social media accounts",
+        "ja": "公式SNSアカウント",
+        "zh": "官方社交账号",
+        "zh-TW": "官方社群帳號"
+      }
+    },
+    {
+      "source": "문의 전화",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "문의 전화",
+        "en": "Inquiry phone number",
+        "ja": "問い合わせ電話番号",
+        "zh": "咨询电话",
+        "zh-TW": "諮詢電話"
+      }
+    },
+    {
+      "source": "공개 문의 번호 ·",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "busan-bridge-marathon-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "공개 문의 번호 ·",
+        "en": "Public inquiry number ·",
+        "ja": "公開問い合わせ番号 ·",
+        "zh": "公开咨询电话 ·",
+        "zh-TW": "公開諮詢電話 ·"
+      }
+    },
+    {
+      "source": "길찾기 ↗",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "길찾기 ↗",
+        "en": "Directions ↗",
+        "ja": "ルート検索 ↗",
+        "zh": "路线导航 ↗",
+        "zh-TW": "路線導航 ↗"
+      }
+    },
+    {
+      "source": "공식 이벤트 안내 ↗",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "othoniel-labyrinth-2026"
+      ],
+      "translations": {
+        "ko": "공식 이벤트 안내 ↗",
+        "en": "Official event information ↗",
+        "ja": "公式イベントガイド ↗",
+        "zh": "官方活动信息 ↗",
+        "zh-TW": "官方活動訊息 ↗"
+      }
+    },
+    {
+      "source": "닫기",
+      "events": [
+        "busan-handmade-fair-winter-2026",
+        "busan-international-childrens-book-fair-2026",
+        "christmas-village-busan-2026",
+        "othoniel-labyrinth-2026",
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "kpet-busan-dec-2026",
+        "food-fair-busan-nov-2026",
+        "busan-wine-spirits-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "닫기",
+        "en": "Close",
+        "ja": "閉じる",
+        "zh": "关闭",
+        "zh-TW": "關閉"
+      }
+    },
+    {
+      "source": "부산 핸드메이드페어 이벤트 일러스트",
+      "events": [
+        "busan-handmade-fair-winter-2026"
+      ],
+      "translations": {
+        "ko": "부산 핸드메이드페어 이벤트 일러스트",
+        "en": "Busan Handmade Fair Event illustration",
+        "ja": "釜山ハンドメイドフェア イベントのイラスト",
+        "zh": "釜山手工艺博览会 活动插图",
+        "zh-TW": "釜山手工藝博覽會 活動插圖"
+      }
+    },
+    {
+      "source": "벡스코(BEXCO) 제1전시장 위치 지도",
+      "events": [
+        "busan-handmade-fair-winter-2026"
+      ],
+      "translations": {
+        "ko": "벡스코(BEXCO) 제1전시장 위치 지도",
+        "en": "BEXCO Exhibition Center 1 Location Map",
+        "ja": "BEXCO第1展示場 場所 地図",
+        "zh": "BEXCO第一展馆 位置 地图",
+        "zh-TW": "BEXCO 第一展館 位置 地圖"
+      }
+    },
+    {
+      "source": "2026 부산국제아동도서전",
+      "events": [
+        "busan-international-childrens-book-fair-2026"
+      ],
+      "translations": {
+        "ko": "2026 부산국제아동도서전",
+        "en": "2026 Busan International Children's Book Fair",
+        "ja": "2026釜山国際児童図書展",
+        "zh": "2026釜山国际儿童图书展",
+        "zh-TW": "2026釜山國際兒童圖書展"
+      }
+    },
+    {
+      "source": "부산국제아동도서전",
+      "events": [
+        "busan-international-childrens-book-fair-2026"
+      ],
+      "translations": {
+        "ko": "부산국제아동도서전",
+        "en": "Busan International Children's Book Fair",
+        "ja": "釜山国際児童図書展",
+        "zh": "釜山国际儿童图书展",
+        "zh-TW": "釜山國際兒童圖書展"
+      }
+    },
+    {
+      "source": "벡스코(BEXCO) 제1전시장 2홀",
+      "events": [
+        "busan-international-childrens-book-fair-2026"
+      ],
+      "translations": {
+        "ko": "벡스코(BEXCO) 제1전시장 2홀",
+        "en": "BEXCO Exhibition Center 1, Hall 2",
+        "ja": "BEXCO第1展示場2ホール",
+        "zh": "BEXCO第一展馆2号厅",
+        "zh-TW": "BEXCO 第一展館2號廳"
+      }
+    },
+    {
+      "source": "사전등록 또는 현장등록 · 동반인도 개별 등록",
+      "events": [
+        "busan-international-childrens-book-fair-2026"
+      ],
+      "translations": {
+        "ko": "사전등록 또는 현장등록 · 동반인도 개별 등록",
+        "en": "Advance or on-site registration · Companions register separately",
+        "ja": "事前または当日登録・同伴者も個別登録",
+        "zh": "预先登记或现场登记 · 同行者也须单独登记",
+        "zh-TW": "預先登記或現場登記 · 同行者也須個別登記"
+      }
+    },
+    {
+      "source": "수신 동의 시: 무료 (입장 등록 시 마케팅 정보 수신 동의)",
+      "events": [
+        "busan-international-childrens-book-fair-2026"
+      ],
+      "translations": {
+        "ko": "수신 동의 시: 무료 (입장 등록 시 마케팅 정보 수신 동의)",
+        "en": "Free with consent to receive marketing messages at registration",
+        "ja": "入場登録時にマーケティング情報の受信に同意すると無料",
+        "zh": "入场登记时同意接收营销信息即可免费入场",
+        "zh-TW": "入場登記時同意接收行銷資訊即可免費入場"
+      }
+    },
+    {
+      "source": "수신 미동의 시: 10,000원 (현장 결제)",
+      "events": [
+        "busan-international-childrens-book-fair-2026"
+      ],
+      "translations": {
+        "ko": "수신 미동의 시: 10,000원 (현장 결제)",
+        "en": "₩10,000 on site without marketing consent",
+        "ja": "受信に同意しない場合は10,000ウォン（現地決済）",
+        "zh": "不同意接收信息时为10,000韩元（现场支付）",
+        "zh-TW": "不同意接收資訊時為10,000韓元（現場付款）"
+      }
+    },
+    {
+      "source": "만 14세 미만: 무료 (현장 등록, 필요 시 나이 확인 자료 제시)",
+      "events": [
+        "busan-international-childrens-book-fair-2026"
+      ],
+      "translations": {
+        "ko": "만 14세 미만: 무료 (현장 등록, 필요 시 나이 확인 자료 제시)",
+        "en": "Under 14: Free with on-site registration. Proof of age may be required.",
+        "ja": "14歳未満は無料（当日登録、必要に応じて年齢確認書類を提示）",
+        "zh": "未满14岁免费（现场登记，必要时出示年龄证明）",
+        "zh-TW": "未滿14歲免費（現場登記，必要時出示年齡證明）"
+      }
+    },
+    {
+      "source": "동반인 개별 등록",
+      "events": [
+        "busan-international-childrens-book-fair-2026"
+      ],
+      "translations": {
+        "ko": "동반인 개별 등록",
+        "en": "Each accompanying visitor must register separately",
+        "ja": "同伴者も個別登録が必要",
+        "zh": "同行者须分别登记",
+        "zh-TW": "同行者須分別登記"
+      }
+    },
+    {
+      "source": "동반인도 각각 등록해야 하며, 강연·세미나는 별도 예약이 필요할 수 있습니다.",
+      "events": [
+        "busan-international-childrens-book-fair-2026"
+      ],
+      "translations": {
+        "ko": "동반인도 각각 등록해야 하며, 강연·세미나는 별도 예약이 필요할 수 있습니다.",
+        "en": "Each accompanying visitor must register separately. Talks and seminars may require a separate reservation.",
+        "ja": "同伴者もそれぞれ登録が必要です。講演・セミナーは別途予約が必要な場合があります。",
+        "zh": "同行者须分别登记。讲座及研讨会可能需要另行预约。",
+        "zh-TW": "同行者須分別登記。講座及研討會可能需要另行預約。"
+      }
+    },
+    {
+      "source": "12.03~05 10:00~18:00 · 17:30 입장 마감 12.06 10:00~17:00 · 16:30 입장 마감",
+      "events": [
+        "busan-international-childrens-book-fair-2026"
+      ],
+      "translations": {
+        "ko": "12.03~05 10:00~18:00 · 17:30 입장 마감 12.06 10:00~17:00 · 16:30 입장 마감",
+        "en": "12/3–5 10:00–18:00 · Last entry 17:30; 12/6 10:00–17:00 · Last entry 16:30",
+        "ja": "12月3–5日 10:00–18:00・最終入場17:30／12月6日 10:00–17:00・最終入場16:30",
+        "zh": "12月3–5日10:00–18:00，最后入场17:30；12月6日10:00–17:00，最后入场16:30",
+        "zh-TW": "12月3–5日10:00–18:00，最後入場17:30；12月6日10:00–17:00，最後入場16:30"
+      }
+    },
+    {
+      "source": "그림책과 어린이 출판 콘텐츠, 작가 강연과 워크숍을 만나는 도서전.",
+      "events": [
+        "busan-international-childrens-book-fair-2026"
+      ],
+      "translations": {
+        "ko": "그림책과 어린이 출판 콘텐츠, 작가 강연과 워크숍을 만나는 도서전.",
+        "en": "A book fair featuring picture books, children's publishing, author talks and workshops.",
+        "ja": "絵本や児童出版作品、作家トークやワークショップを楽しめるブックフェアです。",
+        "zh": "汇集绘本、儿童出版作品、作家讲座与工作坊的书展。",
+        "zh-TW": "匯集繪本、兒童出版作品、作家講座與工作坊的書展。"
+      }
+    },
+    {
+      "source": "02-733-8402 (내선 9927)",
+      "events": [
+        "busan-international-childrens-book-fair-2026"
+      ],
+      "translations": {
+        "ko": "02-733-8402 (내선 9927)",
+        "en": "02-733-8402 (ext. 9927)",
+        "ja": "02-733-8402 (内線9927)",
+        "zh": "02-733-8402 (分机9927)",
+        "zh-TW": "02-733-8402 (分機9927)"
+      }
+    },
+    {
+      "source": "부산국제아동도서전 이벤트 일러스트",
+      "events": [
+        "busan-international-childrens-book-fair-2026"
+      ],
+      "translations": {
+        "ko": "부산국제아동도서전 이벤트 일러스트",
+        "en": "Busan International Children's Book Fair Event illustration",
+        "ja": "釜山国際児童図書展 イベントのイラスト",
+        "zh": "釜山国际儿童图书展 活动插图",
+        "zh-TW": "釜山國際兒童圖書展 活動插圖"
+      }
+    },
+    {
+      "source": "벡스코(BEXCO) 제1전시장 2홀 위치 지도",
+      "events": [
+        "busan-international-childrens-book-fair-2026"
+      ],
+      "translations": {
+        "ko": "벡스코(BEXCO) 제1전시장 2홀 위치 지도",
+        "en": "BEXCO Exhibition Center 1, Hall 2 Location Map",
+        "ja": "BEXCO第1展示場2ホール 場所 地図",
+        "zh": "BEXCO第一展馆2号厅 位置 地图",
+        "zh-TW": "BEXCO 第一展館2號廳 位置 地圖"
+      }
+    },
+    {
+      "source": "크리스마스 빌리지 부산 2026",
+      "events": [
+        "christmas-village-busan-2026"
+      ],
+      "translations": {
+        "ko": "크리스마스 빌리지 부산 2026",
+        "en": "Christmas Village Busan 2026",
+        "ja": "クリスマスビレッジ釜山2026",
+        "zh": "2026釜山圣诞村",
+        "zh-TW": "2026釜山聖誕村"
+      }
+    },
+    {
+      "source": "크리스마스 빌리지 부산",
+      "events": [
+        "christmas-village-busan-2026"
+      ],
+      "translations": {
+        "ko": "크리스마스 빌리지 부산",
+        "en": "Christmas Village Busan",
+        "ja": "クリスマスビレッジ釜山",
+        "zh": "釜山圣诞村",
+        "zh-TW": "釜山聖誕村"
+      }
+    },
+    {
+      "source": "영화의전당 야외광장",
+      "events": [
+        "christmas-village-busan-2026"
+      ],
+      "translations": {
+        "ko": "영화의전당 야외광장",
+        "en": "Busan Cinema Center Outdoor Plaza",
+        "ja": "映画の殿堂 野外広場",
+        "zh": "釜山电影殿堂户外广场",
+        "zh-TW": "釜山電影殿堂戶外廣場"
+      }
+    },
+    {
+      "source": "부산광역시 해운대구 수영강변대로 120",
+      "events": [
+        "christmas-village-busan-2026"
+      ],
+      "translations": {
+        "ko": "부산광역시 해운대구 수영강변대로 120",
+        "en": "120 Suyeonggangbyeon-daero, Haeundae-gu, Busan",
+        "ja": "釜山広域市 海雲台区 水営江辺大路120",
+        "zh": "釜山广域市海云台区水营江边大路120号",
+        "zh-TW": "釜山廣域市海雲臺區水營江邊大路120號"
+      }
+    },
+    {
+      "source": "예매 QR 확인 후 입장 스탬프 수령",
+      "events": [
+        "christmas-village-busan-2026"
+      ],
+      "translations": {
+        "ko": "예매 QR 확인 후 입장 스탬프 수령",
+        "en": "Show your booking QR code to receive an entry stamp",
+        "ja": "予約QRコードを提示して入場スタンプを受け取る",
+        "zh": "出示预约二维码后领取入场印章",
+        "zh-TW": "出示預約 QR Code 後領取入場印章"
+      }
+    },
+    {
+      "source": "평일: 5,900원",
+      "events": [
+        "christmas-village-busan-2026"
+      ],
+      "translations": {
+        "ko": "평일: 5,900원",
+        "en": "Weekdays: ₩5,900",
+        "ja": "平日：5,900ウォン",
+        "zh": "工作日：5,900韩元",
+        "zh-TW": "平日：5,900韓元"
+      }
+    },
+    {
+      "source": "주말 주간: 5,900원",
+      "events": [
+        "christmas-village-busan-2026"
+      ],
+      "translations": {
+        "ko": "주말 주간: 5,900원",
+        "en": "Weekend daytime: ₩5,900",
+        "ja": "週末の日中：5,900ウォン",
+        "zh": "周末白天：5,900韩元",
+        "zh-TW": "週末白天：5,900韓元"
+      }
+    },
+    {
+      "source": "주말 야간: 7,900원",
+      "events": [
+        "christmas-village-busan-2026"
+      ],
+      "translations": {
+        "ko": "주말 야간: 7,900원",
+        "en": "Weekend evening: ₩7,900",
+        "ja": "週末の夜：7,900ウォン",
+        "zh": "周末晚上：7,900韩元",
+        "zh-TW": "週末晚上：7,900韓元"
+      }
+    },
+    {
+      "source": "12월 24~25일 시즌권: 14,900원",
+      "events": [
+        "christmas-village-busan-2026"
+      ],
+      "translations": {
+        "ko": "12월 24~25일 시즌권: 14,900원",
+        "en": "12/24–25 season pass: KRW 14,900",
+        "ja": "12月24–25日シーズンパス：14,900ウォン",
+        "zh": "12月24–25日季票：14,900韩元",
+        "zh-TW": "12月24–25日季票：14,900韓元"
+      }
+    },
+    {
+      "source": "영유아: 무료 (36개월 미만, 생년월일 증빙 필요)",
+      "events": [
+        "christmas-village-busan-2026"
+      ],
+      "translations": {
+        "ko": "영유아: 무료 (36개월 미만, 생년월일 증빙 필요)",
+        "en": "Children under 36 months: Free with proof of date of birth",
+        "ja": "36か月未満は無料（生年月日を確認できる書類が必要）",
+        "zh": "未满36个月免费（须出示出生日期证明）",
+        "zh-TW": "未滿36個月免費（須出示出生日期證明）"
+      }
+    },
+    {
+      "source": "월",
+      "events": [
+        "christmas-village-busan-2026"
+      ],
+      "translations": {
+        "ko": "월",
+        "en": "Mon",
+        "ja": "月",
+        "zh": "周一",
+        "zh-TW": "週一"
+      }
+    },
+    {
+      "source": "휴점",
+      "events": [
+        "christmas-village-busan-2026"
+      ],
+      "translations": {
+        "ko": "휴점",
+        "en": "Closed",
+        "ja": "休業",
+        "zh": "休息",
+        "zh-TW": "休息"
+      }
+    },
+    {
+      "source": "나머지 휴점일 보기",
+      "events": [
+        "christmas-village-busan-2026"
+      ],
+      "translations": {
+        "ko": "나머지 휴점일 보기",
+        "en": "More closure dates",
+        "ja": "その他の休業日を見る",
+        "zh": "查看其他休息日",
+        "zh-TW": "查看其他休息日"
+      }
+    },
+    {
+      "source": "화",
+      "events": [
+        "christmas-village-busan-2026"
+      ],
+      "translations": {
+        "ko": "화",
+        "en": "Tue",
+        "ja": "火",
+        "zh": "周二",
+        "zh-TW": "週二"
+      }
+    },
+    {
+      "source": "수",
+      "events": [
+        "christmas-village-busan-2026"
+      ],
+      "translations": {
+        "ko": "수",
+        "en": "Wed",
+        "ja": "水",
+        "zh": "周三",
+        "zh-TW": "週三"
+      }
+    },
+    {
+      "source": "목·금 및 12.21~23 16:00~22:00 · 12.24~25 제외 토·일 및 12.24~25 11:00~22:00",
+      "events": [
+        "christmas-village-busan-2026"
+      ],
+      "translations": {
+        "ko": "목·금 및 12.21~23 16:00~22:00 · 12.24~25 제외 토·일 및 12.24~25 11:00~22:00",
+        "en": "Thu–Fri and 12/21–23: 16:00–22:00 (except 12/24–25); Sat–Sun and 12/24–25: 11:00–22:00",
+        "ja": "木・金および12月21–23日：16:00–22:00（12月24–25日を除く）／土・日および12月24–25日：11:00–22:00",
+        "zh": "周四、周五及12月21–23日16:00–22:00（12月24–25日除外）；周六、周日及12月24–25日11:00–22:00",
+        "zh-TW": "週四、週五及12月21–23日16:00–22:00（12月24–25日除外）；週六、週日及12月24–25日11:00–22:00"
+      }
+    },
+    {
+      "source": "산타 퍼레이드와 공연, 겨울 먹거리와 선물 상점을 만나는 야외 축제.",
+      "events": [
+        "christmas-village-busan-2026"
+      ],
+      "translations": {
+        "ko": "산타 퍼레이드와 공연, 겨울 먹거리와 선물 상점을 만나는 야외 축제.",
+        "en": "An outdoor festival with a Santa parade, performances, winter food and gift shops.",
+        "ja": "サンタパレードや公演、冬のグルメ、ギフトショップを楽しめる屋外イベントです。",
+        "zh": "有圣诞老人巡游、演出、冬日美食及礼品店的户外节庆。",
+        "zh-TW": "有聖誕老人遊行、演出、冬日美食及禮品店的戶外節慶。"
+      }
+    },
+    {
+      "source": "주관사 사이트에 해외 방문객용 티켓 안내가 있습니다. 실제 예매 절차와 인증 조건은 확인 전.",
+      "events": [
+        "christmas-village-busan-2026"
+      ],
+      "translations": {
+        "ko": "주관사 사이트에 해외 방문객용 티켓 안내가 있습니다. 실제 예매 절차와 인증 조건은 확인 전.",
+        "en": "The organizer lists ticket information for international visitors. Booking and verification requirements are pending confirmation.",
+        "ja": "主催者サイトに海外来場者向けのチケット案内があります。予約方法と認証条件は確認中です。",
+        "zh": "主办方网站提供海外游客购票信息，具体购票流程与验证要求待确认。",
+        "zh-TW": "主辦方網站提供海外旅客購票資訊，具體購票流程與驗證要求待確認。"
+      }
+    },
+    {
+      "source": "공식 티켓 안내 ↗",
+      "events": [
+        "christmas-village-busan-2026"
+      ],
+      "translations": {
+        "ko": "공식 티켓 안내 ↗",
+        "en": "Official ticket information ↗",
+        "ja": "公式チケット案内 ↗",
+        "zh": "官方购票信息 ↗",
+        "zh-TW": "官方購票資訊 ↗"
+      }
+    },
+    {
+      "source": "크리스마스 빌리지 부산 이벤트 일러스트",
+      "events": [
+        "christmas-village-busan-2026"
+      ],
+      "translations": {
+        "ko": "크리스마스 빌리지 부산 이벤트 일러스트",
+        "en": "Christmas Village Busan Event illustration",
+        "ja": "クリスマスビレッジ釜山 イベントのイラスト",
+        "zh": "釜山圣诞村 活动插图",
+        "zh-TW": "釜山聖誕村 活動插圖"
+      }
+    },
+    {
+      "source": "영화의전당 야외광장 위치 지도",
+      "events": [
+        "christmas-village-busan-2026"
+      ],
+      "translations": {
+        "ko": "영화의전당 야외광장 위치 지도",
+        "en": "Busan Cinema Center Outdoor Plaza Location Map",
+        "ja": "映画の殿堂 野外広場 場所 地図",
+        "zh": "釜山电影殿堂户外广场 位置 地图",
+        "zh-TW": "釜山電影殿堂戶外廣場 位置 地圖"
+      }
+    },
+    {
+      "source": "장-미셸 오토니엘 《사랑 안의 미로》",
+      "events": [
+        "othoniel-labyrinth-2026"
+      ],
+      "translations": {
+        "ko": "장-미셸 오토니엘 《사랑 안의 미로》",
+        "en": "Jean-Michel Othoniel: Labyrinth of Love",
+        "ja": "ジャン＝ミシェル・オトニエル《愛の迷宮》",
+        "zh": "让-米歇尔·奥托尼耶《爱之迷宫》",
+        "zh-TW": "尚-米榭・歐托尼耶《愛之迷宮》"
+      }
+    },
+    {
+      "source": "오토니엘",
+      "events": [
+        "othoniel-labyrinth-2026"
+      ],
+      "translations": {
+        "ko": "오토니엘",
+        "en": "Othoniel",
+        "ja": "オトニエル",
+        "zh": "奥托尼耶",
+        "zh-TW": "歐托尼耶"
+      }
+    },
+    {
+      "source": "F1963 석천홀·달빛가든",
+      "events": [
+        "othoniel-labyrinth-2026"
+      ],
+      "translations": {
+        "ko": "F1963 석천홀·달빛가든",
+        "en": "F1963 Seokcheon Hall and Moonlight Garden",
+        "ja": "F1963ソクチョンホール・月明かりガーデン",
+        "zh": "F1963 Seokcheon Hall及月光花园",
+        "zh-TW": "F1963 Seokcheon Hall及月光花園"
+      }
+    },
+    {
+      "source": "부산광역시 수영구 구락로123번길 20",
+      "events": [
+        "othoniel-labyrinth-2026"
+      ],
+      "translations": {
+        "ko": "부산광역시 수영구 구락로123번길 20",
+        "en": "20 Gurak-ro 123beon-gil, Suyeong-gu, Busan",
+        "ja": "釜山広域市 水営区 久楽路123番ギル20",
+        "zh": "釜山广域市水营区Gurak-ro 123beon-gil 20号",
+        "zh-TW": "釜山廣域市水營區 Gurak-ro 123beon-gil 20號"
+      }
+    },
+    {
+      "source": "성인: 10,000원 (만 19세 이상)",
+      "events": [
+        "othoniel-labyrinth-2026"
+      ],
+      "translations": {
+        "ko": "성인: 10,000원 (만 19세 이상)",
+        "en": "Adults (19+): ₩10,000",
+        "ja": "大人（19歳以上）：10,000ウォン",
+        "zh": "成人（19岁及以上）：10,000韩元",
+        "zh-TW": "成人（19歲及以上）：10,000韓元"
+      }
+    },
+    {
+      "source": "청소년: 8,000원 (만 13~18세)",
+      "events": [
+        "othoniel-labyrinth-2026"
+      ],
+      "translations": {
+        "ko": "청소년: 8,000원 (만 13~18세)",
+        "en": "Ages 13–18: ₩8,000",
+        "ja": "13〜18歳：8,000ウォン",
+        "zh": "13至18岁：8,000韩元",
+        "zh-TW": "13至18歲：8,000韓元"
+      }
+    },
+    {
+      "source": "어린이: 6,000원 (만 3~12세)",
+      "events": [
+        "othoniel-labyrinth-2026"
+      ],
+      "translations": {
+        "ko": "어린이: 6,000원 (만 3~12세)",
+        "en": "Ages 3–12: ₩6,000",
+        "ja": "3〜12歳：6,000ウォン",
+        "zh": "3至12岁：6,000韩元",
+        "zh-TW": "3至12歲：6,000韓元"
+      }
+    },
+    {
+      "source": "화~일 10:00~18:00 · 17:30 입장 마감 · 월요일 휴관 (전시 전문매체 기준)",
+      "events": [
+        "othoniel-labyrinth-2026"
+      ],
+      "translations": {
+        "ko": "화~일 10:00~18:00 · 17:30 입장 마감 · 월요일 휴관 (전시 전문매체 기준)",
+        "en": "Tue–Sun 10:00~18:00 · Last entry at 17:30 · Closed Mondays (per exhibition publications)",
+        "ja": "火〜日 10:00~18:00 · 最終入場17:30・月曜休館（展覧会専門メディアの案内）",
+        "zh": "周二至周日 10:00~18:00 · 17:30停止入场 · 周一闭馆（据展览专业媒体）",
+        "zh-TW": "週二至週日 10:00~18:00 · 17:30停止入場 · 週一休館（依展覽專業媒體）"
+      }
+    },
+    {
+      "source": "유리 조형과 빛을 활용한 장-미셸 오토니엘의 개인전.",
+      "events": [
+        "othoniel-labyrinth-2026"
+      ],
+      "translations": {
+        "ko": "유리 조형과 빛을 활용한 장-미셸 오토니엘의 개인전.",
+        "en": "A solo exhibition by Jean-Michel Othoniel featuring glass sculpture and light.",
+        "ja": "ガラス彫刻と光を用いたジャン＝ミシェル・オトニエルの個展です。",
+        "zh": "让-米歇尔·奥托尼耶以玻璃雕塑和灯光为媒介的个展。",
+        "zh-TW": "尚-米榭・歐托尼耶以玻璃雕塑與光線為媒介的個展。"
+      }
+    },
+    {
+      "source": "오토니엘 이벤트 일러스트",
+      "events": [
+        "othoniel-labyrinth-2026"
+      ],
+      "translations": {
+        "ko": "오토니엘 이벤트 일러스트",
+        "en": "Othoniel Event illustration",
+        "ja": "オトニエル イベントのイラスト",
+        "zh": "奥托尼耶 活动插图",
+        "zh-TW": "歐托尼耶 活動插圖"
+      }
+    },
+    {
+      "source": "F1963 석천홀·달빛가든 위치 지도",
+      "events": [
+        "othoniel-labyrinth-2026"
+      ],
+      "translations": {
+        "ko": "F1963 석천홀·달빛가든 위치 지도",
+        "en": "Map of F1963 Seokcheon Hall and Moonlight Garden",
+        "ja": "F1963ソクチョンホール・月明かりガーデンの地図",
+        "zh": "F1963 Seokcheon Hall及月光花园地图",
+        "zh-TW": "F1963 Seokcheon Hall及月光花園地圖"
+      }
+    },
+    {
+      "source": "12월 스트릿페스타 앤 발코니뮤직쇼",
+      "events": [
+        "gwangbok-street-dec-2026"
+      ],
+      "translations": {
+        "ko": "12월 스트릿페스타 앤 발코니뮤직쇼",
+        "en": "December Street Festa and Balcony Music Show",
+        "ja": "12月ストリートフェスタ＆バルコニーミュージックショー",
+        "zh": "12月街头庆典与阳台音乐秀",
+        "zh-TW": "12月街頭慶典與陽臺音樂秀"
+      }
+    },
+    {
+      "source": "광복로 스트릿페스타",
+      "events": [
+        "gwangbok-street-dec-2026"
+      ],
+      "translations": {
+        "ko": "광복로 스트릿페스타",
+        "en": "Gwangbok-ro Street Festa",
+        "ja": "光復路ストリートフェスタ",
+        "zh": "光复路街头庆典",
+        "zh-TW": "光復路街頭慶典"
+      }
+    },
+    {
+      "source": "중구 광복로 차 없는 거리",
+      "events": [
+        "gwangbok-street-dec-2026"
+      ],
+      "translations": {
+        "ko": "중구 광복로 차 없는 거리",
+        "en": "Gwangbok-ro Car-Free Street, Jung-gu",
+        "ja": "中区 光復路歩行者天国",
+        "zh": "中区光复路步行街",
+        "zh-TW": "中區光復路行人徒步區"
+      }
+    },
+    {
+      "source": "부산광역시 중구 광복로 차 없는 거리",
+      "events": [
+        "gwangbok-street-dec-2026"
+      ],
+      "translations": {
+        "ko": "부산광역시 중구 광복로 차 없는 거리",
+        "en": "Gwangbok-ro Car-Free Street, Jung-gu, Busan",
+        "ja": "釜山広域市中区・光復路歩行者天国",
+        "zh": "釜山广域市中区光复路步行街",
+        "zh-TW": "釜山廣域市中區光復路行人徒步區"
+      }
+    },
+    {
+      "source": "12월 5일은 퍼레이드·거리 공연·플리마켓, 12일과 19일은 발코니 라이브 공연이 열립니다.",
+      "events": [
+        "gwangbok-street-dec-2026"
+      ],
+      "translations": {
+        "ko": "12월 5일은 퍼레이드·거리 공연·플리마켓, 12일과 19일은 발코니 라이브 공연이 열립니다.",
+        "en": "December 5 features a parade, street performances and a flea market. Balcony concerts take place on December 12 and 19.",
+        "ja": "12月5日はパレード・ストリート公演・フリーマーケット、12日と19日はバルコニーでライブ公演が行われます。",
+        "zh": "12月5日有巡游、街头表演和跳蚤市场，12日及19日有阳台现场演出。",
+        "zh-TW": "12月5日有遊行、街頭表演和跳蚤市場，12日與19日有陽臺現場演出。"
+      }
+    },
+    {
+      "source": "공식 안내 ↗",
+      "events": [
+        "gwangbok-street-dec-2026",
+        "busan-bridge-marathon-2026",
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "공식 안내 ↗",
+        "en": "Official information ↗",
+        "ja": "公式案内 ↗",
+        "zh": "官方信息 ↗",
+        "zh-TW": "官方資訊 ↗"
+      }
+    },
+    {
+      "source": "광복로 스트릿페스타 이벤트 일러스트",
+      "events": [
+        "gwangbok-street-dec-2026"
+      ],
+      "translations": {
+        "ko": "광복로 스트릿페스타 이벤트 일러스트",
+        "en": "Gwangbok-ro Street Festa Event illustration",
+        "ja": "光復路ストリートフェスタ イベントのイラスト",
+        "zh": "光复路街头庆典 活动插图",
+        "zh-TW": "光復路街頭慶典 活動插圖"
+      }
+    },
+    {
+      "source": "중구 광복로 차 없는 거리 위치 지도",
+      "events": [
+        "gwangbok-street-dec-2026"
+      ],
+      "translations": {
+        "ko": "중구 광복로 차 없는 거리 위치 지도",
+        "en": "Gwangbok-ro Car-Free Street, Jung-gu Location Map",
+        "ja": "中区 光復路歩行者天国 場所 地図",
+        "zh": "中区光复路步行街 位置 地图",
+        "zh-TW": "中區光復路行人徒步區 位置 地圖"
+      }
+    },
+    {
+      "source": "2026 부산브릿지마라톤",
+      "events": [
+        "busan-bridge-marathon-2026"
+      ],
+      "translations": {
+        "ko": "2026 부산브릿지마라톤",
+        "en": "2026 Busan Bridge Marathon",
+        "ja": "2026釜山ブリッジマラソン",
+        "zh": "2026釜山跨桥马拉松",
+        "zh-TW": "2026釜山跨橋馬拉松"
+      }
+    },
+    {
+      "source": "부산브릿지마라톤",
+      "events": [
+        "busan-bridge-marathon-2026"
+      ],
+      "translations": {
+        "ko": "부산브릿지마라톤",
+        "en": "Busan Bridge Marathon",
+        "ja": "釜山ブリッジマラソン",
+        "zh": "釜山跨桥马拉松",
+        "zh-TW": "釜山跨橋馬拉松"
+      }
+    },
+    {
+      "source": "벡스코 제1전시장 3홀",
+      "events": [
+        "busan-bridge-marathon-2026",
+        "busan-wine-spirits-2026"
+      ],
+      "translations": {
+        "ko": "벡스코 제1전시장 3홀",
+        "en": "BEXCO Exhibition Center 1, Hall 3",
+        "ja": "BEXCO第1展示場3ホール",
+        "zh": "BEXCO第一展馆3号厅",
+        "zh-TW": "BEXCO 第一展館3號廳"
+      }
+    },
+    {
+      "source": "사전 접수 필요",
+      "events": [
+        "busan-bridge-marathon-2026"
+      ],
+      "translations": {
+        "ko": "사전 접수 필요",
+        "en": "Advance registration required",
+        "ja": "事前申込が必要",
+        "zh": "须提前登记",
+        "zh-TW": "須提前登記"
+      }
+    },
+    {
+      "source": "42.195km 풀코스와 10km 로드레이스입니다. 총 모집 규모는 12,000명입니다.",
+      "events": [
+        "busan-bridge-marathon-2026"
+      ],
+      "translations": {
+        "ko": "42.195km 풀코스와 10km 로드레이스입니다. 총 모집 규모는 12,000명입니다.",
+        "en": "The event offers a 42.195 km marathon and a 10 km road race, with a total field of 12,000.",
+        "ja": "42.195kmのフルと10kmロードレース。募集人数は合計12,000人です。",
+        "zh": "设42.195公里全程马拉松和10公里公路赛，总招募规模12,000人。",
+        "zh-TW": "設42.195公里全程馬拉松及10公里公路賽，總招募名額12,000人。"
+      }
+    },
+    {
+      "source": "부산브릿지마라톤 이벤트 일러스트",
+      "events": [
+        "busan-bridge-marathon-2026"
+      ],
+      "translations": {
+        "ko": "부산브릿지마라톤 이벤트 일러스트",
+        "en": "Busan Bridge Marathon Event illustration",
+        "ja": "釜山ブリッジマラソン イベントのイラスト",
+        "zh": "釜山跨桥马拉松 活动插图",
+        "zh-TW": "釜山跨橋馬拉松 活動插圖"
+      }
+    },
+    {
+      "source": "벡스코 제1전시장 3홀 위치 지도",
+      "events": [
+        "busan-bridge-marathon-2026",
+        "busan-wine-spirits-2026"
+      ],
+      "translations": {
+        "ko": "벡스코 제1전시장 3홀 위치 지도",
+        "en": "BEXCO Exhibition Center 1, Hall 3 Location Map",
+        "ja": "BEXCO第1展示場3ホール 場所 地図",
+        "zh": "BEXCO第一展馆3号厅 位置 地图",
+        "zh-TW": "BEXCO 第一展館3號廳 位置 地圖"
+      }
+    },
+    {
+      "source": "2026 케이펫페어 부산 시즌2",
+      "events": [
+        "kpet-busan-dec-2026"
+      ],
+      "translations": {
+        "ko": "2026 케이펫페어 부산 시즌2",
+        "en": "2026 K-PET FAIR Busan Season 2",
+        "ja": "2026 K-PET FAIR 釜山シーズン2",
+        "zh": "2026 K-PET FAIR 釜山第二季",
+        "zh-TW": "2026 K-PET FAIR 釜山第二季"
+      }
+    },
+    {
+      "source": "케이펫페어 부산",
+      "events": [
+        "kpet-busan-dec-2026"
+      ],
+      "translations": {
+        "ko": "케이펫페어 부산",
+        "en": "K-PET FAIR Busan",
+        "ja": "K-PET FAIR釜山",
+        "zh": "K-PET FAIR釜山",
+        "zh-TW": "K-PET FAIR釜山"
+      }
+    },
+    {
+      "source": "벡스코 제2전시장",
+      "events": [
+        "kpet-busan-dec-2026"
+      ],
+      "translations": {
+        "ko": "벡스코 제2전시장",
+        "en": "BEXCO Exhibition Center 2",
+        "ja": "BEXCO第2展示場",
+        "zh": "BEXCO第二展馆",
+        "zh-TW": "BEXCO 第二展館"
+      }
+    },
+    {
+      "source": "부산광역시 해운대구 APEC로 30",
+      "events": [
+        "kpet-busan-dec-2026"
+      ],
+      "translations": {
+        "ko": "부산광역시 해운대구 APEC로 30",
+        "en": "30 APEC-ro, Haeundae-gu, Busan",
+        "ja": "釜山広域市 海雲台区 APEC路30",
+        "zh": "釜山广域市海云台区APEC路30号",
+        "zh-TW": "釜山廣域市海雲臺區 APEC 路30號"
+      }
+    },
+    {
+      "source": "사전등록 또는 현장 입장",
+      "events": [
+        "kpet-busan-dec-2026",
+        "busan-wine-spirits-2026"
+      ],
+      "translations": {
+        "ko": "사전등록 또는 현장 입장",
+        "en": "Advance registration or on-site admission",
+        "ja": "事前登録または当日入場",
+        "zh": "预先登记或现场入场",
+        "zh-TW": "預先登記或現場入場"
+      }
+    },
+    {
+      "source": "10,000원",
+      "events": [
+        "kpet-busan-dec-2026"
+      ],
+      "translations": {
+        "ko": "10,000원",
+        "en": "KRW 10,000",
+        "ja": "10,000ウォン",
+        "zh": "10,000韩元",
+        "zh-TW": "10,000韓元"
+      }
+    },
+    {
+      "source": "운영일 10:00–18:00 · 입장 마감 17:30",
+      "events": [
+        "kpet-busan-dec-2026"
+      ],
+      "translations": {
+        "ko": "운영일 10:00–18:00 · 입장 마감 17:30",
+        "en": "Opening days 10:00–18:00 · Last admission 17:30",
+        "ja": "開催日 10:00–18:00 · 最終入場 17:30",
+        "zh": "开放日 10:00–18:00 · 停止入场 17:30",
+        "zh-TW": "開放日 10:00–18:00 · 停止入場 17:30"
+      }
+    },
+    {
+      "source": "반려동물용품 박람회입니다. 사전등록 또는 현장등록으로 입장할 수 있습니다.",
+      "events": [
+        "kpet-busan-dec-2026"
+      ],
+      "translations": {
+        "ko": "반려동물용품 박람회입니다. 사전등록 또는 현장등록으로 입장할 수 있습니다.",
+        "en": "A pet products fair with advance and on-site registration.",
+        "ja": "ペット用品の展示会です。事前登録または当日受付で入場できます。",
+        "zh": "宠物用品展，可预先登记或现场登记入场。",
+        "zh-TW": "寵物用品展，可預先登記或現場登記入場。"
+      }
+    },
+    {
+      "source": "공식 예약 ↗",
+      "events": [
+        "kpet-busan-dec-2026",
+        "busan-wine-spirits-2026"
+      ],
+      "translations": {
+        "ko": "공식 예약 ↗",
+        "en": "Official booking ↗",
+        "ja": "公式予約 ↗",
+        "zh": "官方预约 ↗",
+        "zh-TW": "官方預約 ↗"
+      }
+    },
+    {
+      "source": "케이펫페어 부산 이벤트 일러스트",
+      "events": [
+        "kpet-busan-dec-2026"
+      ],
+      "translations": {
+        "ko": "케이펫페어 부산 이벤트 일러스트",
+        "en": "K-PET FAIR Busan Event illustration",
+        "ja": "K-PET FAIR釜山 イベントのイラスト",
+        "zh": "K-PET FAIR釜山 活动插图",
+        "zh-TW": "K-PET FAIR釜山 活動插圖"
+      }
+    },
+    {
+      "source": "벡스코 제2전시장 위치 지도",
+      "events": [
+        "kpet-busan-dec-2026"
+      ],
+      "translations": {
+        "ko": "벡스코 제2전시장 위치 지도",
+        "en": "BEXCO Exhibition Center 2 Location Map",
+        "ja": "BEXCO第2展示場 場所 地図",
+        "zh": "BEXCO第二展馆 位置 地图",
+        "zh-TW": "BEXCO 第二展館 位置 地圖"
+      }
+    },
+    {
+      "source": "2026 FOOD FAIR 부산 하반기",
+      "events": [
+        "food-fair-busan-nov-2026"
+      ],
+      "translations": {
+        "ko": "2026 FOOD FAIR 부산 하반기",
+        "en": "2026 FOOD FAIR Busan · Second Half of the Year",
+        "ja": "2026 FOOD FAIR釜山・下半期",
+        "zh": "2026釜山食品博览会（下半年）",
+        "zh-TW": "2026釜山食品博覽會（下半年）"
+      }
+    },
+    {
+      "source": "부산식품박람회",
+      "events": [
+        "food-fair-busan-nov-2026"
+      ],
+      "translations": {
+        "ko": "부산식품박람회",
+        "en": "Busan Food Fair",
+        "ja": "釜山食品博覧会",
+        "zh": "釜山食品博览会",
+        "zh-TW": "釜山食品博覽會"
+      }
+    },
+    {
+      "source": "벡스코",
+      "events": [
+        "food-fair-busan-nov-2026"
+      ],
+      "translations": {
+        "ko": "벡스코",
+        "en": "BEXCO",
+        "ja": "BEXCO",
+        "zh": "BEXCO",
+        "zh-TW": "BEXCO"
+      }
+    },
+    {
+      "source": "2026 부산식품박람회 & 유기농·귀농귀촌 박람회",
+      "events": [
+        "food-fair-busan-nov-2026"
+      ],
+      "translations": {
+        "ko": "2026 부산식품박람회 & 유기농·귀농귀촌 박람회",
+        "en": "2026 Busan Food Fair & Organic Products and Rural Relocation Fair",
+        "ja": "2026釜山食品博覧会＆オーガニック・農業就業・農村移住博覧会",
+        "zh": "2026釜山食品博览会暨有机产品、返乡务农及乡村移居博览会",
+        "zh-TW": "2026釜山食品博覽會暨有機產品、返鄉務農及鄉村移居博覽會"
+      }
+    },
+    {
+      "source": "부산 벡스코 제1전시장",
+      "events": [
+        "food-fair-busan-nov-2026"
+      ],
+      "translations": {
+        "ko": "부산 벡스코 제1전시장",
+        "en": "BEXCO Exhibition Center 1, Busan",
+        "ja": "釜山BEXCO第1展示場",
+        "zh": "釜山BEXCO第一展馆",
+        "zh-TW": "釜山BEXCO第一展館"
+      }
+    },
+    {
+      "source": "사전등록 본인 무료 입장.",
+      "events": [
+        "food-fair-busan-nov-2026"
+      ],
+      "translations": {
+        "ko": "사전등록 본인 무료 입장.",
+        "en": "Free admission for the person who registered in advance.",
+        "ja": "事前登録した本人は入場無料です。",
+        "zh": "提前登记者本人可免费入场。",
+        "zh-TW": "提前登記者本人可免費入場。"
+      }
+    },
+    {
+      "source": "이벤트 전날 카카오톡 QR 발송.",
+      "events": [
+        "food-fair-busan-nov-2026"
+      ],
+      "translations": {
+        "ko": "이벤트 전날 카카오톡 QR 발송.",
+        "en": "A QR code is sent via KakaoTalk the day before the event.",
+        "ja": "イベント前日にKakaoTalkでQRコードが送信されます。",
+        "zh": "活动前一天通过KakaoTalk发送二维码。",
+        "zh-TW": "活動前一天透過KakaoTalk傳送QR Code。"
+      }
+    },
+    {
+      "source": "현장 5,000원 (카드만 가능)",
+      "events": [
+        "food-fair-busan-nov-2026"
+      ],
+      "translations": {
+        "ko": "현장 5,000원 (카드만 가능)",
+        "en": "On-site admission: KRW 5,000 (card payment only)",
+        "ja": "当日入場5,000ウォン（カード決済のみ）",
+        "zh": "现场入场5,000韩元（仅限刷卡）",
+        "zh-TW": "現場入場5,000韓元（僅限刷卡）"
+      }
+    },
+    {
+      "source": "유기농전 사전등록 마감: 2026-11-23 12:00. 외국 번호 알림톡 수신은 미확인.",
+      "events": [
+        "food-fair-busan-nov-2026"
+      ],
+      "translations": {
+        "ko": "유기농전 사전등록 마감: 2026-11-23 12:00. 외국 번호 알림톡 수신은 미확인.",
+        "en": "Advance registration for the organic products fair closes at 2026-11-23 12:00. Delivery of KakaoTalk notification messages to overseas phone numbers is unconfirmed.",
+        "ja": "オーガニック博覧会の事前登録締切：2026-11-23 12:00。海外の電話番号へのKakaoTalk通知の受信可否は未確認です。",
+        "zh": "有机产品展提前登记截止：2026-11-23 12:00。海外号码能否接收KakaoTalk通知未确认。",
+        "zh-TW": "有機產品展提前登記截止：2026-11-23 12:00。海外號碼能否接收KakaoTalk通知未確認。"
+      }
+    },
+    {
+      "source": "동시 개최전 입장 범위",
+      "events": [
+        "food-fair-busan-nov-2026"
+      ],
+      "translations": {
+        "ko": "동시 개최전 입장 범위",
+        "en": "Admission coverage for concurrent fairs",
+        "ja": "同時開催展の入場範囲",
+        "zh": "同期展会入场范围",
+        "zh-TW": "同期展會入場範圍"
+      }
+    },
+    {
+      "source": "하나의 등록으로 동시 개최 모든 박람회에 입장할 수 있다고 단정할 수 없습니다.",
+      "events": [
+        "food-fair-busan-nov-2026"
+      ],
+      "translations": {
+        "ko": "하나의 등록으로 동시 개최 모든 박람회에 입장할 수 있다고 단정할 수 없습니다.",
+        "en": "Do not assume that one registration grants admission to every concurrent fair.",
+        "ja": "1件の登録で同時開催の全博覧会に入場できるとは断定できません。",
+        "zh": "不能认定登记一次即可进入所有同期展会。",
+        "zh-TW": "不能認定登記一次即可進入所有同期展會。"
+      }
+    },
+    {
+      "source": "식품전 10:00–18:00",
+      "events": [
+        "food-fair-busan-nov-2026"
+      ],
+      "translations": {
+        "ko": "식품전 10:00–18:00",
+        "en": "Food fair: 10:00–18:00",
+        "ja": "食品展10:00–18:00",
+        "zh": "食品展10:00–18:00",
+        "zh-TW": "食品展10:00–18:00"
+      }
+    },
+    {
+      "source": "입장 마감 17:30. 유기농전 운영시간은 별도 확인.",
+      "events": [
+        "food-fair-busan-nov-2026"
+      ],
+      "translations": {
+        "ko": "입장 마감 17:30. 유기농전 운영시간은 별도 확인.",
+        "en": "Last entry 17:30. Confirm the organic products fair’s hours separately.",
+        "ja": "最終入場17:30。オーガニック博覧会の営業時間は別途ご確認ください。",
+        "zh": "最后入场17:30。有机产品展开放时间须另行确认。",
+        "zh-TW": "最後入場17:30。有機產品展開放時間須另行確認。"
+      }
+    },
+    {
+      "source": "벡스코에서 열리는 식품·유기농·귀농귀촌 복합 박람회. 사전등록 시 무료 입장.",
+      "events": [
+        "food-fair-busan-nov-2026"
+      ],
+      "translations": {
+        "ko": "벡스코에서 열리는 식품·유기농·귀농귀촌 복합 박람회. 사전등록 시 무료 입장.",
+        "en": "A combined food, organic products and rural relocation fair at BEXCO. Advance registration provides free admission.",
+        "ja": "BEXCOで開催される食品・オーガニック・農業就業・農村移住の複合博覧会です。事前登録で入場無料です。",
+        "zh": "在BEXCO举行的食品、有机产品、返乡务农及乡村移居综合展会，提前登记可免费入场。",
+        "zh-TW": "在BEXCO舉行的食品、有機產品、返鄉務農及鄉村移居綜合展會，提前登記可免費入場。"
+      }
+    },
+    {
+      "source": "혜택·적용 조건",
+      "events": [
+        "food-fair-busan-nov-2026"
+      ],
+      "translations": {
+        "ko": "혜택·적용 조건",
+        "en": "Benefits & conditions",
+        "ja": "特典・適用条件",
+        "zh": "优惠与适用条件",
+        "zh-TW": "優惠與適用條件"
+      }
+    },
+    {
+      "source": "구매·참여 조건",
+      "events": [
+        "food-fair-busan-nov-2026"
+      ],
+      "translations": {
+        "ko": "구매·참여 조건",
+        "en": "Purchase and participation requirements",
+        "ja": "購入・参加条件",
+        "zh": "购买及参与条件",
+        "zh-TW": "購買及參與條件"
+      }
+    },
+    {
+      "source": "제공 혜택",
+      "events": [
+        "food-fair-busan-nov-2026"
+      ],
+      "translations": {
+        "ko": "제공 혜택",
+        "en": "Benefit provided",
+        "ja": "提供特典",
+        "zh": "提供优惠",
+        "zh-TW": "提供優惠"
+      }
+    },
+    {
+      "source": "사전등록 안내",
+      "events": [
+        "food-fair-busan-nov-2026"
+      ],
+      "translations": {
+        "ko": "사전등록 안내",
+        "en": "Advance registration information",
+        "ja": "事前登録のご案内",
+        "zh": "提前登记说明",
+        "zh-TW": "提前登記說明"
+      }
+    },
+    {
+      "source": "사전등록 본인은 무료 입장. 이벤트 전날 카카오톡 QR 발송. 유기농전 사전등록 마감: 2026-11-23 12:00. 귀어 상담 완료 시 1만원 상당 커피 쿠폰 선착순 증정 (530번 부스, 조기 마감 가능).",
+      "events": [
+        "food-fair-busan-nov-2026"
+      ],
+      "translations": {
+        "ko": "사전등록 본인은 무료 입장. 이벤트 전날 카카오톡 QR 발송. 유기농전 사전등록 마감: 2026-11-23 12:00. 귀어 상담 완료 시 1만원 상당 커피 쿠폰 선착순 증정 (530번 부스, 조기 마감 가능).",
+        "en": "The person who registered in advance receives free admission. A QR code is sent via KakaoTalk the day before the event. Organic products fair registration closes at 2026-11-23 12:00. Complete a consultation about starting a fishing career to receive a coffee voucher worth KRW 10,000, first come, first served (booth 530; the offer may end early).",
+        "ja": "事前登録した本人は入場無料。イベント前日にKakaoTalkでQRコードを送信します。オーガニック博覧会の事前登録締切：2026-11-23 12:00。漁業への就業相談を完了すると、10,000ウォン相当のコーヒークーポンを先着順で進呈（530番ブース、早期終了の場合あり）。",
+        "zh": "提前登记者本人免费入场，活动前一天通过KakaoTalk发送二维码。有机产品展提前登记截止：2026-11-23 12:00。完成渔业从业咨询可按先到先得顺序获赠价值10,000韩元的咖啡券（530号展位，可能提前结束）。",
+        "zh-TW": "提前登記者本人免費入場，活動前一天透過KakaoTalk傳送QR Code。有機產品展提前登記截止：2026-11-23 12:00。完成漁業從業諮詢可按先到先得順序獲贈價值10,000韓元的咖啡券（530號展位，可能提前結束）。"
+      }
+    },
+    {
+      "source": "부산식품박람회 공식 ↗",
+      "events": [
+        "food-fair-busan-nov-2026"
+      ],
+      "translations": {
+        "ko": "부산식품박람회 공식 ↗",
+        "en": "Official Busan Food Fair information ↗",
+        "ja": "釜山食品博覧会公式案内 ↗",
+        "zh": "釜山食品博览会官方说明 ↗",
+        "zh-TW": "釜山食品博覽會官方說明 ↗"
+      }
+    },
+    {
+      "source": "벡스코 위치 지도",
+      "events": [
+        "food-fair-busan-nov-2026"
+      ],
+      "translations": {
+        "ko": "벡스코 위치 지도",
+        "en": "BEXCO Location Map",
+        "ja": "BEXCO 場所 地図",
+        "zh": "BEXCO 位置 地图",
+        "zh-TW": "BEXCO 位置 地圖"
+      }
+    },
+    {
+      "source": "2026 부산국제주류&와인박람회",
+      "events": [
+        "busan-wine-spirits-2026"
+      ],
+      "translations": {
+        "ko": "2026 부산국제주류&와인박람회",
+        "en": "2026 Busan International Wines & Spirits Expo",
+        "ja": "2026釜山国際酒類＆ワイン博覧会",
+        "zh": "2026釜山国际酒类及葡萄酒博览会",
+        "zh-TW": "2026釜山國際酒類及葡萄酒博覽會"
+      }
+    },
+    {
+      "source": "부산국제주류&와인박람회",
+      "events": [
+        "busan-wine-spirits-2026"
+      ],
+      "translations": {
+        "ko": "부산국제주류&와인박람회",
+        "en": "Busan International Wines & Spirits Expo",
+        "ja": "釜山国際酒類＆ワイン博覧会",
+        "zh": "釜山国际酒类及葡萄酒博览会",
+        "zh-TW": "釜山國際酒類及葡萄酒博覽會"
+      }
+    },
+    {
+      "source": "20,000원",
+      "events": [
+        "busan-wine-spirits-2026"
+      ],
+      "translations": {
+        "ko": "20,000원",
+        "en": "KRW 20,000",
+        "ja": "20,000ウォン",
+        "zh": "20,000韩元",
+        "zh-TW": "20,000韓元"
+      }
+    },
+    {
+      "source": "성인만 입장",
+      "events": [
+        "busan-wine-spirits-2026"
+      ],
+      "translations": {
+        "ko": "성인만 입장",
+        "en": "Adults only",
+        "ja": "成人のみ入場可",
+        "zh": "仅限成人入场",
+        "zh-TW": "僅限成人入場"
+      }
+    },
+    {
+      "source": "미성년자는 입장할 수 없으며 신분증을 지참해야 합니다.",
+      "events": [
+        "busan-wine-spirits-2026"
+      ],
+      "translations": {
+        "ko": "미성년자는 입장할 수 없으며 신분증을 지참해야 합니다.",
+        "en": "Minors are not admitted. Bring identification for entry.",
+        "ja": "未成年者は入場できません。身分証明書を持参してください。",
+        "zh": "未成年人不可入场，入场须携带身份证件。",
+        "zh-TW": "未成年人不可入場，入場須攜帶身分證件。"
+      }
+    },
+    {
+      "source": "운영일 11:00–19:00",
+      "events": [
+        "busan-wine-spirits-2026"
+      ],
+      "translations": {
+        "ko": "운영일 11:00–19:00",
+        "en": "Opening days 11:00–19:00",
+        "ja": "開催日 11:00–19:00",
+        "zh": "开放日 11:00–19:00",
+        "zh-TW": "開放日 11:00–19:00"
+      }
+    },
+    {
+      "source": "와인·맥주·전통주·증류주를 소개하는 박람회입니다. 입장 시 신분증을 지참해야 합니다.",
+      "events": [
+        "busan-wine-spirits-2026"
+      ],
+      "translations": {
+        "ko": "와인·맥주·전통주·증류주를 소개하는 박람회입니다. 입장 시 신분증을 지참해야 합니다.",
+        "en": "The expo showcases wine, beer, traditional Korean liquor and spirits. Bring ID for entry.",
+        "ja": "ワイン、ビール、韓国伝統酒、蒸留酒の展示会です。入場時に身分証明書が必要です。",
+        "zh": "展出葡萄酒、啤酒、韩国传统酒和蒸馏酒，入场须携带身份证件。",
+        "zh-TW": "展出葡萄酒、啤酒、韓國傳統酒及蒸餾酒，入場須攜帶身分證件。"
+      }
+    },
+    {
+      "source": "부산국제주류&와인박람회 이벤트 일러스트",
+      "events": [
+        "busan-wine-spirits-2026"
+      ],
+      "translations": {
+        "ko": "부산국제주류&와인박람회 이벤트 일러스트",
+        "en": "Busan International Wines & Spirits Expo Event illustration",
+        "ja": "釜山国際酒類＆ワイン博覧会 イベントのイラスト",
+        "zh": "釜山国际酒类及葡萄酒博览会 活动插图",
+        "zh-TW": "釜山國際酒類及葡萄酒博覽會 活動插圖"
+      }
+    },
+    {
+      "source": "세상은 어떻게 읽히는가",
+      "events": [
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "세상은 어떻게 읽히는가",
+        "en": "The Labor of Reading the World",
+        "ja": "世界をどう読むのか",
+        "zh": "如何阅读世界",
+        "zh-TW": "如何閱讀世界"
+      }
+    },
+    {
+      "source": "부산현대미술관 전시실 2·3(B1), 전시실 4(1F)",
+      "events": [
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "부산현대미술관 전시실 2·3(B1), 전시실 4(1F)",
+        "en": "Museum of Contemporary Art Busan, Galleries 2–3 (B1) and 4 (1F)",
+        "ja": "釜山現代美術館 展示室2・3（地下1階）、4（1階）",
+        "zh": "釜山现代美术馆展厅2、3（地下1层）及4（1层）",
+        "zh-TW": "釜山現代美術館展廳2、3（地下1樓）及4（1樓）"
+      }
+    },
+    {
+      "source": "부산광역시 사하구 낙동남로 1191",
+      "events": [
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "부산광역시 사하구 낙동남로 1191",
+        "en": "1191 Nakdongnam-ro, Saha-gu, Busan",
+        "ja": "釜山広域市 沙下区 洛東南路1191",
+        "zh": "釜山广域市沙下区洛东南路1191号",
+        "zh-TW": "釜山廣域市沙下區洛東南路1191號"
+      }
+    },
+    {
+      "source": "단체 사전예약",
+      "events": [
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "단체 사전예약",
+        "en": "Advance reservation for groups",
+        "ja": "団体は事前予約",
+        "zh": "团体提前预约",
+        "zh-TW": "團體提前預約"
+      }
+    },
+    {
+      "source": "학교 등 단체는 미술관 일반 규정에 따라 사전예약이 필요합니다.",
+      "events": [
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "학교 등 단체는 미술관 일반 규정에 따라 사전예약이 필요합니다.",
+        "en": "School groups and other groups must reserve in advance under the museum’s general rules.",
+        "ja": "学校などの団体は、美術館の一般規定に従い事前予約が必要です。",
+        "zh": "学校等团体须按美术馆一般规定提前预约。",
+        "zh-TW": "學校等團體須按美術館一般規定提前預約。"
+      }
+    },
+    {
+      "source": "1호선 하단역 3번 출구에서 명지 방면 버스로 환승하여 부산현대미술관 정류소에서 하차하세요.",
+      "events": [
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "1호선 하단역 3번 출구에서 명지 방면 버스로 환승하여 부산현대미술관 정류소에서 하차하세요.",
+        "en": "From Exit 3 of Hadan Station (Line 1), transfer to a bus toward Myeongji and get off at the museum stop.",
+        "ja": "1号線ハダン駅3番出口から明旨方面のバスに乗り換え、美術館停留所で下車。",
+        "zh": "从1号线下端站3号出口换乘明旨方向公交，在釜山现代美术馆站下车。",
+        "zh-TW": "從1號線下端站3號出口轉乘明旨方向公車，在釜山現代美術館站下車。"
+      }
+    },
+    {
+      "source": "화–일 · 미술관 일반 운영시간 10:00–18:00",
+      "events": [
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "화–일 · 미술관 일반 운영시간 10:00–18:00",
+        "en": "Tue–Sun · General museum hours 10:00–18:00",
+        "ja": "火〜日・美術館の通常開館時間 10:00–18:00",
+        "zh": "周二至周日 · 美术馆常规开放时间 10:00–18:00",
+        "zh-TW": "週二至週日 · 美術館一般開放時間 10:00–18:00"
+      }
+    },
+    {
+      "source": "입장 마감 17:30. 월요일·1월 1일 휴관이며 공휴일 예외와 임시 운영은 방문 전 확인하세요.",
+      "events": [
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "입장 마감 17:30. 월요일·1월 1일 휴관이며 공휴일 예외와 임시 운영은 방문 전 확인하세요.",
+        "en": "Last entry 17:30. Closed Mondays and January 1. Check holiday exceptions and temporary changes before visiting.",
+        "ja": "最終入場17:30。月曜・1月1日休館。祝日の例外や臨時変更は訪問前にご確認ください。",
+        "zh": "17:30停止入场，周一及1月1日闭馆。节假日例外及临时安排请提前确认。",
+        "zh-TW": "17:30停止入場，週一及1月1日休館。假日例外及臨時安排請提前確認。"
+      }
+    },
+    {
+      "source": "작품과 관람",
+      "events": [
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "작품과 관람",
+        "en": "Art and interpretation",
+        "ja": "作品と鑑賞",
+        "zh": "作品与观展",
+        "zh-TW": "作品與觀展"
+      }
+    },
+    {
+      "source": "국내외 20명(팀)의 회화·영상·설치·아카이브·문학을 통해 관람과 해석을 탐구합니다.",
+      "events": [
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "국내외 20명(팀)의 회화·영상·설치·아카이브·문학을 통해 관람과 해석을 탐구합니다.",
+        "en": "Works by 20 artists or groups explore viewing and interpretation through painting, video, installation, archives and literature.",
+        "ja": "国内外20名・組の絵画、映像、インスタレーション、アーカイブ、文学を通じ鑑賞と解釈を探ります。",
+        "zh": "通过国内外20位（组）艺术家的绘画、影像、装置、档案及文学探索观看与解读。",
+        "zh-TW": "透過國內外20位（組）藝術家的繪畫、影像、裝置、檔案及文學探索觀看與解讀。"
+      }
+    },
+    {
+      "source": "세상은 어떻게 읽히는가 이벤트 일러스트",
+      "events": [
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "세상은 어떻게 읽히는가 이벤트 일러스트",
+        "en": "The Labor of Reading the World Event illustration",
+        "ja": "世界をどう読むのか イベントのイラスト",
+        "zh": "如何阅读世界 活动插图",
+        "zh-TW": "如何閱讀世界 活動插圖"
+      }
+    },
+    {
+      "source": "부산현대미술관 전시실 2·3(B1), 전시실 4(1F) 위치 지도",
+      "events": [
+        "moca-reading-world-202612"
+      ],
+      "translations": {
+        "ko": "부산현대미술관 전시실 2·3(B1), 전시실 4(1F) 위치 지도",
+        "en": "Museum of Contemporary Art Busan, Galleries 2–3 (B1) and 4 (1F) Location Map",
+        "ja": "釜山現代美術館 展示室2・3（地下1階）、4（1階） 場所 地図",
+        "zh": "釜山现代美术馆展厅2、3（地下1层）及4（1层） 位置 地图",
+        "zh-TW": "釜山現代美術館展廳2、3（地下1樓）及4（1樓） 位置 地圖"
+      }
+    }
+  ]
+}

@@ -1,6 +1,6 @@
-# BUSAN DROP content v2
+# busandrop content v2
 
-Target project: `yinxfrdkxohyttmkuaxa` (BUSANDROP). Applied 2026-11-14 using authenticated Supabase SQL Editor.
+Target project: `yinxfrdkxohyttmkuaxa` (busandrop). Applied 2026-11-14 using authenticated Supabase SQL Editor.
 
 - Migration: ../migrations/20261114_content_v2.sql. Run once on an empty content schema; do not rerun on the applied project.
 - 12 additive tables, 10 display sections, 5 locale keys.

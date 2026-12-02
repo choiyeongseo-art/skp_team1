@@ -1,0 +1,683 @@
+{
+  "note": "Mapbox reverse geocoding district cross-check only; not proof of building entrance. API response addresses are not retained.",
+  "results": [
+    {
+      "coordinates": [
+        129.058589,
+        35.141309
+      ],
+      "ids": [
+        "oliveyoung-8",
+        "teenieping-connect-busan-202611-venue"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "oliveyoung-8",
+          "expectedDistrict": "동구",
+          "districtMatched": true
+        },
+        {
+          "id": "teenieping-connect-busan-202611-venue",
+          "expectedDistrict": "동구",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.0295,
+        35.0976
+      ],
+      "ids": [
+        "oliveyoung-0"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "oliveyoung-0",
+          "expectedDistrict": "중구",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.124,
+        35.1517
+      ],
+      "ids": [
+        "oliveyoung-30"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "oliveyoung-30",
+          "expectedDistrict": "수영구",
+          "districtMatched": false
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        128.963936,
+        35.090635
+      ],
+      "ids": [
+        "uniqlo-4"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "uniqlo-4",
+          "expectedDistrict": "사하구",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.036618,
+        35.098187
+      ],
+      "ids": [
+        "uniqlo-1",
+        "tunaschool-gwangbok-b1",
+        "daldal-market-gwangbok",
+        "rinimochi-gwangbok-202611-venue"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "uniqlo-1",
+          "expectedDistrict": "중구",
+          "districtMatched": true
+        },
+        {
+          "id": "tunaschool-gwangbok-b1",
+          "expectedDistrict": "중구",
+          "districtMatched": true
+        },
+        {
+          "id": "daldal-market-gwangbok",
+          "expectedDistrict": "중구",
+          "districtMatched": true
+        },
+        {
+          "id": "rinimochi-gwangbok-202611-venue",
+          "expectedDistrict": "중구",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.064212,
+        35.137
+      ],
+      "ids": [
+        "uniqlo-5"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "uniqlo-5",
+          "expectedDistrict": "동구",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.059606,
+        35.1528
+      ],
+      "ids": [
+        "uniqlo-0",
+        "caplab-samjung-202611-venue",
+        "no-bad-vibes-samjung-202611-venue"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "uniqlo-0",
+          "expectedDistrict": "부산진구",
+          "districtMatched": true
+        },
+        {
+          "id": "caplab-samjung-202611-venue",
+          "expectedDistrict": "부산진구",
+          "districtMatched": true
+        },
+        {
+          "id": "no-bad-vibes-samjung-202611-venue",
+          "expectedDistrict": "부산진구",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.056003,
+        35.156642
+      ],
+      "ids": [
+        "uniqlo-6",
+        "wackywilly-busan-b1",
+        "nte-animate-busan-202612-venue"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "uniqlo-6",
+          "expectedDistrict": "부산진구",
+          "districtMatched": true
+        },
+        {
+          "id": "wackywilly-busan-b1",
+          "expectedDistrict": "부산진구",
+          "districtMatched": true
+        },
+        {
+          "id": "nte-animate-busan-202612-venue",
+          "expectedDistrict": "부산진구",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.01302,
+        35.235173
+      ],
+      "ids": [
+        "uniqlo-7"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "uniqlo-7",
+          "expectedDistrict": "북구",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.077249,
+        35.211842
+      ],
+      "ids": [
+        "uniqlo-8"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "uniqlo-8",
+          "expectedDistrict": "동래구",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.131135,
+        35.169801
+      ],
+      "ids": [
+        "uniqlo-2"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "uniqlo-2",
+          "expectedDistrict": "해운대구",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.212909,
+        35.192088
+      ],
+      "ids": [
+        "uniqlo-3"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "uniqlo-3",
+          "expectedDistrict": "기장군",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.131306,
+        35.16923
+      ],
+      "ids": [
+        "zara-14970"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "zara-14970",
+          "expectedDistrict": "해운대구",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.060927,
+        35.155406
+      ],
+      "ids": [
+        "zara-9302"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "zara-9302",
+          "expectedDistrict": "부산진구",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.2130237,
+        35.1920423
+      ],
+      "ids": [
+        "zara-16694"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "zara-16694",
+          "expectedDistrict": "기장군",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.1295233,
+        35.1688179
+      ],
+      "ids": [
+        "tiffany-centum",
+        "monchhichi-centum",
+        "lafeuille-centum-mochi-venue",
+        "moif-centum-nov-2026-venue",
+        "lancome-centum-holiday-2026-venue",
+        "labruket-centum-launch-2026-venue",
+        "kimhamzzi-centum-202611-venue"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "tiffany-centum",
+          "expectedDistrict": "해운대구",
+          "districtMatched": true
+        },
+        {
+          "id": "monchhichi-centum",
+          "expectedDistrict": "해운대구",
+          "districtMatched": true
+        },
+        {
+          "id": "lafeuille-centum-mochi-venue",
+          "expectedDistrict": "해운대구",
+          "districtMatched": true
+        },
+        {
+          "id": "moif-centum-nov-2026-venue",
+          "expectedDistrict": "해운대구",
+          "districtMatched": true
+        },
+        {
+          "id": "lancome-centum-holiday-2026-venue",
+          "expectedDistrict": "해운대구",
+          "districtMatched": true
+        },
+        {
+          "id": "labruket-centum-launch-2026-venue",
+          "expectedDistrict": "해운대구",
+          "districtMatched": true
+        },
+        {
+          "id": "kimhamzzi-centum-202611-venue",
+          "expectedDistrict": "해운대구",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.0566158,
+        35.1568527
+      ],
+      "ids": [
+        "mugiwara-popup-202611",
+        "gelatopique-popup-202611",
+        "sanx-popup-2026",
+        "harrypotter-popup-2026",
+        "hinakuu-popup-2026",
+        "lotte-pusan-in-busan-2026-venue",
+        "myeongga-busan-202611-venue"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "mugiwara-popup-202611",
+          "expectedDistrict": "부산진구",
+          "districtMatched": true
+        },
+        {
+          "id": "gelatopique-popup-202611",
+          "expectedDistrict": "부산진구",
+          "districtMatched": true
+        },
+        {
+          "id": "sanx-popup-2026",
+          "expectedDistrict": "부산진구",
+          "districtMatched": true
+        },
+        {
+          "id": "harrypotter-popup-2026",
+          "expectedDistrict": "부산진구",
+          "districtMatched": true
+        },
+        {
+          "id": "hinakuu-popup-2026",
+          "expectedDistrict": "부산진구",
+          "districtMatched": true
+        },
+        {
+          "id": "lotte-pusan-in-busan-2026-venue",
+          "expectedDistrict": "부산진구",
+          "districtMatched": true
+        },
+        {
+          "id": "myeongga-busan-202611-venue",
+          "expectedDistrict": "부산진구",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.212635,
+        35.192687
+      ],
+      "ids": [
+        "yjack-popup-202611"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "yjack-popup-202611",
+          "expectedDistrict": "기장군",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.2132,
+        35.19602
+      ],
+      "ids": [
+        "maplestory-popup-2026"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "maplestory-popup-2026",
+          "expectedDistrict": "기장군",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.16961,
+        35.1598
+      ],
+      "ids": [
+        "signiel-busan"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "signiel-busan",
+          "expectedDistrict": "해운대구",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.15375,
+        35.15661
+      ],
+      "ids": [
+        "westin-josun-busan"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "westin-josun-busan",
+          "expectedDistrict": "해운대구",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.1632134,
+        35.1602163
+      ],
+      "ids": [
+        "grand-josun-busan"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "grand-josun-busan",
+          "expectedDistrict": "해운대구",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.11898,
+        35.15319
+      ],
+      "ids": [
+        "gwangalli-drone-beach"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "gwangalli-drone-beach",
+          "expectedDistrict": "수영구",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.13616,
+        35.16894
+      ],
+      "ids": [
+        "gstar-bexco-hall1",
+        "bexco-exhibition-center-1",
+        "bexco-exhibition-center-1-hall-2",
+        "busan-bridge-marathon-2026-venue",
+        "food-fair-busan-nov-2026-venue",
+        "busan-wine-spirits-2026-venue"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "gstar-bexco-hall1",
+          "expectedDistrict": "해운대구",
+          "districtMatched": true
+        },
+        {
+          "id": "bexco-exhibition-center-1",
+          "expectedDistrict": "해운대구",
+          "districtMatched": true
+        },
+        {
+          "id": "bexco-exhibition-center-1-hall-2",
+          "expectedDistrict": "해운대구",
+          "districtMatched": true
+        },
+        {
+          "id": "busan-bridge-marathon-2026-venue",
+          "expectedDistrict": "해운대구",
+          "districtMatched": true
+        },
+        {
+          "id": "food-fair-busan-nov-2026-venue",
+          "expectedDistrict": "해운대구",
+          "districtMatched": true
+        },
+        {
+          "id": "busan-wine-spirits-2026-venue",
+          "expectedDistrict": "해운대구",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.13504,
+        35.1657
+      ],
+      "ids": [
+        "gstar-bexco-hall2",
+        "kpet-busan-dec-2026-venue"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "gstar-bexco-hall2",
+          "expectedDistrict": "해운대구",
+          "districtMatched": true
+        },
+        {
+          "id": "kpet-busan-dec-2026-venue",
+          "expectedDistrict": "해운대구",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.126944,
+        35.171111
+      ],
+      "ids": [
+        "busan-cinema-center-outdoor"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "busan-cinema-center-outdoor",
+          "expectedDistrict": "해운대구",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.115485,
+        35.176745
+      ],
+      "ids": [
+        "f1963-seokcheon-moonlight"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "f1963-seokcheon-moonlight",
+          "expectedDistrict": "수영구",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        128.942746,
+        35.109277
+      ],
+      "ids": [
+        "moca-reading-world-202612-venue"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "moca-reading-world-202612-venue",
+          "expectedDistrict": "사하구",
+          "districtMatched": true
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        129.1344204,
+        35.1554869
+      ],
+      "ids": [
+        "millak-luce-festa-2026-venue"
+      ],
+      "http": 200,
+      "found": true,
+      "checks": [
+        {
+          "id": "millak-luce-festa-2026-venue",
+          "expectedDistrict": "수영구",
+          "districtMatched": true
+        }
+      ]
+    }
+  ]
+}

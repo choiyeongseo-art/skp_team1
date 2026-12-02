@@ -1,0 +1,4296 @@
+{
+  "events": [
+    {
+      "id": "shinsegae-centum-holiday-2026",
+      "brand": "센텀 홀리데이 마켓",
+      "title": "신세계 센텀시티 홀리데이 마켓",
+      "category": "팝업",
+      "start": "2026-11-27",
+      "end": "2026-12-30",
+      "image": "popup14-holiday.webp",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://www.shinsegaegroupnewsroom.com/shinsegae-christmas-reveals-landmark-square/"
+    },
+    {
+      "id": "patiscrew-busan-202611",
+      "brand": "파티스크루",
+      "title": "PATISCREW in Busan · 파티스크루 인 부산",
+      "category": "팝업",
+      "start": "2026-11-02",
+      "end": "2026-12-31",
+      "image": null,
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://www.busan.go.kr/nbtnewsBU/1761762"
+    },
+    {
+      "id": "ugg-wonyoung-busan-202610",
+      "brand": "UGG 부산 팝업",
+      "title": "UGG WITH WONYOUNG 팝업",
+      "category": "팝업",
+      "start": "2026-10-28",
+      "end": "2026-12-31",
+      "image": "popup14-ugg.jpg",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339"
+    },
+    {
+      "id": "subu-centum-2026",
+      "brand": "SUBU 부산 팝업",
+      "title": "SUBU 센텀시티 팝업 · 공식 확인 필요",
+      "category": "팝업",
+      "start": null,
+      "end": "2026-12-17",
+      "image": null,
+      "scheduleStatus": "reported",
+      "scheduleSource": "https://www.industrynews.co.kr/news/articleView.html?idxno=88336",
+      "dateDisplay": "~2026.12.17 · 보도 기준, 시작일 미확인"
+    },
+    {
+      "id": "vintagemuseum-centum-202609",
+      "brand": "빈티지뮤지엄",
+      "title": "빈티지뮤지엄 센텀시티 Pop-Up",
+      "category": "팝업",
+      "start": "2026-09-27",
+      "end": "2026-12-31",
+      "image": "popup14-vintage.jpg",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000561621"
+    },
+    {
+      "id": "apricite-centum-202611",
+      "brand": "아프리시테",
+      "title": "아프리시테 센텀시티 팝업 · 공식 확인 필요",
+      "category": "팝업",
+      "start": "2026-11-13",
+      "end": "2026-12-08",
+      "image": null,
+      "scheduleStatus": "reported",
+      "scheduleSource": "https://www.newspim.com/news/view/20261116000298"
+    },
+    {
+      "id": "iruma-club-devil-busan-202611",
+      "brand": "이루마 군 클럽데빌",
+      "title": "악마에 입문했습니다! 이루마 군 「클럽★데빌」 부산 페어",
+      "category": "팝업",
+      "start": "2026-11-21",
+      "end": "2026-12-06",
+      "image": "popup14-iruma.jpeg",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://www.animate-onlineshop.co.kr/board/view.php?bdId=event&sno=525"
+    },
+    {
+      "id": "anpanman-winter-busan-202612",
+      "brand": "호빵맨 겨울빵학",
+      "title": "호빵맨의 겨울빵학 in BUSAN",
+      "category": "팝업",
+      "start": "2026-12-04",
+      "end": "2027-01-03",
+      "image": null,
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://www.instagram.com/p/DfyIDc-gejP/"
+    },
+    {
+      "id": "paulmuseum-busan-202611",
+      "brand": "폴뮤지엄",
+      "title": "폴뮤지엄 POP-UP STORE",
+      "category": "팝업",
+      "start": "2026-11-20",
+      "end": "2026-12-10",
+      "image": "popup14-paul.jpg",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000572964"
+    },
+    {
+      "id": "arina-animatecafe-busan-202611",
+      "brand": "타네무라 아리나 카페",
+      "title": "타네무라 아리나 30주년 × 애니메이트 카페 부산점",
+      "category": "팝업",
+      "start": "2026-11-20",
+      "end": "2026-12-15",
+      "image": "popup14-arina.jpg",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://x.com/animatecafe_bs/status/2098335745669038304"
+    }
+  ],
+  "details": {
+    "센텀 홀리데이 마켓": {
+      "title": "신세계 센텀시티 홀리데이 마켓",
+      "category": "팝업",
+      "description": "크리스마스 소품과 선물 브랜드를 만나는 시즌 마켓입니다.",
+      "type": "팝업",
+      "start": "2026-11-27",
+      "end": "2026-12-30",
+      "source": "https://www.shinsegaegroupnewsroom.com/shinsegae-christmas-reveals-landmark-square/",
+      "action": "공식 안내",
+      "image": "popup14-holiday.webp",
+      "checked": "2026-11-25",
+      "previsitChecklist": [],
+      "sections": [
+        {
+          "title": "팝업 내용",
+          "flowSection": "content",
+          "items": [
+            "크리스마스 소품과 선물 브랜드를 만나는 시즌 마켓입니다."
+          ]
+        }
+      ],
+      "phone": "1588-1234",
+      "phoneLabel": "신세계백화점 대표전화 · 팝업 직통 미확인",
+      "transitNote": "지도는 건물 대표 위치입니다. 실제 팝업 부스나 입구 위치와 다를 수 있습니다.",
+      "openingHours": [
+        {
+          "label": "정상영업 · 시설 일반 안내",
+          "time": "10:30–20:00"
+        },
+        {
+          "label": "연장영업 · 시설 일반 안내",
+          "time": "10:30–20:30"
+        }
+      ],
+      "hoursNote": "시설 일반 운영시간입니다. 행사별 시간·휴점·특별영업 예외는 방문 전 확인하세요."
+    },
+    "파티스크루": {
+      "title": "PATISCREW in Busan · 파티스크루 인 부산",
+      "category": "팝업",
+      "description": "부산의 풍경을 캐릭터 굿즈와 만들기 체험으로 만나는 팝업입니다.",
+      "type": "팝업",
+      "start": "2026-11-02",
+      "end": "2026-12-31",
+      "source": "https://www.busan.go.kr/nbtnewsBU/1761762",
+      "action": "공식 안내",
+      "image": null,
+      "checked": "2026-11-25",
+      "previsitChecklist": [],
+      "sections": [
+        {
+          "title": "팝업 내용",
+          "flowSection": "content",
+          "items": [
+            "캐릭터 굿즈 전시·판매, 머그컵 꾸미기, 네컷사진, 미니 시네마를 운영합니다. 크리스마스 체험의 세부 일정·가격은 별도 확인이 필요합니다."
+          ]
+        }
+      ],
+      "phone": "051-254-1210",
+      "phoneLabel": "부산 브랜드숍 매장 문의",
+      "transitNote": "지도는 건물 대표 위치입니다. 실제 팝업 부스나 입구 위치와 다를 수 있습니다.",
+      "openingHours": [
+        {
+          "label": "매장 일반 운영시간",
+          "time": "10:30–21:00"
+        }
+      ],
+      "hoursNote": "시설 일반 운영시간입니다. 행사별 시간·휴점·특별영업 예외는 방문 전 확인하세요."
+    },
+    "UGG 부산 팝업": {
+      "title": "UGG WITH WONYOUNG 팝업",
+      "category": "팝업",
+      "description": "장원영과 함께하는 Born to Feel 캠페인의 UGG 팝업입니다.",
+      "type": "팝업",
+      "start": "2026-10-28",
+      "end": "2026-12-31",
+      "source": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+      "action": "공식 안내",
+      "image": "popup14-ugg.jpg",
+      "checked": "2026-11-25",
+      "previsitChecklist": [],
+      "sections": [
+        {
+          "title": "팝업 내용",
+          "flowSection": "content",
+          "items": [
+            "장원영과 함께하는 Born to Feel 캠페인의 UGG 팝업입니다."
+          ]
+        },
+        {
+          "title": "상품·메뉴 가격",
+          "flowSection": "products",
+          "columns": [
+            "상품",
+            "가격",
+            "조건"
+          ],
+          "rows": [
+            [
+              "클래식 숏 크레센트 Classic Short Crescent",
+              "159,000원",
+              "정가 318,000원 · 행사 수량 50족 한정 · 현재 잔여 미확인"
+            ],
+            [
+              "엘리아 슬립온 Elea Slip-On",
+              "114,000원",
+              "정가 228,000원 · 행사 수량 50족 한정 · 현재 잔여 미확인"
+            ],
+            [
+              "클래식 미니 헤리티지",
+              "358,000원",
+              ""
+            ],
+            [
+              "클래식 울트라 미니 플러프드",
+              "328,000원",
+              ""
+            ],
+            [
+              "클래식 미니 디퍼 레그워머",
+              "368,000원",
+              ""
+            ],
+            [
+              "아프레 시티 톨",
+              "558,000원",
+              ""
+            ],
+            [
+              "디스케트 헤리티지",
+              "278,000원",
+              ""
+            ],
+            [
+              "디스케트 슬링백 샬레",
+              "278,000원",
+              ""
+            ],
+            [
+              "골든스타 에블리나 클로그",
+              "298,000원",
+              ""
+            ],
+            [
+              "코케트 스티치",
+              "258,000원",
+              ""
+            ],
+            [
+              "클래식 미니 가드 GTX",
+              "448,000원",
+              ""
+            ],
+            [
+              "타스만 가드 GTX",
+              "398,000원",
+              ""
+            ],
+            [
+              "타스만 아웃포스트",
+              "298,000원",
+              ""
+            ],
+            [
+              "클래식 미니 아웃포스트",
+              "398,000원",
+              ""
+            ],
+            [
+              "벅트부츠 · 맨즈 캠페인",
+              "458,000원",
+              ""
+            ],
+            [
+              "클래식 미니 엔랩",
+              "368,000원",
+              ""
+            ],
+            [
+              "엔랩 클로그",
+              "318,000원",
+              ""
+            ],
+            [
+              "벅트 부츠 · 클래식 컬렉션",
+              "598,000원",
+              ""
+            ],
+            [
+              "벅트 클로그",
+              "398,000원",
+              ""
+            ],
+            [
+              "클래식 숏 II",
+              "298,000원",
+              ""
+            ],
+            [
+              "클래식 미니 II",
+              "278,000원",
+              ""
+            ],
+            [
+              "클래식 울트라 미니 II",
+              "258,000원",
+              ""
+            ],
+            [
+              "클래식 울트라 미니 플랫폼",
+              "278,000원",
+              ""
+            ],
+            [
+              "타스만 II (여성/남성)",
+              "198,000원",
+              ""
+            ]
+          ],
+          "note": "공개 안내에 표시된 가격입니다. 옵션별 가격·재고·행사 조건은 매장에서 확인하세요."
+        }
+      ],
+      "phone": "051-810-4256",
+      "phoneLabel": "UGG 3층 본매장 문의 · 팝업은 B1",
+      "transitNote": "지도는 건물 대표 위치입니다. 실제 팝업 부스나 입구 위치와 다를 수 있습니다.",
+      "openingHours": [
+        {
+          "label": "정상영업 · 시설 일반 안내",
+          "time": "10:30–20:00"
+        },
+        {
+          "label": "연장영업 · 시설 일반 안내",
+          "time": "10:30–20:30"
+        }
+      ],
+      "hoursNote": "시설 일반 운영시간입니다. 행사별 시간·휴점·특별영업 예외는 방문 전 확인하세요."
+    },
+    "SUBU 부산 팝업": {
+      "title": "SUBU 센텀시티 팝업 · 공식 확인 필요",
+      "category": "팝업",
+      "description": "보도에서 안내한 겨울 패딩 샌들 팝업입니다.",
+      "type": "팝업",
+      "start": null,
+      "end": "2026-12-17",
+      "source": "https://www.industrynews.co.kr/news/articleView.html?idxno=88336",
+      "action": "안내 출처",
+      "image": null,
+      "checked": "2026-11-25",
+      "previsitChecklist": [],
+      "sections": [
+        {
+          "title": "이용 조건",
+          "flowSection": "trust",
+          "items": [
+            "기간·상품·혜택은 보도된 내용입니다. 방문 전 공식 안내에서 운영 여부와 적용 조건을 확인하세요."
+          ]
+        },
+        {
+          "title": "상품·메뉴 가격",
+          "flowSection": "products",
+          "columns": [
+            "상품",
+            "가격",
+            "조건"
+          ],
+          "rows": [
+            [
+              "윈터 샌들",
+              "62,000원",
+              ""
+            ],
+            [
+              "뱀프",
+              "72,000원",
+              ""
+            ],
+            [
+              "뱀프 플랫폼",
+              "98,000원",
+              ""
+            ],
+            [
+              "크림 스노우 도트",
+              "65,000원",
+              ""
+            ]
+          ],
+          "note": "기간·상품·혜택은 보도된 내용입니다. 방문 전 공식 안내에서 운영 여부와 적용 조건을 확인하세요."
+        }
+      ],
+      "phone": "1588-1234",
+      "phoneLabel": "신세계백화점 대표전화 · 팝업 직통 미확인",
+      "dateLabel": "~2026.12.17 · 보도 기준, 시작일 미확인",
+      "dateDisplay": "~2026.12.17 · 보도 기준, 시작일 미확인"
+    },
+    "빈티지뮤지엄": {
+      "title": "빈티지뮤지엄 센텀시티 Pop-Up",
+      "category": "팝업",
+      "description": "캐릭터 인형과 생활 잡화를 선보이는 팝업입니다.",
+      "type": "팝업",
+      "start": "2026-09-27",
+      "end": "2026-12-31",
+      "source": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000561621",
+      "action": "공식 안내",
+      "image": "popup14-vintage.jpg",
+      "checked": "2026-11-25",
+      "previsitChecklist": [],
+      "sections": [
+        {
+          "title": "상품·메뉴 가격",
+          "flowSection": "products",
+          "columns": [
+            "상품",
+            "가격",
+            "조건"
+          ],
+          "rows": [
+            [
+              "몬치치 동전지갑",
+              "22,000원",
+              ""
+            ],
+            [
+              "몬치치 키링",
+              "15,000원",
+              ""
+            ],
+            [
+              "키티 식기류",
+              "8,000~18,000원",
+              "식기 종류별 가격 상이"
+            ],
+            [
+              "키티 인형",
+              "25,000원",
+              ""
+            ],
+            [
+              "산리오 헤어핀",
+              "3,500원",
+              ""
+            ],
+            [
+              "호빵맨 인형",
+              "15,000원",
+              ""
+            ]
+          ],
+          "note": "공개 안내에 표시된 가격입니다. 옵션별 가격·재고·행사 조건은 매장에서 확인하세요."
+        }
+      ],
+      "phone": "1577-0001",
+      "phoneLabel": "롯데백화점 대표전화 · 팝업 직통 미확인",
+      "transitNote": "지도는 건물 대표 위치입니다. 실제 팝업 부스나 입구 위치와 다를 수 있습니다.",
+      "openingHours": [
+        {
+          "label": "정상영업 · 시설 일반 안내",
+          "time": "10:30–20:00"
+        },
+        {
+          "label": "연장영업 · 시설 일반 안내",
+          "time": "10:30–20:30"
+        }
+      ],
+      "hoursNote": "시설 일반 운영시간입니다. 행사별 시간·휴점·특별영업 예외는 방문 전 확인하세요."
+    },
+    "아프리시테": {
+      "title": "아프리시테 센텀시티 팝업 · 공식 확인 필요",
+      "category": "팝업",
+      "description": "26FW Quiet Apricity 모피 컬렉션을 선보인다고 보도된 팝업입니다.",
+      "type": "팝업",
+      "start": "2026-11-13",
+      "end": "2026-12-08",
+      "source": "https://www.newspim.com/news/view/20261116000298",
+      "action": "안내 출처",
+      "image": null,
+      "checked": "2026-11-25",
+      "previsitChecklist": [],
+      "sections": [
+        {
+          "title": "이용 조건",
+          "flowSection": "trust",
+          "items": [
+            "기간·상품·혜택은 보도된 내용입니다. 방문 전 공식 안내에서 운영 여부와 적용 조건을 확인하세요."
+          ]
+        },
+        {
+          "title": "구매·이용 특전",
+          "flowSection": "benefits",
+          "items": [
+            "보도상 최대 15% 구매 혜택과 구매 고객 키링 증정이 안내되어 있습니다. 대상 품목·중복·잔여 수량은 미확인입니다."
+          ]
+        }
+      ],
+      "phone": "010-8142-5840",
+      "phoneLabel": "브랜드 공개 업무전화 · 부산 팝업 직통 미확인",
+      "transitNote": "지도는 건물 대표 위치입니다. 실제 팝업 부스나 입구 위치와 다를 수 있습니다."
+    },
+    "이루마 군 클럽데빌": {
+      "title": "악마에 입문했습니다! 이루마 군 「클럽★데빌」 부산 페어",
+      "category": "팝업",
+      "description": "이루마 군 마피아 외전의 일러스트 굿즈와 구매 특전을 만나는 부산점 페어입니다.",
+      "type": "팝업",
+      "start": "2026-11-21",
+      "end": "2026-12-06",
+      "source": "https://www.animate-onlineshop.co.kr/board/view.php?bdId=event&sno=525",
+      "action": "공식 안내",
+      "image": "popup14-iruma.jpeg",
+      "checked": "2026-11-25",
+      "previsitChecklist": [
+        {
+          "title": "특전 양도·전매 금지",
+          "text": "이벤트 특전·경품 등의 제3자 양도와 경매 등 전매는 금지됩니다."
+        }
+      ],
+      "sections": [
+        {
+          "title": "팝업 내용",
+          "flowSection": "content",
+          "items": [
+            "이루마 군 마피아 외전의 일러스트 굿즈와 구매 특전을 만나는 부산점 페어입니다."
+          ]
+        },
+        {
+          "title": "구매·이용 특전",
+          "flowSection": "benefits",
+          "items": [
+            "대상 상품 실결제 15,000원당 명함풍 카드 전 6종 중 1장을 랜덤 증정합니다. 종류 선택은 불가하며 특전 소진 시 종료됩니다. 티켓·쿠지는 제외되며 배송비·수수료는 구매 기준에 포함되지 않습니다."
+          ]
+        }
+      ],
+      "phone": "051-810-4093",
+      "phoneLabel": "애니메이트 부산점 매장 문의",
+      "transitNote": "지도는 건물 대표 위치입니다. 실제 팝업 부스나 입구 위치와 다를 수 있습니다."
+    },
+    "호빵맨 겨울빵학": {
+      "title": "호빵맨의 겨울빵학 in BUSAN",
+      "category": "팝업",
+      "description": "호빵맨 캐릭터 한정 굿즈와 이벤트를 만나는 겨울 팝업입니다.",
+      "type": "팝업",
+      "start": "2026-12-04",
+      "end": "2027-01-03",
+      "source": "https://www.instagram.com/p/DfyIDc-gejP/",
+      "action": "공식 안내",
+      "image": null,
+      "checked": "2026-11-25",
+      "previsitChecklist": [],
+      "sections": [
+        {
+          "title": "팝업 내용",
+          "flowSection": "content",
+          "items": [
+            "호빵맨 캐릭터 한정 굿즈와 이벤트를 만나는 겨울 팝업입니다."
+          ]
+        }
+      ],
+      "phone": "051-520-3600",
+      "phoneLabel": "삼정타워 시설 대표 · 행사 직통 미확인"
+    },
+    "폴뮤지엄": {
+      "title": "폴뮤지엄 POP-UP STORE",
+      "category": "팝업",
+      "description": "밍크 베스트와 재킷을 선보이는 모피 브랜드 팝업입니다.",
+      "type": "팝업",
+      "start": "2026-11-20",
+      "end": "2026-12-10",
+      "source": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000572964",
+      "action": "공식 안내",
+      "image": "popup14-paul.jpg",
+      "checked": "2026-11-25",
+      "previsitChecklist": [],
+      "sections": [
+        {
+          "title": "상품·메뉴 가격",
+          "flowSection": "products",
+          "columns": [
+            "상품",
+            "가격",
+            "조건"
+          ],
+          "rows": [
+            [
+              "밍크베스트-코르티",
+              "699,000원",
+              "정가 1,690,000원"
+            ],
+            [
+              "밍크베스트-베나",
+              "299,000원",
+              "정가 1,000,000원"
+            ],
+            [
+              "밍크베스트-아펠리",
+              "659,000원",
+              "정가 1,650,000원"
+            ],
+            [
+              "밍크재킷-아르헨",
+              "1,990,000원",
+              "정가 6,690,000원"
+            ],
+            [
+              "밍크재킷-미뉴엣",
+              "1,497,000원",
+              "정가 4,990,000원"
+            ],
+            [
+              "밍크재킷",
+              "1,980,000원",
+              "정가 6,600,000원"
+            ]
+          ],
+          "note": "공개 안내에 표시된 가격입니다. 옵션별 가격·재고·행사 조건은 매장에서 확인하세요."
+        }
+      ],
+      "phone": "051-810-3052",
+      "phoneLabel": "공식 공지의 파이너스뮤지엄 매장 문의",
+      "transitNote": "지도는 건물 대표 위치입니다. 실제 팝업 부스나 입구 위치와 다를 수 있습니다.",
+      "openingHours": [
+        {
+          "label": "정상영업 · 시설 일반 안내",
+          "time": "10:30–20:00"
+        },
+        {
+          "label": "연장영업 · 시설 일반 안내",
+          "time": "10:30–20:30"
+        }
+      ],
+      "hoursNote": "시설 일반 운영시간입니다. 행사별 시간·휴점·특별영업 예외는 방문 전 확인하세요."
+    },
+    "타네무라 아리나 카페": {
+      "title": "타네무라 아리나 30주년 × 애니메이트 카페 부산점",
+      "category": "팝업",
+      "description": "작가 데뷔 30주년을 기념한 콜라보 메뉴·굿즈·특전 행사입니다.",
+      "type": "팝업",
+      "start": "2026-11-20",
+      "end": "2026-12-15",
+      "source": "https://x.com/animatecafe_bs/status/2098335745669038304",
+      "action": "공식 안내",
+      "image": "popup14-arina.jpg",
+      "checked": "2026-11-25",
+      "previsitChecklist": [
+        {
+          "title": "굿즈 단독 구매 불가",
+          "text": "굿즈 구매 시 드링크 또는 디저트 메뉴를 함께 구매해야 합니다. 혼잡 시 매장 배포 이용권이 필요할 수 있습니다."
+        }
+      ],
+      "sections": [
+        {
+          "title": "콜라보 메뉴 11종",
+          "flowSection": "products",
+          "columns": [
+            "상품",
+            "가격",
+            "조건"
+          ],
+          "rows": [
+            [
+              "신풍괴도 잔느 · 바다가 정한 나의 숙명",
+              "7,000원",
+              ""
+            ],
+            [
+              "신풍괴도 잔느 · 순수한 마음",
+              "7,000원",
+              ""
+            ],
+            [
+              "신풍괴도 잔느 · 세인트 러버즈의 부적 드링크",
+              "7,000원",
+              ""
+            ],
+            [
+              "달빛천사 · New Future",
+              "7,000원",
+              ""
+            ],
+            [
+              "달빛천사 · 밀크쉐이크☆레모네이드",
+              "7,000원",
+              ""
+            ],
+            [
+              "달빛천사 · 에이치의 카페라테",
+              "7,000원",
+              ""
+            ],
+            [
+              "신사동맹 Cross · THE HAPPY END",
+              "7,000원",
+              ""
+            ],
+            [
+              "사쿠라공주 전설 · 목숨보다 소중한 것",
+              "7,000원",
+              ""
+            ],
+            [
+              "달빛천사 · 미츠키와 타쿠토의 안미츠 파르페",
+              "10,500원",
+              ""
+            ],
+            [
+              "신풍괴도 잔느 · 남자의 약속♡핫케이크",
+              "11,000원",
+              ""
+            ],
+            [
+              "Arina’s Milky Way Plate☆",
+              "12,000원",
+              ""
+            ]
+          ],
+          "note": "공개 안내에 표시된 가격입니다. 옵션별 가격·재고·행사 조건은 매장에서 확인하세요."
+        },
+        {
+          "title": "콜라보 굿즈·유상 추가 상품",
+          "flowSection": "products",
+          "columns": [
+            "상품",
+            "가격",
+            "조건"
+          ],
+          "rows": [
+            [
+              "아크릴 스탠드 · 전 8종",
+              "30,000원",
+              ""
+            ],
+            [
+              "CoLotta HERO ver. · 랜덤 8종",
+              "13,500원",
+              ""
+            ],
+            [
+              "CoLotta Title MIX ver. · 랜덤 8종",
+              "13,500원",
+              ""
+            ],
+            [
+              "캔뱃지 · 랜덤 8종",
+              "8,300원",
+              ""
+            ],
+            [
+              "명대사 스티커 2매 세트 · 랜덤 8종",
+              "11,300원",
+              ""
+            ],
+            [
+              "포트레이트 A4 · 랜덤 13종",
+              "12,000원",
+              ""
+            ],
+            [
+              "아크릴 비주얼 패널 A5",
+              "45,000원",
+              ""
+            ],
+            [
+              "메뉴 구매 시 추가 아크릴 코스터",
+              "7,500원",
+              ""
+            ]
+          ],
+          "note": "공개 안내에 표시된 가격입니다. 옵션별 가격·재고·행사 조건은 매장에서 확인하세요."
+        },
+        {
+          "title": "구매·이용 특전",
+          "flowSection": "benefits",
+          "items": [
+            "메뉴 1개 구매 시 종이 코스터 전 16종 중 랜덤 1종 증정. 히어로 8종 또는 히로인 8종 그룹을 선택한 뒤 해당 그룹에서 랜덤 증정합니다.",
+            "Milky Way Plate 구매 시 데코픽 전 8종 중 1종을 랜덤 증정합니다.",
+            "메뉴 구매 시 한국 한정 포토카드 전 8종 중 랜덤 1장. 당일 영수증 기준 1인 1일 1회이며 여러 영수증으로 중복 수령할 수 없습니다. 재고 소진 시 종료됩니다.",
+            "콜라보 메뉴·상품 구매 20,000원당 스탬프 1개. 10개를 모으면 히어로 8종 또는 히로인 8종 코스터 세트 중 한 그룹을 선택해 교환합니다.",
+            "스탬프 카드는 본인만 사용하며 홍대·부산 양 점포 합산 가능합니다. 수령은 당일 1일 1회이고, 사용한 카드는 매장에서 회수합니다. 재고 소진 시 종료됩니다.",
+            "콜라보 메뉴·상품 구매 50,000원당 추첨권 1장. 미니 등신대 전 8종 중 랜덤 당첨이며 캐릭터 선택은 불가합니다. 경품은 당첨 매장에서만 수령합니다."
+          ]
+        }
+      ],
+      "phone": "051-808-0994",
+      "phoneLabel": "애니메이트 카페 부산점 매장 문의",
+      "transitNote": "지도는 건물 대표 위치입니다. 실제 팝업 부스나 입구 위치와 다를 수 있습니다.",
+      "openingHours": [
+        {
+          "label": "월–목 · 카페 일반 영업시간",
+          "time": "10:30–20:00"
+        },
+        {
+          "label": "금–일·공휴일 · 카페 일반 영업시간",
+          "time": "10:30–20:30"
+        }
+      ],
+      "hoursNote": "시설 일반 운영시간입니다. 행사별 시간·휴점·특별영업 예외는 방문 전 확인하세요."
+    }
+  },
+  "venues": [
+    {
+      "id": "shinsegae-centum-holiday-2026-venue",
+      "eventId": "shinsegae-centum-holiday-2026",
+      "brand": "센텀 홀리데이 마켓",
+      "name": "신세계 센텀시티 · B2 중앙광장(보도 기준)",
+      "address": "부산광역시 해운대구 센텀남대로 35",
+      "region": "해운대",
+      "district": "해운대구",
+      "source": "https://www.shinsegaegroupnewsroom.com/shinsegae-christmas-reveals-landmark-square/",
+      "eventParticipation": "confirmed-notice",
+      "lat": 35.1688,
+      "lng": 129.12973,
+      "coordinateVerification": "official-building",
+      "planSelectable": true,
+      "coordinateSource": "https://www.shinsegae.com/store/main.do?storeCd=SC00008",
+      "coordinateChecked": "2026-11-25",
+      "coordinateNote": "공식 시설 지도에 표시된 건물 대표 위치 · 개별 팝업 입구 좌표 아님"
+    },
+    {
+      "id": "patiscrew-busan-202611-venue",
+      "eventId": "patiscrew-busan-202611",
+      "brand": "파티스크루",
+      "name": "부산 브랜드숍 Big Shop 1층",
+      "address": "부산광역시 중구 광복로 87-1",
+      "region": "남포동",
+      "district": "중구",
+      "source": "https://www.busan.go.kr/nbtnewsBU/1761762",
+      "eventParticipation": "confirmed-notice",
+      "lat": 35.09869,
+      "lng": 129.03448,
+      "coordinateVerification": "official-building",
+      "planSelectable": true,
+      "coordinateSource": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201003001000&uc_seq=2241",
+      "coordinateChecked": "2026-11-25",
+      "coordinateNote": "공식 시설 지도에 표시된 건물 대표 위치 · 개별 팝업 입구 좌표 아님"
+    },
+    {
+      "id": "ugg-wonyoung-busan-202610-venue",
+      "eventId": "ugg-wonyoung-busan-202610",
+      "brand": "UGG 부산 팝업",
+      "name": "롯데백화점 부산본점 B1 더웨이브 행사장",
+      "address": "부산광역시 부산진구 가야대로 772",
+      "region": "서면",
+      "district": "부산진구",
+      "source": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+      "eventParticipation": "confirmed-notice",
+      "lat": 35.1568527,
+      "lng": 129.05661580000003,
+      "coordinateVerification": "official-building",
+      "planSelectable": true,
+      "coordinateSource": "https://www.lotteshopping.com/store/main?cstrCd=0005",
+      "coordinateChecked": "2026-11-25",
+      "coordinateNote": "공식 시설 지도에 표시된 건물 대표 위치 · 개별 팝업 입구 좌표 아님"
+    },
+    {
+      "id": "subu-centum-2026-venue",
+      "eventId": "subu-centum-2026",
+      "brand": "SUBU 부산 팝업",
+      "name": "신세계 센텀시티몰 B1 · 보도 기준",
+      "address": "부산광역시 해운대구 센텀4로 15",
+      "region": "해운대",
+      "district": "해운대구",
+      "source": "https://www.industrynews.co.kr/news/articleView.html?idxno=88336",
+      "eventParticipation": "reported",
+      "lat": null,
+      "lng": null,
+      "coordinateVerification": "unknown",
+      "planSelectable": false
+    },
+    {
+      "id": "vintagemuseum-centum-202609-venue",
+      "eventId": "vintagemuseum-centum-202609",
+      "brand": "빈티지뮤지엄",
+      "name": "롯데백화점 센텀시티점 B2 본매장",
+      "address": "부산광역시 해운대구 센텀남대로 59",
+      "region": "해운대",
+      "district": "해운대구",
+      "source": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000561621",
+      "eventParticipation": "confirmed-notice",
+      "lat": 35.169696,
+      "lng": 129.131417,
+      "coordinateVerification": "official-building",
+      "planSelectable": true,
+      "coordinateSource": "https://www.lotteshopping.com/store/main?cstrCd=0027",
+      "coordinateChecked": "2026-11-25",
+      "coordinateNote": "공식 시설 지도에 표시된 건물 대표 위치 · 개별 팝업 입구 좌표 아님"
+    },
+    {
+      "id": "apricite-centum-202611-venue",
+      "eventId": "apricite-centum-202611",
+      "brand": "아프리시테",
+      "name": "롯데백화점 센텀시티점 1층 · 보도 기준",
+      "address": "부산광역시 해운대구 센텀남대로 59",
+      "region": "해운대",
+      "district": "해운대구",
+      "source": "https://www.newspim.com/news/view/20261116000298",
+      "eventParticipation": "reported",
+      "lat": 35.169696,
+      "lng": 129.131417,
+      "coordinateVerification": "official-building",
+      "planSelectable": true,
+      "coordinateSource": "https://www.lotteshopping.com/store/main?cstrCd=0027",
+      "coordinateChecked": "2026-11-25",
+      "coordinateNote": "공식 시설 지도에 표시된 건물 대표 위치 · 개별 팝업 입구 좌표 아님"
+    },
+    {
+      "id": "iruma-club-devil-busan-202611-venue",
+      "eventId": "iruma-club-devil-busan-202611",
+      "brand": "이루마 군 클럽데빌",
+      "name": "롯데백화점 부산본점 B1 애니메이트 부산점",
+      "address": "부산광역시 부산진구 가야대로 772",
+      "region": "서면",
+      "district": "부산진구",
+      "source": "https://www.animate-onlineshop.co.kr/board/view.php?bdId=event&sno=525",
+      "eventParticipation": "confirmed-notice",
+      "lat": 35.1568527,
+      "lng": 129.05661580000003,
+      "coordinateVerification": "official-building",
+      "planSelectable": true,
+      "coordinateSource": "https://www.lotteshopping.com/store/main?cstrCd=0005",
+      "coordinateChecked": "2026-11-25",
+      "coordinateNote": "공식 시설 지도에 표시된 건물 대표 위치 · 개별 팝업 입구 좌표 아님"
+    },
+    {
+      "id": "anpanman-winter-busan-202612-venue",
+      "eventId": "anpanman-winter-busan-202612",
+      "brand": "호빵맨 겨울빵학",
+      "name": "삼정타워 7층",
+      "address": "부산광역시 부산진구 중앙대로 672",
+      "region": "서면",
+      "district": "부산진구",
+      "source": "https://www.instagram.com/p/DfyIDc-gejP/",
+      "eventParticipation": "confirmed-notice",
+      "lat": null,
+      "lng": null,
+      "coordinateVerification": "unknown",
+      "planSelectable": false
+    },
+    {
+      "id": "paulmuseum-busan-202611-venue",
+      "eventId": "paulmuseum-busan-202611",
+      "brand": "폴뮤지엄",
+      "name": "롯데백화점 부산본점 3층 특설행사장",
+      "address": "부산광역시 부산진구 가야대로 772",
+      "region": "서면",
+      "district": "부산진구",
+      "source": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000572964",
+      "eventParticipation": "confirmed-notice",
+      "lat": 35.1568527,
+      "lng": 129.05661580000003,
+      "coordinateVerification": "official-building",
+      "planSelectable": true,
+      "coordinateSource": "https://www.lotteshopping.com/store/main?cstrCd=0005",
+      "coordinateChecked": "2026-11-25",
+      "coordinateNote": "공식 시설 지도에 표시된 건물 대표 위치 · 개별 팝업 입구 좌표 아님"
+    },
+    {
+      "id": "arina-animatecafe-busan-202611-venue",
+      "eventId": "arina-animatecafe-busan-202611",
+      "brand": "타네무라 아리나 카페",
+      "name": "롯데백화점 부산본점 B1 애니메이트 카페 부산점",
+      "address": "부산광역시 부산진구 가야대로 772",
+      "region": "서면",
+      "district": "부산진구",
+      "source": "https://x.com/animatecafe_bs/status/2098335745669038304",
+      "eventParticipation": "confirmed-notice",
+      "lat": 35.1568527,
+      "lng": 129.05661580000003,
+      "coordinateVerification": "official-building",
+      "planSelectable": true,
+      "coordinateSource": "https://www.lotteshopping.com/store/main?cstrCd=0005",
+      "coordinateChecked": "2026-11-25",
+      "coordinateNote": "공식 시설 지도에 표시된 건물 대표 위치 · 개별 팝업 입구 좌표 아님"
+    }
+  ],
+  "records": [
+    {
+      "no": 13,
+      "event": {
+        "id": "shinsegae-centum-holiday-2026",
+        "brand": "센텀 홀리데이 마켓",
+        "title": "신세계 센텀시티 홀리데이 마켓",
+        "category": "팝업",
+        "start": "2026-11-27",
+        "end": "2026-12-30",
+        "image": "popup14-holiday.webp",
+        "scheduleStatus": "confirmed",
+        "scheduleSource": "https://www.shinsegaegroupnewsroom.com/shinsegae-christmas-reveals-landmark-square/"
+      },
+      "detail": {
+        "title": "신세계 센텀시티 홀리데이 마켓",
+        "category": "팝업",
+        "description": "크리스마스 소품과 선물 브랜드를 만나는 시즌 마켓입니다.",
+        "type": "팝업",
+        "start": "2026-11-27",
+        "end": "2026-12-30",
+        "source": "https://www.shinsegaegroupnewsroom.com/shinsegae-christmas-reveals-landmark-square/",
+        "action": "공식 안내",
+        "image": "popup14-holiday.webp",
+        "checked": "2026-11-25",
+        "previsitChecklist": [],
+        "sections": [
+          {
+            "title": "팝업 내용",
+            "flowSection": "content",
+            "items": [
+              "크리스마스 소품과 선물 브랜드를 만나는 시즌 마켓입니다."
+            ]
+          }
+        ],
+        "phone": "1588-1234",
+        "phoneLabel": "신세계백화점 대표전화 · 팝업 직통 미확인",
+        "transitNote": "지도는 건물 대표 위치입니다. 실제 팝업 부스나 입구 위치와 다를 수 있습니다.",
+        "openingHours": [
+          {
+            "label": "정상영업 · 시설 일반 안내",
+            "time": "10:30–20:00"
+          },
+          {
+            "label": "연장영업 · 시설 일반 안내",
+            "time": "10:30–20:30"
+          }
+        ],
+        "hoursNote": "시설 일반 운영시간입니다. 행사별 시간·휴점·특별영업 예외는 방문 전 확인하세요."
+      },
+      "venue": {
+        "id": "shinsegae-centum-holiday-2026-venue",
+        "eventId": "shinsegae-centum-holiday-2026",
+        "brand": "센텀 홀리데이 마켓",
+        "name": "신세계 센텀시티 · B2 중앙광장(보도 기준)",
+        "address": "부산광역시 해운대구 센텀남대로 35",
+        "region": "해운대",
+        "district": "해운대구",
+        "source": "https://www.shinsegaegroupnewsroom.com/shinsegae-christmas-reveals-landmark-square/",
+        "eventParticipation": "confirmed-notice",
+        "lat": 35.1688,
+        "lng": 129.12973,
+        "coordinateVerification": "official-building",
+        "planSelectable": true,
+        "coordinateSource": "https://www.shinsegae.com/store/main.do?storeCd=SC00008",
+        "coordinateChecked": "2026-11-25",
+        "coordinateNote": "공식 시설 지도에 표시된 건물 대표 위치 · 개별 팝업 입구 좌표 아님"
+      },
+      "url": "https://www.shinsegaegroupnewsroom.com/shinsegae-christmas-reveals-landmark-square/",
+      "kind": "official",
+      "address_url": "https://www.shinsegae.com/store/main.do?storeCd=SC00008",
+      "secondary": [
+        "https://www.travie.com/news/articleView.html?idxno=56227"
+      ],
+      "contacts": [
+        {
+          "role": "백화점 대표",
+          "value": "1588-1234",
+          "source": "https://www.shinsegae.com/store/main.do?storeCd=SC00008",
+          "status": "confirmed",
+          "name": null
+        }
+      ],
+      "socials": [
+        {
+          "platform": "Instagram",
+          "handle": "shinsegaedepartmentstore",
+          "url": "https://www.instagram.com/shinsegaedepartmentstore/",
+          "source": "https://www.shinsegae.com/shopping/event/view.do?eventSeq=2891",
+          "status": "confirmed",
+          "scope": "주최/시설 공식 계정"
+        }
+      ],
+      "items": [],
+      "benefits": [],
+      "notes": [
+        "전점 통합 공지 10/30~12/31 대신 센텀시티 개별 기간 11/27~12/30 적용. 타점 타로·캐리커처·사은품 조건은 부산에 전용하지 않음. B2 중앙광장은 매체 보도 기준."
+      ],
+      "image": "popup14-holiday.webp",
+      "image_url": "https://appdept.shinsegae.com/contents/event/77_web_mirror/261030_christmas_market_web/pc_christmas_market_bg_01.webp",
+      "hours_source": "https://www.shinsegae.com/store/main.do?storeCd=SC00008",
+      "public": true,
+      "floor_status": "reported"
+    },
+    {
+      "no": 14,
+      "event": {
+        "id": "patiscrew-busan-202611",
+        "brand": "파티스크루",
+        "title": "PATISCREW in Busan · 파티스크루 인 부산",
+        "category": "팝업",
+        "start": "2026-11-02",
+        "end": "2026-12-31",
+        "image": null,
+        "scheduleStatus": "confirmed",
+        "scheduleSource": "https://www.busan.go.kr/nbtnewsBU/1761762"
+      },
+      "detail": {
+        "title": "PATISCREW in Busan · 파티스크루 인 부산",
+        "category": "팝업",
+        "description": "부산의 풍경을 캐릭터 굿즈와 만들기 체험으로 만나는 팝업입니다.",
+        "type": "팝업",
+        "start": "2026-11-02",
+        "end": "2026-12-31",
+        "source": "https://www.busan.go.kr/nbtnewsBU/1761762",
+        "action": "공식 안내",
+        "image": null,
+        "checked": "2026-11-25",
+        "previsitChecklist": [],
+        "sections": [
+          {
+            "title": "팝업 내용",
+            "flowSection": "content",
+            "items": [
+              "캐릭터 굿즈 전시·판매, 머그컵 꾸미기, 네컷사진, 미니 시네마를 운영합니다. 크리스마스 체험의 세부 일정·가격은 별도 확인이 필요합니다."
+            ]
+          }
+        ],
+        "phone": "051-254-1210",
+        "phoneLabel": "부산 브랜드숍 매장 문의",
+        "transitNote": "지도는 건물 대표 위치입니다. 실제 팝업 부스나 입구 위치와 다를 수 있습니다.",
+        "openingHours": [
+          {
+            "label": "매장 일반 운영시간",
+            "time": "10:30–21:00"
+          }
+        ],
+        "hoursNote": "시설 일반 운영시간입니다. 행사별 시간·휴점·특별영업 예외는 방문 전 확인하세요."
+      },
+      "venue": {
+        "id": "patiscrew-busan-202611-venue",
+        "eventId": "patiscrew-busan-202611",
+        "brand": "파티스크루",
+        "name": "부산 브랜드숍 Big Shop 1층",
+        "address": "부산광역시 중구 광복로 87-1",
+        "region": "남포동",
+        "district": "중구",
+        "source": "https://www.busan.go.kr/nbtnewsBU/1761762",
+        "eventParticipation": "confirmed-notice",
+        "lat": 35.09869,
+        "lng": 129.03448,
+        "coordinateVerification": "official-building",
+        "planSelectable": true,
+        "coordinateSource": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201003001000&uc_seq=2241",
+        "coordinateChecked": "2026-11-25",
+        "coordinateNote": "공식 시설 지도에 표시된 건물 대표 위치 · 개별 팝업 입구 좌표 아님"
+      },
+      "url": "https://www.busan.go.kr/nbtnewsBU/1761762",
+      "kind": "official",
+      "address_url": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201003001000&uc_seq=2241",
+      "secondary": [],
+      "contacts": [
+        {
+          "role": "매장 문의",
+          "value": "051-254-1210",
+          "source": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201003001000&uc_seq=2241",
+          "status": "confirmed",
+          "name": null
+        },
+        {
+          "role": "부산시 공감소통담당관 도시브랜드팀 담당자",
+          "value": "051-888-4064",
+          "source": "https://www.busan.go.kr/nbtnewsBU/1761762",
+          "status": "confirmed",
+          "name": "전현주"
+        }
+      ],
+      "socials": [
+        {
+          "platform": "Instagram",
+          "handle": "busan_bigshop",
+          "url": "https://www.instagram.com/busan_bigshop/",
+          "source": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201003001000&uc_seq=2241",
+          "status": "confirmed",
+          "scope": "주최/시설 공식 계정"
+        }
+      ],
+      "items": [],
+      "benefits": [],
+      "notes": [
+        "담당자 업무 연락처는 부산시 공개 보도자료 첨부 HWPX에 기재. 체험 요금·예약·시즌 회차는 미확인."
+      ],
+      "image": null,
+      "image_url": null,
+      "hours_source": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201003001000&uc_seq=2241",
+      "public": true
+    },
+    {
+      "no": 17,
+      "event": {
+        "id": "ugg-wonyoung-busan-202610",
+        "brand": "UGG 부산 팝업",
+        "title": "UGG WITH WONYOUNG 팝업",
+        "category": "팝업",
+        "start": "2026-10-28",
+        "end": "2026-12-31",
+        "image": "popup14-ugg.jpg",
+        "scheduleStatus": "confirmed",
+        "scheduleSource": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339"
+      },
+      "detail": {
+        "title": "UGG WITH WONYOUNG 팝업",
+        "category": "팝업",
+        "description": "장원영과 함께하는 Born to Feel 캠페인의 UGG 팝업입니다.",
+        "type": "팝업",
+        "start": "2026-10-28",
+        "end": "2026-12-31",
+        "source": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+        "action": "공식 안내",
+        "image": "popup14-ugg.jpg",
+        "checked": "2026-11-25",
+        "previsitChecklist": [],
+        "sections": [
+          {
+            "title": "팝업 내용",
+            "flowSection": "content",
+            "items": [
+              "장원영과 함께하는 Born to Feel 캠페인의 UGG 팝업입니다."
+            ]
+          },
+          {
+            "title": "상품·메뉴 가격",
+            "flowSection": "products",
+            "columns": [
+              "상품",
+              "가격",
+              "조건"
+            ],
+            "rows": [
+              [
+                "클래식 숏 크레센트 Classic Short Crescent",
+                "159,000원",
+                "정가 318,000원 · 행사 수량 50족 한정 · 현재 잔여 미확인"
+              ],
+              [
+                "엘리아 슬립온 Elea Slip-On",
+                "114,000원",
+                "정가 228,000원 · 행사 수량 50족 한정 · 현재 잔여 미확인"
+              ],
+              [
+                "클래식 미니 헤리티지",
+                "358,000원",
+                ""
+              ],
+              [
+                "클래식 울트라 미니 플러프드",
+                "328,000원",
+                ""
+              ],
+              [
+                "클래식 미니 디퍼 레그워머",
+                "368,000원",
+                ""
+              ],
+              [
+                "아프레 시티 톨",
+                "558,000원",
+                ""
+              ],
+              [
+                "디스케트 헤리티지",
+                "278,000원",
+                ""
+              ],
+              [
+                "디스케트 슬링백 샬레",
+                "278,000원",
+                ""
+              ],
+              [
+                "골든스타 에블리나 클로그",
+                "298,000원",
+                ""
+              ],
+              [
+                "코케트 스티치",
+                "258,000원",
+                ""
+              ],
+              [
+                "클래식 미니 가드 GTX",
+                "448,000원",
+                ""
+              ],
+              [
+                "타스만 가드 GTX",
+                "398,000원",
+                ""
+              ],
+              [
+                "타스만 아웃포스트",
+                "298,000원",
+                ""
+              ],
+              [
+                "클래식 미니 아웃포스트",
+                "398,000원",
+                ""
+              ],
+              [
+                "벅트부츠 · 맨즈 캠페인",
+                "458,000원",
+                ""
+              ],
+              [
+                "클래식 미니 엔랩",
+                "368,000원",
+                ""
+              ],
+              [
+                "엔랩 클로그",
+                "318,000원",
+                ""
+              ],
+              [
+                "벅트 부츠 · 클래식 컬렉션",
+                "598,000원",
+                ""
+              ],
+              [
+                "벅트 클로그",
+                "398,000원",
+                ""
+              ],
+              [
+                "클래식 숏 II",
+                "298,000원",
+                ""
+              ],
+              [
+                "클래식 미니 II",
+                "278,000원",
+                ""
+              ],
+              [
+                "클래식 울트라 미니 II",
+                "258,000원",
+                ""
+              ],
+              [
+                "클래식 울트라 미니 플랫폼",
+                "278,000원",
+                ""
+              ],
+              [
+                "타스만 II (여성/남성)",
+                "198,000원",
+                ""
+              ]
+            ],
+            "note": "공개 안내에 표시된 가격입니다. 옵션별 가격·재고·행사 조건은 매장에서 확인하세요."
+          }
+        ],
+        "phone": "051-810-4256",
+        "phoneLabel": "UGG 3층 본매장 문의 · 팝업은 B1",
+        "transitNote": "지도는 건물 대표 위치입니다. 실제 팝업 부스나 입구 위치와 다를 수 있습니다.",
+        "openingHours": [
+          {
+            "label": "정상영업 · 시설 일반 안내",
+            "time": "10:30–20:00"
+          },
+          {
+            "label": "연장영업 · 시설 일반 안내",
+            "time": "10:30–20:30"
+          }
+        ],
+        "hoursNote": "시설 일반 운영시간입니다. 행사별 시간·휴점·특별영업 예외는 방문 전 확인하세요."
+      },
+      "venue": {
+        "id": "ugg-wonyoung-busan-202610-venue",
+        "eventId": "ugg-wonyoung-busan-202610",
+        "brand": "UGG 부산 팝업",
+        "name": "롯데백화점 부산본점 B1 더웨이브 행사장",
+        "address": "부산광역시 부산진구 가야대로 772",
+        "region": "서면",
+        "district": "부산진구",
+        "source": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+        "eventParticipation": "confirmed-notice",
+        "lat": 35.1568527,
+        "lng": 129.05661580000003,
+        "coordinateVerification": "official-building",
+        "planSelectable": true,
+        "coordinateSource": "https://www.lotteshopping.com/store/main?cstrCd=0005",
+        "coordinateChecked": "2026-11-25",
+        "coordinateNote": "공식 시설 지도에 표시된 건물 대표 위치 · 개별 팝업 입구 좌표 아님"
+      },
+      "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+      "kind": "official",
+      "address_url": "https://www.lotteshopping.com/store/main?cstrCd=0005",
+      "secondary": [],
+      "contacts": [
+        {
+          "role": "UGG 3층 본매장",
+          "value": "051-810-4256",
+          "source": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "status": "confirmed",
+          "name": null
+        }
+      ],
+      "socials": [
+        {
+          "platform": "Instagram",
+          "handle": "lotteshopping",
+          "url": "https://www.instagram.com/lotteshopping/",
+          "source": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "status": "confirmed",
+          "scope": "주최/시설 공식 계정"
+        }
+      ],
+      "items": [
+        {
+          "name": "클래식 숏 크레센트 Classic Short Crescent",
+          "amount": 159000,
+          "original": 318000,
+          "condition": "정가 318,000원 · 행사 수량 50족 한정 · 현재 잔여 미확인",
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "kind": "official",
+          "unit": "1족",
+          "image": null,
+          "display": "159,000원"
+        },
+        {
+          "name": "엘리아 슬립온 Elea Slip-On",
+          "amount": 114000,
+          "original": 228000,
+          "condition": "정가 228,000원 · 행사 수량 50족 한정 · 현재 잔여 미확인",
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "kind": "official",
+          "unit": "1족",
+          "image": null,
+          "display": "114,000원"
+        },
+        {
+          "name": "클래식 미니 헤리티지",
+          "amount": 358000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "kind": "official",
+          "unit": "1족",
+          "image": null,
+          "display": "358,000원"
+        },
+        {
+          "name": "클래식 울트라 미니 플러프드",
+          "amount": 328000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "kind": "official",
+          "unit": "1족",
+          "image": null,
+          "display": "328,000원"
+        },
+        {
+          "name": "클래식 미니 디퍼 레그워머",
+          "amount": 368000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "kind": "official",
+          "unit": "1족",
+          "image": null,
+          "display": "368,000원"
+        },
+        {
+          "name": "아프레 시티 톨",
+          "amount": 558000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "kind": "official",
+          "unit": "1족",
+          "image": null,
+          "display": "558,000원"
+        },
+        {
+          "name": "디스케트 헤리티지",
+          "amount": 278000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "kind": "official",
+          "unit": "1족",
+          "image": null,
+          "display": "278,000원"
+        },
+        {
+          "name": "디스케트 슬링백 샬레",
+          "amount": 278000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "kind": "official",
+          "unit": "1족",
+          "image": null,
+          "display": "278,000원"
+        },
+        {
+          "name": "골든스타 에블리나 클로그",
+          "amount": 298000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "kind": "official",
+          "unit": "1족",
+          "image": null,
+          "display": "298,000원"
+        },
+        {
+          "name": "코케트 스티치",
+          "amount": 258000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "kind": "official",
+          "unit": "1족",
+          "image": null,
+          "display": "258,000원"
+        },
+        {
+          "name": "클래식 미니 가드 GTX",
+          "amount": 448000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "kind": "official",
+          "unit": "1족",
+          "image": null,
+          "display": "448,000원"
+        },
+        {
+          "name": "타스만 가드 GTX",
+          "amount": 398000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "kind": "official",
+          "unit": "1족",
+          "image": null,
+          "display": "398,000원"
+        },
+        {
+          "name": "타스만 아웃포스트",
+          "amount": 298000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "kind": "official",
+          "unit": "1족",
+          "image": null,
+          "display": "298,000원"
+        },
+        {
+          "name": "클래식 미니 아웃포스트",
+          "amount": 398000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "kind": "official",
+          "unit": "1족",
+          "image": null,
+          "display": "398,000원"
+        },
+        {
+          "name": "벅트부츠 · 맨즈 캠페인",
+          "amount": 458000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "kind": "official",
+          "unit": "1족",
+          "image": null,
+          "display": "458,000원"
+        },
+        {
+          "name": "클래식 미니 엔랩",
+          "amount": 368000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "kind": "official",
+          "unit": "1족",
+          "image": null,
+          "display": "368,000원"
+        },
+        {
+          "name": "엔랩 클로그",
+          "amount": 318000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "kind": "official",
+          "unit": "1족",
+          "image": null,
+          "display": "318,000원"
+        },
+        {
+          "name": "벅트 부츠 · 클래식 컬렉션",
+          "amount": 598000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "kind": "official",
+          "unit": "1족",
+          "image": null,
+          "display": "598,000원"
+        },
+        {
+          "name": "벅트 클로그",
+          "amount": 398000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "kind": "official",
+          "unit": "1족",
+          "image": null,
+          "display": "398,000원"
+        },
+        {
+          "name": "클래식 숏 II",
+          "amount": 298000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "kind": "official",
+          "unit": "1족",
+          "image": null,
+          "display": "298,000원"
+        },
+        {
+          "name": "클래식 미니 II",
+          "amount": 278000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "kind": "official",
+          "unit": "1족",
+          "image": null,
+          "display": "278,000원"
+        },
+        {
+          "name": "클래식 울트라 미니 II",
+          "amount": 258000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "kind": "official",
+          "unit": "1족",
+          "image": null,
+          "display": "258,000원"
+        },
+        {
+          "name": "클래식 울트라 미니 플랫폼",
+          "amount": 278000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "kind": "official",
+          "unit": "1족",
+          "image": null,
+          "display": "278,000원"
+        },
+        {
+          "name": "타스만 II (여성/남성)",
+          "amount": 198000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339",
+          "kind": "official",
+          "unit": "1족",
+          "image": null,
+          "display": "198,000원"
+        }
+      ],
+      "benefits": [],
+      "notes": [
+        "24개 가격 행 모두 보존. 50족은 행사 준비 수량이며 1인 구매 제한으로 입력하지 않음. 458,000원 벅트부츠와 598,000원 벅트 부츠는 원문 캠페인 구간이 달라 분리함. 2차 자료 9F 식당가 표기 대신 공식 B1 더웨이브 적용."
+      ],
+      "image": "popup14-ugg.jpg",
+      "image_url": "https://minfo.lotteshopping.com/content/news/202610/20261027010955611_4.jpeg",
+      "hours_source": "https://www.lotteshopping.com/store/main?cstrCd=0005",
+      "public": true,
+      "secondary_categories": [
+        "fashion"
+      ]
+    },
+    {
+      "no": 18,
+      "event": {
+        "id": "subu-centum-2026",
+        "brand": "SUBU 부산 팝업",
+        "title": "SUBU 센텀시티 팝업 · 공식 확인 필요",
+        "category": "팝업",
+        "start": null,
+        "end": "2026-12-17",
+        "image": null,
+        "scheduleStatus": "reported",
+        "scheduleSource": "https://www.industrynews.co.kr/news/articleView.html?idxno=88336",
+        "dateDisplay": "~2026.12.17 · 보도 기준, 시작일 미확인"
+      },
+      "detail": {
+        "title": "SUBU 센텀시티 팝업 · 공식 확인 필요",
+        "category": "팝업",
+        "description": "보도에서 안내한 겨울 패딩 샌들 팝업입니다.",
+        "type": "팝업",
+        "start": null,
+        "end": "2026-12-17",
+        "source": "https://www.industrynews.co.kr/news/articleView.html?idxno=88336",
+        "action": "안내 출처",
+        "image": null,
+        "checked": "2026-11-25",
+        "previsitChecklist": [],
+        "sections": [
+          {
+            "title": "이용 조건",
+            "flowSection": "trust",
+            "items": [
+              "기간·상품·혜택은 보도된 내용입니다. 방문 전 공식 안내에서 운영 여부와 적용 조건을 확인하세요."
+            ]
+          },
+          {
+            "title": "상품·메뉴 가격",
+            "flowSection": "products",
+            "columns": [
+              "상품",
+              "가격",
+              "조건"
+            ],
+            "rows": [
+              [
+                "윈터 샌들",
+                "62,000원",
+                ""
+              ],
+              [
+                "뱀프",
+                "72,000원",
+                ""
+              ],
+              [
+                "뱀프 플랫폼",
+                "98,000원",
+                ""
+              ],
+              [
+                "크림 스노우 도트",
+                "65,000원",
+                ""
+              ]
+            ],
+            "note": "기간·상품·혜택은 보도된 내용입니다. 방문 전 공식 안내에서 운영 여부와 적용 조건을 확인하세요."
+          }
+        ],
+        "phone": "1588-1234",
+        "phoneLabel": "신세계백화점 대표전화 · 팝업 직통 미확인",
+        "dateLabel": "~2026.12.17 · 보도 기준, 시작일 미확인",
+        "dateDisplay": "~2026.12.17 · 보도 기준, 시작일 미확인"
+      },
+      "venue": {
+        "id": "subu-centum-2026-venue",
+        "eventId": "subu-centum-2026",
+        "brand": "SUBU 부산 팝업",
+        "name": "신세계 센텀시티몰 B1 · 보도 기준",
+        "address": "부산광역시 해운대구 센텀4로 15",
+        "region": "해운대",
+        "district": "해운대구",
+        "source": "https://www.industrynews.co.kr/news/articleView.html?idxno=88336",
+        "eventParticipation": "reported",
+        "lat": null,
+        "lng": null,
+        "coordinateVerification": "unknown",
+        "planSelectable": false
+      },
+      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=88336",
+      "kind": "secondary",
+      "address_url": "https://www.shinsegae.com/store/main.do?storeCd=SC00008",
+      "secondary": [],
+      "contacts": [
+        {
+          "role": "백화점 대표",
+          "value": "1588-1234",
+          "source": "https://www.shinsegae.com/store/main.do?storeCd=SC00008",
+          "status": "confirmed",
+          "name": null
+        }
+      ],
+      "socials": [
+        {
+          "platform": "Instagram",
+          "handle": "subu_tokyo_kr",
+          "url": "https://www.instagram.com/subu_tokyo_kr/",
+          "source": "https://imginn.com/p/DfCKuM1o0_p/",
+          "status": "reported",
+          "scope": "2차 광고 게시물의 브랜드 계정 연결; 공식성 별도 확정 불가"
+        }
+      ],
+      "items": [
+        {
+          "name": "윈터 샌들",
+          "amount": 62000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=88336",
+          "kind": "secondary",
+          "unit": "1족",
+          "image": null,
+          "display": "62,000원"
+        },
+        {
+          "name": "뱀프",
+          "amount": 72000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=88336",
+          "kind": "secondary",
+          "unit": "1족",
+          "image": null,
+          "display": "72,000원"
+        },
+        {
+          "name": "뱀프 플랫폼",
+          "amount": 98000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=88336",
+          "kind": "secondary",
+          "unit": "1족",
+          "image": null,
+          "display": "98,000원"
+        },
+        {
+          "name": "크림 스노우 도트",
+          "amount": 65000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=88336",
+          "kind": "secondary",
+          "unit": "1족",
+          "image": null,
+          "display": "65,000원"
+        }
+      ],
+      "benefits": [],
+      "notes": [
+        "공식 시작일 미확인: 기사 게시일 10/27을 개장일로 사용하지 않음. 종료 12/17은 매체 공통 보도. 일부 기사의 다음 달 17일 표현 충돌을 기록하며 공식 재확인 필요. 2차 데이터의 몰 2F 주소와 실제 행사 B1을 구분. 무료·예약 불필요를 추정하지 않음."
+      ],
+      "image": null,
+      "image_url": null,
+      "hours_source": null,
+      "public": true,
+      "secondary_categories": [
+        "fashion"
+      ]
+    },
+    {
+      "no": 19,
+      "event": {
+        "id": "vintagemuseum-centum-202609",
+        "brand": "빈티지뮤지엄",
+        "title": "빈티지뮤지엄 센텀시티 Pop-Up",
+        "category": "팝업",
+        "start": "2026-09-27",
+        "end": "2026-12-31",
+        "image": "popup14-vintage.jpg",
+        "scheduleStatus": "confirmed",
+        "scheduleSource": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000561621"
+      },
+      "detail": {
+        "title": "빈티지뮤지엄 센텀시티 Pop-Up",
+        "category": "팝업",
+        "description": "캐릭터 인형과 생활 잡화를 선보이는 팝업입니다.",
+        "type": "팝업",
+        "start": "2026-09-27",
+        "end": "2026-12-31",
+        "source": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000561621",
+        "action": "공식 안내",
+        "image": "popup14-vintage.jpg",
+        "checked": "2026-11-25",
+        "previsitChecklist": [],
+        "sections": [
+          {
+            "title": "상품·메뉴 가격",
+            "flowSection": "products",
+            "columns": [
+              "상품",
+              "가격",
+              "조건"
+            ],
+            "rows": [
+              [
+                "몬치치 동전지갑",
+                "22,000원",
+                ""
+              ],
+              [
+                "몬치치 키링",
+                "15,000원",
+                ""
+              ],
+              [
+                "키티 식기류",
+                "8,000~18,000원",
+                "식기 종류별 가격 상이"
+              ],
+              [
+                "키티 인형",
+                "25,000원",
+                ""
+              ],
+              [
+                "산리오 헤어핀",
+                "3,500원",
+                ""
+              ],
+              [
+                "호빵맨 인형",
+                "15,000원",
+                ""
+              ]
+            ],
+            "note": "공개 안내에 표시된 가격입니다. 옵션별 가격·재고·행사 조건은 매장에서 확인하세요."
+          }
+        ],
+        "phone": "1577-0001",
+        "phoneLabel": "롯데백화점 대표전화 · 팝업 직통 미확인",
+        "transitNote": "지도는 건물 대표 위치입니다. 실제 팝업 부스나 입구 위치와 다를 수 있습니다.",
+        "openingHours": [
+          {
+            "label": "정상영업 · 시설 일반 안내",
+            "time": "10:30–20:00"
+          },
+          {
+            "label": "연장영업 · 시설 일반 안내",
+            "time": "10:30–20:30"
+          }
+        ],
+        "hoursNote": "시설 일반 운영시간입니다. 행사별 시간·휴점·특별영업 예외는 방문 전 확인하세요."
+      },
+      "venue": {
+        "id": "vintagemuseum-centum-202609-venue",
+        "eventId": "vintagemuseum-centum-202609",
+        "brand": "빈티지뮤지엄",
+        "name": "롯데백화점 센텀시티점 B2 본매장",
+        "address": "부산광역시 해운대구 센텀남대로 59",
+        "region": "해운대",
+        "district": "해운대구",
+        "source": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000561621",
+        "eventParticipation": "confirmed-notice",
+        "lat": 35.169696,
+        "lng": 129.131417,
+        "coordinateVerification": "official-building",
+        "planSelectable": true,
+        "coordinateSource": "https://www.lotteshopping.com/store/main?cstrCd=0027",
+        "coordinateChecked": "2026-11-25",
+        "coordinateNote": "공식 시설 지도에 표시된 건물 대표 위치 · 개별 팝업 입구 좌표 아님"
+      },
+      "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000561621",
+      "kind": "official",
+      "address_url": "https://www.lotteshopping.com/store/main?cstrCd=0027",
+      "secondary": [],
+      "contacts": [
+        {
+          "role": "백화점 대표",
+          "value": "1577-0001",
+          "source": "https://www.lotteshopping.com/store/main?cstrCd=0027",
+          "status": "confirmed",
+          "name": null
+        }
+      ],
+      "socials": [
+        {
+          "platform": "Instagram",
+          "handle": "lotteshopping",
+          "url": "https://www.instagram.com/lotteshopping/",
+          "source": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000561621",
+          "status": "confirmed",
+          "scope": "주최/시설 공식 계정"
+        }
+      ],
+      "items": [
+        {
+          "name": "몬치치 동전지갑",
+          "amount": 22000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000561621",
+          "kind": "official",
+          "unit": "1개",
+          "image": null,
+          "display": "22,000원"
+        },
+        {
+          "name": "몬치치 키링",
+          "amount": 15000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000561621",
+          "kind": "official",
+          "unit": "1개",
+          "image": null,
+          "display": "15,000원"
+        },
+        {
+          "name": "키티 식기류",
+          "amount": null,
+          "original": null,
+          "condition": "식기 종류별 가격 상이",
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000561621",
+          "kind": "official",
+          "unit": "1개",
+          "image": null,
+          "display": "8,000~18,000원"
+        },
+        {
+          "name": "키티 인형",
+          "amount": 25000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000561621",
+          "kind": "official",
+          "unit": "1개",
+          "image": null,
+          "display": "25,000원"
+        },
+        {
+          "name": "산리오 헤어핀",
+          "amount": 3500,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000561621",
+          "kind": "official",
+          "unit": "1개",
+          "image": null,
+          "display": "3,500원"
+        },
+        {
+          "name": "호빵맨 인형",
+          "amount": 15000,
+          "original": null,
+          "condition": null,
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000561621",
+          "kind": "official",
+          "unit": "1개",
+          "image": null,
+          "display": "15,000원"
+        }
+      ],
+      "benefits": [],
+      "notes": [],
+      "image": "popup14-vintage.jpg",
+      "image_url": "https://minfo.lotteshopping.com/content/news/202609/SNM00000000000561621/2026092212130573_1.jpeg",
+      "hours_source": "https://www.lotteshopping.com/store/main?cstrCd=0027",
+      "public": true
+    },
+    {
+      "no": 20,
+      "event": {
+        "id": "apricite-centum-202611",
+        "brand": "아프리시테",
+        "title": "아프리시테 센텀시티 팝업 · 공식 확인 필요",
+        "category": "팝업",
+        "start": "2026-11-13",
+        "end": "2026-12-08",
+        "image": null,
+        "scheduleStatus": "reported",
+        "scheduleSource": "https://www.newspim.com/news/view/20261116000298"
+      },
+      "detail": {
+        "title": "아프리시테 센텀시티 팝업 · 공식 확인 필요",
+        "category": "팝업",
+        "description": "26FW Quiet Apricity 모피 컬렉션을 선보인다고 보도된 팝업입니다.",
+        "type": "팝업",
+        "start": "2026-11-13",
+        "end": "2026-12-08",
+        "source": "https://www.newspim.com/news/view/20261116000298",
+        "action": "안내 출처",
+        "image": null,
+        "checked": "2026-11-25",
+        "previsitChecklist": [],
+        "sections": [
+          {
+            "title": "이용 조건",
+            "flowSection": "trust",
+            "items": [
+              "기간·상품·혜택은 보도된 내용입니다. 방문 전 공식 안내에서 운영 여부와 적용 조건을 확인하세요."
+            ]
+          },
+          {
+            "title": "구매·이용 특전",
+            "flowSection": "benefits",
+            "items": [
+              "보도상 최대 15% 구매 혜택과 구매 고객 키링 증정이 안내되어 있습니다. 대상 품목·중복·잔여 수량은 미확인입니다."
+            ]
+          }
+        ],
+        "phone": "010-8142-5840",
+        "phoneLabel": "브랜드 공개 업무전화 · 부산 팝업 직통 미확인",
+        "transitNote": "지도는 건물 대표 위치입니다. 실제 팝업 부스나 입구 위치와 다를 수 있습니다."
+      },
+      "venue": {
+        "id": "apricite-centum-202611-venue",
+        "eventId": "apricite-centum-202611",
+        "brand": "아프리시테",
+        "name": "롯데백화점 센텀시티점 1층 · 보도 기준",
+        "address": "부산광역시 해운대구 센텀남대로 59",
+        "region": "해운대",
+        "district": "해운대구",
+        "source": "https://www.newspim.com/news/view/20261116000298",
+        "eventParticipation": "reported",
+        "lat": 35.169696,
+        "lng": 129.131417,
+        "coordinateVerification": "official-building",
+        "planSelectable": true,
+        "coordinateSource": "https://www.lotteshopping.com/store/main?cstrCd=0027",
+        "coordinateChecked": "2026-11-25",
+        "coordinateNote": "공식 시설 지도에 표시된 건물 대표 위치 · 개별 팝업 입구 좌표 아님"
+      },
+      "url": "https://www.newspim.com/news/view/20261116000298",
+      "kind": "secondary",
+      "address_url": "https://www.lotteshopping.com/store/main?cstrCd=0027",
+      "secondary": [],
+      "contacts": [
+        {
+          "role": "브랜드 공개 업무전화",
+          "value": "010-8142-5840",
+          "source": "https://apricite.co.kr/",
+          "status": "confirmed",
+          "name": null
+        },
+        {
+          "role": "브랜드 업무 이메일",
+          "value": "Apricite.official@gmail.com",
+          "source": "https://apricite.co.kr/",
+          "status": "confirmed",
+          "name": null
+        }
+      ],
+      "socials": [
+        {
+          "platform": "Instagram",
+          "handle": "apricite.official",
+          "url": "https://www.instagram.com/apricite.official/",
+          "source": "https://apricite.co.kr/",
+          "status": "confirmed",
+          "scope": "주최/시설 공식 계정"
+        }
+      ],
+      "items": [],
+      "benefits": [
+        {
+          "name": "구매·이용 특전",
+          "min_purchase": null,
+          "reward": "보도상 최대 15% 구매 혜택과 구매 고객 키링 증정이 안내되어 있습니다. 대상 품목·중복·잔여 수량은 미확인입니다.",
+          "start": "2026-11-13",
+          "end": "2026-12-08",
+          "conditions": "기간·상품·혜택은 보도된 내용입니다. 방문 전 공식 안내에서 운영 여부와 적용 조건을 확인하세요.",
+          "kind": "secondary",
+          "url": "https://www.newspim.com/news/view/20261116000298"
+        }
+      ],
+      "notes": [
+        "200만원 이상 구매 시 5% 상당 롯데상품권은 11/13~22 한정으로 조사일에 이미 종료. 12월 혜택으로 입력하지 않음. 서울 예약제 쇼룸의 영업시간·평생케어·VIP 조건을 부산에 전용하지 않음. 공식 공지 페이지와 공식 SNS에서 부산 행사의 원문 일정은 확보하지 못함. 2차 자료의 5F 주소 대신 복수 보도의 1F 행사 구역을 reported로 적용."
+      ],
+      "image": null,
+      "image_url": null,
+      "hours_source": null,
+      "public": true,
+      "secondary_categories": [
+        "fashion"
+      ]
+    },
+    {
+      "no": 21,
+      "event": {
+        "id": "iruma-club-devil-busan-202611",
+        "brand": "이루마 군 클럽데빌",
+        "title": "악마에 입문했습니다! 이루마 군 「클럽★데빌」 부산 페어",
+        "category": "팝업",
+        "start": "2026-11-21",
+        "end": "2026-12-06",
+        "image": "popup14-iruma.jpeg",
+        "scheduleStatus": "confirmed",
+        "scheduleSource": "https://www.animate-onlineshop.co.kr/board/view.php?bdId=event&sno=525"
+      },
+      "detail": {
+        "title": "악마에 입문했습니다! 이루마 군 「클럽★데빌」 부산 페어",
+        "category": "팝업",
+        "description": "이루마 군 마피아 외전의 일러스트 굿즈와 구매 특전을 만나는 부산점 페어입니다.",
+        "type": "팝업",
+        "start": "2026-11-21",
+        "end": "2026-12-06",
+        "source": "https://www.animate-onlineshop.co.kr/board/view.php?bdId=event&sno=525",
+        "action": "공식 안내",
+        "image": "popup14-iruma.jpeg",
+        "checked": "2026-11-25",
+        "previsitChecklist": [
+          {
+            "title": "특전 양도·전매 금지",
+            "text": "이벤트 특전·경품 등의 제3자 양도와 경매 등 전매는 금지됩니다."
+          }
+        ],
+        "sections": [
+          {
+            "title": "팝업 내용",
+            "flowSection": "content",
+            "items": [
+              "이루마 군 마피아 외전의 일러스트 굿즈와 구매 특전을 만나는 부산점 페어입니다."
+            ]
+          },
+          {
+            "title": "구매·이용 특전",
+            "flowSection": "benefits",
+            "items": [
+              "대상 상품 실결제 15,000원당 명함풍 카드 전 6종 중 1장을 랜덤 증정합니다. 종류 선택은 불가하며 특전 소진 시 종료됩니다. 티켓·쿠지는 제외되며 배송비·수수료는 구매 기준에 포함되지 않습니다."
+            ]
+          }
+        ],
+        "phone": "051-810-4093",
+        "phoneLabel": "애니메이트 부산점 매장 문의",
+        "transitNote": "지도는 건물 대표 위치입니다. 실제 팝업 부스나 입구 위치와 다를 수 있습니다."
+      },
+      "venue": {
+        "id": "iruma-club-devil-busan-202611-venue",
+        "eventId": "iruma-club-devil-busan-202611",
+        "brand": "이루마 군 클럽데빌",
+        "name": "롯데백화점 부산본점 B1 애니메이트 부산점",
+        "address": "부산광역시 부산진구 가야대로 772",
+        "region": "서면",
+        "district": "부산진구",
+        "source": "https://www.animate-onlineshop.co.kr/board/view.php?bdId=event&sno=525",
+        "eventParticipation": "confirmed-notice",
+        "lat": 35.1568527,
+        "lng": 129.05661580000003,
+        "coordinateVerification": "official-building",
+        "planSelectable": true,
+        "coordinateSource": "https://www.lotteshopping.com/store/main?cstrCd=0005",
+        "coordinateChecked": "2026-11-25",
+        "coordinateNote": "공식 시설 지도에 표시된 건물 대표 위치 · 개별 팝업 입구 좌표 아님"
+      },
+      "url": "https://www.animate-onlineshop.co.kr/board/view.php?bdId=event&sno=525",
+      "kind": "official",
+      "address_url": "https://www.lotteshopping.com/store/main?cstrCd=0005",
+      "secondary": [],
+      "contacts": [
+        {
+          "role": "부산점 매장 전화",
+          "value": "051-810-4093",
+          "source": "https://www.animate-onlineshop.co.kr/main/html.php?htmid=service/shopinfo.html",
+          "status": "confirmed",
+          "name": null
+        }
+      ],
+      "socials": [
+        {
+          "platform": "X",
+          "handle": "animate_busan",
+          "url": "https://x.com/animate_busan",
+          "source": "https://www.animate-onlineshop.co.kr/main/html.php?htmid=service/shopinfo.html",
+          "status": "confirmed",
+          "scope": "주최/시설 공식 계정"
+        }
+      ],
+      "items": [],
+      "benefits": [
+        {
+          "name": "구매·이용 특전",
+          "min_purchase": 15000,
+          "reward": "대상 상품 실결제 15,000원당 명함풍 카드 전 6종 중 1장을 랜덤 증정합니다. 종류 선택은 불가하며 특전 소진 시 종료됩니다. 티켓·쿠지는 제외되며 배송비·수수료는 구매 기준에 포함되지 않습니다.",
+          "start": "2026-11-21",
+          "end": "2026-12-06",
+          "conditions": "대상 상품 실결제 15,000원당 명함풍 카드 전 6종 중 1장을 랜덤 증정합니다. 종류 선택은 불가하며 특전 소진 시 종료됩니다. 티켓·쿠지는 제외되며 배송비·수수료는 구매 기준에 포함되지 않습니다.",
+          "url": "https://www.animate-onlineshop.co.kr/board/view.php?bdId=event&sno=525",
+          "kind": "official"
+        }
+      ],
+      "notes": [
+        "홍대 팝업숍과 부산 매장 페어를 구분. 삼정타워 주소·홍대 운영시간·온라인 배송 조건을 부산 현장 안내에 적용하지 않음."
+      ],
+      "image": "popup14-iruma.jpeg",
+      "image_url": "https://cdn-pro-web-250-117.cdn-nhncommerce.com/animatete13_godomall_com/data/editor/board/event/a44dcc6973f60e01a2200890b3ae4da4_145244.jpeg",
+      "hours_source": null,
+      "public": true
+    },
+    {
+      "no": 22,
+      "event": {
+        "id": "anpanman-winter-busan-202612",
+        "brand": "호빵맨 겨울빵학",
+        "title": "호빵맨의 겨울빵학 in BUSAN",
+        "category": "팝업",
+        "start": "2026-12-04",
+        "end": "2027-01-03",
+        "image": null,
+        "scheduleStatus": "confirmed",
+        "scheduleSource": "https://www.instagram.com/p/DfyIDc-gejP/"
+      },
+      "detail": {
+        "title": "호빵맨의 겨울빵학 in BUSAN",
+        "category": "팝업",
+        "description": "호빵맨 캐릭터 한정 굿즈와 이벤트를 만나는 겨울 팝업입니다.",
+        "type": "팝업",
+        "start": "2026-12-04",
+        "end": "2027-01-03",
+        "source": "https://www.instagram.com/p/DfyIDc-gejP/",
+        "action": "공식 안내",
+        "image": null,
+        "checked": "2026-11-25",
+        "previsitChecklist": [],
+        "sections": [
+          {
+            "title": "팝업 내용",
+            "flowSection": "content",
+            "items": [
+              "호빵맨 캐릭터 한정 굿즈와 이벤트를 만나는 겨울 팝업입니다."
+            ]
+          }
+        ],
+        "phone": "051-520-3600",
+        "phoneLabel": "삼정타워 시설 대표 · 행사 직통 미확인"
+      },
+      "venue": {
+        "id": "anpanman-winter-busan-202612-venue",
+        "eventId": "anpanman-winter-busan-202612",
+        "brand": "호빵맨 겨울빵학",
+        "name": "삼정타워 7층",
+        "address": "부산광역시 부산진구 중앙대로 672",
+        "region": "서면",
+        "district": "부산진구",
+        "source": "https://www.instagram.com/p/DfyIDc-gejP/",
+        "eventParticipation": "confirmed-notice",
+        "lat": null,
+        "lng": null,
+        "coordinateVerification": "unknown",
+        "planSelectable": false
+      },
+      "url": "https://www.instagram.com/p/DfyIDc-gejP/",
+      "kind": "official",
+      "address_url": "https://www.samjungtower.com/",
+      "secondary": [],
+      "contacts": [
+        {
+          "role": "시설 대표전화",
+          "value": "051-520-3600",
+          "source": "https://www.samjungtower.com/",
+          "status": "confirmed",
+          "name": null
+        }
+      ],
+      "socials": [
+        {
+          "platform": "Instagram",
+          "handle": "anpanman_kr",
+          "url": "https://www.instagram.com/anpanman_kr/",
+          "source": "https://www.instagram.com/p/DfyIDc-gejP/",
+          "status": "confirmed",
+          "scope": "주최/시설 공식 계정"
+        },
+        {
+          "platform": "Instagram",
+          "handle": "samjung_tower",
+          "url": "https://www.instagram.com/samjung_tower/",
+          "source": "https://www.samjungtower.com/",
+          "status": "confirmed",
+          "scope": "주최/시설 공식 계정"
+        }
+      ],
+      "items": [],
+      "benefits": [],
+      "notes": [
+        "공식 게시물 댓글 경품 이벤트는 11/16~18 한정·당첨자 2명으로 종료됨. 현장 방문 사은품으로 적용하지 않음. 대표 이미지로 확보한 OG 썸네일은 원본 글자가 잘려 사용하지 않음. 11~22시·무료·예약 불필요는 공식 확인 전 입력하지 않음."
+      ],
+      "image": null,
+      "image_url": null,
+      "hours_source": null,
+      "public": true
+    },
+    {
+      "no": 25,
+      "event": {
+        "id": "paulmuseum-busan-202611",
+        "brand": "폴뮤지엄",
+        "title": "폴뮤지엄 POP-UP STORE",
+        "category": "팝업",
+        "start": "2026-11-20",
+        "end": "2026-12-10",
+        "image": "popup14-paul.jpg",
+        "scheduleStatus": "confirmed",
+        "scheduleSource": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000572964"
+      },
+      "detail": {
+        "title": "폴뮤지엄 POP-UP STORE",
+        "category": "팝업",
+        "description": "밍크 베스트와 재킷을 선보이는 모피 브랜드 팝업입니다.",
+        "type": "팝업",
+        "start": "2026-11-20",
+        "end": "2026-12-10",
+        "source": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000572964",
+        "action": "공식 안내",
+        "image": "popup14-paul.jpg",
+        "checked": "2026-11-25",
+        "previsitChecklist": [],
+        "sections": [
+          {
+            "title": "상품·메뉴 가격",
+            "flowSection": "products",
+            "columns": [
+              "상품",
+              "가격",
+              "조건"
+            ],
+            "rows": [
+              [
+                "밍크베스트-코르티",
+                "699,000원",
+                "정가 1,690,000원"
+              ],
+              [
+                "밍크베스트-베나",
+                "299,000원",
+                "정가 1,000,000원"
+              ],
+              [
+                "밍크베스트-아펠리",
+                "659,000원",
+                "정가 1,650,000원"
+              ],
+              [
+                "밍크재킷-아르헨",
+                "1,990,000원",
+                "정가 6,690,000원"
+              ],
+              [
+                "밍크재킷-미뉴엣",
+                "1,497,000원",
+                "정가 4,990,000원"
+              ],
+              [
+                "밍크재킷",
+                "1,980,000원",
+                "정가 6,600,000원"
+              ]
+            ],
+            "note": "공개 안내에 표시된 가격입니다. 옵션별 가격·재고·행사 조건은 매장에서 확인하세요."
+          }
+        ],
+        "phone": "051-810-3052",
+        "phoneLabel": "공식 공지의 파이너스뮤지엄 매장 문의",
+        "transitNote": "지도는 건물 대표 위치입니다. 실제 팝업 부스나 입구 위치와 다를 수 있습니다.",
+        "openingHours": [
+          {
+            "label": "정상영업 · 시설 일반 안내",
+            "time": "10:30–20:00"
+          },
+          {
+            "label": "연장영업 · 시설 일반 안내",
+            "time": "10:30–20:30"
+          }
+        ],
+        "hoursNote": "시설 일반 운영시간입니다. 행사별 시간·휴점·특별영업 예외는 방문 전 확인하세요."
+      },
+      "venue": {
+        "id": "paulmuseum-busan-202611-venue",
+        "eventId": "paulmuseum-busan-202611",
+        "brand": "폴뮤지엄",
+        "name": "롯데백화점 부산본점 3층 특설행사장",
+        "address": "부산광역시 부산진구 가야대로 772",
+        "region": "서면",
+        "district": "부산진구",
+        "source": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000572964",
+        "eventParticipation": "confirmed-notice",
+        "lat": 35.1568527,
+        "lng": 129.05661580000003,
+        "coordinateVerification": "official-building",
+        "planSelectable": true,
+        "coordinateSource": "https://www.lotteshopping.com/store/main?cstrCd=0005",
+        "coordinateChecked": "2026-11-25",
+        "coordinateNote": "공식 시설 지도에 표시된 건물 대표 위치 · 개별 팝업 입구 좌표 아님"
+      },
+      "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000572964",
+      "kind": "official",
+      "address_url": "https://www.lotteshopping.com/store/main?cstrCd=0005",
+      "secondary": [],
+      "contacts": [
+        {
+          "role": "파이너스뮤지엄 매장 문의",
+          "value": "051-810-3052",
+          "source": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000572964",
+          "status": "confirmed",
+          "name": null
+        }
+      ],
+      "socials": [
+        {
+          "platform": "Instagram",
+          "handle": "lotteshopping",
+          "url": "https://www.instagram.com/lotteshopping/",
+          "source": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000572964",
+          "status": "confirmed",
+          "scope": "주최/시설 공식 계정"
+        }
+      ],
+      "items": [
+        {
+          "name": "밍크베스트-코르티",
+          "amount": 699000,
+          "original": 1690000,
+          "condition": "정가 1,690,000원",
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000572964",
+          "kind": "official",
+          "unit": "1개",
+          "image": null,
+          "display": "699,000원"
+        },
+        {
+          "name": "밍크베스트-베나",
+          "amount": 299000,
+          "original": 1000000,
+          "condition": "정가 1,000,000원",
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000572964",
+          "kind": "official",
+          "unit": "1개",
+          "image": null,
+          "display": "299,000원"
+        },
+        {
+          "name": "밍크베스트-아펠리",
+          "amount": 659000,
+          "original": 1650000,
+          "condition": "정가 1,650,000원",
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000572964",
+          "kind": "official",
+          "unit": "1개",
+          "image": null,
+          "display": "659,000원"
+        },
+        {
+          "name": "밍크재킷-아르헨",
+          "amount": 1990000,
+          "original": 6690000,
+          "condition": "정가 6,690,000원",
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000572964",
+          "kind": "official",
+          "unit": "1개",
+          "image": null,
+          "display": "1,990,000원"
+        },
+        {
+          "name": "밍크재킷-미뉴엣",
+          "amount": 1497000,
+          "original": 4990000,
+          "condition": "정가 4,990,000원",
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000572964",
+          "kind": "official",
+          "unit": "1개",
+          "image": null,
+          "display": "1,497,000원"
+        },
+        {
+          "name": "밍크재킷",
+          "amount": 1980000,
+          "original": 6600000,
+          "condition": "정가 6,600,000원",
+          "url": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000572964",
+          "kind": "official",
+          "unit": "1개",
+          "image": null,
+          "display": "1,980,000원"
+        }
+      ],
+      "benefits": [],
+      "notes": [],
+      "image": "popup14-paul.jpg",
+      "image_url": "https://minfo.lotteshopping.com/content/news/202611/SNM00000000000572964/20261112145031564_7.jpeg",
+      "hours_source": "https://www.lotteshopping.com/store/main?cstrCd=0005",
+      "public": true,
+      "secondary_categories": [
+        "fashion"
+      ]
+    },
+    {
+      "no": 26,
+      "event": {
+        "id": "arina-animatecafe-busan-202611",
+        "brand": "타네무라 아리나 카페",
+        "title": "타네무라 아리나 30주년 × 애니메이트 카페 부산점",
+        "category": "팝업",
+        "start": "2026-11-20",
+        "end": "2026-12-15",
+        "image": "popup14-arina.jpg",
+        "scheduleStatus": "confirmed",
+        "scheduleSource": "https://x.com/animatecafe_bs/status/2098335745669038304"
+      },
+      "detail": {
+        "title": "타네무라 아리나 30주년 × 애니메이트 카페 부산점",
+        "category": "팝업",
+        "description": "작가 데뷔 30주년을 기념한 콜라보 메뉴·굿즈·특전 행사입니다.",
+        "type": "팝업",
+        "start": "2026-11-20",
+        "end": "2026-12-15",
+        "source": "https://x.com/animatecafe_bs/status/2098335745669038304",
+        "action": "공식 안내",
+        "image": "popup14-arina.jpg",
+        "checked": "2026-11-25",
+        "previsitChecklist": [
+          {
+            "title": "굿즈 단독 구매 불가",
+            "text": "굿즈 구매 시 드링크 또는 디저트 메뉴를 함께 구매해야 합니다. 혼잡 시 매장 배포 이용권이 필요할 수 있습니다."
+          }
+        ],
+        "sections": [
+          {
+            "title": "콜라보 메뉴 11종",
+            "flowSection": "products",
+            "columns": [
+              "상품",
+              "가격",
+              "조건"
+            ],
+            "rows": [
+              [
+                "신풍괴도 잔느 · 바다가 정한 나의 숙명",
+                "7,000원",
+                ""
+              ],
+              [
+                "신풍괴도 잔느 · 순수한 마음",
+                "7,000원",
+                ""
+              ],
+              [
+                "신풍괴도 잔느 · 세인트 러버즈의 부적 드링크",
+                "7,000원",
+                ""
+              ],
+              [
+                "달빛천사 · New Future",
+                "7,000원",
+                ""
+              ],
+              [
+                "달빛천사 · 밀크쉐이크☆레모네이드",
+                "7,000원",
+                ""
+              ],
+              [
+                "달빛천사 · 에이치의 카페라테",
+                "7,000원",
+                ""
+              ],
+              [
+                "신사동맹 Cross · THE HAPPY END",
+                "7,000원",
+                ""
+              ],
+              [
+                "사쿠라공주 전설 · 목숨보다 소중한 것",
+                "7,000원",
+                ""
+              ],
+              [
+                "달빛천사 · 미츠키와 타쿠토의 안미츠 파르페",
+                "10,500원",
+                ""
+              ],
+              [
+                "신풍괴도 잔느 · 남자의 약속♡핫케이크",
+                "11,000원",
+                ""
+              ],
+              [
+                "Arina’s Milky Way Plate☆",
+                "12,000원",
+                ""
+              ]
+            ],
+            "note": "공개 안내에 표시된 가격입니다. 옵션별 가격·재고·행사 조건은 매장에서 확인하세요."
+          },
+          {
+            "title": "콜라보 굿즈·유상 추가 상품",
+            "flowSection": "products",
+            "columns": [
+              "상품",
+              "가격",
+              "조건"
+            ],
+            "rows": [
+              [
+                "아크릴 스탠드 · 전 8종",
+                "30,000원",
+                ""
+              ],
+              [
+                "CoLotta HERO ver. · 랜덤 8종",
+                "13,500원",
+                ""
+              ],
+              [
+                "CoLotta Title MIX ver. · 랜덤 8종",
+                "13,500원",
+                ""
+              ],
+              [
+                "캔뱃지 · 랜덤 8종",
+                "8,300원",
+                ""
+              ],
+              [
+                "명대사 스티커 2매 세트 · 랜덤 8종",
+                "11,300원",
+                ""
+              ],
+              [
+                "포트레이트 A4 · 랜덤 13종",
+                "12,000원",
+                ""
+              ],
+              [
+                "아크릴 비주얼 패널 A5",
+                "45,000원",
+                ""
+              ],
+              [
+                "메뉴 구매 시 추가 아크릴 코스터",
+                "7,500원",
+                ""
+              ]
+            ],
+            "note": "공개 안내에 표시된 가격입니다. 옵션별 가격·재고·행사 조건은 매장에서 확인하세요."
+          },
+          {
+            "title": "구매·이용 특전",
+            "flowSection": "benefits",
+            "items": [
+              "메뉴 1개 구매 시 종이 코스터 전 16종 중 랜덤 1종 증정. 히어로 8종 또는 히로인 8종 그룹을 선택한 뒤 해당 그룹에서 랜덤 증정합니다.",
+              "Milky Way Plate 구매 시 데코픽 전 8종 중 1종을 랜덤 증정합니다.",
+              "메뉴 구매 시 한국 한정 포토카드 전 8종 중 랜덤 1장. 당일 영수증 기준 1인 1일 1회이며 여러 영수증으로 중복 수령할 수 없습니다. 재고 소진 시 종료됩니다.",
+              "콜라보 메뉴·상품 구매 20,000원당 스탬프 1개. 10개를 모으면 히어로 8종 또는 히로인 8종 코스터 세트 중 한 그룹을 선택해 교환합니다.",
+              "스탬프 카드는 본인만 사용하며 홍대·부산 양 점포 합산 가능합니다. 수령은 당일 1일 1회이고, 사용한 카드는 매장에서 회수합니다. 재고 소진 시 종료됩니다.",
+              "콜라보 메뉴·상품 구매 50,000원당 추첨권 1장. 미니 등신대 전 8종 중 랜덤 당첨이며 캐릭터 선택은 불가합니다. 경품은 당첨 매장에서만 수령합니다."
+            ]
+          }
+        ],
+        "phone": "051-808-0994",
+        "phoneLabel": "애니메이트 카페 부산점 매장 문의",
+        "transitNote": "지도는 건물 대표 위치입니다. 실제 팝업 부스나 입구 위치와 다를 수 있습니다.",
+        "openingHours": [
+          {
+            "label": "월–목 · 카페 일반 영업시간",
+            "time": "10:30–20:00"
+          },
+          {
+            "label": "금–일·공휴일 · 카페 일반 영업시간",
+            "time": "10:30–20:30"
+          }
+        ],
+        "hoursNote": "시설 일반 운영시간입니다. 행사별 시간·휴점·특별영업 예외는 방문 전 확인하세요."
+      },
+      "venue": {
+        "id": "arina-animatecafe-busan-202611-venue",
+        "eventId": "arina-animatecafe-busan-202611",
+        "brand": "타네무라 아리나 카페",
+        "name": "롯데백화점 부산본점 B1 애니메이트 카페 부산점",
+        "address": "부산광역시 부산진구 가야대로 772",
+        "region": "서면",
+        "district": "부산진구",
+        "source": "https://x.com/animatecafe_bs/status/2098335745669038304",
+        "eventParticipation": "confirmed-notice",
+        "lat": 35.1568527,
+        "lng": 129.05661580000003,
+        "coordinateVerification": "official-building",
+        "planSelectable": true,
+        "coordinateSource": "https://www.lotteshopping.com/store/main?cstrCd=0005",
+        "coordinateChecked": "2026-11-25",
+        "coordinateNote": "공식 시설 지도에 표시된 건물 대표 위치 · 개별 팝업 입구 좌표 아님"
+      },
+      "url": "https://x.com/animatecafe_bs/status/2098335745669038304",
+      "kind": "official",
+      "address_url": "https://www.lotteshopping.com/store/main?cstrCd=0005",
+      "secondary": [],
+      "contacts": [
+        {
+          "role": "카페 부산점 전화",
+          "value": "051-808-0994",
+          "source": "https://x.com/animatecafe_bs",
+          "status": "confirmed",
+          "name": null
+        }
+      ],
+      "socials": [
+        {
+          "platform": "X",
+          "handle": "animatecafe_bs",
+          "url": "https://x.com/animatecafe_bs",
+          "source": "https://x.com/animatecafe_bs",
+          "status": "confirmed",
+          "scope": "주최/시설 공식 계정"
+        }
+      ],
+      "items": [
+        {
+          "name": "신풍괴도 잔느 · 바다가 정한 나의 숙명",
+          "amount": 7000,
+          "original": null,
+          "condition": null,
+          "url": "https://x.com/animatecafe_bs/status/2116092764441993663",
+          "kind": "official",
+          "unit": "1메뉴",
+          "image": null,
+          "display": "7,000원"
+        },
+        {
+          "name": "신풍괴도 잔느 · 순수한 마음",
+          "amount": 7000,
+          "original": null,
+          "condition": null,
+          "url": "https://x.com/animatecafe_bs/status/2116092764441993663",
+          "kind": "official",
+          "unit": "1메뉴",
+          "image": null,
+          "display": "7,000원"
+        },
+        {
+          "name": "신풍괴도 잔느 · 세인트 러버즈의 부적 드링크",
+          "amount": 7000,
+          "original": null,
+          "condition": null,
+          "url": "https://x.com/animatecafe_bs/status/2116092764441993663",
+          "kind": "official",
+          "unit": "1메뉴",
+          "image": null,
+          "display": "7,000원"
+        },
+        {
+          "name": "달빛천사 · New Future",
+          "amount": 7000,
+          "original": null,
+          "condition": null,
+          "url": "https://x.com/animatecafe_bs/status/2116092764441993663",
+          "kind": "official",
+          "unit": "1메뉴",
+          "image": null,
+          "display": "7,000원"
+        },
+        {
+          "name": "달빛천사 · 밀크쉐이크☆레모네이드",
+          "amount": 7000,
+          "original": null,
+          "condition": null,
+          "url": "https://x.com/animatecafe_bs/status/2116092764441993663",
+          "kind": "official",
+          "unit": "1메뉴",
+          "image": null,
+          "display": "7,000원"
+        },
+        {
+          "name": "달빛천사 · 에이치의 카페라테",
+          "amount": 7000,
+          "original": null,
+          "condition": null,
+          "url": "https://x.com/animatecafe_bs/status/2116092764441993663",
+          "kind": "official",
+          "unit": "1메뉴",
+          "image": null,
+          "display": "7,000원"
+        },
+        {
+          "name": "신사동맹 Cross · THE HAPPY END",
+          "amount": 7000,
+          "original": null,
+          "condition": null,
+          "url": "https://x.com/animatecafe_bs/status/2116092764441993663",
+          "kind": "official",
+          "unit": "1메뉴",
+          "image": null,
+          "display": "7,000원"
+        },
+        {
+          "name": "사쿠라공주 전설 · 목숨보다 소중한 것",
+          "amount": 7000,
+          "original": null,
+          "condition": null,
+          "url": "https://x.com/animatecafe_bs/status/2116092764441993663",
+          "kind": "official",
+          "unit": "1메뉴",
+          "image": null,
+          "display": "7,000원"
+        },
+        {
+          "name": "달빛천사 · 미츠키와 타쿠토의 안미츠 파르페",
+          "amount": 10500,
+          "original": null,
+          "condition": null,
+          "url": "https://x.com/animatecafe_bs/status/2116092764441993663",
+          "kind": "official",
+          "unit": "1메뉴",
+          "image": null,
+          "display": "10,500원"
+        },
+        {
+          "name": "신풍괴도 잔느 · 남자의 약속♡핫케이크",
+          "amount": 11000,
+          "original": null,
+          "condition": null,
+          "url": "https://x.com/animatecafe_bs/status/2116092764441993663",
+          "kind": "official",
+          "unit": "1메뉴",
+          "image": null,
+          "display": "11,000원"
+        },
+        {
+          "name": "Arina’s Milky Way Plate☆",
+          "amount": 12000,
+          "original": null,
+          "condition": null,
+          "url": "https://x.com/animatecafe_bs/status/2116092764441993663",
+          "kind": "official",
+          "unit": "1메뉴",
+          "image": null,
+          "display": "12,000원"
+        },
+        {
+          "name": "아크릴 스탠드 · 전 8종",
+          "amount": 30000,
+          "original": null,
+          "condition": null,
+          "url": "https://x.com/animatecafe_bs/status/2116455148000305248",
+          "kind": "official",
+          "unit": "1개",
+          "image": null,
+          "display": "30,000원"
+        },
+        {
+          "name": "CoLotta HERO ver. · 랜덤 8종",
+          "amount": 13500,
+          "original": null,
+          "condition": null,
+          "url": "https://x.com/animatecafe_bs/status/2116455148000305248",
+          "kind": "official",
+          "unit": "1개",
+          "image": null,
+          "display": "13,500원"
+        },
+        {
+          "name": "CoLotta Title MIX ver. · 랜덤 8종",
+          "amount": 13500,
+          "original": null,
+          "condition": null,
+          "url": "https://x.com/animatecafe_bs/status/2116455148000305248",
+          "kind": "official",
+          "unit": "1개",
+          "image": null,
+          "display": "13,500원"
+        },
+        {
+          "name": "캔뱃지 · 랜덤 8종",
+          "amount": 8300,
+          "original": null,
+          "condition": null,
+          "url": "https://x.com/animatecafe_bs/status/2116455148000305248",
+          "kind": "official",
+          "unit": "1개",
+          "image": null,
+          "display": "8,300원"
+        },
+        {
+          "name": "명대사 스티커 2매 세트 · 랜덤 8종",
+          "amount": 11300,
+          "original": null,
+          "condition": null,
+          "url": "https://x.com/animatecafe_bs/status/2116455148000305248",
+          "kind": "official",
+          "unit": "1개",
+          "image": null,
+          "display": "11,300원"
+        },
+        {
+          "name": "포트레이트 A4 · 랜덤 13종",
+          "amount": 12000,
+          "original": null,
+          "condition": null,
+          "url": "https://x.com/animatecafe_bs/status/2116455148000305248",
+          "kind": "official",
+          "unit": "1개",
+          "image": null,
+          "display": "12,000원"
+        },
+        {
+          "name": "아크릴 비주얼 패널 A5",
+          "amount": 45000,
+          "original": null,
+          "condition": null,
+          "url": "https://x.com/animatecafe_bs/status/2116455148000305248",
+          "kind": "official",
+          "unit": "1개",
+          "image": null,
+          "display": "45,000원"
+        },
+        {
+          "name": "메뉴 구매 시 추가 아크릴 코스터",
+          "amount": 7500,
+          "original": null,
+          "condition": null,
+          "url": "https://x.com/animatecafe_bs/status/2116092764441993663",
+          "kind": "official",
+          "unit": "1개",
+          "image": null,
+          "display": "7,500원"
+        }
+      ],
+      "benefits": [
+        {
+          "name": "구매·이용 특전 1",
+          "min_purchase": null,
+          "reward": "메뉴 1개 구매 시 종이 코스터 전 16종 중 랜덤 1종 증정. 히어로 8종 또는 히로인 8종 그룹을 선택한 뒤 해당 그룹에서 랜덤 증정합니다.",
+          "start": "2026-11-20",
+          "end": "2026-12-15",
+          "conditions": "메뉴 1개 구매 시 종이 코스터 전 16종 중 랜덤 1종 증정. 히어로 8종 또는 히로인 8종 그룹을 선택한 뒤 해당 그룹에서 랜덤 증정합니다.",
+          "url": "https://x.com/animatecafe_bs/status/2116092764441993663",
+          "kind": "official"
+        },
+        {
+          "name": "구매·이용 특전 2",
+          "min_purchase": null,
+          "reward": "Milky Way Plate 구매 시 데코픽 전 8종 중 1종을 랜덤 증정합니다.",
+          "start": "2026-11-20",
+          "end": "2026-12-15",
+          "conditions": "Milky Way Plate 구매 시 데코픽 전 8종 중 1종을 랜덤 증정합니다.",
+          "url": "https://x.com/animatecafe_bs/status/2116092764441993663",
+          "kind": "official"
+        },
+        {
+          "name": "구매·이용 특전 3",
+          "min_purchase": null,
+          "reward": "메뉴 구매 시 한국 한정 포토카드 전 8종 중 랜덤 1장. 당일 영수증 기준 1인 1일 1회이며 여러 영수증으로 중복 수령할 수 없습니다. 재고 소진 시 종료됩니다.",
+          "start": "2026-11-20",
+          "end": "2026-12-15",
+          "conditions": "메뉴 구매 시 한국 한정 포토카드 전 8종 중 랜덤 1장. 당일 영수증 기준 1인 1일 1회이며 여러 영수증으로 중복 수령할 수 없습니다. 재고 소진 시 종료됩니다.",
+          "url": "https://x.com/animatecafe_bs/status/2116817528051912840",
+          "kind": "official"
+        },
+        {
+          "name": "구매·이용 특전 4",
+          "min_purchase": 20000,
+          "reward": "콜라보 메뉴·상품 구매 20,000원당 스탬프 1개. 10개를 모으면 히어로 8종 또는 히로인 8종 코스터 세트 중 한 그룹을 선택해 교환합니다.",
+          "start": "2026-11-20",
+          "end": "2026-12-15",
+          "conditions": "콜라보 메뉴·상품 구매 20,000원당 스탬프 1개. 10개를 모으면 히어로 8종 또는 히로인 8종 코스터 세트 중 한 그룹을 선택해 교환합니다.",
+          "url": "https://x.com/animatecafe_bs/status/2116817528051912840",
+          "kind": "official"
+        },
+        {
+          "name": "구매·이용 특전 5",
+          "min_purchase": null,
+          "reward": "스탬프 카드는 본인만 사용하며 홍대·부산 양 점포 합산 가능합니다. 수령은 당일 1일 1회이고, 사용한 카드는 매장에서 회수합니다. 재고 소진 시 종료됩니다.",
+          "start": "2026-11-20",
+          "end": "2026-12-15",
+          "conditions": "스탬프 카드는 본인만 사용하며 홍대·부산 양 점포 합산 가능합니다. 수령은 당일 1일 1회이고, 사용한 카드는 매장에서 회수합니다. 재고 소진 시 종료됩니다.",
+          "url": "https://x.com/animatecafe_bs/status/2116817528051912840",
+          "kind": "official"
+        },
+        {
+          "name": "구매·이용 특전 6",
+          "min_purchase": 50000,
+          "reward": "콜라보 메뉴·상품 구매 50,000원당 추첨권 1장. 미니 등신대 전 8종 중 랜덤 당첨이며 캐릭터 선택은 불가합니다. 경품은 당첨 매장에서만 수령합니다.",
+          "start": "2026-11-20",
+          "end": "2026-12-15",
+          "conditions": "콜라보 메뉴·상품 구매 50,000원당 추첨권 1장. 미니 등신대 전 8종 중 랜덤 당첨이며 캐릭터 선택은 불가합니다. 경품은 당첨 매장에서만 수령합니다.",
+          "url": "https://x.com/animatecafe_bs/status/2116817528051912840",
+          "kind": "official"
+        }
+      ],
+      "notes": [
+        "공식 부산점 게시물과 메뉴·굿즈·특전 이미지 7장을 직접 확인. 11개 메뉴·7종 굿즈+유상 코스터를 구분. 홍대 네이버 예약을 부산 예약으로 연결하지 않음. 알레르기·교차오염·외국인 예약·잔여석·상품별 구매 제한은 미확인."
+      ],
+      "image": "popup14-arina.jpg",
+      "image_url": "https://pbs.twimg.com/media/HR6td8GbQAAuMMv?format=jpg&name=large",
+      "hours_source": "https://x.com/animatecafe_bs",
+      "public": true,
+      "secondary_categories": [
+        "food",
+        "dessert"
+      ]
+    }
+  ],
+  "translations": {
+    "상품": {
+      "en": "Product",
+      "ja": "商品",
+      "zh-CN": "商品",
+      "zh-TW": "商品"
+    },
+    "가격": {
+      "en": "Price",
+      "ja": "価格",
+      "zh-CN": "价格",
+      "zh-TW": "價格"
+    },
+    "조건": {
+      "en": "Conditions",
+      "ja": "条件",
+      "zh-CN": "条件",
+      "zh-TW": "條件"
+    },
+    "팝업 내용": {
+      "en": "About this pop-up",
+      "ja": "ポップアップ内容",
+      "zh-CN": "快闪内容",
+      "zh-TW": "快閃內容"
+    },
+    "상품·메뉴 가격": {
+      "en": "Product & menu prices",
+      "ja": "商品・メニュー料金",
+      "zh-CN": "商品及菜单价格",
+      "zh-TW": "商品及菜單價格"
+    },
+    "구매·이용 특전": {
+      "en": "Purchase & menu benefits",
+      "ja": "購入・利用特典",
+      "zh-CN": "购物及点单特典",
+      "zh-TW": "購物及點餐特典"
+    },
+    "이용 조건": {
+      "en": "Visitor conditions",
+      "ja": "利用条件",
+      "zh-CN": "使用条件",
+      "zh-TW": "使用條件"
+    },
+    "지도는 건물 대표 위치입니다. 실제 팝업 부스나 입구 위치와 다를 수 있습니다.": {
+      "en": "The map marks the building, not the precise pop-up booth or entrance.",
+      "ja": "地図は建物の代表位置です。ブースや入口の位置とは異なる場合があります。",
+      "zh-CN": "地图标示建筑物位置，可能与快闪展位或入口不同。",
+      "zh-TW": "地圖標示建築物位置，可能與快閃展位或入口不同。"
+    },
+    "공개 안내에 표시된 가격입니다. 옵션별 가격·재고·행사 조건은 매장에서 확인하세요.": {
+      "en": "These are advertised prices. Check option prices, stock and promotion terms with the store.",
+      "ja": "公開案内の表示価格です。オプション別価格・在庫・条件は店舗にご確認ください。",
+      "zh-CN": "以上为公开标示价格，具体选项价格、库存和优惠条件请向门店确认。",
+      "zh-TW": "以上為公開標示價格，具體選項價格、庫存和優惠條件請向門市確認。"
+    },
+    "기간·상품·혜택은 보도된 내용입니다. 방문 전 공식 안내에서 운영 여부와 적용 조건을 확인하세요.": {
+      "en": "Dates, products and benefits are based on published reports. Confirm current operation and terms with the organizer before visiting.",
+      "ja": "期間・商品・特典は報道に基づきます。来場前に公式案内で営業状況と条件をご確認ください。",
+      "zh-CN": "日期、商品及优惠依据媒体报道，出行前请向主办方确认运营情况和适用条件。",
+      "zh-TW": "日期、商品及優惠依據媒體報導，出行前請向主辦方確認營運情況和適用條件。"
+    },
+    "정상영업 · 시설 일반 안내": {
+      "en": "Regular opening · facility guidance",
+      "ja": "通常営業・施設の一般案内",
+      "zh-CN": "正常营业·场馆一般说明",
+      "zh-TW": "正常營業・場館一般說明"
+    },
+    "연장영업 · 시설 일반 안내": {
+      "en": "Extended opening · facility guidance",
+      "ja": "延長営業・施設の一般案内",
+      "zh-CN": "延长营业·场馆一般说明",
+      "zh-TW": "延長營業・場館一般說明"
+    },
+    "시설 일반 운영시간입니다. 행사별 시간·휴점·특별영업 예외는 방문 전 확인하세요.": {
+      "en": "These are general facility hours. Check event hours, closures and special schedules before visiting.",
+      "ja": "施設の一般営業時間です。イベントの時間、休業、特別営業は来場前にご確認ください。",
+      "zh-CN": "以上为场馆一般营业时间，请提前确认活动时间、休店及特别营业安排。",
+      "zh-TW": "以上為場館一般營業時間，請提前確認活動時間、休店及特別營業安排。"
+    },
+    "부산광역시 부산진구 가야대로 772": {
+      "en": "772 Gaya-daero, Busanjin-gu, Busan",
+      "ja": "釜山広域市釜山鎮区 伽倻大路772",
+      "zh-CN": "釜山广域市釜山镇区伽倻大路772",
+      "zh-TW": "釜山廣域市釜山鎮區伽倻大路772"
+    },
+    "부산광역시 해운대구 센텀남대로 59": {
+      "en": "59 Centumnam-daero, Haeundae-gu, Busan",
+      "ja": "釜山広域市海雲台区 センタム南大路59",
+      "zh-CN": "釜山广域市海云台区Centumnam大路59",
+      "zh-TW": "釜山廣域市海雲臺區Centumnam大路59"
+    },
+    "부산광역시 해운대구 센텀남대로 35": {
+      "en": "35 Centumnam-daero, Haeundae-gu, Busan",
+      "ja": "釜山広域市海雲台区 センタム南大路35",
+      "zh-CN": "釜山广域市海云台区Centumnam大路35",
+      "zh-TW": "釜山廣域市海雲臺區Centumnam大路35"
+    },
+    "부산광역시 해운대구 센텀4로 15": {
+      "en": "15 Centum 4-ro, Haeundae-gu, Busan",
+      "ja": "釜山広域市海雲台区 センタム4路15",
+      "zh-CN": "釜山广域市海云台区Centum4路15",
+      "zh-TW": "釜山廣域市海雲臺區Centum4路15"
+    },
+    "부산광역시 중구 광복로 87-1": {
+      "en": "87-1 Gwangbok-ro, Jung-gu, Busan",
+      "ja": "釜山広域市中区 光復路87-1",
+      "zh-CN": "釜山广域市中区光复路87-1",
+      "zh-TW": "釜山廣域市中區光復路87-1"
+    },
+    "부산광역시 부산진구 중앙대로 672": {
+      "en": "672 Jungang-daero, Busanjin-gu, Busan",
+      "ja": "釜山広域市釜山鎮区 中央大路672",
+      "zh-CN": "釜山广域市釜山镇区中央大路672",
+      "zh-TW": "釜山廣域市釜山鎮區中央大路672"
+    },
+    "롯데백화점 대표전화 · 팝업 직통 미확인": {
+      "en": "Lotte main line · pop-up direct line unverified",
+      "ja": "ロッテ百貨店 代表 / 専用窓口は未確認",
+      "zh-CN": "乐天百货总机·快闪专线未确认",
+      "zh-TW": "樂天百貨總機・快閃專線未確認"
+    },
+    "신세계백화점 대표전화 · 팝업 직통 미확인": {
+      "en": "Shinsegae main line · pop-up direct line unverified",
+      "ja": "新世界百貨店 代表 / 専用窓口は未確認",
+      "zh-CN": "新世界百货总机·快闪专线未确认",
+      "zh-TW": "新世界百貨總機・快閃專線未確認"
+    },
+    "센텀 홀리데이 마켓": {
+      "en": "Centum Holiday Market",
+      "ja": "センタム ホリデーマーケット",
+      "zh-CN": "Centum假日市集",
+      "zh-TW": "Centum假日市集"
+    },
+    "신세계 센텀시티 홀리데이 마켓": {
+      "en": "Shinsegae Centum City Holiday Market",
+      "ja": "新世界センタムシティ ホリデーマーケット",
+      "zh-CN": "新世界Centum City假日市集",
+      "zh-TW": "新世界Centum City假日市集"
+    },
+    "크리스마스 소품과 선물 브랜드를 만나는 시즌 마켓입니다.": {
+      "en": "A seasonal market for Christmas decorations and gifts.",
+      "ja": "クリスマスの雑貨やギフトを扱う季節限定マーケットです。",
+      "zh-CN": "汇集圣诞装饰及礼物的季节限定市集。",
+      "zh-TW": "匯集聖誕裝飾及禮物的季節限定市集。"
+    },
+    "신세계 센텀시티 · B2 중앙광장(보도 기준)": {
+      "en": "Shinsegae Centum City · B2 central plaza (reported)",
+      "ja": "新世界センタムシティ B2中央広場（報道）",
+      "zh-CN": "新世界Centum City·B2中央广场（报道）",
+      "zh-TW": "新世界Centum City・B2中央廣場（報導）"
+    },
+    "파티스크루": {
+      "en": "PATISCREW",
+      "ja": "PATISCREW",
+      "zh-CN": "PATISCREW",
+      "zh-TW": "PATISCREW"
+    },
+    "PATISCREW in Busan · 파티스크루 인 부산": {
+      "en": "PATISCREW in Busan",
+      "ja": "PATISCREW in Busan",
+      "zh-CN": "PATISCREW in Busan",
+      "zh-TW": "PATISCREW in Busan"
+    },
+    "부산의 풍경을 캐릭터 굿즈와 만들기 체험으로 만나는 팝업입니다.": {
+      "en": "Discover Busan through character merchandise and hands-on activities.",
+      "ja": "釜山の風景をキャラクターグッズや制作体験で楽しむポップアップです。",
+      "zh-CN": "通过角色周边及手作体验感受釜山风景的快闪活动。",
+      "zh-TW": "透過角色周邊及手作體驗感受釜山風景的快閃活動。"
+    },
+    "부산 브랜드숍 Big Shop 1층": {
+      "en": "Busan Brand Shop Big Shop · 1F",
+      "ja": "釜山ブランドショップ Big Shop 1階",
+      "zh-CN": "釜山品牌店Big Shop·1层",
+      "zh-TW": "釜山品牌店Big Shop・1樓"
+    },
+    "부산 브랜드숍 매장 문의": {
+      "en": "Busan Brand Shop inquiries",
+      "ja": "釜山ブランドショップ 問い合わせ",
+      "zh-CN": "釜山品牌店咨询",
+      "zh-TW": "釜山品牌店諮詢"
+    },
+    "캐릭터 굿즈 전시·판매, 머그컵 꾸미기, 네컷사진, 미니 시네마를 운영합니다. 크리스마스 체험의 세부 일정·가격은 별도 확인이 필요합니다.": {
+      "en": "Character merchandise, mug decorating, photo booths and a mini cinema are offered. Christmas activities have separate schedules and prices to confirm.",
+      "ja": "グッズ販売、マグカップ制作、フォトブース、ミニシネマを実施します。クリスマス体験の詳細日程と料金は別途ご確認ください。",
+      "zh-CN": "设有周边销售、马克杯手作、拍照亭及迷你影院，圣诞体验的具体日期与价格需另行确认。",
+      "zh-TW": "設有周邊銷售、馬克杯手作、拍照亭及迷你影院，聖誕體驗的具體日期與價格需另行確認。"
+    },
+    "매장 일반 운영시간": {
+      "en": "General shop hours",
+      "ja": "店舗の一般営業時間",
+      "zh-CN": "店铺一般营业时间",
+      "zh-TW": "店舖一般營業時間"
+    },
+    "UGG 부산 팝업": {
+      "en": "UGG Busan Pop-up",
+      "ja": "UGG釜山ポップアップ",
+      "zh-CN": "UGG釜山快闪",
+      "zh-TW": "UGG釜山快閃"
+    },
+    "UGG WITH WONYOUNG 팝업": {
+      "en": "UGG WITH WONYOUNG Pop-up",
+      "ja": "UGG WITH WONYOUNG ポップアップ",
+      "zh-CN": "UGG WITH WONYOUNG 快闪",
+      "zh-TW": "UGG WITH WONYOUNG 快閃"
+    },
+    "장원영과 함께하는 Born to Feel 캠페인의 UGG 팝업입니다.": {
+      "en": "An UGG pop-up for the Born to Feel campaign with Wonyoung.",
+      "ja": "ウォニョンと展開するBorn to FeelキャンペーンのUGGポップアップです。",
+      "zh-CN": "携手Wonyoung呈现Born to Feel活动的UGG快闪店。",
+      "zh-TW": "攜手Wonyoung呈現Born to Feel活動的UGG快閃店。"
+    },
+    "롯데백화점 부산본점 B1 더웨이브 행사장": {
+      "en": "Lotte Busan Main Store · B1 The Wave",
+      "ja": "ロッテ百貨店釜山本店 B1 ザ・ウェーブ",
+      "zh-CN": "乐天百货釜山总店·B1 The Wave",
+      "zh-TW": "樂天百貨釜山總店・B1 The Wave"
+    },
+    "UGG 3층 본매장 문의 · 팝업은 B1": {
+      "en": "UGG 3F shop inquiries · pop-up on B1",
+      "ja": "UGG 3階店舗 問い合わせ / ポップアップはB1",
+      "zh-CN": "UGG 3层门店咨询·快闪位于B1",
+      "zh-TW": "UGG 3樓門市諮詢・快閃位於B1"
+    },
+    "클래식 숏 크레센트 Classic Short Crescent": {
+      "en": "UGG Classic Short Crescent",
+      "ja": "UGG Classic Short Crescent",
+      "zh-CN": "UGG Classic Short Crescent",
+      "zh-TW": "UGG Classic Short Crescent"
+    },
+    "정가 318,000원 · 행사 수량 50족 한정 · 현재 잔여 미확인": {
+      "en": "Original KRW 318,000; 50 pairs advertised; remaining stock unverified",
+      "ja": "通常価格318,000ウォン / 50足限定案内 / 残数未確認",
+      "zh-CN": "原价318,000韩元；活动限50双；当前库存未确认",
+      "zh-TW": "原價318,000韓元；活動限50雙；目前庫存未確認"
+    },
+    "159,000원": {
+      "en": "KRW 159,000",
+      "ja": "159,000ウォン",
+      "zh-CN": "159,000韩元",
+      "zh-TW": "159,000韓元"
+    },
+    "엘리아 슬립온 Elea Slip-On": {
+      "en": "UGG Elea Slip-On",
+      "ja": "UGG Elea Slip-On",
+      "zh-CN": "UGG Elea Slip-On",
+      "zh-TW": "UGG Elea Slip-On"
+    },
+    "정가 228,000원 · 행사 수량 50족 한정 · 현재 잔여 미확인": {
+      "en": "Original KRW 228,000; 50 pairs advertised; remaining stock unverified",
+      "ja": "通常価格228,000ウォン / 50足限定案内 / 残数未確認",
+      "zh-CN": "原价228,000韩元；活动限50双；当前库存未确认",
+      "zh-TW": "原價228,000韓元；活動限50雙；目前庫存未確認"
+    },
+    "114,000원": {
+      "en": "KRW 114,000",
+      "ja": "114,000ウォン",
+      "zh-CN": "114,000韩元",
+      "zh-TW": "114,000韓元"
+    },
+    "클래식 미니 헤리티지": {
+      "en": "UGG Classic Mini Heritage",
+      "ja": "UGG Classic Mini Heritage",
+      "zh-CN": "UGG Classic Mini Heritage",
+      "zh-TW": "UGG Classic Mini Heritage"
+    },
+    "358,000원": {
+      "en": "KRW 358,000",
+      "ja": "358,000ウォン",
+      "zh-CN": "358,000韩元",
+      "zh-TW": "358,000韓元"
+    },
+    "클래식 울트라 미니 플러프드": {
+      "en": "UGG Classic Ultra Mini Fluffed",
+      "ja": "UGG Classic Ultra Mini Fluffed",
+      "zh-CN": "UGG Classic Ultra Mini Fluffed",
+      "zh-TW": "UGG Classic Ultra Mini Fluffed"
+    },
+    "328,000원": {
+      "en": "KRW 328,000",
+      "ja": "328,000ウォン",
+      "zh-CN": "328,000韩元",
+      "zh-TW": "328,000韓元"
+    },
+    "클래식 미니 디퍼 레그워머": {
+      "en": "UGG Classic Mini Dipper Leg Warmer",
+      "ja": "UGG Classic Mini Dipper Leg Warmer",
+      "zh-CN": "UGG Classic Mini Dipper Leg Warmer",
+      "zh-TW": "UGG Classic Mini Dipper Leg Warmer"
+    },
+    "368,000원": {
+      "en": "KRW 368,000",
+      "ja": "368,000ウォン",
+      "zh-CN": "368,000韩元",
+      "zh-TW": "368,000韓元"
+    },
+    "아프레 시티 톨": {
+      "en": "UGG Après City Tall",
+      "ja": "UGG Après City Tall",
+      "zh-CN": "UGG Après City Tall",
+      "zh-TW": "UGG Après City Tall"
+    },
+    "558,000원": {
+      "en": "KRW 558,000",
+      "ja": "558,000ウォン",
+      "zh-CN": "558,000韩元",
+      "zh-TW": "558,000韓元"
+    },
+    "디스케트 헤리티지": {
+      "en": "UGG Disquette Heritage",
+      "ja": "UGG Disquette Heritage",
+      "zh-CN": "UGG Disquette Heritage",
+      "zh-TW": "UGG Disquette Heritage"
+    },
+    "278,000원": {
+      "en": "KRW 278,000",
+      "ja": "278,000ウォン",
+      "zh-CN": "278,000韩元",
+      "zh-TW": "278,000韓元"
+    },
+    "디스케트 슬링백 샬레": {
+      "en": "UGG Disquette Slingback Chalet",
+      "ja": "UGG Disquette Slingback Chalet",
+      "zh-CN": "UGG Disquette Slingback Chalet",
+      "zh-TW": "UGG Disquette Slingback Chalet"
+    },
+    "골든스타 에블리나 클로그": {
+      "en": "UGG Goldenstar Evelina Clog",
+      "ja": "UGG Goldenstar Evelina Clog",
+      "zh-CN": "UGG Goldenstar Evelina Clog",
+      "zh-TW": "UGG Goldenstar Evelina Clog"
+    },
+    "298,000원": {
+      "en": "KRW 298,000",
+      "ja": "298,000ウォン",
+      "zh-CN": "298,000韩元",
+      "zh-TW": "298,000韓元"
+    },
+    "코케트 스티치": {
+      "en": "UGG Coquette Stitch",
+      "ja": "UGG Coquette Stitch",
+      "zh-CN": "UGG Coquette Stitch",
+      "zh-TW": "UGG Coquette Stitch"
+    },
+    "258,000원": {
+      "en": "KRW 258,000",
+      "ja": "258,000ウォン",
+      "zh-CN": "258,000韩元",
+      "zh-TW": "258,000韓元"
+    },
+    "클래식 미니 가드 GTX": {
+      "en": "UGG Classic Mini Guard GTX",
+      "ja": "UGG Classic Mini Guard GTX",
+      "zh-CN": "UGG Classic Mini Guard GTX",
+      "zh-TW": "UGG Classic Mini Guard GTX"
+    },
+    "448,000원": {
+      "en": "KRW 448,000",
+      "ja": "448,000ウォン",
+      "zh-CN": "448,000韩元",
+      "zh-TW": "448,000韓元"
+    },
+    "타스만 가드 GTX": {
+      "en": "UGG Tasman Guard GTX",
+      "ja": "UGG Tasman Guard GTX",
+      "zh-CN": "UGG Tasman Guard GTX",
+      "zh-TW": "UGG Tasman Guard GTX"
+    },
+    "398,000원": {
+      "en": "KRW 398,000",
+      "ja": "398,000ウォン",
+      "zh-CN": "398,000韩元",
+      "zh-TW": "398,000韓元"
+    },
+    "타스만 아웃포스트": {
+      "en": "UGG Tasman Outpost",
+      "ja": "UGG Tasman Outpost",
+      "zh-CN": "UGG Tasman Outpost",
+      "zh-TW": "UGG Tasman Outpost"
+    },
+    "클래식 미니 아웃포스트": {
+      "en": "UGG Classic Mini Outpost",
+      "ja": "UGG Classic Mini Outpost",
+      "zh-CN": "UGG Classic Mini Outpost",
+      "zh-TW": "UGG Classic Mini Outpost"
+    },
+    "벅트부츠 · 맨즈 캠페인": {
+      "en": "UGG Bucked Boots (Men’s Campaign)",
+      "ja": "UGG Bucked Boots (Men’s Campaign)",
+      "zh-CN": "UGG Bucked Boots (Men’s Campaign)",
+      "zh-TW": "UGG Bucked Boots (Men’s Campaign)"
+    },
+    "458,000원": {
+      "en": "KRW 458,000",
+      "ja": "458,000ウォン",
+      "zh-CN": "458,000韩元",
+      "zh-TW": "458,000韓元"
+    },
+    "클래식 미니 엔랩": {
+      "en": "UGG Classic Mini Enwrap",
+      "ja": "UGG Classic Mini Enwrap",
+      "zh-CN": "UGG Classic Mini Enwrap",
+      "zh-TW": "UGG Classic Mini Enwrap"
+    },
+    "엔랩 클로그": {
+      "en": "UGG Enwrap Clog",
+      "ja": "UGG Enwrap Clog",
+      "zh-CN": "UGG Enwrap Clog",
+      "zh-TW": "UGG Enwrap Clog"
+    },
+    "318,000원": {
+      "en": "KRW 318,000",
+      "ja": "318,000ウォン",
+      "zh-CN": "318,000韩元",
+      "zh-TW": "318,000韓元"
+    },
+    "벅트 부츠 · 클래식 컬렉션": {
+      "en": "UGG Bucked Boots (Classic Collection)",
+      "ja": "UGG Bucked Boots (Classic Collection)",
+      "zh-CN": "UGG Bucked Boots (Classic Collection)",
+      "zh-TW": "UGG Bucked Boots (Classic Collection)"
+    },
+    "598,000원": {
+      "en": "KRW 598,000",
+      "ja": "598,000ウォン",
+      "zh-CN": "598,000韩元",
+      "zh-TW": "598,000韓元"
+    },
+    "벅트 클로그": {
+      "en": "UGG Bucked Clog",
+      "ja": "UGG Bucked Clog",
+      "zh-CN": "UGG Bucked Clog",
+      "zh-TW": "UGG Bucked Clog"
+    },
+    "클래식 숏 II": {
+      "en": "UGG Classic Short II",
+      "ja": "UGG Classic Short II",
+      "zh-CN": "UGG Classic Short II",
+      "zh-TW": "UGG Classic Short II"
+    },
+    "클래식 미니 II": {
+      "en": "UGG Classic Mini II",
+      "ja": "UGG Classic Mini II",
+      "zh-CN": "UGG Classic Mini II",
+      "zh-TW": "UGG Classic Mini II"
+    },
+    "클래식 울트라 미니 II": {
+      "en": "UGG Classic Ultra Mini II",
+      "ja": "UGG Classic Ultra Mini II",
+      "zh-CN": "UGG Classic Ultra Mini II",
+      "zh-TW": "UGG Classic Ultra Mini II"
+    },
+    "클래식 울트라 미니 플랫폼": {
+      "en": "UGG Classic Ultra Mini Platform",
+      "ja": "UGG Classic Ultra Mini Platform",
+      "zh-CN": "UGG Classic Ultra Mini Platform",
+      "zh-TW": "UGG Classic Ultra Mini Platform"
+    },
+    "타스만 II (여성/남성)": {
+      "en": "UGG Tasman II (Women / Men)",
+      "ja": "UGG Tasman II (Women / Men)",
+      "zh-CN": "UGG Tasman II (Women / Men)",
+      "zh-TW": "UGG Tasman II (Women / Men)"
+    },
+    "198,000원": {
+      "en": "KRW 198,000",
+      "ja": "198,000ウォン",
+      "zh-CN": "198,000韩元",
+      "zh-TW": "198,000韓元"
+    },
+    "SUBU 부산 팝업": {
+      "en": "SUBU Busan Pop-up",
+      "ja": "SUBU釜山ポップアップ",
+      "zh-CN": "SUBU釜山快闪",
+      "zh-TW": "SUBU釜山快閃"
+    },
+    "SUBU 센텀시티 팝업 · 공식 확인 필요": {
+      "en": "SUBU Centum City Pop-up · Official confirmation pending",
+      "ja": "SUBUセンタムシティ ポップアップ・公式確認待ち",
+      "zh-CN": "SUBU Centum City快闪·待官方确认",
+      "zh-TW": "SUBU Centum City快閃・待官方確認"
+    },
+    "보도에서 안내한 겨울 패딩 샌들 팝업입니다.": {
+      "en": "A reported pop-up for winter padded sandals.",
+      "ja": "報道で案内された冬用パデッドサンダルのポップアップです。",
+      "zh-CN": "媒体报道的冬季保暖凉鞋快闪店。",
+      "zh-TW": "媒體報導的冬季保暖涼鞋快閃店。"
+    },
+    "신세계 센텀시티몰 B1 · 보도 기준": {
+      "en": "Shinsegae Centum City Mall B1 · reported",
+      "ja": "新世界センタムシティモール B1（報道）",
+      "zh-CN": "新世界Centum City Mall B1·报道",
+      "zh-TW": "新世界Centum City Mall B1・報導"
+    },
+    "~2026.12.17 · 보도 기준, 시작일 미확인": {
+      "en": "Until 2026.12.17 · reported; opening date unverified",
+      "ja": "2026.12.17まで（報道）/ 開始日未確認",
+      "zh-CN": "截至2026.12.17·报道，开始日期未确认",
+      "zh-TW": "截至2026.12.17・報導，開始日期未確認"
+    },
+    "윈터 샌들": {
+      "en": "Winter Sandals",
+      "ja": "Winter Sandals",
+      "zh-CN": "Winter Sandals",
+      "zh-TW": "Winter Sandals"
+    },
+    "62,000원": {
+      "en": "KRW 62,000",
+      "ja": "62,000ウォン",
+      "zh-CN": "62,000韩元",
+      "zh-TW": "62,000韓元"
+    },
+    "뱀프": {
+      "en": "Vamp",
+      "ja": "Vamp",
+      "zh-CN": "Vamp",
+      "zh-TW": "Vamp"
+    },
+    "72,000원": {
+      "en": "KRW 72,000",
+      "ja": "72,000ウォン",
+      "zh-CN": "72,000韩元",
+      "zh-TW": "72,000韓元"
+    },
+    "뱀프 플랫폼": {
+      "en": "Vamp Platform",
+      "ja": "Vamp Platform",
+      "zh-CN": "Vamp Platform",
+      "zh-TW": "Vamp Platform"
+    },
+    "98,000원": {
+      "en": "KRW 98,000",
+      "ja": "98,000ウォン",
+      "zh-CN": "98,000韩元",
+      "zh-TW": "98,000韓元"
+    },
+    "크림 스노우 도트": {
+      "en": "Cream Snow Dot",
+      "ja": "Cream Snow Dot",
+      "zh-CN": "Cream Snow Dot",
+      "zh-TW": "Cream Snow Dot"
+    },
+    "65,000원": {
+      "en": "KRW 65,000",
+      "ja": "65,000ウォン",
+      "zh-CN": "65,000韩元",
+      "zh-TW": "65,000韓元"
+    },
+    "빈티지뮤지엄": {
+      "en": "Vintage Museum",
+      "ja": "Vintage Museum",
+      "zh-CN": "Vintage Museum",
+      "zh-TW": "Vintage Museum"
+    },
+    "빈티지뮤지엄 센텀시티 Pop-Up": {
+      "en": "Vintage Museum Centum City Pop-Up",
+      "ja": "Vintage Museum センタムシティ Pop-Up",
+      "zh-CN": "Vintage Museum Centum City快闪",
+      "zh-TW": "Vintage Museum Centum City快閃"
+    },
+    "캐릭터 인형과 생활 잡화를 선보이는 팝업입니다.": {
+      "en": "A pop-up featuring character plush toys and lifestyle accessories.",
+      "ja": "キャラクターのぬいぐるみと生活雑貨を扱うポップアップです。",
+      "zh-CN": "展示角色玩偶及生活杂货的快闪店。",
+      "zh-TW": "展示角色玩偶及生活雜貨的快閃店。"
+    },
+    "롯데백화점 센텀시티점 B2 본매장": {
+      "en": "Lotte Centum City Store · B2 shop",
+      "ja": "ロッテ百貨店センタムシティ店 B2店舗",
+      "zh-CN": "乐天百货Centum City店·B2门店",
+      "zh-TW": "樂天百貨Centum City店・B2門市"
+    },
+    "몬치치 동전지갑": {
+      "en": "Monchhichi coin purse",
+      "ja": "モンチッチ コインケース",
+      "zh-CN": "Monchhichi零钱包",
+      "zh-TW": "Monchhichi零錢包"
+    },
+    "22,000원": {
+      "en": "KRW 22,000",
+      "ja": "22,000ウォン",
+      "zh-CN": "22,000韩元",
+      "zh-TW": "22,000韓元"
+    },
+    "몬치치 키링": {
+      "en": "Monchhichi keyring",
+      "ja": "モンチッチ キーリング",
+      "zh-CN": "Monchhichi钥匙扣",
+      "zh-TW": "Monchhichi鑰匙圈"
+    },
+    "15,000원": {
+      "en": "KRW 15,000",
+      "ja": "15,000ウォン",
+      "zh-CN": "15,000韩元",
+      "zh-TW": "15,000韓元"
+    },
+    "키티 식기류": {
+      "en": "Hello Kitty tableware",
+      "ja": "ハローキティ 食器",
+      "zh-CN": "Hello Kitty餐具",
+      "zh-TW": "Hello Kitty餐具"
+    },
+    "8,000~18,000원": {
+      "en": "KRW 8,000–18,000",
+      "ja": "8,000～18,000ウォン",
+      "zh-CN": "8,000–18,000韩元",
+      "zh-TW": "8,000–18,000韓元"
+    },
+    "식기 종류별 가격 상이": {
+      "en": "Price varies by tableware item",
+      "ja": "食器の種類で価格が異なります",
+      "zh-CN": "不同餐具价格不同",
+      "zh-TW": "不同餐具價格不同"
+    },
+    "키티 인형": {
+      "en": "Hello Kitty plush toy",
+      "ja": "ハローキティ ぬいぐるみ",
+      "zh-CN": "Hello Kitty玩偶",
+      "zh-TW": "Hello Kitty玩偶"
+    },
+    "25,000원": {
+      "en": "KRW 25,000",
+      "ja": "25,000ウォン",
+      "zh-CN": "25,000韩元",
+      "zh-TW": "25,000韓元"
+    },
+    "산리오 헤어핀": {
+      "en": "Sanrio hairpin",
+      "ja": "サンリオ ヘアピン",
+      "zh-CN": "Sanrio发夹",
+      "zh-TW": "Sanrio髮夾"
+    },
+    "3,500원": {
+      "en": "KRW 3,500",
+      "ja": "3,500ウォン",
+      "zh-CN": "3,500韩元",
+      "zh-TW": "3,500韓元"
+    },
+    "호빵맨 인형": {
+      "en": "Anpanman plush toy",
+      "ja": "アンパンマン ぬいぐるみ",
+      "zh-CN": "面包超人玩偶",
+      "zh-TW": "麵包超人玩偶"
+    },
+    "아프리시테": {
+      "en": "APRICITÉ",
+      "ja": "APRICITÉ",
+      "zh-CN": "APRICITÉ",
+      "zh-TW": "APRICITÉ"
+    },
+    "아프리시테 센텀시티 팝업 · 공식 확인 필요": {
+      "en": "APRICITÉ Centum City Pop-up · Official confirmation pending",
+      "ja": "APRICITÉ センタムシティ ポップアップ・公式確認待ち",
+      "zh-CN": "APRICITÉ Centum City快闪·待官方确认",
+      "zh-TW": "APRICITÉ Centum City快閃・待官方確認"
+    },
+    "26FW Quiet Apricity 모피 컬렉션을 선보인다고 보도된 팝업입니다.": {
+      "en": "A reported pop-up for the 26FW Quiet Apricity fur collection.",
+      "ja": "26FW Quiet Apricityファーコレクションを紹介すると報道されたポップアップです。",
+      "zh-CN": "据报道展示26FW Quiet Apricity皮草系列的快闪店。",
+      "zh-TW": "據報導展示26FW Quiet Apricity皮草系列的快閃店。"
+    },
+    "롯데백화점 센텀시티점 1층 · 보도 기준": {
+      "en": "Lotte Centum City Store 1F · reported",
+      "ja": "ロッテ百貨店センタムシティ店 1階（報道）",
+      "zh-CN": "乐天百货Centum City店1层·报道",
+      "zh-TW": "樂天百貨Centum City店1樓・報導"
+    },
+    "브랜드 공개 업무전화 · 부산 팝업 직통 미확인": {
+      "en": "Brand business line · Busan pop-up direct line unverified",
+      "ja": "ブランド 業務窓口 / 釜山専用は未確認",
+      "zh-CN": "品牌公开业务电话·釜山活动专线未确认",
+      "zh-TW": "品牌公開業務電話・釜山活動專線未確認"
+    },
+    "보도상 최대 15% 구매 혜택과 구매 고객 키링 증정이 안내되어 있습니다. 대상 품목·중복·잔여 수량은 미확인입니다.": {
+      "en": "Reports advertise up to 15% off and a keyring for buyers. Eligible items, stacking and remaining stock are unverified.",
+      "ja": "報道では最大15%の購入特典と購入者へのキーリングを案内しています。対象品・併用・残数は未確認です。",
+      "zh-CN": "报道称最高可享15%优惠并赠购物钥匙扣，适用品项、叠加及剩余数量未确认。",
+      "zh-TW": "報導稱最高可享15%優惠並贈購物鑰匙圈，適用品項、疊加及剩餘數量未確認。"
+    },
+    "이루마 군 클럽데빌": {
+      "en": "Iruma-kun Club Devil",
+      "ja": "入間くん クラブデビル",
+      "zh-CN": "入间同学Club Devil",
+      "zh-TW": "入間同學Club Devil"
+    },
+    "악마에 입문했습니다! 이루마 군 「클럽★데빌」 부산 페어": {
+      "en": "Welcome to Demon School! Iruma-kun · Club Devil Busan Fair",
+      "ja": "魔入りました！入間くん「クラブ★デビル」釜山フェア",
+      "zh-CN": "入间同学入魔了！Club Devil釜山活动",
+      "zh-TW": "入間同學入魔了！Club Devil釜山活動"
+    },
+    "이루마 군 마피아 외전의 일러스트 굿즈와 구매 특전을 만나는 부산점 페어입니다.": {
+      "en": "An Animate Busan fair featuring Iruma-kun mafia spin-off merchandise and purchase gifts.",
+      "ja": "入間くんのマフィア外伝イラストグッズと購入特典を扱う釜山店フェアです。",
+      "zh-CN": "Animate釜山店举办的入间同学黑手党外传周边及购物特典活动。",
+      "zh-TW": "Animate釜山店舉辦的入間同學黑手黨外傳周邊及購物特典活動。"
+    },
+    "롯데백화점 부산본점 B1 애니메이트 부산점": {
+      "en": "Animate Busan · Lotte Busan Main Store B1",
+      "ja": "アニメイト釜山店 ロッテ百貨店釜山本店B1",
+      "zh-CN": "Animate釜山店·乐天百货釜山总店B1",
+      "zh-TW": "Animate釜山店・樂天百貨釜山總店B1"
+    },
+    "애니메이트 부산점 매장 문의": {
+      "en": "Animate Busan store inquiries",
+      "ja": "アニメイト釜山店 問い合わせ",
+      "zh-CN": "Animate釜山店咨询",
+      "zh-TW": "Animate釜山店諮詢"
+    },
+    "대상 상품 실결제 15,000원당 명함풍 카드 전 6종 중 1장을 랜덤 증정합니다. 종류 선택은 불가하며 특전 소진 시 종료됩니다. 티켓·쿠지는 제외되며 배송비·수수료는 구매 기준에 포함되지 않습니다.": {
+      "en": "Receive one random card from six designs per KRW 15,000 of eligible purchases actually paid. Design selection is unavailable; gifts end when stock runs out. Tickets, lottery goods, shipping and fees do not count.",
+      "ja": "対象商品の実決済15,000ウォンごとに全6種のカードをランダムで1枚進呈。絵柄は選べず、なくなり次第終了。チケット・くじ・送料・手数料は対象外です。",
+      "zh-CN": "指定商品实付每满15,000韩元随机赠6款名片卡中的1张，不可选款，送完即止；票券、抽选商品、运费及手续费不计入。",
+      "zh-TW": "指定商品實付每滿15,000韓元隨機贈6款名片卡中的1張，不可選款，送完即止；票券、抽選商品、運費及手續費不計入。"
+    },
+    "특전 양도·전매 금지": {
+      "en": "No gift transfers or resale",
+      "ja": "特典の譲渡・転売禁止",
+      "zh-CN": "特典禁止转让或转卖",
+      "zh-TW": "特典禁止轉讓或轉賣"
+    },
+    "이벤트 특전·경품 등의 제3자 양도와 경매 등 전매는 금지됩니다.": {
+      "en": "Event gifts and prizes may not be transferred to others or resold, including at auction.",
+      "ja": "イベント特典や景品の第三者への譲渡、オークション等での転売は禁止されています。",
+      "zh-CN": "活动特典及奖品不得转让他人或通过拍卖等方式转卖。",
+      "zh-TW": "活動特典及獎品不得轉讓他人或透過拍賣等方式轉賣。"
+    },
+    "호빵맨 겨울빵학": {
+      "en": "Anpanman Winter Bread Academy",
+      "ja": "アンパンマン 冬のパン学",
+      "zh-CN": "面包超人冬日面包学堂",
+      "zh-TW": "麵包超人冬日麵包學堂"
+    },
+    "호빵맨의 겨울빵학 in BUSAN": {
+      "en": "Anpanman Winter Bread Academy in BUSAN",
+      "ja": "アンパンマン 冬のパン学 in BUSAN",
+      "zh-CN": "面包超人冬日面包学堂in BUSAN",
+      "zh-TW": "麵包超人冬日麵包學堂in BUSAN"
+    },
+    "호빵맨 캐릭터 한정 굿즈와 이벤트를 만나는 겨울 팝업입니다.": {
+      "en": "A winter pop-up featuring limited Anpanman merchandise and activities.",
+      "ja": "アンパンマンの限定グッズとイベントを楽しむ冬のポップアップです。",
+      "zh-CN": "展示面包超人限定周边及活动的冬季快闪店。",
+      "zh-TW": "展示麵包超人限定周邊及活動的冬季快閃店。"
+    },
+    "삼정타워 7층": {
+      "en": "Samjung Tower · 7F",
+      "ja": "サムジョンタワー7階",
+      "zh-CN": "Samjung Tower·7层",
+      "zh-TW": "Samjung Tower・7樓"
+    },
+    "삼정타워 시설 대표 · 행사 직통 미확인": {
+      "en": "Samjung Tower main line · event direct line unverified",
+      "ja": "サムジョンタワー 代表 / 専用窓口は未確認",
+      "zh-CN": "Samjung Tower总机·活动专线未确认",
+      "zh-TW": "Samjung Tower總機・活動專線未確認"
+    },
+    "폴뮤지엄": {
+      "en": "Paul Museum",
+      "ja": "Paul Museum",
+      "zh-CN": "Paul Museum",
+      "zh-TW": "Paul Museum"
+    },
+    "폴뮤지엄 POP-UP STORE": {
+      "en": "Paul Museum POP-UP STORE",
+      "ja": "Paul Museum POP-UP STORE",
+      "zh-CN": "Paul Museum快闪店",
+      "zh-TW": "Paul Museum快閃店"
+    },
+    "밍크 베스트와 재킷을 선보이는 모피 브랜드 팝업입니다.": {
+      "en": "A fur brand pop-up featuring mink vests and jackets.",
+      "ja": "ミンクのベストやジャケットを扱うファーブランドのポップアップです。",
+      "zh-CN": "展示水貂背心及外套的皮草品牌快闪店。",
+      "zh-TW": "展示水貂背心及外套的皮草品牌快閃店。"
+    },
+    "롯데백화점 부산본점 3층 특설행사장": {
+      "en": "Lotte Busan Main Store · 3F special event area",
+      "ja": "ロッテ百貨店釜山本店 3階特設会場",
+      "zh-CN": "乐天百货釜山总店·3层特设活动区",
+      "zh-TW": "樂天百貨釜山總店・3樓特設活動區"
+    },
+    "공식 공지의 파이너스뮤지엄 매장 문의": {
+      "en": "Finers Museum shop inquiries listed in the official notice",
+      "ja": "公式案内の Finers Museum 店舗問い合わせ",
+      "zh-CN": "官方公告所列Finers Museum门店咨询",
+      "zh-TW": "官方公告所列Finers Museum門市諮詢"
+    },
+    "밍크베스트-코르티": {
+      "en": "Mink Vest Corti",
+      "ja": "Mink Vest Corti",
+      "zh-CN": "Mink Vest Corti",
+      "zh-TW": "Mink Vest Corti"
+    },
+    "정가 1,690,000원": {
+      "en": "Original KRW 1,690,000",
+      "ja": "通常価格1,690,000ウォン",
+      "zh-CN": "原价1,690,000韩元",
+      "zh-TW": "原價1,690,000韓元"
+    },
+    "699,000원": {
+      "en": "KRW 699,000",
+      "ja": "699,000ウォン",
+      "zh-CN": "699,000韩元",
+      "zh-TW": "699,000韓元"
+    },
+    "밍크베스트-베나": {
+      "en": "Mink Vest Bena",
+      "ja": "Mink Vest Bena",
+      "zh-CN": "Mink Vest Bena",
+      "zh-TW": "Mink Vest Bena"
+    },
+    "정가 1,000,000원": {
+      "en": "Original KRW 1,000,000",
+      "ja": "通常価格1,000,000ウォン",
+      "zh-CN": "原价1,000,000韩元",
+      "zh-TW": "原價1,000,000韓元"
+    },
+    "299,000원": {
+      "en": "KRW 299,000",
+      "ja": "299,000ウォン",
+      "zh-CN": "299,000韩元",
+      "zh-TW": "299,000韓元"
+    },
+    "밍크베스트-아펠리": {
+      "en": "Mink Vest Apelli",
+      "ja": "Mink Vest Apelli",
+      "zh-CN": "Mink Vest Apelli",
+      "zh-TW": "Mink Vest Apelli"
+    },
+    "정가 1,650,000원": {
+      "en": "Original KRW 1,650,000",
+      "ja": "通常価格1,650,000ウォン",
+      "zh-CN": "原价1,650,000韩元",
+      "zh-TW": "原價1,650,000韓元"
+    },
+    "659,000원": {
+      "en": "KRW 659,000",
+      "ja": "659,000ウォン",
+      "zh-CN": "659,000韩元",
+      "zh-TW": "659,000韓元"
+    },
+    "밍크재킷-아르헨": {
+      "en": "Mink Jacket Argen",
+      "ja": "Mink Jacket Argen",
+      "zh-CN": "Mink Jacket Argen",
+      "zh-TW": "Mink Jacket Argen"
+    },
+    "정가 6,690,000원": {
+      "en": "Original KRW 6,690,000",
+      "ja": "通常価格6,690,000ウォン",
+      "zh-CN": "原价6,690,000韩元",
+      "zh-TW": "原價6,690,000韓元"
+    },
+    "1,990,000원": {
+      "en": "KRW 1,990,000",
+      "ja": "1,990,000ウォン",
+      "zh-CN": "1,990,000韩元",
+      "zh-TW": "1,990,000韓元"
+    },
+    "밍크재킷-미뉴엣": {
+      "en": "Mink Jacket Minuet",
+      "ja": "Mink Jacket Minuet",
+      "zh-CN": "Mink Jacket Minuet",
+      "zh-TW": "Mink Jacket Minuet"
+    },
+    "정가 4,990,000원": {
+      "en": "Original KRW 4,990,000",
+      "ja": "通常価格4,990,000ウォン",
+      "zh-CN": "原价4,990,000韩元",
+      "zh-TW": "原價4,990,000韓元"
+    },
+    "1,497,000원": {
+      "en": "KRW 1,497,000",
+      "ja": "1,497,000ウォン",
+      "zh-CN": "1,497,000韩元",
+      "zh-TW": "1,497,000韓元"
+    },
+    "밍크재킷": {
+      "en": "Mink Jacket",
+      "ja": "Mink Jacket",
+      "zh-CN": "Mink Jacket",
+      "zh-TW": "Mink Jacket"
+    },
+    "정가 6,600,000원": {
+      "en": "Original KRW 6,600,000",
+      "ja": "通常価格6,600,000ウォン",
+      "zh-CN": "原价6,600,000韩元",
+      "zh-TW": "原價6,600,000韓元"
+    },
+    "1,980,000원": {
+      "en": "KRW 1,980,000",
+      "ja": "1,980,000ウォン",
+      "zh-CN": "1,980,000韩元",
+      "zh-TW": "1,980,000韓元"
+    },
+    "타네무라 아리나 카페": {
+      "en": "Arina Tanemura Cafe",
+      "ja": "種村有菜カフェ",
+      "zh-CN": "种村有菜咖啡厅",
+      "zh-TW": "種村有菜咖啡廳"
+    },
+    "타네무라 아리나 30주년 × 애니메이트 카페 부산점": {
+      "en": "Arina Tanemura 30th Anniversary × Animate Cafe Busan",
+      "ja": "種村有菜30周年 × アニメイトカフェ釜山店",
+      "zh-CN": "种村有菜30周年×Animate Cafe釜山店",
+      "zh-TW": "種村有菜30週年×Animate Cafe釜山店"
+    },
+    "작가 데뷔 30주년을 기념한 콜라보 메뉴·굿즈·특전 행사입니다.": {
+      "en": "A cafe collaboration with menus, merchandise and gifts celebrating the artist’s 30th anniversary.",
+      "ja": "作家デビュー30周年を記念したコラボメニュー、グッズ、特典のイベントです。",
+      "zh-CN": "纪念作者出道30周年的联名餐饮、周边及特典活动。",
+      "zh-TW": "紀念作者出道30週年的聯名餐飲、周邊及特典活動。"
+    },
+    "롯데백화점 부산본점 B1 애니메이트 카페 부산점": {
+      "en": "Animate Cafe Busan · Lotte Busan Main Store B1",
+      "ja": "アニメイトカフェ釜山店 ロッテ百貨店釜山本店B1",
+      "zh-CN": "Animate Cafe釜山店·乐天百货釜山总店B1",
+      "zh-TW": "Animate Cafe釜山店・樂天百貨釜山總店B1"
+    },
+    "애니메이트 카페 부산점 매장 문의": {
+      "en": "Animate Cafe Busan store inquiries",
+      "ja": "アニメイトカフェ釜山店 問い合わせ",
+      "zh-CN": "Animate Cafe釜山店咨询",
+      "zh-TW": "Animate Cafe釜山店諮詢"
+    },
+    "월–목 · 카페 일반 영업시간": {
+      "en": "Mon–Thu · general cafe hours",
+      "ja": "月～木・カフェ一般営業時間",
+      "zh-CN": "周一至周四·咖啡厅一般营业时间",
+      "zh-TW": "週一至週四・咖啡廳一般營業時間"
+    },
+    "금–일·공휴일 · 카페 일반 영업시간": {
+      "en": "Fri–Sun & holidays · general cafe hours",
+      "ja": "金～日・祝日・カフェ一般営業時間",
+      "zh-CN": "周五至周日及节假日·咖啡厅一般营业时间",
+      "zh-TW": "週五至週日及假日・咖啡廳一般營業時間"
+    },
+    "굿즈 단독 구매 불가": {
+      "en": "No merchandise-only purchases",
+      "ja": "グッズのみの購入不可",
+      "zh-CN": "不可单独购买周边",
+      "zh-TW": "不可單獨購買周邊"
+    },
+    "굿즈 구매 시 드링크 또는 디저트 메뉴를 함께 구매해야 합니다. 혼잡 시 매장 배포 이용권이 필요할 수 있습니다.": {
+      "en": "Merchandise purchases require a drink or dessert order. During busy periods, a store-issued admission ticket may be needed.",
+      "ja": "グッズ購入にはドリンクまたはデザートの注文が必要です。混雑時は店舗配布の利用券が必要になる場合があります。",
+      "zh-CN": "购买周边时须同时购买饮料或甜点，繁忙时可能需领取门店发放的入场券。",
+      "zh-TW": "購買周邊時須同時購買飲料或甜點，繁忙時可能需領取門市發放的入場券。"
+    },
+    "신풍괴도 잔느 · 바다가 정한 나의 숙명": {
+      "en": "Kamikaze Kaito Jeanne · My Destiny",
+      "ja": "Kamikaze Kaito Jeanne · My Destiny",
+      "zh-CN": "Kamikaze Kaito Jeanne · My Destiny",
+      "zh-TW": "Kamikaze Kaito Jeanne · My Destiny"
+    },
+    "7,000원": {
+      "en": "KRW 7,000",
+      "ja": "7,000ウォン",
+      "zh-CN": "7,000韩元",
+      "zh-TW": "7,000韓元"
+    },
+    "신풍괴도 잔느 · 순수한 마음": {
+      "en": "Kamikaze Kaito Jeanne · Pure Heart",
+      "ja": "Kamikaze Kaito Jeanne · Pure Heart",
+      "zh-CN": "Kamikaze Kaito Jeanne · Pure Heart",
+      "zh-TW": "Kamikaze Kaito Jeanne · Pure Heart"
+    },
+    "신풍괴도 잔느 · 세인트 러버즈의 부적 드링크": {
+      "en": "Kamikaze Kaito Jeanne · Saint Lovers Charm Drink",
+      "ja": "Kamikaze Kaito Jeanne · Saint Lovers Charm Drink",
+      "zh-CN": "Kamikaze Kaito Jeanne · Saint Lovers Charm Drink",
+      "zh-TW": "Kamikaze Kaito Jeanne · Saint Lovers Charm Drink"
+    },
+    "달빛천사 · New Future": {
+      "en": "Full Moon · New Future",
+      "ja": "Full Moon · New Future",
+      "zh-CN": "Full Moon · New Future",
+      "zh-TW": "Full Moon · New Future"
+    },
+    "달빛천사 · 밀크쉐이크☆레모네이드": {
+      "en": "Full Moon · Milkshake Lemonade",
+      "ja": "Full Moon · Milkshake Lemonade",
+      "zh-CN": "Full Moon · Milkshake Lemonade",
+      "zh-TW": "Full Moon · Milkshake Lemonade"
+    },
+    "달빛천사 · 에이치의 카페라테": {
+      "en": "Full Moon · Eichi Cafe Latte",
+      "ja": "Full Moon · Eichi Cafe Latte",
+      "zh-CN": "Full Moon · Eichi Cafe Latte",
+      "zh-TW": "Full Moon · Eichi Cafe Latte"
+    },
+    "신사동맹 Cross · THE HAPPY END": {
+      "en": "The Gentlemen’s Alliance Cross · THE HAPPY END",
+      "ja": "The Gentlemen’s Alliance Cross · THE HAPPY END",
+      "zh-CN": "The Gentlemen’s Alliance Cross · THE HAPPY END",
+      "zh-TW": "The Gentlemen’s Alliance Cross · THE HAPPY END"
+    },
+    "사쿠라공주 전설 · 목숨보다 소중한 것": {
+      "en": "Sakura Hime · More Precious Than Life",
+      "ja": "Sakura Hime · More Precious Than Life",
+      "zh-CN": "Sakura Hime · More Precious Than Life",
+      "zh-TW": "Sakura Hime · More Precious Than Life"
+    },
+    "달빛천사 · 미츠키와 타쿠토의 안미츠 파르페": {
+      "en": "Full Moon · Mitsuki & Takuto Anmitsu Parfait",
+      "ja": "Full Moon · Mitsuki & Takuto Anmitsu Parfait",
+      "zh-CN": "Full Moon · Mitsuki & Takuto Anmitsu Parfait",
+      "zh-TW": "Full Moon · Mitsuki & Takuto Anmitsu Parfait"
+    },
+    "10,500원": {
+      "en": "KRW 10,500",
+      "ja": "10,500ウォン",
+      "zh-CN": "10,500韩元",
+      "zh-TW": "10,500韓元"
+    },
+    "신풍괴도 잔느 · 남자의 약속♡핫케이크": {
+      "en": "Kamikaze Kaito Jeanne · Promise Pancakes",
+      "ja": "Kamikaze Kaito Jeanne · Promise Pancakes",
+      "zh-CN": "Kamikaze Kaito Jeanne · Promise Pancakes",
+      "zh-TW": "Kamikaze Kaito Jeanne · Promise Pancakes"
+    },
+    "11,000원": {
+      "en": "KRW 11,000",
+      "ja": "11,000ウォン",
+      "zh-CN": "11,000韩元",
+      "zh-TW": "11,000韓元"
+    },
+    "Arina’s Milky Way Plate☆": {
+      "en": "Arina’s Milky Way Plate☆",
+      "ja": "Arina’s Milky Way Plate☆",
+      "zh-CN": "Arina’s Milky Way Plate☆",
+      "zh-TW": "Arina’s Milky Way Plate☆"
+    },
+    "12,000원": {
+      "en": "KRW 12,000",
+      "ja": "12,000ウォン",
+      "zh-CN": "12,000韩元",
+      "zh-TW": "12,000韓元"
+    },
+    "콜라보 메뉴 11종": {
+      "en": "11 collaboration menu items",
+      "ja": "コラボメニュー11種",
+      "zh-CN": "11款联名餐饮",
+      "zh-TW": "11款聯名餐飲"
+    },
+    "아크릴 스탠드 · 전 8종": {
+      "en": "Acrylic Stand · 8 designs",
+      "ja": "Acrylic Stand · 8 designs",
+      "zh-CN": "Acrylic Stand · 8 designs",
+      "zh-TW": "Acrylic Stand · 8 designs"
+    },
+    "30,000원": {
+      "en": "KRW 30,000",
+      "ja": "30,000ウォン",
+      "zh-CN": "30,000韩元",
+      "zh-TW": "30,000韓元"
+    },
+    "CoLotta HERO ver. · 랜덤 8종": {
+      "en": "CoLotta HERO ver. · 8 random designs",
+      "ja": "CoLotta HERO ver. · 8 random designs",
+      "zh-CN": "CoLotta HERO ver. · 8 random designs",
+      "zh-TW": "CoLotta HERO ver. · 8 random designs"
+    },
+    "13,500원": {
+      "en": "KRW 13,500",
+      "ja": "13,500ウォン",
+      "zh-CN": "13,500韩元",
+      "zh-TW": "13,500韓元"
+    },
+    "CoLotta Title MIX ver. · 랜덤 8종": {
+      "en": "CoLotta Title MIX ver. · 8 random designs",
+      "ja": "CoLotta Title MIX ver. · 8 random designs",
+      "zh-CN": "CoLotta Title MIX ver. · 8 random designs",
+      "zh-TW": "CoLotta Title MIX ver. · 8 random designs"
+    },
+    "캔뱃지 · 랜덤 8종": {
+      "en": "Can Badge · 8 random designs",
+      "ja": "Can Badge · 8 random designs",
+      "zh-CN": "Can Badge · 8 random designs",
+      "zh-TW": "Can Badge · 8 random designs"
+    },
+    "8,300원": {
+      "en": "KRW 8,300",
+      "ja": "8,300ウォン",
+      "zh-CN": "8,300韩元",
+      "zh-TW": "8,300韓元"
+    },
+    "명대사 스티커 2매 세트 · 랜덤 8종": {
+      "en": "Quote Sticker 2-pack · 8 random designs",
+      "ja": "Quote Sticker 2-pack · 8 random designs",
+      "zh-CN": "Quote Sticker 2-pack · 8 random designs",
+      "zh-TW": "Quote Sticker 2-pack · 8 random designs"
+    },
+    "11,300원": {
+      "en": "KRW 11,300",
+      "ja": "11,300ウォン",
+      "zh-CN": "11,300韩元",
+      "zh-TW": "11,300韓元"
+    },
+    "포트레이트 A4 · 랜덤 13종": {
+      "en": "A4 Portrait · 13 random designs",
+      "ja": "A4 Portrait · 13 random designs",
+      "zh-CN": "A4 Portrait · 13 random designs",
+      "zh-TW": "A4 Portrait · 13 random designs"
+    },
+    "아크릴 비주얼 패널 A5": {
+      "en": "A5 Acrylic Visual Panel",
+      "ja": "A5 Acrylic Visual Panel",
+      "zh-CN": "A5 Acrylic Visual Panel",
+      "zh-TW": "A5 Acrylic Visual Panel"
+    },
+    "45,000원": {
+      "en": "KRW 45,000",
+      "ja": "45,000ウォン",
+      "zh-CN": "45,000韩元",
+      "zh-TW": "45,000韓元"
+    },
+    "메뉴 구매 시 추가 아크릴 코스터": {
+      "en": "Acrylic Coaster Add-on with Menu Purchase",
+      "ja": "Acrylic Coaster Add-on with Menu Purchase",
+      "zh-CN": "Acrylic Coaster Add-on with Menu Purchase",
+      "zh-TW": "Acrylic Coaster Add-on with Menu Purchase"
+    },
+    "7,500원": {
+      "en": "KRW 7,500",
+      "ja": "7,500ウォン",
+      "zh-CN": "7,500韩元",
+      "zh-TW": "7,500韓元"
+    },
+    "콜라보 굿즈·유상 추가 상품": {
+      "en": "Collaboration goods & paid add-ons",
+      "ja": "コラボグッズ・有料追加商品",
+      "zh-CN": "联名周边及付费加购品",
+      "zh-TW": "聯名周邊及付費加購品"
+    },
+    "메뉴 1개 구매 시 종이 코스터 전 16종 중 랜덤 1종 증정. 히어로 8종 또는 히로인 8종 그룹을 선택한 뒤 해당 그룹에서 랜덤 증정합니다.": {
+      "en": "Each menu purchase includes one random paper coaster. Choose the hero or heroine group of eight designs; the design within that group is random.",
+      "ja": "メニュー1点につき紙コースターをランダムで1枚進呈。ヒーロー8種かヒロイン8種のグループを選び、絵柄はランダムです。",
+      "zh-CN": "每购买1份餐饮随机赠纸杯垫1款，可选英雄或女主角组各8款，组内随机。",
+      "zh-TW": "每購買1份餐飲隨機贈紙杯墊1款，可選英雄或女主角組各8款，組內隨機。"
+    },
+    "Milky Way Plate 구매 시 데코픽 전 8종 중 1종을 랜덤 증정합니다.": {
+      "en": "A Milky Way Plate purchase includes one random decorative pick from eight designs.",
+      "ja": "Milky Way Plate購入で全8種のデコピックをランダムで1枚進呈します。",
+      "zh-CN": "购买Milky Way Plate随机赠8款装饰签中的1款。",
+      "zh-TW": "購買Milky Way Plate隨機贈8款裝飾籤中的1款。"
+    },
+    "메뉴 구매 시 한국 한정 포토카드 전 8종 중 랜덤 1장. 당일 영수증 기준 1인 1일 1회이며 여러 영수증으로 중복 수령할 수 없습니다. 재고 소진 시 종료됩니다.": {
+      "en": "Menu buyers receive one random Korea-exclusive photo card from eight designs. Limited to once per person per day using a same-day receipt; multiple receipts do not permit duplicate claims. While stocks last.",
+      "ja": "メニュー購入で韓国限定フォトカード全8種からランダム1枚。当日レシートで1人1日1回、複数レシートによる重複受取不可。在庫限りです。",
+      "zh-CN": "购买餐饮随机赠8款韩国限定照片卡中的1张，凭当日小票每人每天限领1次，不可用多张小票重复领取，送完即止。",
+      "zh-TW": "購買餐飲隨機贈8款韓國限定照片卡中的1張，憑當日收據每人每天限領1次，不可用多張收據重複領取，送完即止。"
+    },
+    "콜라보 메뉴·상품 구매 20,000원당 스탬프 1개. 10개를 모으면 히어로 8종 또는 히로인 8종 코스터 세트 중 한 그룹을 선택해 교환합니다.": {
+      "en": "Earn one stamp per KRW 20,000 in collaboration menu and merchandise purchases. Ten stamps can be exchanged for an eight-coaster hero or heroine set of your choice.",
+      "ja": "コラボメニュー・商品20,000ウォンごとにスタンプ1個。10個でヒーローかヒロインの8種セットを選んで交換できます。",
+      "zh-CN": "联名餐饮及周边每满20,000韩元获1枚印章，集满10枚可选择英雄或女主角8款杯垫套装兑换。",
+      "zh-TW": "聯名餐飲及周邊每滿20,000韓元獲1枚印章，集滿10枚可選擇英雄或女主角8款杯墊套裝兌換。"
+    },
+    "스탬프 카드는 본인만 사용하며 홍대·부산 양 점포 합산 가능합니다. 수령은 당일 1일 1회이고, 사용한 카드는 매장에서 회수합니다. 재고 소진 시 종료됩니다.": {
+      "en": "Stamp cards are personal and stamps from Hongdae and Busan may be combined. Redemption is limited to once per day; used cards are collected by the store. While stocks last.",
+      "ja": "スタンプカードは本人のみ使用可で、弘大・釜山両店の合算が可能。受取は当日1日1回で使用済みカードは回収します。在庫限りです。",
+      "zh-CN": "集章卡仅限本人使用，可合并弘大及釜山两店印章，每日限兑换1次，使用后由门店回收，送完即止。",
+      "zh-TW": "集章卡僅限本人使用，可合併弘大及釜山兩店印章，每日限兌換1次，使用後由門市回收，送完即止。"
+    },
+    "콜라보 메뉴·상품 구매 50,000원당 추첨권 1장. 미니 등신대 전 8종 중 랜덤 당첨이며 캐릭터 선택은 불가합니다. 경품은 당첨 매장에서만 수령합니다.": {
+      "en": "Receive one lottery entry per KRW 50,000 spent on collaboration menus and goods. Prizes are random mini standees from eight designs; character selection is unavailable. Collect prizes only at the winning store.",
+      "ja": "コラボメニュー・商品50,000ウォンごとに抽選券1枚。ミニスタンディ全8種からランダム当選でキャラクター選択不可。景品は当選店舗でのみ受取可能です。",
+      "zh-CN": "联名餐饮及周边每满50,000韩元获1张抽奖券，随机抽取8款迷你立牌，不可选角色，奖品仅限在中奖门店领取。",
+      "zh-TW": "聯名餐飲及周邊每滿50,000韓元獲1張抽獎券，隨機抽取8款迷你立牌，不可選角色，獎品僅限在中獎門市領取。"
+    }
+  },
+  "assets": {
+    "popup14-holiday.webp": "holiday-poster.webp",
+    "popup14-ugg.jpg": "ugg-poster.jpg",
+    "popup14-vintage.jpg": "vintage-poster.jpg",
+    "popup14-iruma.jpeg": "iruma-poster.jpeg",
+    "popup14-paul.jpg": "paul-poster.jpg",
+    "popup14-arina.jpg": "cafe-0-1.jpg"
+  },
+  "held": {
+    "no": 24,
+    "id": "oura-busan-candidate-202610",
+    "name": "오우라 링 5 부산본점 팝업 후보 (원 목록 OWLARLING5)",
+    "kind": "secondary",
+    "url": "https://now.nemoneai.com/posts/14214",
+    "official_url": "https://www.lotteon.com/p/display/planV2/planDetail/123665?ch_dtl_no=1064924&mall_no=2",
+    "conflict_url": "https://www.etnews.com/20261120000056",
+    "reason": "원 후보 시작일 10/13과 오픈 보도 10/22 불일치. 11/20 부산 포함 상설 매장 전환 보도가 있으며 블랙프라이데이 할인은 12/1 종료로 요청 기간 12/5~31 밖이다. 12월 한정 팝업으로 확정할 공식 근거가 없어 공개 입력 보류."
+  },
+  "research_dir": "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261125_50개후보_누락팝업",
+  "documents": [
+    "13_shinsegae-centum-holiday-2026_리서치.md",
+    "14_patiscrew-busan-202611_리서치.md",
+    "17_ugg-wonyoung-busan-202610_리서치.md",
+    "18_subu-centum-2026_리서치.md",
+    "19_vintagemuseum-centum-202609_리서치.md",
+    "20_apricite-centum-202611_리서치.md",
+    "21_iruma-club-devil-busan-202611_리서치.md",
+    "22_anpanman-winter-busan-202612_리서치.md",
+    "25_paulmuseum-busan-202611_리서치.md",
+    "26_arina-animatecafe-busan-202611_리서치.md",
+    "24_오우라링5_일정충돌_보류_리서치.md"
+  ]
+}

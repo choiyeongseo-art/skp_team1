@@ -1,0 +1,185 @@
+[
+  {
+    "width": 320,
+    "counts": {
+      "cards": 44,
+      "catalog": 64,
+      "venues": 69,
+      "removed": []
+    },
+    "cardImage": {
+      "src": "assets/banners/home-20261105/sunny-wool-official-20261127.jpg",
+      "width": 750,
+      "height": 750
+    },
+    "sections": [
+      "intro",
+      "visit",
+      "location",
+      "admission",
+      "content",
+      "products",
+      "benefits",
+      "international",
+      "trust"
+    ],
+    "programs": 1,
+    "benefits": 1,
+    "products": 6,
+    "images": [
+      {
+        "src": "assets/banners/home-20261105/sunny-wool-official-20261127.jpg",
+        "width": 750
+      },
+      {
+        "src": "assets/events/sunny-wool-20261127/product-1.jpg",
+        "width": 670
+      },
+      {
+        "src": "assets/events/sunny-wool-20261127/product-2.jpg",
+        "width": 670
+      },
+      {
+        "src": "assets/events/sunny-wool-20261127/product-3.jpg",
+        "width": 670
+      },
+      {
+        "src": "assets/events/sunny-wool-20261127/product-4.jpg",
+        "width": 670
+      },
+      {
+        "src": "assets/events/sunny-wool-20261127/product-5.jpg",
+        "width": 670
+      },
+      {
+        "src": "assets/events/sunny-wool-20261127/product-6.jpg",
+        "width": 670
+      }
+    ],
+    "summary": "방문 요약\n기간\n2026.11.06 — 2026.12.10\n장소\n롯데백화점 센텀시티점 B1 더스테이지 행사장\n예약\n미확인\n입장료\n미확인\n휴점일\n미확인",
+    "overflow": false,
+    "pageErrors": []
+  },
+  {
+    "width": 390,
+    "counts": {
+      "cards": 44,
+      "catalog": 64,
+      "venues": 69,
+      "removed": []
+    },
+    "cardImage": {
+      "src": "assets/banners/home-20261105/sunny-wool-official-20261127.jpg",
+      "width": 750,
+      "height": 750
+    },
+    "sections": [
+      "intro",
+      "visit",
+      "location",
+      "admission",
+      "content",
+      "products",
+      "benefits",
+      "international",
+      "trust"
+    ],
+    "programs": 1,
+    "benefits": 1,
+    "products": 6,
+    "images": [
+      {
+        "src": "assets/banners/home-20261105/sunny-wool-official-20261127.jpg",
+        "width": 750
+      },
+      {
+        "src": "assets/events/sunny-wool-20261127/product-1.jpg",
+        "width": 670
+      },
+      {
+        "src": "assets/events/sunny-wool-20261127/product-2.jpg",
+        "width": 670
+      },
+      {
+        "src": "assets/events/sunny-wool-20261127/product-3.jpg",
+        "width": 670
+      },
+      {
+        "src": "assets/events/sunny-wool-20261127/product-4.jpg",
+        "width": 670
+      },
+      {
+        "src": "assets/events/sunny-wool-20261127/product-5.jpg",
+        "width": 670
+      },
+      {
+        "src": "assets/events/sunny-wool-20261127/product-6.jpg",
+        "width": 670
+      }
+    ],
+    "summary": "방문 요약\n기간\n2026.11.06 — 2026.12.10\n장소\n롯데백화점 센텀시티점 B1 더스테이지 행사장\n예약\n미확인\n입장료\n미확인\n휴점일\n미확인",
+    "overflow": false,
+    "pageErrors": []
+  },
+  {
+    "width": 1200,
+    "counts": {
+      "cards": 44,
+      "catalog": 64,
+      "venues": 69,
+      "removed": []
+    },
+    "cardImage": {
+      "src": "assets/banners/home-20261105/sunny-wool-official-20261127.jpg",
+      "width": 750,
+      "height": 750
+    },
+    "sections": [
+      "intro",
+      "visit",
+      "location",
+      "admission",
+      "content",
+      "products",
+      "benefits",
+      "international",
+      "trust"
+    ],
+    "programs": 1,
+    "benefits": 1,
+    "products": 6,
+    "images": [
+      {
+        "src": "assets/banners/home-20261105/sunny-wool-official-20261127.jpg",
+        "width": 750
+      },
+      {
+        "src": "assets/events/sunny-wool-20261127/product-1.jpg",
+        "width": 670
+      },
+      {
+        "src": "assets/events/sunny-wool-20261127/product-2.jpg",
+        "width": 670
+      },
+      {
+        "src": "assets/events/sunny-wool-20261127/product-3.jpg",
+        "width": 670
+      },
+      {
+        "src": "assets/events/sunny-wool-20261127/product-4.jpg",
+        "width": 670
+      },
+      {
+        "src": "assets/events/sunny-wool-20261127/product-5.jpg",
+        "width": 670
+      },
+      {
+        "src": "assets/events/sunny-wool-20261127/product-6.jpg",
+        "width": 670
+      }
+    ],
+    "summary": "방문 요약\n기간\n2026.11.06 — 2026.12.10\n장소\n롯데백화점 센텀시티점 B1 더스테이지 행사장\n예약\n미확인\n입장료\n미확인\n휴점일\n미확인",
+    "overflow": false,
+    "pageErrors": []
+  }
+]

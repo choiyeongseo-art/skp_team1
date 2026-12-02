@@ -1,0 +1,412 @@
+[
+  {
+    "source": "파라다이스 부티크",
+    "before": {
+      "en": "THE WONDER OF CHRISTMAS · Christmas Cakes",
+      "ja": "THE WONDER OF CHRISTMAS・クリスマスケーキ",
+      "zh-CN": "THE WONDER OF CHRISTMAS · 圣诞蛋糕",
+      "zh-TW": "THE WONDER OF CHRISTMAS · 聖誕蛋糕"
+    },
+    "after": {
+      "en": "Paradise Boutique",
+      "ja": "パラダイス・ブティック",
+      "zh-CN": "Paradise Boutique精品烘焙店",
+      "zh-TW": "Paradise Boutique精品烘焙店"
+    }
+  },
+  {
+    "source": "대상 상품 실결제 15,000원당 명함풍 카드 전 6종 중 1장을 랜덤 증정합니다. 종류 선택은 불가하며 특전 소진 시 종료됩니다. 티켓·쿠지는 제외되며 배송비·수수료는 구매 기준에 포함되지 않습니다.",
+    "before": {
+      "en": "Receive one random card from six designs per KRW 15,000 of eligible purchases actually paid. Design selection is unavailable; gifts end when stock runs out. Tickets, lottery goods, shipping and fees do not count.",
+      "ja": "対象商品の実決済15,000ウォンごとに全6種のカードをランダムで1枚進呈。絵柄は選べず、なくなり次第終了。チケット・くじ・送料・手数料は対象外です。",
+      "zh-CN": "指定商品实付每满15,000韩元随机赠6款名片卡中的1张，不可选款，送完即止；票券、抽选商品、运费及手续费不计入。",
+      "zh-TW": "指定商品實付每滿15,000韓元隨機贈6款名片卡中的1張，不可選款，送完即止；票券、抽選商品、運費及手續費不計入。"
+    },
+    "after": {
+      "en": "Receive 1 random business-card-style card from 6 designs per KRW 15,000 actually paid for eligible items. Designs cannot be chosen and the offer ends when gifts run out. Tickets and kuji lottery items are excluded; shipping and handling fees do not count toward the spending threshold.",
+      "ja": "対象商品の実支払額15,000ウォンごとに名刺風カード全6種からランダムで1枚進呈。絵柄は選べず、なくなり次第終了。チケット・くじは対象外、送料・手数料は購入金額に含みません。",
+      "zh-CN": "指定商品实付每满15,000韩元，随机赠6款名片风卡中的1张。不可选款，赠完即止。票券及抽选商品除外，运费和手续费不计入消费门槛。",
+      "zh-TW": "指定商品實付每滿15,000韓元，隨機贈6款名片風卡中的1張。不可選款，贈完即止。票券及抽選商品除外，運費和手續費不計入消費門檻。"
+    }
+  },
+  {
+    "source": "씨메르 테마 배스·시향 공간: 12/5–2027/2/28. 스페셜 드링크·바 닉스 칵테일: 12/1–2027/2/28. 씨메르와 바의 입장·이용 요금은 별도 확인이 필요합니다.",
+    "before": {
+      "en": "Cimer scented bath and sampling: Dec 5–Feb 28, 2027. Special drinks and Bar NYX cocktails: Dec 1–Feb 28, 2027. Check spa admission and bar charges separately.",
+      "ja": "シメールの香りのバス・試香は12/5～2027/2/28、特別ドリンク・Bar NYXカクテルは12/1～2027/2/28。スパ入場料とバー料金は別途ご確認ください。",
+      "zh-CN": "Cimer香氛泡池及试香区：12/5至2027/2/28；特饮及Bar NYX鸡尾酒：12/1至2027/2/28。温泉入场及酒吧费用请另行确认。",
+      "zh-TW": "Cimer香氛泡池及試香區：12/5至2027/2/28；特飲及Bar NYX雞尾酒：12/1至2027/2/28。溫泉入場及酒吧費用請另行確認。"
+    },
+    "after": {
+      "en": "Cimer themed baths and fragrance sampling: 12/5–2027/2/28. Special drinks and Bar NYX cocktails: 12/1–2027/2/28. Confirm Cimer admission/use fees and bar charges separately.",
+      "ja": "シメールのテーマバス・試香スペースは12/5–2027/2/28、特別ドリンク・Bar NYXカクテルは12/1–2027/2/28。シメールとバーの入場・利用料金は別途確認が必要です。",
+      "zh-CN": "Cimer主题泡池及试香区为12/5–2027/2/28；特饮及Bar NYX鸡尾酒为12/1–2027/2/28。Cimer入场、使用及酒吧费用须另行确认。",
+      "zh-TW": "Cimer主題泡池及試香區為12/5–2027/2/28；特飲及Bar NYX雞尾酒為12/1–2027/2/28。Cimer入場、使用及酒吧費用須另行確認。"
+    }
+  },
+  {
+    "source": "향으로 즐기는 스파·바",
+    "before": {
+      "en": "Fragrance at the spa & bar",
+      "ja": "スパ・バーで楽しむ香り",
+      "zh-CN": "温泉与酒吧香氛体验",
+      "zh-TW": "溫泉與酒吧香氛體驗"
+    },
+    "after": {
+      "en": "Fragrance experiences at the spa and bar",
+      "ja": "スパ・バーで楽しむ香り",
+      "zh-CN": "水疗与酒吧香氛体验",
+      "zh-TW": "水療與酒吧香氛體驗"
+    }
+  },
+  {
+    "source": "클래스는 파라디안 리워드 회원 대상 6명 안내이며, 회원 포함 최대 2인 예약입니다. 회원관리과 051-749-2001로 사전 예약하세요(평일 09:00–17:00, 점심 제외). 비회원 예약 가능 여부는 호텔 확인이 필요합니다. 12/18 12:00까지 취소·전액 환불, 이후 환불 불가. 중복 할인 제외·조기 마감 가능.",
+    "before": {
+      "en": "The class advertises six places for Paradian Reward members, with up to two people including the member. Book at 051-749-2001 on weekdays 09:00–17:00, excluding lunch. Non-member eligibility requires hotel confirmation. Full refunds until Dec 18, 12:00; none after. No combined discounts; bookings may close early.",
+      "ja": "パラディアン会員対象6名、会員を含む最大2名で予約。平日09:00～17:00（昼休み除く）に051-749-2001へ。非会員の参加可否はホテルに要確認。12/18正午まで全額返金、以後返金不可。割引併用不可、早期締切あり。",
+      "zh-CN": "课堂公告为Paradian会员6名，含会员本人最多预约2人。请工作日09:00–17:00（午休除外）致电051-749-2001预约；非会员资格须向酒店确认。12/18中午前取消全额退款，之后不退款；不可叠加优惠，可能提前满额。",
+      "zh-TW": "課堂公告為Paradian會員6名，含會員本人最多預約2人。請工作日09:00–17:00（午休除外）致電051-749-2001預約；非會員資格須向酒店確認。12/18中午前取消全額退款，之後不退款；不可疊加優惠，可能提前額滿。"
+    },
+    "after": {
+      "en": "The class advertises 6 places for Paradian Reward members; reservations are limited to 2 people including the member. Book through Membership Services at 051-749-2001 on weekdays 09:00–17:00, excluding lunch. Non-member booking eligibility requires hotel confirmation. Cancel by 12/18 12:00 for a full refund; no refunds after that. Discounts cannot be combined and bookings may close early.",
+      "ja": "パラディアンリワード会員対象6名の案内で、会員を含む最大2名で予約可能です。会員管理課051-749-2001へ事前予約（平日09:00–17:00、昼休み除く）。非会員の予約可否はホテルに確認が必要です。12/18 12:00までキャンセル・全額返金、以後返金不可。割引併用不可、早期終了の場合あり。",
+      "zh-CN": "课堂公告为Paradian Reward会员6名，含会员本人最多预约2人。请于工作日09:00–17:00（午休除外）致电会员管理部门051-749-2001提前预约。非会员能否预约须向酒店确认。12/18 12:00前取消全额退款，之后不退款；不可叠加优惠，可能提前截止。",
+      "zh-TW": "課堂公告為Paradian Reward會員6名，含會員本人最多預約2人。請於工作日09:00–17:00（午休除外）致電會員管理部門051-749-2001提前預約。非會員能否預約須向飯店確認。12/18 12:00前取消全額退款，之後不退款；不可疊加優惠，可能提前截止。"
+    }
+  },
+  {
+    "source": "금 준장의 사슬팔 흑임자 라테",
+    "before": {
+      "en": "Commander Geum black sesame latte",
+      "ja": "クム准将の黒ごまラテ",
+      "zh-CN": "金准将黑芝麻拿铁",
+      "zh-TW": "金准將黑芝麻拿鐵"
+    },
+    "after": {
+      "en": "Brigadier General Geum’s chain-arm black sesame latte",
+      "ja": "クム准将のチェーンアーム黒ごまラテ",
+      "zh-CN": "金准将链臂黑芝麻拿铁",
+      "zh-TW": "金准將鏈臂黑芝麻拿鐵"
+    }
+  },
+  {
+    "source": "금마리 병장의 해커 특제 오렌지 사군장",
+    "before": {
+      "en": "Geum Mari special orange drink",
+      "ja": "クム・マリの特製オレンジドリンク",
+      "zh-CN": "金玛丽特制橙味饮品",
+      "zh-TW": "金瑪麗特製橙味飲品"
+    },
+    "after": {
+      "en": "Sergeant Geum Mari’s hacker-special orange “Sagunjang” drink",
+      "ja": "クム・マリ軍曹のハッカー特製オレンジ「サグンジャン」",
+      "zh-CN": "金玛丽军士的黑客特制橙味“Sagunjang”饮品",
+      "zh-TW": "金瑪麗軍士的駭客特製橙味「Sagunjang」飲品"
+    }
+  },
+  {
+    "source": "백 대령의 건빵 곡물 라테",
+    "before": {
+      "en": "Colonel Baek grain latte",
+      "ja": "ペク大佐の穀物ラテ",
+      "zh-CN": "白上校谷物拿铁",
+      "zh-TW": "白上校穀物拿鐵"
+    },
+    "after": {
+      "en": "Colonel Baek’s hardtack grain latte",
+      "ja": "ペク大佐の乾パン穀物ラテ",
+      "zh-CN": "白上校硬饼干谷物拿铁",
+      "zh-TW": "白上校硬餅乾穀物拿鐵"
+    }
+  },
+  {
+    "source": "금 준장의 흑임자 크림치즈 케이크",
+    "before": {
+      "en": "Commander Geum sesame cream cheese cake",
+      "ja": "クム准将の黒ごまクリームチーズケーキ",
+      "zh-CN": "金准将黑芝麻奶油奶酪蛋糕",
+      "zh-TW": "金准將黑芝麻奶油起司蛋糕"
+    },
+    "after": {
+      "en": "Brigadier General Geum’s black sesame cream cheese cake",
+      "ja": "クム准将の黒ごまクリームチーズケーキ",
+      "zh-CN": "金准将黑芝麻奶油奶酪蛋糕",
+      "zh-TW": "金准將黑芝麻奶油起司蛋糕"
+    }
+  },
+  {
+    "source": "백 대령과 송 소령의 영구건빵 파르페",
+    "before": {
+      "en": "Baek & Song biscuit parfait",
+      "ja": "ペクとソンのビスケットパフェ",
+      "zh-CN": "白与宋饼干芭菲",
+      "zh-TW": "白與宋餅乾聖代"
+    },
+    "after": {
+      "en": "Colonel Baek and Major Song’s “Eternal Hardtack” parfait",
+      "ja": "ペク大佐とソン少佐の「永遠の乾パン」パフェ",
+      "zh-CN": "白上校与宋少校的“永恒硬饼干”芭菲",
+      "zh-TW": "白上校與宋少校的「永恆硬餅乾」聖代"
+    }
+  },
+  {
+    "source": "조찬 추가 1인",
+    "before": {
+      "en": "Additional breakfast guest",
+      "ja": "朝食追加1名",
+      "zh-CN": "早餐追加每人",
+      "zh-TW": "早餐追加每人"
+    },
+    "after": {
+      "en": "Breakfast supplement per additional person",
+      "ja": "朝食追加1名分",
+      "zh-CN": "早餐追加每人",
+      "zh-TW": "早餐追加每人"
+    }
+  },
+  {
+    "source": "모둠딤섬·전복해물짬뽕 세트",
+    "before": {
+      "en": "Assorted dim sum & seafood noodles set",
+      "ja": "点心・アワビ海鮮麺セット",
+      "zh-CN": "什锦点心与鲍鱼海鲜面套餐",
+      "zh-TW": "什錦點心與鮑魚海鮮麵套餐"
+    },
+    "after": {
+      "en": "Assorted dim sum and abalone seafood jjamppong set",
+      "ja": "盛り合わせ点心・アワビ海鮮チャンポンセット",
+      "zh-CN": "什锦点心及鲍鱼海鲜辣面套餐",
+      "zh-TW": "什錦點心及鮑魚海鮮辣麵套餐"
+    }
+  },
+  {
+    "source": "시그니엘 부산 투숙객 10% 할인 안내입니다. 다른 할인과의 중복 적용·제외일은 미확인입니다.",
+    "before": {
+      "en": "A 10% discount is advertised for SIGNIEL BUSAN hotel guests. Stacking and blackout dates are unverified.",
+      "ja": "シグニエル釜山の宿泊客10%引き。割引併用・除外日は未確認です。",
+      "zh-CN": "官方提供SIGNIEL BUSAN住客减10%优惠；叠加及除外日期未确认。",
+      "zh-TW": "官方提供SIGNIEL BUSAN住客減10%優惠；疊加及除外日期未確認。"
+    },
+    "after": {
+      "en": "A 10% discount is advertised for SIGNIEL BUSAN guests. Whether it can be combined with other discounts and which dates are excluded are unconfirmed.",
+      "ja": "シグニエル釜山の宿泊客向け10%割引の案内です。他の割引との併用・対象外日は未確認です。",
+      "zh-CN": "有SIGNIEL BUSAN住客10%优惠说明，是否可与其他优惠叠加及除外日期未确认。",
+      "zh-TW": "有SIGNIEL BUSAN住客10%優惠說明，是否可與其他優惠疊加及除外日期未確認。"
+    }
+  },
+  {
+    "source": "예약 11/1–12/24, 픽업 12/1–31. 원하는 수령일 최소 7일 전 예약이 필수로 보도됐습니다. 메리 스트로베리·데블스 다크 초콜릿 모두 1호(지름 15cm)이며 가격·수령 시간은 문의하세요.",
+    "before": {
+      "en": "Reported booking dates: Nov 1–Dec 24; pickup Dec 1–31. Book at least seven days before pickup. Merry Strawberry and Devil’s Dark Chocolate cakes both measure 15 cm; ask for prices and collection times.",
+      "ja": "予約11/1～12/24、受取12/1～31、7日前までの予約必須との報道です。メリー・ストロベリーとデビルズ・ダークチョコレートは直径15cm。価格・受取時刻は要問合せ。",
+      "zh-CN": "据报道预约11/1–12/24，领取12/1–31，须至少提前7天预约。Merry Strawberry与Devil’s Dark Chocolate均直径15厘米；价格及领取时间请咨询。",
+      "zh-TW": "據報導預約11/1–12/24，領取12/1–31，須至少提前7天預約。Merry Strawberry與Devil’s Dark Chocolate均直徑15公分；價格及領取時間請諮詢。"
+    },
+    "after": {
+      "en": "Reported booking dates: 11/1–12/24; pickup: 12/1–31. Reservations are reported as required at least 7 days before the desired pickup date. Merry Strawberry and Devil’s Dark Chocolate are both size 1 (15cm diameter); ask for prices and pickup times.",
+      "ja": "予約11/1–12/24、受取12/1–31との報道です。希望受取日の7日前までの予約が必須とされています。メリー・ストロベリー、デビルズ・ダークチョコレートはいずれも1号（直径15cm）。価格・受取時刻はお問い合わせください。",
+      "zh-CN": "据报道，预约11/1–12/24，领取12/1–31，须至少在希望领取日前7天预约。Merry Strawberry及Devil’s Dark Chocolate均为1号（直径15cm），价格及领取时间请咨询。",
+      "zh-TW": "據報導，預約11/1–12/24，領取12/1–31，須至少在希望領取日前7天預約。Merry Strawberry及Devil’s Dark Chocolate均為1號（直徑15cm），價格及領取時間請諮詢。"
+    }
+  },
+  {
+    "source": "예약하고 방문하기",
+    "before": null,
+    "after": {
+      "en": "Reserve before visiting",
+      "ja": "予約して来店",
+      "zh-CN": "预约后到访",
+      "zh-TW": "預約後到訪"
+    }
+  },
+  {
+    "source": "표시 가격은 2026.11.06 기준 시작가로, 객실·날짜·인원·재고에 따라 달라져요.",
+    "before": null,
+    "after": {
+      "en": "Prices shown are starting rates as of 2026.11.06 and vary by room, date, occupancy and availability.",
+      "ja": "表示価格は2026.11.06時点の最低料金です。客室・日付・人数・空室状況により変わります。",
+      "zh-CN": "标价为2026.11.06时的起价，会因房型、日期、人数及供应情况而变化。",
+      "zh-TW": "標價為2026.11.06時的起價，會因房型、日期、人數及供應情況而變化。"
+    }
+  },
+  {
+    "source": "세금·봉사료 포함 여부, 취소·노쇼 조건, 제외일은 최종 예약 화면에서 확인하세요.",
+    "before": null,
+    "after": {
+      "en": "Check tax and service-charge inclusion, cancellation and no-show terms, and excluded dates on the final booking screen.",
+      "ja": "税金・サービス料が含まれるか、キャンセル・無断不泊の条件、対象外日は最終予約画面でご確認ください。",
+      "zh-CN": "请在最终预订页面确认是否含税费及服务费、取消及未入住条款和除外日期。",
+      "zh-TW": "請在最終預訂頁面確認是否含稅費及服務費、取消及未入住條款和除外日期。"
+    }
+  },
+  {
+    "source": "패키지별 혜택을 모두 합산해 제공하지 않아요. 캔들 패키지에 스파 시술이 포함된 것으로 안내하지 않습니다.",
+    "before": null,
+    "after": {
+      "en": "Benefits from different packages are not combined. Do not assume the candle package includes a spa treatment.",
+      "ja": "各プランの特典をすべて合算して提供するわけではありません。キャンドルプランにスパ施術が含まれるとは案内していません。",
+      "zh-CN": "不同套餐的优惠不会全部合并提供，不应认定蜡烛套餐包含水疗护理。",
+      "zh-TW": "不同套餐的優惠不會全部合併提供，不應認定蠟燭套餐包含水療護理。"
+    }
+  },
+  {
+    "source": "객실 단독 또는 조식 결합 상품 선택. 조식은 모든 요금에 포함되지 않아요.",
+    "before": null,
+    "after": {
+      "en": "Choose a room-only or breakfast-inclusive offer. Not all rates include breakfast.",
+      "ja": "客室のみ、または朝食付きの商品を選べます。すべての料金に朝食が含まれるわけではありません。",
+      "zh-CN": "可选纯住宿或含早餐套餐，并非所有房价都包含早餐。",
+      "zh-TW": "可選純住宿或含早餐套裝，並非所有房價都包含早餐。"
+    }
+  },
+  {
+    "source": "11월 8일 23:59까지 온라인 사전 예약. 날짜별 한정 판매로 조기 마감될 수 있어요.",
+    "before": null,
+    "after": {
+      "en": "Online advance booking closes on 11/8 at 23:59. Limited availability for each date means bookings may close early.",
+      "ja": "オンライン事前予約は11月8日23:59まで。日ごとの販売数が限られるため、早期終了する場合があります。",
+      "zh-CN": "线上提前预订截至11月8日23:59，每日数量有限，可能提前截止。",
+      "zh-TW": "線上提前預訂截至11月8日23:59，每日數量有限，可能提前截止。"
+    }
+  },
+  {
+    "source": "객실 취소·노쇼와 추가 인원 요금은 선택 요금제에서 확인하세요.",
+    "before": null,
+    "after": {
+      "en": "Check room cancellation and no-show terms and charges for additional guests under the selected rate plan.",
+      "ja": "客室のキャンセル・無断不泊の条件と追加人数の料金は、選択した料金プランでご確認ください。",
+      "zh-CN": "客房取消、未入住及增加入住人数费用，请查看所选房价方案。",
+      "zh-TW": "客房取消、未入住及增加入住人數費用，請查看所選房價方案。"
+    }
+  },
+  {
+    "source": "BAC는 매월 두 번째 화요일 휴무이며 호텔 전체 휴무는 아니에요.",
+    "before": null,
+    "after": {
+      "en": "BAC closes on the second Tuesday of each month. This is not a hotel-wide closure.",
+      "ja": "BACは毎月第2火曜日が休業です。ホテル全体の休業ではありません。",
+      "zh-CN": "BAC每月第二个星期二休息，这并非酒店整体休业。",
+      "zh-TW": "BAC每月第二個星期二休息，這並非飯店整體休業。"
+    }
+  },
+  {
+    "source": "디럭스 비치뷰 285,000원부터. 이그제큐티브 파크뷰 335,000원부터·비치뷰 365,000원부터. 객실별 라운지 포함 여부와 실제 전망을 확인하세요.",
+    "before": null,
+    "after": {
+      "en": "Deluxe Beach View from KRW 285,000; Executive Park View from KRW 335,000 and Executive Beach View from KRW 365,000. Confirm lounge access and the actual view for each room offer.",
+      "ja": "デラックス・ビーチビュー285,000ウォンから。エグゼクティブ・パークビュー335,000ウォンから、同ビーチビュー365,000ウォンから。客室別のラウンジ利用特典と実際の眺望をご確認ください。",
+      "zh-CN": "豪华海滩景观房285,000韩元起，行政公园景观房335,000韩元起、行政海滩景观房365,000韩元起。请确认各房型是否含酒廊使用权益及实际景观。",
+      "zh-TW": "豪華海灘景觀房285,000韓元起，行政公園景觀房335,000韓元起、行政海灘景觀房365,000韓元起。請確認各房型是否含酒廊使用權益及實際景觀。"
+    }
+  },
+  {
+    "source": "디럭스 비치뷰 1박 + 까밀리아 조식 성인 2인. 어린이 조식은 별도예요.",
+    "before": null,
+    "after": {
+      "en": "One night in a Deluxe Beach View room plus Camellia breakfast for 2 adults. Children’s breakfast is separate.",
+      "ja": "デラックス・ビーチビュー1泊とカメリアの大人2名分の朝食。子どもの朝食は別です。",
+      "zh-CN": "豪华海滩景观房1晚及Camellia成人2人早餐，儿童早餐另计。",
+      "zh-TW": "豪華海灘景觀房1晚及Camellia成人2人早餐，兒童早餐另計。"
+    }
+  },
+  {
+    "source": "이그제큐티브 그랜드 495,000원부터·파크뷰 스위트 525,000원부터·비치뷰 스위트 595,000원부터. 클럽 라운지 성인 2인·레스토랑 3만원 바우처 1매.",
+    "before": null,
+    "after": {
+      "en": "Executive Grand from KRW 495,000; Park View Suite from KRW 525,000; Beach View Suite from KRW 595,000. Includes club lounge access for 2 adults and 1 restaurant voucher worth KRW 30,000.",
+      "ja": "エグゼクティブ・グランド495,000ウォンから、パークビュー・スイート525,000ウォンから、ビーチビュー・スイート595,000ウォンから。クラブラウンジ大人2名分と30,000ウォン相当のレストラン券1枚。",
+      "zh-CN": "行政Grand房495,000韩元起、公园景观套房525,000韩元起、海滩景观套房595,000韩元起。含成人2人俱乐部酒廊权益及30,000韩元餐厅券1张。",
+      "zh-TW": "行政Grand房495,000韓元起、公園景觀套房525,000韓元起、海灘景觀套房595,000韓元起。含成人2人俱樂部酒廊權益及30,000韓元餐廳券1張。"
+    }
+  },
+  {
+    "source": "이용 2026.11.01 – 2027.03.31",
+    "before": null,
+    "after": {
+      "en": "Use dates 2026.11.01 – 2027.03.31",
+      "ja": "利用期間2026.11.01 – 2027.03.31",
+      "zh-CN": "使用日期2026.11.01 – 2027.03.31",
+      "zh-TW": "使用日期2026.11.01 – 2027.03.31"
+    }
+  },
+  {
+    "source": "까밀리아 20%, 오킴스 지정 세트, 파노라마 애프터눈티 10% 할인. 객실 상품과 별도 예약이에요.",
+    "before": null,
+    "after": {
+      "en": "20% off at Camellia, designated O’Kims sets, and 10% off Panorama afternoon tea. Dining bookings are separate from room bookings.",
+      "ja": "カメリア20%割引、オキムス指定セット、パノラマのアフタヌーンティー10%割引。客室商品とは別途予約です。",
+      "zh-CN": "Camellia享20%优惠、O’Kims指定套餐、Panorama下午茶享10%优惠。餐饮与客房须分别预订。",
+      "zh-TW": "Camellia享20%優惠、O’Kims指定套餐、Panorama下午茶享10%優惠。餐飲與客房須分別預訂。"
+    }
+  },
+  {
+    "source": "오킴스 버거 + 맥주",
+    "before": null,
+    "after": {
+      "en": "O’Kims burger and beer",
+      "ja": "オキムスのバーガー＋ビール",
+      "zh-CN": "O’Kims汉堡及啤酒",
+      "zh-TW": "O’Kims漢堡及啤酒"
+    }
+  },
+  {
+    "source": "파노라마 애프터눈티",
+    "before": null,
+    "after": {
+      "en": "Panorama afternoon tea",
+      "ja": "パノラマのアフタヌーンティー",
+      "zh-CN": "Panorama下午茶",
+      "zh-TW": "Panorama下午茶"
+    }
+  },
+  {
+    "source": "사전 예약·성인 1인당 예치금 20,000원 안내. 연말 제외일과 취소·환급 규정은 예약 전에 호텔로 확인하세요. 문의 051-749-7000.",
+    "before": null,
+    "after": {
+      "en": "Advance reservation is required; the advertised deposit is KRW 20,000 per adult. Confirm year-end excluded dates and cancellation/refund terms with the hotel before booking. Inquiries: 051-749-7000.",
+      "ja": "事前予約・大人1名につき予約金20,000ウォンの案内です。年末の対象外日とキャンセル・返金条件は予約前にホテルへご確認ください。問い合わせ051-749-7000。",
+      "zh-CN": "须提前预订，公告为每位成人20,000韩元预付金。预订前请向酒店确认年末除外日期及取消、退款规则。咨询051-749-7000。",
+      "zh-TW": "須提前預訂，公告為每位成人20,000韓元預付金。預訂前請向飯店確認年末除外日期及取消、退款規則。諮詢051-749-7000。"
+    }
+  },
+  {
+    "source": "요금은 성인 2인 1실 기준·세금 및 봉사료 포함 시작가예요. 날짜·재고에 따라 달라져요. 디럭스 상품은 수영장 성인 2인·어린이 2인, 피트니스 성인 2인, 사우나 성인 2인 50% 할인 안내예요. 스위트 혜택은 투숙 중 1회 제공. 바우처는 3만원 이상 결제 시 사용하며 분할·현금 교환·중복 할인은 불가해요. 클럽 라운지 7세 이상·해피아워 13세 이상. 피트니스 16세·사우나 13세 이상. 시설별 운영 시간을 확인하세요.",
+    "before": null,
+    "after": {
+      "en": "Starting rates are for 2 adults sharing 1 room and include tax and service charge; rates vary by date and availability. The deluxe offer lists pool use for 2 adults and 2 children, fitness access for 2 adults, and 50% off sauna use for 2 adults. Suite benefits are provided once per stay. The KRW 30,000 voucher requires a payment of KRW 30,000 or more; splitting, cash exchange and combined discounts are not allowed. Club lounge: age 7+; happy hour: age 13+; fitness: age 16+; sauna: age 13+. Check each facility’s hours.",
+      "ja": "大人2名1室の税金・サービス料込み最低料金で、日付・空室状況により変わります。デラックス商品の案内は、プール大人2名・子ども2名、フィットネス大人2名、サウナ大人2名50%割引です。スイート特典は滞在中1回。バウチャーは30,000ウォン以上の支払い時に利用でき、分割・現金交換・割引併用は不可です。クラブラウンジ7歳以上、ハッピーアワー13歳以上、フィットネス16歳以上、サウナ13歳以上。施設別営業時間をご確認ください。",
+      "zh-CN": "起价以成人2人入住1间房为准，含税及服务费，依日期及余房变化。豪华房套餐列有成人2人及儿童2人的泳池使用、成人2人的健身设施使用，以及成人2人的桑拿50%优惠。套房权益每次入住提供1次。满30,000韩元付款可用抵用券，不可拆分、兑换现金或叠加优惠。俱乐部酒廊限7岁及以上，欢乐时光13岁及以上，健身设施16岁及以上，桑拿13岁及以上。请确认各设施开放时间。",
+      "zh-TW": "起價以成人2人入住1間房為準，含稅及服務費，依日期及餘房變化。豪華房套裝列有成人2人及兒童2人的泳池使用、成人2人的健身設施使用，以及成人2人的三溫暖50%優惠。套房權益每次入住提供1次。滿30,000韓元付款可用抵用券，不可拆分、兌換現金或疊加優惠。俱樂部酒廊限7歲及以上，歡樂時光13歲及以上，健身設施16歲及以上，三溫暖13歲及以上。請確認各設施開放時間。"
+    }
+  },
+  {
+    "source": "조건: 1호 · 지름 15cm",
+    "before": null,
+    "after": {
+      "en": "Conditions: size 1 · 15cm diameter",
+      "ja": "条件：1号・直径15cm",
+      "zh-CN": "条件：1号·直径15cm",
+      "zh-TW": "條件：1號・直徑15cm"
+    }
+  },
+  {
+    "source": "더 뷰·차오란·더 라운지·패스트리 살롱 10% 할인(최대 10인), 더 뷰 4인 이상 웰컴 와인 1병, 차오란 북경오리 15% 할인, 더 라운지 지정 애프터눈티·딜라이트 코스 주문 시 테이크아웃 커피 2잔 제공. 부산본점·센텀시티점 AVENUEL 퍼플·사파이어·에메랄드·블랙 대상. 최소 2일 전 전화 예약 및 결제 시 모바일 APP 회원 인증 필수, 다른 할인·프로모션과 중복 불가입니다.",
+    "before": null,
+    "after": {
+      "en": "10% off at The View, Chaoran, The Lounge and Pastry Salon for up to ten people; one welcome wine bottle at The View for four or more; 15% off Peking duck at Chaoran; two takeaway coffees with the designated afternoon tea or Delight course at The Lounge. Eligible tiers at the Busan Main and Centum City stores: PURPLE, SAPPHIRE, EMERALD and BLACK. Phone booking at least two days ahead and mobile app membership verification at payment are required. No combined discounts or promotions.",
+      "ja": "ザ・ビュー、チャオラン、ザ・ラウンジ、パティスリーサロンで最大10名まで10%引き。ザ・ビュー4名以上でワイン1本、チャオラン北京ダック15%引き、ザ・ラウンジ指定ティーセット・コースで持ち帰りコーヒー2杯。 釜山本店・センタムシティ店のPURPLE、SAPPHIRE、EMERALD、BLACK対象。2日前までの電話予約と支払時のアプリ会員認証が必須。割引・企画の併用不可。",
+      "zh-CN": "The View、Chaoran、The Lounge及Pastry Salon最多10人减10%；The View 4人以上赠葡萄酒1瓶，Chaoran北京烤鸭减15%；The Lounge指定下午茶或Delight套餐赠外带咖啡2杯。 限釜山总店及Centum City店PURPLE、SAPPHIRE、EMERALD、BLACK等级；须至少提前2天电话预约，付款时验证APP会员身份，不可叠加优惠。",
+      "zh-TW": "The View、Chaoran、The Lounge及Pastry Salon最多10人減10%；The View 4人以上贈葡萄酒1瓶，Chaoran北京烤鴨減15%；The Lounge指定下午茶或Delight套餐贈外帶咖啡2杯。 限釜山總店及Centum City店PURPLE、SAPPHIRE、EMERALD、BLACK等級；須至少提前2天電話預約，付款時驗證APP會員身分，不可疊加優惠。"
+    }
+  },
+  {
+    "source": "· 아래 기존 쓱데이 상품은 11/8 예약이 마감됐습니다. 이미 예약한 고객의 이용 조건이며 현재 새로 구매 가능한 특가로 안내하지 않습니다.",
+    "before": null,
+    "after": {
+      "en": "· The SSG Day offers below closed for booking on Nov 8. Their terms apply to existing reservations and do not advertise currently bookable deals.",
+      "ja": "· 以下の既存SSG Day商品は11/8で予約終了。既存予約者向けの条件であり、現在購入可能な特価ではありません。",
+      "zh-CN": "· 以下原SSG Day商品已于11/8结束预约，仅供已有订单者核对，不代表当前仍可购买的特价。",
+      "zh-TW": "· 以下原SSG Day商品已於11/8結束預約，僅供已有訂單者核對，不代表目前仍可購買的特價。"
+    }
+  }
+]

@@ -1,0 +1,4499 @@
+{
+  "events": [
+    {
+      "id": "sanx-busan-202610",
+      "brand": "리락쿠마·스미코구라시",
+      "image": "sanx-user-20261112.png",
+      "title": "리락쿠마 스미코구라시 PLUS by San-X 부산 미니스토어",
+      "start": "2026-10-30",
+      "end": "2027-01-31",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://www.popcondplay.com/ip/news/view/728"
+    },
+    {
+      "id": "harrypotter-busan-202610",
+      "brand": "해리포터 마호도코로",
+      "image": "harrypotter-user-20261112.png",
+      "title": "해리포터 마호도코로 부산본점 팝업스토어",
+      "start": "2026-10-30",
+      "end": "2027-01-07",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://www.playdground.com/ip/news/view/731"
+    },
+    {
+      "id": "haeundae-light-2026",
+      "brand": "해운대 빛축제",
+      "title": "제13회 해운대 빛축제",
+      "image": "haeundae-light-2026.jpg",
+      "category": "로컬",
+      "start": "2026-11-28",
+      "end": "2027-01-10",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=b3b7a23c-c7f6-45db-930a-b139e4d8cd9f"
+    },
+    {
+      "id": "moif-centum-nov-2026",
+      "brand": "모이프",
+      "title": "모이프 팝업스토어",
+      "image": "moif-centum-nov-2026-official.jpg",
+      "category": "팝업",
+      "start": "2026-11-16",
+      "end": "2026-12-03",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://www.shinsegae.com/shopping/list.do?schMainCd=02&schPgIdx=36&storeCd=SC00008"
+    },
+    {
+      "id": "millak-luce-festa-2026",
+      "brand": "밀락루체페스타",
+      "title": "제3회 밀락루체페스타 · 동백개화전",
+      "category": "로컬",
+      "start": "2026-11-14",
+      "end": "2027-01-10",
+      "image": "millak-luce-2026.png",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://suyeongcc.imweb.me/29/?bmode=view&idx=175402935"
+    },
+    {
+      "id": "rinimochi-gwangbok-202611",
+      "brand": "리니모찌",
+      "title": "리니모찌 상하이 수제 생과일 모찌 Pop-Up",
+      "image": null,
+      "start": "2026-11-20",
+      "end": "2026-12-03",
+      "category": "popup",
+      "scheduleStatus": "reported",
+      "scheduleSource": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000572700"
+    },
+    {
+      "id": "attack-on-titan-busan-202611",
+      "brand": "진격의거인",
+      "title": "진격의 거인展 FINAL 부산",
+      "image": null,
+      "start": "2026-11-14",
+      "end": "2027-04-04",
+      "category": "local",
+      "scheduleStatus": "reported",
+      "scheduleSource": "https://booking.naver.com/booking/12/bizes/1748928"
+    },
+    {
+      "id": "seomyeon-light-2026",
+      "brand": "서면 빛축제",
+      "title": "2026 서면 빛 축제",
+      "image": "seomyeon-light-2026-official.jpg",
+      "category": "로컬",
+      "start": "2026-10-29",
+      "end": "2027-02-14",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://www.busan.go.kr/eng/bsevents/1762644",
+      "imageSource": "https://www.busanjin.go.kr/upload_data/popup/info/179271433951392.jpg"
+    },
+    {
+      "id": "shinsegae-centum-holiday-2026",
+      "brand": "센텀 홀리데이 마켓",
+      "title": "신세계 센텀시티 홀리데이 마켓",
+      "category": "팝업",
+      "start": "2026-11-27",
+      "end": "2026-12-30",
+      "image": "popup14-holiday.webp",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://www.shinsegaegroupnewsroom.com/shinsegae-christmas-reveals-landmark-square/"
+    },
+    {
+      "id": "arina-animatecafe-busan-202611",
+      "brand": "타네무라 아리나 카페",
+      "title": "타네무라 아리나 30주년 × 애니메이트 카페 부산점",
+      "category": "팝업",
+      "start": "2026-11-20",
+      "end": "2026-12-15",
+      "image": "popup14-arina.jpg",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://x.com/animatecafe_bs/status/2098335745669038304"
+    }
+  ],
+  "venues": [
+    {
+      "eventId": "sanx-busan-202610",
+      "venueId": "sanx-popup-2026",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-detail-banner\"><img src=\"assets/banners/home-20261105/sanx-official-20261126.jpg\" alt=\"리락쿠마·스미코구라시 이벤트 일러스트\" width=\"1000\" height=\"1000\"></div><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">리락쿠마 스미코구라시 PLUS by San-X 부산 미니스토어</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.10.30 — 2027.01.31</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">롯데백화점 부산본점 지하 1층</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value\">사전예약 없이 방문</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-closure-date\"><time datetime=\"2026-11-09\" translate=\"no\">11.09</time><span>(<span>월</span>)</span> <span>지난 휴점</span></span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"alerts\"><div class=\"event-checkpoint-heading\" aria-label=\"Check Point!\"><span class=\"event-checkpoint-original\" aria-hidden=\"true\">Check Point!</span><span class=\"event-checkpoint-fill\" aria-hidden=\"true\">Check Point!</span></div><ol class=\"event-numbered-checkpoints\"><li><span class=\"event-point-number\" aria-hidden=\"true\"><small>POINT</small><strong>01</strong></span><div><h4>혼잡 시 현장 대기</h4><p>혼잡하면 현장 대기 방식으로 전환됩니다.\n번호표·호출·재입장 방식은 미확인입니다.</p></div></li><li><span class=\"event-point-number\" aria-hidden=\"true\"><small>POINT</small><strong>02</strong></span><div><h4>대기 접수·입장 마감</h4><p>대기 접수 시작·마감 시각과 마지막 입장 시각은 미확인입니다.</p></div></li><li><span class=\"event-point-number\" aria-hidden=\"true\"><small>POINT</small><strong>03</strong></span><div><h4>스페셜 상품 구매 제한</h4><p>스페셜 상품은 종류별 1인 1개 구매할 수 있습니다.\n일반 상품의 구매 제한과 수령 조건은 미확인입니다.</p></div></li></ol></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 부산진구 가야대로 772, 롯데백화점 부산본점 B1\">주소 복사 ⧉</button></div><dl class=\"event-review-kv\"><div><dt>행사 위치</dt><dd>롯데백화점 부산본점 지하 1층(B1)</dd></div><div><dt>주소</dt><dd>부산광역시 부산진구 가야대로 772</dd></div><div><dt>찾아가기</dt><dd>도시철도 1·2호선 서면역 이용<small class=\"event-review-note\">출구·도보 안내는 미확인.</small></dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"리락쿠마 스미코구라시 PLUS by San-X 부산 미니스토어 위치 지도\"></div><p class=\"event-section-note\">건물 기준 위치입니다.\n실제 부스·입구 위치는 미확인입니다.</p></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>정상영업 10:30–20:00\n연장영업 10:30–20:30<small class=\"event-review-note\">백화점 영업시간 기준이며, 팝업 운영시간은 별도 확인이 필요합니다.\n연장영업 적용 날짜·요일은 미확인입니다.</small></dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><article class=\"event-program-card event-review-program\"><h4>캐릭터 상품 쇼핑</h4><p>리락쿠마·스미코구라시 상품과 코구마르쉐 스페셜 상품을 둘러보는 판매형 팝업입니다.</p></article></div><details class=\"event-research-more event-ended-programs\"><summary>종료된 프로그램</summary><div class=\"event-program-list\"><article class=\"event-program-card event-review-program\"><h4>코리락쿠마 포토회</h4><p>코리락쿠마 캐릭터와 촬영하는 예약 프로그램</p><dl class=\"event-review-kv\"><div><dt>진행 날짜</dt><dd>2026년 10월 31일–11월 1일</dd></div><div><dt>회차·소요시간</dt><dd><span class=\"event-review-unknown\">미확인</span><small class=\"event-review-note\">당시 회차·소요시간은 미확인.</small></dd></div><div><dt>프로그램 위치</dt><dd>부산 미니스토어 내 행사 구역<small class=\"event-review-note\">당시 세부 촬영 위치는 미확인.</small></dd></div><div><dt>참여 조건</dt><dd>예약 1인 1회.\n촬영 보조 동반인 1인은 참여할 수 있지만 캐릭터와 촬영할 수 없습니다.</dd></div><div><dt>준비물·도착</dt><dd>신분증 등 본인 확인 자료 지참, 시작 10분 전 매장 입구 대기 안내</dd></div><div><dt>별도 비용</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></article></div></details></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"products\"><h3>상품·메뉴·패키지 가격</h3><div class=\"event-review-products\"><article class=\"event-review-product\"><div class=\"event-product-row\"><div class=\"event-product-image\"><span class=\"event-review-image-unknown\">개별 이미지<br>미확인</span></div><div class=\"event-product-info\"><h4>매달아인형 사과</h4><strong class=\"event-product-price\">27,000원</strong><span class=\"event-review-unit\"> / 1개</span><ul class=\"event-detail-list event-product-facts\"><li><span>구성·옵션</span> 사과 모티브</li><li><span>최초 공지 수량</span> 300개 한정</li></ul></div></div></article><article class=\"event-review-product\"><div class=\"event-product-row\"><div class=\"event-product-image\"><span class=\"event-review-image-unknown\">개별 이미지<br>미확인</span></div><div class=\"event-product-info\"><h4>매달아인형 레몬</h4><strong class=\"event-product-price\">27,000원</strong><span class=\"event-review-unit\"> / 1개</span><ul class=\"event-detail-list event-product-facts\"><li><span>구성·옵션</span> 레몬 모티브</li><li><span>최초 공지 수량</span> 300개 한정</li></ul></div></div></article><article class=\"event-review-product\"><div class=\"event-product-row\"><div class=\"event-product-image\"><span class=\"event-review-image-unknown\">개별 이미지<br>미확인</span></div><div class=\"event-product-info\"><h4>허니허니 파우치</h4><strong class=\"event-product-price\">32,000원</strong><span class=\"event-review-unit\"> / 1개</span><ul class=\"event-detail-list event-product-facts\"><li><span>구성·옵션</span> 파우치</li><li><span>최초 공지 수량</span> 200개 한정</li></ul></div></div></article><article class=\"event-review-product\"><div class=\"event-product-row\"><div class=\"event-product-image\"><span class=\"event-review-image-unknown\">개별 이미지<br>미확인</span></div><div class=\"event-product-info\"><h4>모아봐요 봉제인형</h4><strong class=\"event-product-price\">36,000원</strong><span class=\"event-review-unit\"> / 1개</span><ul class=\"event-detail-list event-product-facts\"><li><span>구성·옵션</span> 봉제인형</li><li><span>최초 공지 수량</span> 300개 한정</li></ul></div></div></article><article class=\"event-review-product\"><div class=\"event-product-row\"><div class=\"event-product-image\"><span class=\"event-review-image-unknown\">개별 이미지<br>미확인</span></div><div class=\"event-product-info\"><h4>봉제인형</h4><strong class=\"event-product-price\">44,000원</strong><span class=\"event-review-unit\"> / 1개</span><ul class=\"event-detail-list event-product-facts\"><li><span>구성·옵션</span> 봉제인형</li><li><span>최초 공지 수량</span> 100개 한정</li></ul></div></div></article></div><h4>후속 상품 안내</h4><dl class=\"event-review-kv\"><div><dt>11월 3일 입고 공지</dt><dd>코리락쿠마 슈퍼 모찌 허그쿠션<small class=\"event-review-note\">가격·현재 판매·재고 미확인.</small></dd></div><div><dt>11월 6일 입고 공지</dt><dd>오피셜스토어 한정 한복 관련 상품<small class=\"event-review-note\">가격·현재 판매·재고 미확인.</small></dd></div><div><dt>11월 중순 입고 예정</dt><dd>모두들 배부르게 파스타 그릇 2종<small class=\"event-review-note\">부산 실제 입고·가격·현재 재고 미확인.</small></dd></div><div><dt>11월 말 입고 예정</dt><dd>베이직 다이컷 머그컵 2종<small class=\"event-review-note\">부산 실제 판매 개시·가격·현재 재고 미확인.</small></dd></div></dl><h4>스페셜 상품 5종 공통 안내</h4><dl class=\"event-review-kv\"><div><dt>가격·수량 기준</dt><dd>2026년 10월 30일 입고 공지 기준입니다.\n최초 공지 수량이며 현재 잔량이 아님.\n현재 판매·재고는 미확인입니다.</dd></div><div><dt>구매·이용 제한</dt><dd>종류별 1인 1개</dd></div><div><dt>취소·교환·환불</dt><dd>불량 상품에 한해 교환·환불 안내.\n품절이면 환불로 처리.</dd></div><div><dt>추가 확인 사항</dt><dd>정상가·할인 조건, 판매 종료·재입고·예약 여부, 수령 기간과 추가 비용은 미확인입니다.</dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"benefits\"><h3>혜택·적용 조건</h3><div class=\"event-table-wrap event-benefit-comparison\"><table><thead><tr><th scope=\"col\">구매 조건</th><th scope=\"col\">제공 혜택</th></tr></thead><tbody><tr><td>일반 상품 포함 50,000원 이상 구매</td><td>카드스티커(공식 이미지에 2종 안내)</td></tr><tr><td>코구마르쉐 상품 포함 50,000원 이상 구매</td><td>멀티 케이스 키링</td></tr><tr><td>코구마르쉐 상품 포함 150,000원 이상 구매</td><td>플라워 봉제 인형</td></tr></tbody></table></div><h4>공통 적용 조건</h4><dl class=\"event-review-kv\"><div><dt>적용 장소·기간</dt><dd>부산 미니스토어 현장 구매 특전입니다.\n행사 기간 중 특전 소진 전까지 적용됩니다.</dd></div><div><dt>증정 제한</dt><dd>종류별 1인 1개.\n총 준비 수량·1일 기준은 미확인.</dd></div><div><dt>중복·합산</dt><dd>종류가 다른 특전의 중복 증정 가능.\n영수증 합산·분할은 미확인.</dd></div><div><dt>소진 안내</dt><dd>소진 시 별도 공지 없이 종료될 수 있습니다.\n현재 잔량은 미확인입니다.</dd></div><div><dt>수령·기타 조건</dt><dd>수령 방법, 할인 전후 구매금액 기준, 쿠폰·결제수단별 제외, 반품 시 처리는 미확인입니다.\n국적·회원별 추가 제한은 미확인입니다.</dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span><small class=\"event-review-note\">외국인 참여 조건, 예약 시 해외 번호·이메일 이용, 한국 번호·본인인증 필요 여부와 대체 예약 방법은 미확인입니다.\n현재 일반 방문은 사전예약 없이 가능합니다.</small></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span><small class=\"event-review-note\">해외 발급 카드·현금·Alipay·WeChat Pay·기타 간편결제의 팝업 이용 가능 여부는 각각 미확인입니다.</small></td></tr><tr><th scope=\"row\">택스 리펀</th><td>부산본점 1층에 Tax Refund 창구가 있습니다.\n이 팝업 상품의 환급 가능 여부·기준 금액·대상은 미확인입니다.<small class=\"event-review-note\">환급 창구 문의: 070-5070-0420 · 부산본점 1층.\n행사 담당 직통번호가 아닙니다.</small></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span><small class=\"event-review-note\">현재 입장·택스 리펀에 필요한 여권·증빙 조건은 미확인입니다.</small></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span><small class=\"event-review-note\">팝업 현장에서 응대 가능한 언어는 미확인입니다.</small></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><a href=\"https://www.instagram.com/kawaiitomo_/\" target=\"_blank\" rel=\"noopener noreferrer\">Instagram · @kawaiitomo_</a><small class=\"event-review-note\">SNS 문의·DM 응대 가능 여부는 미확인입니다.</small></td></tr><tr><th scope=\"row\">백화점 대표번호</th><td><a href=\"tel:1577-0001\">1577-0001</a><small class=\"event-review-note\">롯데백화점 대표번호입니다.</small></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.1568527,129.0566158\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://www.popcondplay.com/ip/news/view/728\" target=\"_blank\" rel=\"noopener noreferrer\">공식 이벤트 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "harrypotter-busan-202610",
+      "venueId": "harrypotter-popup-2026",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-detail-banner\"><img src=\"assets/banners/home-20261105/harrypotter-user-20261112.png\" alt=\"해리포터 마호도코로 이벤트 일러스트\" width=\"1000\" height=\"1000\"></div><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">해리포터 마호도코로 부산본점 팝업스토어</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.10.30 — 2027.01.07</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">롯데백화점 부산본점 B1 팬덤스페이스</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value\">현장 대기·입장 안내를 확인하세요.</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-closure-date\"><time datetime=\"2026-11-09\" translate=\"no\">11.09</time><span>(<span>월</span>)</span> <span>지난 휴점</span></span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 부산진구 가야대로 772, 롯데백화점 부산본점 B1\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>롯데백화점 부산본점 B1 팬덤스페이스</dd></div><div><dt>주소</dt><dd>부산광역시 부산진구 가야대로 772, 롯데백화점 부산본점 B1</dd></div><div><dt>찾아가기</dt><dd>부산도시철도 1·2호선 서면역 · 백화점 지하 연결통로 이용</dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"해리포터 마호도코로 부산본점 팝업스토어 위치 지도\"></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>월–목  10:30–20:00\n금–일  10:30–20:30<p class=\"event-section-note\">백화점 일반 운영시간 기준 · 11월 9일 휴점.\n팝업 최종 마감과 추가 휴점일은 방문 전 확인하세요.</p></dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><article class=\"event-program-card\"><h4>현장 대기·입장</h4><p>11월 2일부터 오픈 전 대기는 B1 분수광장 유니클로 맞은편 출입구에서 접수해요.\n08:00 시작 안내이며 안전·인원 상황에 따라 변경될 수 있어요.</p><p>오픈 후에는 팝업 매장 앞에서 접수하세요.\n동반 인원을 함께 등록하고 호출 후 15분 안에 방문해주세요.</p><p>10월 30일–11월 1일의 초기 사전예약 조건은 종료됐어요.\n현재는 당일 현장 접수 안내를 확인하세요.</p></article></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"products\"><h3>상품·메뉴·패키지 가격</h3><div class=\"event-product-list\"><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>상품·온라인 쇼핑</h4><strong class=\"event-product-price\">가격 미확인</strong><ul class=\"event-detail-list\"><li>가방·파우치·양말 등 신상품이 소개돼 있어요.\n품목별 현재 가격과 입고·재고는 매장에서 확인하세요.</li><li>온라인 기획전과 부산점은 구매·증정 조건이 다를 수 있어요.\n온라인 고객용 혜택을 부산점 혜택과 합산하지 않아요.</li></ul></div></article></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"benefits\"><h3>혜택·적용 조건</h3><div class=\"event-table-wrap event-benefit-comparison\"><table><thead><tr><th scope=\"col\">구매·참여 조건</th><th scope=\"col\">제공 혜택</th></tr></thead><tbody><tr><td>부산점 구매·방문 사은품 · 1만원 이상 구매</td><td>혜택: 25주년 금박 스티커</td></tr><tr><td>부산점 구매·방문 사은품 · 5만원 이상 구매</td><td>혜택: 기숙사 마스킹테이프 4종 중 랜덤 1개</td></tr><tr><td>부산점 구매·방문 사은품 · 매장 방문 + 팝콘디플레이 관심 IP 등록</td><td>혜택: 점착메모지</td></tr></tbody></table></div><article class=\"event-flow-article\"><h4>공통·개별 적용 조건</h4><p><strong>부산점 구매·방문 사은품</strong> · 구매금액별 사은품은 중복 증정되지 않으며 한정 수량으로 소진될 수 있어요.\n관심 IP 등록은 방문 메모지 혜택의 조건이에요.</p></article></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.1568527,129.0566158\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://www.playdground.com/ip/news/view/731\" target=\"_blank\" rel=\"noopener noreferrer\">공식 이벤트 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "haeundae-light-2026",
+      "venueId": "haeundae-light-2026-venue",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-detail-banner\"><img src=\"assets/banners/home-20261105/haeundae-light-2026.jpg\" alt=\"해운대 빛축제 이벤트 일러스트\" width=\"1000\" height=\"1000\"></div><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">제13회 해운대 빛축제</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.11.28 — 2027.01.10</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">해운대 구남로 · 해운대해수욕장</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value\">무료</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 해운대구 중동 1411-14 일원\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>해운대 구남로 · 해운대해수욕장</dd></div><div><dt>주소</dt><dd>부산광역시 해운대구 중동 1411-14 일원</dd></div><div><dt>찾아가기</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"해운대 구남로 · 해운대해수욕장 위치 지도\"></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><div class=\"event-program-card\"><p>구남로와 백사장에서 심해를 테마로 한 빛 조형물과 미디어아트를 관람할 수 있습니다.</p></div></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td>공개 문의 번호 · <a href=\"tel:051-749-4062\">051-749-4062</a></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.1592056511321,129.161536547468\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=b3b7a23c-c7f6-45db-930a-b139e4d8cd9f\" target=\"_blank\" rel=\"noopener noreferrer\">공식 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "moif-centum-nov-2026",
+      "venueId": "moif-centum-nov-2026-venue",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-detail-banner\"><img src=\"assets/banners/home-20261105/moif-centum-nov-2026-official.jpg\" alt=\"모이프 이벤트 일러스트\" width=\"1000\" height=\"1000\"></div><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">모이프 팝업스토어</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.11.16 — 2026.12.03</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">신세계 센텀시티 백화점 지하2층</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 해운대구 센텀남대로 35\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>신세계 센텀시티 백화점 지하2층</dd></div><div><dt>주소</dt><dd>부산광역시 해운대구 센텀남대로 35</dd></div><div><dt>찾아가기</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"신세계 센텀시티 백화점 지하2층 위치 지도\"></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><div class=\"event-program-card\"><p>신세계 센텀시티 백화점 지하2층에서 모이프 팝업스토어가 열립니다.</p></div></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.1688179,129.1295233\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://www.shinsegae.com/shopping/list.do?schMainCd=02&amp;schPgIdx=36&amp;storeCd=SC00008\" target=\"_blank\" rel=\"noopener noreferrer\">공식 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "millak-luce-festa-2026",
+      "venueId": "millak-luce-festa-2026-venue",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-detail-banner\"><img src=\"assets/banners/home-20261105/millak-luce-2026.png\" alt=\"밀락루체페스타 이벤트 일러스트\" width=\"1000\" height=\"1000\"></div><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">제3회 밀락루체페스타 · 동백개화전</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.11.14 — 2027.01.10</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">민락수변공원 일원</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value\">공원 일반 이용은 무료입니다.\n이벤트 내 별도 프로그램 요금은 확인 전입니다.</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"alerts\"><div class=\"event-checkpoint-heading\" aria-label=\"Check Point!\"><span class=\"event-checkpoint-original\" aria-hidden=\"true\">Check Point!</span><span class=\"event-checkpoint-fill\" aria-hidden=\"true\">Check Point!</span></div><ol class=\"event-numbered-checkpoints\"><li><span class=\"event-point-number\" aria-hidden=\"true\"><small>POINT</small><strong>01</strong></span><div><h4>금주구역</h4><p>이벤트 장소인 공원은 금주구역입니다.</p></div></li></ol></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 수영구 민락동 110-19 일원\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>민락수변공원 일원</dd></div><div><dt>주소</dt><dd>부산광역시 수영구 민락동 110-19 일원</dd></div><div><dt>찾아가기</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"민락수변공원 일원 위치 지도\"></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>점등시간  17:00–23:30</dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><div class=\"event-program-card\"><p>민락수변공원에서 동백꽃을 모티프로 한 빛과 바다의 야경을 만나는 겨울 이벤트입니다.</p></div></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td>공개 문의 번호 · <a href=\"tel:051-610-45124515\">051-610-4512~4515</a></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.1554869,129.1344204\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://suyeongcc.imweb.me/29/?bmode=view&amp;idx=175402935\" target=\"_blank\" rel=\"noopener noreferrer\">공식 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "rinimochi-gwangbok-202611",
+      "venueId": "rinimochi-gwangbok-202611-venue",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">리니모찌 상하이 수제 생과일 모찌 Pop-Up</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.11.20 — 2026.12.03</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">롯데백화점 광복점 B1 이벤트장</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 중구 중앙대로 2\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>롯데백화점 광복점 B1 이벤트장</dd></div><div><dt>주소</dt><dd>부산광역시 중구 중앙대로 2</dd></div><div><dt>찾아가기</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"롯데백화점 광복점 B1 이벤트장 위치 지도\"></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>월–목  10:30–20:00\n금–일  10:30–20:30<p class=\"event-section-note\">백화점 영업시간 기준.\n팝업 별도 마감 미확인.</p></dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><div class=\"event-program-card\"><p>생과일과 크림을 얇은 떡피로 감싼 모찌 팝업.</p></div></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"products\"><h3>상품·메뉴·패키지 가격</h3><h4>메뉴 · 가격</h4><div class=\"event-product-list\"><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>딸기 크림속 모찌</h4><strong class=\"event-product-price\">9,900원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>딸기 팥속 모찌</h4><strong class=\"event-product-price\">9,900원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>귤 과즙 팡팡 모찌</h4><strong class=\"event-product-price\">9,900원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>귤 과즙 팥 달콤 모찌</h4><strong class=\"event-product-price\">9,900원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>딸바 초코 모찌</h4><strong class=\"event-product-price\">9,900원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>바나나 초코 꿀조합 모찌</h4><strong class=\"event-product-price\">7,900원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>암버터에 빠진 모찌</h4><strong class=\"event-product-price\">7,900원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>샤인 팥 품은 모찌</h4><strong class=\"event-product-price\">9,900원</strong></div></article></div><article class=\"event-flow-article\"><h4>공통·개별 상품 조건</h4><div><h4>메뉴 · 가격</h4><p class=\"event-section-note\">참고 가격이며, 단위·재고는 현장에서 달라질 수 있어요.</p></div></article></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td>롯데백화점 대표번호 · <a href=\"tel:1577-0001\">1577-0001</a></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.098187,129.036618\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000572700\" target=\"_blank\" rel=\"noopener noreferrer\">롯데 광복점 공식 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "attack-on-titan-busan-202611",
+      "venueId": "attack-on-titan-busan-202611-venue",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">진격의 거인展 FINAL 부산</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.11.14 — 2027.04.04</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">덕스 부산 · 더샵센트럴스타 B1</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value\">초등학생 이상 관람 가능.</span><span class=\"event-summary-value\">할인 대상은 증빙서류 필요.</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value\">성인 26,000원</span><span class=\"event-summary-value\">청소년·어린이 22,000원</span><span class=\"event-summary-value\">장애인·국가유공자 15,000원</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl><p class=\"event-section-note\">할인 증빙 미지참 시 차액 지불.\n취소는 2027-04-03 23:59까지 수수료 없음.</p></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 부산진구 중앙대로666번길 50 · 더샵센트럴스타 B1\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>덕스 부산 · 더샵센트럴스타 B1</dd></div><div><dt>주소</dt><dd>부산광역시 부산진구 중앙대로666번길 50</dd></div><div><dt>찾아가기</dt><dd>전포역 3번 출구 350m.\n상가주차장 이용 가능 (아파트주차장 불가).</dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>운영시간  11:00–18:00<p class=\"event-section-note\">입장 마감 17:20.</p></dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><div class=\"event-program-card\"><p>복제 원화·영상·실물 전시·입체 공간으로 구성된 공식 전시.\n굿즈샵·콜라보 카페 운영.</p></div></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"products\"><h3>상품·메뉴·패키지 가격</h3><h4>관람 요금</h4><div class=\"event-product-list\"><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>성인</h4><strong class=\"event-product-price\">26,000원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>청소년·어린이</h4><strong class=\"event-product-price\">22,000원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>장애인·국가유공자</h4><strong class=\"event-product-price\">15,000원</strong></div></article></div><article class=\"event-flow-article\"><h4>공통·개별 상품 조건</h4><div><h4>관람 요금</h4><p class=\"event-section-note\">공식 판매 공지 기준.\n취소는 2027-04-03 23:59까지 수수료 없음.</p></div></article></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td>공개 문의 번호 · <a href=\"tel:051-911-7972\">051-911-7972</a></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-official\" href=\"https://booking.naver.com/booking/12/bizes/1748928\" target=\"_blank\" rel=\"noopener noreferrer\">공식 예약 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "seomyeon-light-2026",
+      "venueId": "seomyeon-light-2026-venue",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-detail-banner\"><img src=\"assets/banners/home-20261105/seomyeon-light-2026-official.jpg\" alt=\"서면 빛축제 이벤트 일러스트\" width=\"1000\" height=\"1000\"></div><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">2026 서면 빛 축제</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.10.29 — 2027.02.14</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">서면1번가 · 중앙대로691번길·서면로 일원</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 부산진구 중앙대로691번길·서면로 일원\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>서면1번가 · 중앙대로691번길·서면로 일원</dd></div><div><dt>주소</dt><dd>부산광역시 부산진구 중앙대로691번길·서면로 일원</dd></div><div><dt>찾아가기</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>점등시간  18:00–00:00<p class=\"event-section-note\">종료 시각 00:00은 다음 날 자정입니다.</p></dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><article class=\"event-program-card\"><h4>빛 조형물·포토존</h4><p>서면1번가 일원에 빛 조형물과 포토존, 참여 프로그램이 안내되어 있습니다.</p></article></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td>부산진구청 축제 문의 · <a href=\"tel:051-605-4524\">051-605-4524</a></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-official\" href=\"https://www.busan.go.kr/eng/bsevents/1762644\" target=\"_blank\" rel=\"noopener noreferrer\">공식 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "shinsegae-centum-holiday-2026",
+      "venueId": "shinsegae-centum-holiday-2026-venue",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-detail-banner\"><img src=\"assets/banners/home-20261105/popup14-holiday.webp\" alt=\"센텀 홀리데이 마켓 이벤트 일러스트\" width=\"1000\" height=\"1000\"></div><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">신세계 센텀시티 홀리데이 마켓</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.11.27 — 2026.12.30</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">신세계 센텀시티 · B2 중앙광장(보도 기준)</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 해운대구 센텀남대로 35\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>신세계 센텀시티 · B2 중앙광장(보도 기준)</dd></div><div><dt>주소</dt><dd>부산광역시 해운대구 센텀남대로 35</dd></div><div><dt>찾아가기</dt><dd>지도는 건물 대표 위치입니다.\n실제 팝업 부스나 입구 위치와 다를 수 있습니다.</dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"신세계 센텀시티 · B2 중앙광장(보도 기준) 위치 지도\"></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>정상영업 · 시설 일반 안내  10:30–20:00\n연장영업 · 시설 일반 안내  10:30–20:30<p class=\"event-section-note\">시설 일반 운영시간입니다.\n행사별 시간·휴점·특별영업 예외는 방문 전 확인하세요.</p></dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><article class=\"event-program-card\"><h4>팝업 내용</h4><p>크리스마스 소품과 선물 브랜드를 만나는 시즌 마켓입니다.</p></article></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td>신세계백화점 대표전화 · 팝업 직통 미확인 · <a href=\"tel:1588-1234\">1588-1234</a></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.1688,129.12973\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://www.shinsegaegroupnewsroom.com/shinsegae-christmas-reveals-landmark-square/\" target=\"_blank\" rel=\"noopener noreferrer\">공식 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "arina-animatecafe-busan-202611",
+      "venueId": "arina-animatecafe-busan-202611-venue",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-detail-banner\"><img src=\"assets/banners/home-20261105/popup14-arina.jpg\" alt=\"타네무라 아리나 카페 이벤트 일러스트\" width=\"1000\" height=\"1000\"></div><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">타네무라 아리나 30주년 × 애니메이트 카페 부산점</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.11.20 — 2026.12.15</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">롯데백화점 부산본점 B1 애니메이트 카페 부산점</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"alerts\"><div class=\"event-checkpoint-heading\" aria-label=\"Check Point!\"><span class=\"event-checkpoint-original\" aria-hidden=\"true\">Check Point!</span><span class=\"event-checkpoint-fill\" aria-hidden=\"true\">Check Point!</span></div><ol class=\"event-numbered-checkpoints\"><li><span class=\"event-point-number\" aria-hidden=\"true\"><small>POINT</small><strong>01</strong></span><div><h4>굿즈 단독 구매 불가</h4><p>굿즈 구매 시 드링크 또는 디저트 메뉴를 함께 구매해야 합니다.\n혼잡 시 매장 배포 이용권이 필요할 수 있습니다.</p></div></li></ol></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 부산진구 가야대로 772\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>롯데백화점 부산본점 B1 애니메이트 카페 부산점</dd></div><div><dt>주소</dt><dd>부산광역시 부산진구 가야대로 772</dd></div><div><dt>찾아가기</dt><dd>지도는 건물 대표 위치입니다.\n실제 팝업 부스나 입구 위치와 다를 수 있습니다.</dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"롯데백화점 부산본점 B1 애니메이트 카페 부산점 위치 지도\"></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>월–목 · 카페 일반 영업시간  10:30–20:00\n금–일·공휴일 · 카페 일반 영업시간  10:30–20:30<p class=\"event-section-note\">시설 일반 운영시간입니다.\n행사별 시간·휴점·특별영업 예외는 방문 전 확인하세요.</p></dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><div class=\"event-program-card\"><p>작가 데뷔 30주년을 기념한 콜라보 메뉴·굿즈·특전 행사입니다.</p></div></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"products\"><h3>상품·메뉴·패키지 가격</h3><h4>콜라보 메뉴 11종</h4><div class=\"event-product-list\"><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>신풍괴도 잔느 · 바다가 정한 나의 숙명</h4><strong class=\"event-product-price\">7,000원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>신풍괴도 잔느 · 순수한 마음</h4><strong class=\"event-product-price\">7,000원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>신풍괴도 잔느 · 세인트 러버즈의 부적 드링크</h4><strong class=\"event-product-price\">7,000원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>달빛천사 · New Future</h4><strong class=\"event-product-price\">7,000원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>달빛천사 · 밀크쉐이크☆레모네이드</h4><strong class=\"event-product-price\">7,000원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>달빛천사 · 에이치의 카페라테</h4><strong class=\"event-product-price\">7,000원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>신사동맹 Cross · THE HAPPY END</h4><strong class=\"event-product-price\">7,000원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>사쿠라공주 전설 · 목숨보다 소중한 것</h4><strong class=\"event-product-price\">7,000원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>달빛천사 · 미츠키와 타쿠토의 안미츠 파르페</h4><strong class=\"event-product-price\">10,500원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>신풍괴도 잔느 · 남자의 약속♡핫케이크</h4><strong class=\"event-product-price\">11,000원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>Arina’s Milky Way Plate☆</h4><strong class=\"event-product-price\">12,000원</strong></div></article></div><h4>콜라보 굿즈·유상 추가 상품</h4><div class=\"event-product-list\"><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>아크릴 스탠드 · 전 8종</h4><strong class=\"event-product-price\">30,000원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>CoLotta HERO ver.\n· 랜덤 8종</h4><strong class=\"event-product-price\">13,500원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>CoLotta Title MIX ver.\n· 랜덤 8종</h4><strong class=\"event-product-price\">13,500원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>캔뱃지 · 랜덤 8종</h4><strong class=\"event-product-price\">8,300원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>명대사 스티커 2매 세트 · 랜덤 8종</h4><strong class=\"event-product-price\">11,300원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>포트레이트 A4 · 랜덤 13종</h4><strong class=\"event-product-price\">12,000원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>아크릴 비주얼 패널 A5</h4><strong class=\"event-product-price\">45,000원</strong></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>메뉴 구매 시 추가 아크릴 코스터</h4><strong class=\"event-product-price\">7,500원</strong></div></article></div><article class=\"event-flow-article\"><h4>공통·개별 상품 조건</h4><div><h4>콜라보 메뉴 11종</h4><p>조건: </p><p class=\"event-section-note\">공개 안내에 표시된 가격입니다.\n옵션별 가격·재고·행사 조건은 매장에서 확인하세요.</p></div><div><h4>콜라보 굿즈·유상 추가 상품</h4><p>조건: </p><p class=\"event-section-note\">공개 안내에 표시된 가격입니다.\n옵션별 가격·재고·행사 조건은 매장에서 확인하세요.</p></div></article></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"benefits\"><h3>혜택·적용 조건</h3><div class=\"event-table-wrap event-benefit-comparison\"><table><thead><tr><th scope=\"col\">구매·참여 조건</th><th scope=\"col\">제공 혜택</th></tr></thead><tbody><tr><td>구매·이용 특전</td><td>메뉴 1개 구매 시 종이 코스터 전 16종 중 랜덤 1종 증정.\n히어로 8종 또는 히로인 8종 그룹을 선택한 뒤 해당 그룹에서 랜덤 증정합니다.\nMilky Way Plate 구매 시 데코픽 전 8종 중 1종을 랜덤 증정합니다.\n메뉴 구매 시 한국 한정 포토카드 전 8종 중 랜덤 1장.\n당일 영수증 기준 1인 1일 1회이며 여러 영수증으로 중복 수령할 수 없습니다.\n재고 소진 시 종료됩니다.\n콜라보 메뉴·상품 구매 20,000원당 스탬프 1개.\n10개를 모으면 히어로 8종 또는 히로인 8종 코스터 세트 중 한 그룹을 선택해 교환합니다.\n스탬프 카드는 본인만 사용하며 홍대·부산 양 점포 합산 가능합니다.\n수령은 당일 1일 1회이고, 사용한 카드는 매장에서 회수합니다.\n재고 소진 시 종료됩니다.\n콜라보 메뉴·상품 구매 50,000원당 추첨권 1장.\n미니 등신대 전 8종 중 랜덤 당첨이며 캐릭터 선택은 불가합니다.\n경품은 당첨 매장에서만 수령합니다.</td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td>애니메이트 카페 부산점 매장 문의 · <a href=\"tel:051-808-0994\">051-808-0994</a></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.1568527,129.05661580000003\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://x.com/animatecafe_bs/status/2098335745669038304\" target=\"_blank\" rel=\"noopener noreferrer\">공식 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    }
+  ],
+  "rows": [
+    {
+      "source": "리락쿠마 스미코구라시 PLUS by San-X 부산 미니스토어",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "리락쿠마 스미코구라시 PLUS by San-X 부산 미니스토어",
+        "en": "Rilakkuma Sumikko Gurashi PLUS by San-X Busan Mini Store",
+        "ja": "リラックマ すみっコぐらし PLUS by San-X 釜山ミニストア",
+        "zh": "轻松小熊 角落小伙伴 PLUS by San-X 釜山迷你店",
+        "zh-TW": "拉拉熊 角落小夥伴 PLUS by San-X 釜山迷你店"
+      }
+    },
+    {
+      "source": "리락쿠마·스미코구라시",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "리락쿠마·스미코구라시",
+        "en": "Rilakkuma & Sumikko Gurashi",
+        "ja": "リラックマ・すみっコぐらし",
+        "zh": "轻松小熊·角落小伙伴",
+        "zh-TW": "拉拉熊·角落小夥伴"
+      }
+    },
+    {
+      "source": "부산광역시 부산진구 가야대로 772, 롯데백화점 부산본점 B1",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "부산광역시 부산진구 가야대로 772, 롯데백화점 부산본점 B1",
+        "en": "Lotte Department Store Busan Main Branch B1, 772 Gaya-daero, Busanjin-gu, Busan",
+        "ja": "釜山広域市釜山神宮ヶ谷通り772、ロッテ百貨店釜山本店B1",
+        "zh": "釜山广域市釜山镇区伽倻大路 772 号乐天百货店釜山总店 B1",
+        "zh-TW": "釜山廣域市釜山鎮區伽倻大路 772 號樂天百貨公司釜山總店 B1"
+      }
+    },
+    {
+      "source": "방문 요약",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "방문 요약",
+        "en": "Visit at a glance",
+        "ja": "訪問の概要",
+        "zh": "到访概览",
+        "zh-TW": "造訪概覽"
+      }
+    },
+    {
+      "source": "기간",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "기간",
+        "en": "Dates",
+        "ja": "開催期間",
+        "zh": "活动日期",
+        "zh-TW": "活動日期"
+      }
+    },
+    {
+      "source": "장소",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "장소",
+        "en": "Location",
+        "ja": "場所",
+        "zh": "地点",
+        "zh-TW": "地點"
+      }
+    },
+    {
+      "source": "롯데백화점 부산본점 지하 1층",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "롯데백화점 부산본점 지하 1층",
+        "en": "Lotte Department Store Busan Main Branch, Basement 1",
+        "ja": "ロッテ百貨店釜山本店地下1階",
+        "zh": "乐天百货釜山总店地下 1 层",
+        "zh-TW": "樂天百貨釜山總店地下 1 層"
+      }
+    },
+    {
+      "source": "예약",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "예약",
+        "en": "Reservation",
+        "ja": "予約",
+        "zh": "预约",
+        "zh-TW": "預約"
+      }
+    },
+    {
+      "source": "사전예약 없이 방문",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "사전예약 없이 방문",
+        "en": "No advance reservation required",
+        "ja": "事前予約なしで来店可能",
+        "zh": "无需提前预约",
+        "zh-TW": "無需提前預約"
+      }
+    },
+    {
+      "source": "입장료",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "입장료",
+        "en": "Entry fee",
+        "ja": "入場料",
+        "zh": "入场费",
+        "zh-TW": "入場費"
+      }
+    },
+    {
+      "source": "미확인",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "미확인",
+        "en": "미확인",
+        "ja": "미확인",
+        "zh": "미확인",
+        "zh-TW": "미확인"
+      }
+    },
+    {
+      "source": "휴점일",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "휴점일",
+        "en": "Closed days",
+        "ja": "休日",
+        "zh": "休息日",
+        "zh-TW": "休息日"
+      }
+    },
+    {
+      "source": "월",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "월",
+        "en": "Mon",
+        "ja": "月",
+        "zh": "周一",
+        "zh-TW": "週一"
+      }
+    },
+    {
+      "source": "지난 휴점",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "지난 휴점",
+        "en": "Past closure",
+        "ja": "過去の休業日",
+        "zh": "过去的休息日",
+        "zh-TW": "過去的休息日"
+      }
+    },
+    {
+      "source": "혼잡 시 현장 대기",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "혼잡 시 현장 대기",
+        "en": "On-site standby in case of congestion",
+        "ja": "混雑時の現場待機",
+        "zh": "拥堵现场待命",
+        "zh-TW": "壅塞現場待命"
+      }
+    },
+    {
+      "source": "혼잡하면 현장 대기 방식으로 전환됩니다. 번호표·호출·재입장 방식은 미확인입니다.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "혼잡하면 현장 대기 방식으로 전환됩니다. 번호표·호출·재입장 방식은 미확인입니다.",
+        "en": "An on-site queue may be used when busy. 번호표·호출·재Entry method은 미확인입니다.",
+        "ja": "混雑時は現地での待機方式に切り替わります。 번호표·호출·재入場方法은 미확인입니다.",
+        "zh": "拥挤时将改为现场排队。 번호표·호출·재入场方式은 미확인입니다.",
+        "zh-TW": "擁擠時將改為現場排隊。 번호표·호출·재入場方式은 미확인입니다."
+      }
+    },
+    {
+      "source": "대기 접수·입장 마감",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "대기 접수·입장 마감",
+        "en": "대기 접수·Last admission",
+        "ja": "대기 접수·最終入場",
+        "zh": "대기 접수·停止入场",
+        "zh-TW": "대기 접수·停止入場"
+      }
+    },
+    {
+      "source": "대기 접수 시작·마감 시각과 마지막 입장 시각은 미확인입니다.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "대기 접수 시작·마감 시각과 마지막 입장 시각은 미확인입니다.",
+        "en": "대기 접수 시작·마감 시각과 마지막 Entry 시각은 미확인입니다.",
+        "ja": "대기 접수 시작·마감 시각과 마지막 入場 시각은 미확인입니다.",
+        "zh": "대기 접수 시작·마감 시각과 마지막 条目 시각은 미확인입니다.",
+        "zh-TW": "대기 접수 시작·마감 시각과 마지막 條目 시각은 미확인입니다."
+      }
+    },
+    {
+      "source": "스페셜 상품 구매 제한",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "스페셜 상품 구매 제한",
+        "en": "스페셜 Product 구매 제한",
+        "ja": "스페셜 商品 구매 제한",
+        "zh": "스페셜 商品 구매 제한",
+        "zh-TW": "스페셜 商品 구매 제한"
+      }
+    },
+    {
+      "source": "스페셜 상품은 종류별 1인 1개 구매할 수 있습니다. 일반 상품의 구매 제한과 수령 조건은 미확인입니다.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "스페셜 상품은 종류별 1인 1개 구매할 수 있습니다. 일반 상품의 구매 제한과 수령 조건은 미확인입니다.",
+        "en": "스페셜 Product은 종류별 per person 1 item 구매할 수 있습니다. 일반 Product의 구매 제한과 수령 Conditions은 미확인입니다.",
+        "ja": "스페셜 商品은 종류별 1名 1点 구매할 수 있습니다. 일반 商品의 구매 제한과 수령 条件은 미확인입니다.",
+        "zh": "스페셜 商品은 종류별 每人 1件 구매할 수 있습니다. 일반 商品의 구매 제한과 수령 条件은 미확인입니다.",
+        "zh-TW": "스페셜 商品은 종류별 每人 1件 구매할 수 있습니다. 일반 商品의 구매 제한과 수령 條件은 미확인입니다."
+      }
+    },
+    {
+      "source": "주소 복사 ⧉",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "주소 복사 ⧉",
+        "en": "Copy address ⧉",
+        "ja": "住所をコピー ⧉",
+        "zh": "复制地址 ⧉",
+        "zh-TW": "複製地址 ⧉"
+      }
+    },
+    {
+      "source": "행사 위치",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "행사 위치",
+        "en": "행사 Location",
+        "ja": "행사 場所",
+        "zh": "행사 位置",
+        "zh-TW": "행사 位置"
+      }
+    },
+    {
+      "source": "롯데백화점 부산본점 지하 1층(B1)",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "롯데백화점 부산본점 지하 1층(B1)",
+        "en": "Lotte Department Store Busan Main Branch, Basement 1(B1)",
+        "ja": "ロッテ百貨店釜山本店地下1階(B1)",
+        "zh": "乐天百货釜山总店地下 1 层(B1)",
+        "zh-TW": "樂天百貨釜山總店地下 1 層(B1)"
+      }
+    },
+    {
+      "source": "주소",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "주소",
+        "en": "Address",
+        "ja": "住所",
+        "zh": "地址",
+        "zh-TW": "地址"
+      }
+    },
+    {
+      "source": "부산광역시 부산진구 가야대로 772",
+      "events": [
+        "sanx-busan-202610",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "부산광역시 부산진구 가야대로 772",
+        "en": "772 Gaya-daero, Busanjin-gu, Busan",
+        "ja": "釜山広域市釜山鎮区 伽倻大路772",
+        "zh": "釜山广域市釜山镇区伽倻大路772",
+        "zh-TW": "釜山廣域市釜山鎮區伽倻大路772"
+      }
+    },
+    {
+      "source": "찾아가기",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "찾아가기",
+        "en": "Getting here",
+        "ja": "アクセス",
+        "zh": "交通指南",
+        "zh-TW": "交通指南"
+      }
+    },
+    {
+      "source": "도시철도 1·2호선 서면역 이용",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "도시철도 1·2호선 서면역 이용",
+        "en": "도시철도 1·2호선 Seomyeon역 Use",
+        "ja": "도시철도 1·2호선 西面역 利用",
+        "zh": "도시철도 1·2호선 西面역 使用",
+        "zh-TW": "도시철도 1·2호선 西面역 使用"
+      }
+    },
+    {
+      "source": "출구·도보 안내는 미확인.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "출구·도보 안내는 미확인.",
+        "en": "출구·도보 Information는 미확인.",
+        "ja": "출구·도보 ご案内는 미확인.",
+        "zh": "출구·도보 说明는 미확인.",
+        "zh-TW": "출구·도보 說明는 미확인."
+      }
+    },
+    {
+      "source": "건물 기준 위치입니다. 실제 부스·입구 위치는 미확인입니다.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "건물 기준 위치입니다. 실제 부스·입구 위치는 미확인입니다.",
+        "en": "Location based on building입니다. 실제 부스·입구 Location는 미확인입니다.",
+        "ja": "建物基準位置입니다. 실제 부스·입구 場所는 미확인입니다.",
+        "zh": "基于建筑物的位置입니다. 실제 부스·입구 位置는 미확인입니다.",
+        "zh-TW": "基於建築物的位置입니다. 실제 부스·입구 位置는 미확인입니다."
+      }
+    },
+    {
+      "source": "운영 시간",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "운영 시간",
+        "en": "Operating hours",
+        "ja": "営業時間",
+        "zh": "营业时间",
+        "zh-TW": "營業時間"
+      }
+    },
+    {
+      "source": "운영시간",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "운영시간",
+        "en": "Hours",
+        "ja": "営業時間",
+        "zh": "开放时间",
+        "zh-TW": "開放時間"
+      }
+    },
+    {
+      "source": "정상영업 10:30–20:00 연장영업 10:30–20:30",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "정상영업 10:30–20:00 연장영업 10:30–20:30",
+        "en": "정상영업 10:30–20:00 연장영업 10:30–20:30",
+        "ja": "정상영업 10:30–20:00 연장영업 10:30–20:30",
+        "zh": "정상영업 10:30–20:00 연장영업 10:30–20:30",
+        "zh-TW": "정상영업 10:30–20:00 연장영업 10:30–20:30"
+      }
+    },
+    {
+      "source": "백화점 영업시간 기준이며, 팝업 운영시간은 별도 확인이 필요합니다. 연장영업 적용 날짜·요일은 미확인입니다.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "백화점 영업시간 기준이며, 팝업 운영시간은 별도 확인이 필요합니다. 연장영업 적용 날짜·요일은 미확인입니다.",
+        "en": "백화점 영업시간 기준이며, Pop-ups Hours은 별도 확인이 필요합니다. 연장영업 적용 날짜·요일은 미확인입니다.",
+        "ja": "백화점 영업시간 기준이며, ポップアップ 営業時間은 별도 확인이 필요합니다. 연장영업 적용 날짜·요일은 미확인입니다.",
+        "zh": "백화점 영업시간 기준이며, 快闪 开放时间은 별도 확인이 필요합니다. 연장영업 적용 날짜·요일은 미확인입니다.",
+        "zh-TW": "백화점 영업시간 기준이며, 快閃 開放時間은 별도 확인이 필요합니다. 연장영업 적용 날짜·요일은 미확인입니다."
+      }
+    },
+    {
+      "source": "마지막 입장",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "마지막 입장",
+        "en": "마지막 Entry",
+        "ja": "마지막 入場",
+        "zh": "마지막 条目",
+        "zh-TW": "마지막 條目"
+      }
+    },
+    {
+      "source": "휴게시간",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "휴게시간",
+        "en": "휴게시간",
+        "ja": "휴게시간",
+        "zh": "휴게시간",
+        "zh-TW": "휴게시간"
+      }
+    },
+    {
+      "source": "특별 운영",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "특별 운영",
+        "en": "특별 운영",
+        "ja": "특별 운영",
+        "zh": "특별 운영",
+        "zh-TW": "특별 운영"
+      }
+    },
+    {
+      "source": "이벤트 내용·프로그램",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "이벤트 내용·프로그램",
+        "en": "Event experience & program",
+        "ja": "イベント内容・プログラム",
+        "zh": "活动内容与节目",
+        "zh-TW": "活動內容與節目"
+      }
+    },
+    {
+      "source": "캐릭터 상품 쇼핑",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "캐릭터 상품 쇼핑",
+        "en": "캐릭터 Product 쇼핑",
+        "ja": "캐릭터 商品 쇼핑",
+        "zh": "캐릭터 商品 쇼핑",
+        "zh-TW": "캐릭터 商品 쇼핑"
+      }
+    },
+    {
+      "source": "리락쿠마·스미코구라시 상품과 코구마르쉐 스페셜 상품을 둘러보는 판매형 팝업입니다.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "리락쿠마·스미코구라시 상품과 코구마르쉐 스페셜 상품을 둘러보는 판매형 팝업입니다.",
+        "en": "Rilakkuma & Sumikko Gurashi Product과 코구마르쉐 스페셜 Product을 둘러보는 판매형 Pop-ups입니다.",
+        "ja": "リラックマ・すみっコぐらし 商品과 코구마르쉐 스페셜 商品을 둘러보는 판매형 ポップアップ입니다.",
+        "zh": "轻松小熊·角落小伙伴 商品과 코구마르쉐 스페셜 商品을 둘러보는 판매형 快闪입니다.",
+        "zh-TW": "拉拉熊·角落小夥伴 商品과 코구마르쉐 스페셜 商品을 둘러보는 판매형 快閃입니다."
+      }
+    },
+    {
+      "source": "종료된 프로그램",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "종료된 프로그램",
+        "en": "End된 Program",
+        "ja": "終了된 プログラム",
+        "zh": "结束된 程序",
+        "zh-TW": "結束된 程序"
+      }
+    },
+    {
+      "source": "코리락쿠마 포토회",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "코리락쿠마 포토회",
+        "en": "코리락쿠마 포토회",
+        "ja": "코리락쿠마 포토회",
+        "zh": "코리락쿠마 포토회",
+        "zh-TW": "코리락쿠마 포토회"
+      }
+    },
+    {
+      "source": "코리락쿠마 캐릭터와 촬영하는 예약 프로그램",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "코리락쿠마 캐릭터와 촬영하는 예약 프로그램",
+        "en": "코리락쿠마 캐릭터와 촬영하는 Reservation Program",
+        "ja": "코리락쿠마 캐릭터와 촬영하는 予約 プログラム",
+        "zh": "코리락쿠마 캐릭터와 촬영하는 预约 程序",
+        "zh-TW": "코리락쿠마 캐릭터와 촬영하는 預約 程序"
+      }
+    },
+    {
+      "source": "진행 날짜",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "진행 날짜",
+        "en": "진행 날짜",
+        "ja": "진행 날짜",
+        "zh": "진행 날짜",
+        "zh-TW": "진행 날짜"
+      }
+    },
+    {
+      "source": "2026년 10월 31일–11월 1일",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "2026년 10월 31일–11월 1일",
+        "en": "2026년 10월 31일–11월 1일",
+        "ja": "2026년 10월 31일–11월 1일",
+        "zh": "2026년 10월 31일–11월 1일",
+        "zh-TW": "2026년 10월 31일–11월 1일"
+      }
+    },
+    {
+      "source": "회차·소요시간",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "회차·소요시간",
+        "en": "회차·소요시간",
+        "ja": "회차·소요시간",
+        "zh": "회차·소요시간",
+        "zh-TW": "회차·소요시간"
+      }
+    },
+    {
+      "source": "당시 회차·소요시간은 미확인.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "당시 회차·소요시간은 미확인.",
+        "en": "당시 회차·소요시간은 미확인.",
+        "ja": "당시 회차·소요시간은 미확인.",
+        "zh": "당시 회차·소요시간은 미확인.",
+        "zh-TW": "당시 회차·소요시간은 미확인."
+      }
+    },
+    {
+      "source": "프로그램 위치",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "프로그램 위치",
+        "en": "Program Location",
+        "ja": "プログラム 場所",
+        "zh": "程序 位置",
+        "zh-TW": "程序 位置"
+      }
+    },
+    {
+      "source": "부산 미니스토어 내 행사 구역",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "부산 미니스토어 내 행사 구역",
+        "en": "Busan 미니스토어 내 행사 구역",
+        "ja": "釜山 미니스토어 내 행사 구역",
+        "zh": "釜山 미니스토어 내 행사 구역",
+        "zh-TW": "釜山 미니스토어 내 행사 구역"
+      }
+    },
+    {
+      "source": "당시 세부 촬영 위치는 미확인.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "당시 세부 촬영 위치는 미확인.",
+        "en": "당시 세부 촬영 Location는 미확인.",
+        "ja": "당시 세부 촬영 場所는 미확인.",
+        "zh": "당시 세부 촬영 位置는 미확인.",
+        "zh-TW": "당시 세부 촬영 位置는 미확인."
+      }
+    },
+    {
+      "source": "참여 조건",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "참여 조건",
+        "en": "참여 Conditions",
+        "ja": "참여 条件",
+        "zh": "참여 条件",
+        "zh-TW": "참여 條件"
+      }
+    },
+    {
+      "source": "예약 1인 1회. 촬영 보조 동반인 1인은 참여할 수 있지만 캐릭터와 촬영할 수 없습니다.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "예약 1인 1회. 촬영 보조 동반인 1인은 참여할 수 있지만 캐릭터와 촬영할 수 없습니다.",
+        "en": "Reservation per person 1회. 촬영 보조 동반인 per person은 참여할 수 있지만 캐릭터와 촬영할 수 없습니다.",
+        "ja": "予約 1名 1회. 촬영 보조 동반인 1名은 참여할 수 있지만 캐릭터와 촬영할 수 없습니다.",
+        "zh": "预约 每人 1회. 촬영 보조 동반인 每人은 참여할 수 있지만 캐릭터와 촬영할 수 없습니다.",
+        "zh-TW": "預約 每人 1회. 촬영 보조 동반인 每人은 참여할 수 있지만 캐릭터와 촬영할 수 없습니다."
+      }
+    },
+    {
+      "source": "준비물·도착",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "준비물·도착",
+        "en": "준비물·도착",
+        "ja": "준비물·도착",
+        "zh": "준비물·도착",
+        "zh-TW": "준비물·도착"
+      }
+    },
+    {
+      "source": "신분증 등 본인 확인 자료 지참, 시작 10분 전 매장 입구 대기 안내",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "신분증 등 본인 확인 자료 지참, 시작 10분 전 매장 입구 대기 안내",
+        "en": "신분증 등 본인 확인 자료 지참, 시작 10분 전 Store 입구 대기 Information",
+        "ja": "신분증 등 본인 확인 자료 지참, 시작 10분 전 ストア 입구 대기 ご案内",
+        "zh": "신분증 등 본인 확인 자료 지참, 시작 10분 전 商店 입구 대기 说明",
+        "zh-TW": "신분증 등 본인 확인 자료 지참, 시작 10분 전 商店 입구 대기 說明"
+      }
+    },
+    {
+      "source": "별도 비용",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "별도 비용",
+        "en": "별도 비용",
+        "ja": "별도 비용",
+        "zh": "별도 비용",
+        "zh-TW": "별도 비용"
+      }
+    },
+    {
+      "source": "상품·메뉴·패키지 가격",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "상품·메뉴·패키지 가격",
+        "en": "Products, menus & package prices",
+        "ja": "商品・メニュー・パッケージ料金",
+        "zh": "商品、菜单与套餐价格",
+        "zh-TW": "商品、菜單與套裝價格"
+      }
+    },
+    {
+      "source": "개별 이미지",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "개별 이미지",
+        "en": "개별 이미지",
+        "ja": "개별 이미지",
+        "zh": "개별 이미지",
+        "zh-TW": "개별 이미지"
+      }
+    },
+    {
+      "source": "매달아인형 사과",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "매달아인형 사과",
+        "en": "Hanging Doll Apple",
+        "ja": "吊り人形りんご",
+        "zh": "挂娃娃苹果",
+        "zh-TW": "掛娃娃蘋果"
+      }
+    },
+    {
+      "source": "27,000원",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "27,000원",
+        "en": "27,000 won",
+        "ja": "27,000ウォン",
+        "zh": "27,000 韩元",
+        "zh-TW": "27,000 韓元"
+      }
+    },
+    {
+      "source": "/ 1개",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "/ 1개",
+        "en": "/ 1 item",
+        "ja": "/ 1点",
+        "zh": "/ 1件",
+        "zh-TW": "/ 1件"
+      }
+    },
+    {
+      "source": "구성·옵션",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "구성·옵션",
+        "en": "Configuration·옵션",
+        "ja": "設定·옵션",
+        "zh": "配置·옵션",
+        "zh-TW": "配置·옵션"
+      }
+    },
+    {
+      "source": "사과 모티브",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "사과 모티브",
+        "en": "사과 모티브",
+        "ja": "사과 모티브",
+        "zh": "사과 모티브",
+        "zh-TW": "사과 모티브"
+      }
+    },
+    {
+      "source": "최초 공지 수량",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "최초 공지 수량",
+        "en": "최초 공지 수량",
+        "ja": "최초 공지 수량",
+        "zh": "최초 공지 수량",
+        "zh-TW": "최초 공지 수량"
+      }
+    },
+    {
+      "source": "300개 한정",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "300개 한정",
+        "en": "300개 한정",
+        "ja": "300개 한정",
+        "zh": "300개 한정",
+        "zh-TW": "300개 한정"
+      }
+    },
+    {
+      "source": "매달아인형 레몬",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "매달아인형 레몬",
+        "en": "Hanging Doll Lemon",
+        "ja": "吊り人形レモン",
+        "zh": "挂娃娃柠檬",
+        "zh-TW": "掛娃娃檸檬"
+      }
+    },
+    {
+      "source": "레몬 모티브",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "레몬 모티브",
+        "en": "레몬 모티브",
+        "ja": "레몬 모티브",
+        "zh": "레몬 모티브",
+        "zh-TW": "레몬 모티브"
+      }
+    },
+    {
+      "source": "허니허니 파우치",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "허니허니 파우치",
+        "en": "Honey Honey Pouch",
+        "ja": "ハニーハニーポーチ",
+        "zh": "蜂蜜蜂蜜袋",
+        "zh-TW": "蜂蜜蜂蜜袋"
+      }
+    },
+    {
+      "source": "32,000원",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "32,000원",
+        "en": "KRW 32,000",
+        "ja": "32,000ウォン",
+        "zh": "32,000韩元",
+        "zh-TW": "32,000韓元"
+      }
+    },
+    {
+      "source": "파우치",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "파우치",
+        "en": "파우치",
+        "ja": "파우치",
+        "zh": "파우치",
+        "zh-TW": "파우치"
+      }
+    },
+    {
+      "source": "200개 한정",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "200개 한정",
+        "en": "200개 한정",
+        "ja": "200개 한정",
+        "zh": "200개 한정",
+        "zh-TW": "200개 한정"
+      }
+    },
+    {
+      "source": "모아봐요 봉제인형",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "모아봐요 봉제인형",
+        "en": "Collect stuffed toys",
+        "ja": "集めてみてくださいぬいぐるみ",
+        "zh": "收集毛绒玩具",
+        "zh-TW": "收集絨毛玩具"
+      }
+    },
+    {
+      "source": "36,000원",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "36,000원",
+        "en": "36,000 won",
+        "ja": "36,000ウォン",
+        "zh": "36,000 韩元",
+        "zh-TW": "36,000 韓元"
+      }
+    },
+    {
+      "source": "봉제인형",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "봉제인형",
+        "en": "Plush Toy",
+        "ja": "ぬいぐるみ",
+        "zh": "毛绒玩具",
+        "zh-TW": "絨毛玩具"
+      }
+    },
+    {
+      "source": "44,000원",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "44,000원",
+        "en": "44,000 won",
+        "ja": "44,000ウォン",
+        "zh": "44,000 韩元",
+        "zh-TW": "44,000 韓元"
+      }
+    },
+    {
+      "source": "100개 한정",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "100개 한정",
+        "en": "100개 한정",
+        "ja": "100개 한정",
+        "zh": "100개 한정",
+        "zh-TW": "100개 한정"
+      }
+    },
+    {
+      "source": "후속 상품 안내",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "후속 상품 안내",
+        "en": "후속 Product Information",
+        "ja": "후속 商品 ご案内",
+        "zh": "후속 商品 说明",
+        "zh-TW": "후속 商品 說明"
+      }
+    },
+    {
+      "source": "11월 3일 입고 공지",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "11월 3일 입고 공지",
+        "en": "11월 3일 입고 공지",
+        "ja": "11월 3일 입고 공지",
+        "zh": "11월 3일 입고 공지",
+        "zh-TW": "11월 3일 입고 공지"
+      }
+    },
+    {
+      "source": "코리락쿠마 슈퍼 모찌 허그쿠션",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "코리락쿠마 슈퍼 모찌 허그쿠션",
+        "en": "코리락쿠마 슈퍼 모찌 허그쿠션",
+        "ja": "코리락쿠마 슈퍼 모찌 허그쿠션",
+        "zh": "코리락쿠마 슈퍼 모찌 허그쿠션",
+        "zh-TW": "코리락쿠마 슈퍼 모찌 허그쿠션"
+      }
+    },
+    {
+      "source": "가격·현재 판매·재고 미확인.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "가격·현재 판매·재고 미확인.",
+        "en": "Price·현재 판매·재고 미확인.",
+        "ja": "価格·현재 판매·재고 미확인.",
+        "zh": "价格·현재 판매·재고 미확인.",
+        "zh-TW": "價格·현재 판매·재고 미확인."
+      }
+    },
+    {
+      "source": "11월 6일 입고 공지",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "11월 6일 입고 공지",
+        "en": "11월 6일 입고 공지",
+        "ja": "11월 6일 입고 공지",
+        "zh": "11월 6일 입고 공지",
+        "zh-TW": "11월 6일 입고 공지"
+      }
+    },
+    {
+      "source": "오피셜스토어 한정 한복 관련 상품",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "오피셜스토어 한정 한복 관련 상품",
+        "en": "오피셜스토어 한정 한복 관련 Product",
+        "ja": "오피셜스토어 한정 한복 관련 商品",
+        "zh": "오피셜스토어 한정 한복 관련 商品",
+        "zh-TW": "오피셜스토어 한정 한복 관련 商品"
+      }
+    },
+    {
+      "source": "11월 중순 입고 예정",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "11월 중순 입고 예정",
+        "en": "11월 중순 입고 Scheduled",
+        "ja": "11월 중순 입고 予定",
+        "zh": "11월 중순 입고 已安排",
+        "zh-TW": "11월 중순 입고 已安排"
+      }
+    },
+    {
+      "source": "모두들 배부르게 파스타 그릇 2종",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "모두들 배부르게 파스타 그릇 2종",
+        "en": "모두들 배부르게 파스타 그릇 2종",
+        "ja": "모두들 배부르게 파스타 그릇 2종",
+        "zh": "모두들 배부르게 파스타 그릇 2종",
+        "zh-TW": "모두들 배부르게 파스타 그릇 2종"
+      }
+    },
+    {
+      "source": "부산 실제 입고·가격·현재 재고 미확인.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "부산 실제 입고·가격·현재 재고 미확인.",
+        "en": "Busan 실제 입고·Price·현재 재고 미확인.",
+        "ja": "釜山 실제 입고·価格·현재 재고 미확인.",
+        "zh": "釜山 실제 입고·价格·현재 재고 미확인.",
+        "zh-TW": "釜山 실제 입고·價格·현재 재고 미확인."
+      }
+    },
+    {
+      "source": "11월 말 입고 예정",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "11월 말 입고 예정",
+        "en": "11월 말 입고 Scheduled",
+        "ja": "11월 말 입고 予定",
+        "zh": "11월 말 입고 已安排",
+        "zh-TW": "11월 말 입고 已安排"
+      }
+    },
+    {
+      "source": "베이직 다이컷 머그컵 2종",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "베이직 다이컷 머그컵 2종",
+        "en": "베이직 다이컷 Mug 2종",
+        "ja": "베이직 다이컷 マグカップ 2종",
+        "zh": "베이직 다이컷 马克杯 2종",
+        "zh-TW": "베이직 다이컷 馬克杯 2종"
+      }
+    },
+    {
+      "source": "부산 실제 판매 개시·가격·현재 재고 미확인.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "부산 실제 판매 개시·가격·현재 재고 미확인.",
+        "en": "Busan 실제 판매 개시·Price·현재 재고 미확인.",
+        "ja": "釜山 실제 판매 개시·価格·현재 재고 미확인.",
+        "zh": "釜山 실제 판매 개시·价格·현재 재고 미확인.",
+        "zh-TW": "釜山 실제 판매 개시·價格·현재 재고 미확인."
+      }
+    },
+    {
+      "source": "스페셜 상품 5종 공통 안내",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "스페셜 상품 5종 공통 안내",
+        "en": "스페셜 Product 5종 공통 Information",
+        "ja": "스페셜 商品 5종 공통 ご案内",
+        "zh": "스페셜 商品 5종 공통 说明",
+        "zh-TW": "스페셜 商品 5종 공통 說明"
+      }
+    },
+    {
+      "source": "가격·수량 기준",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "가격·수량 기준",
+        "en": "Price·수량 기준",
+        "ja": "価格·수량 기준",
+        "zh": "价格·수량 기준",
+        "zh-TW": "價格·수량 기준"
+      }
+    },
+    {
+      "source": "2026년 10월 30일 입고 공지 기준입니다. 최초 공지 수량이며 현재 잔량이 아님. 현재 판매·재고는 미확인입니다.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "2026년 10월 30일 입고 공지 기준입니다. 최초 공지 수량이며 현재 잔량이 아님. 현재 판매·재고는 미확인입니다.",
+        "en": "2026년 10월 30일 입고 공지 기준입니다. 최초 공지 수량이며 현재 잔량이 아님. 현재 판매·재고는 미확인입니다.",
+        "ja": "2026년 10월 30일 입고 공지 기준입니다. 최초 공지 수량이며 현재 잔량이 아님. 현재 판매·재고는 미확인입니다.",
+        "zh": "2026년 10월 30일 입고 공지 기준입니다. 최초 공지 수량이며 현재 잔량이 아님. 현재 판매·재고는 미확인입니다.",
+        "zh-TW": "2026년 10월 30일 입고 공지 기준입니다. 최초 공지 수량이며 현재 잔량이 아님. 현재 판매·재고는 미확인입니다."
+      }
+    },
+    {
+      "source": "구매·이용 제한",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "구매·이용 제한",
+        "en": "구매·Use 제한",
+        "ja": "구매·利用 제한",
+        "zh": "구매·使用 제한",
+        "zh-TW": "구매·使用 제한"
+      }
+    },
+    {
+      "source": "종류별 1인 1개",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "종류별 1인 1개",
+        "en": "종류별 per person 1 item",
+        "ja": "종류별 1名 1点",
+        "zh": "종류별 每人 1件",
+        "zh-TW": "종류별 每人 1件"
+      }
+    },
+    {
+      "source": "취소·교환·환불",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "취소·교환·환불",
+        "en": "Cancel·교환·환불",
+        "ja": "キャンセル·교환·환불",
+        "zh": "取消·교환·환불",
+        "zh-TW": "取消·교환·환불"
+      }
+    },
+    {
+      "source": "불량 상품에 한해 교환·환불 안내. 품절이면 환불로 처리.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "불량 상품에 한해 교환·환불 안내. 품절이면 환불로 처리.",
+        "en": "불량 Product에 한해 교환·환불 Information. 품절이면 환불로 처리.",
+        "ja": "불량 商品에 한해 교환·환불 ご案内. 품절이면 환불로 처리.",
+        "zh": "불량 商品에 한해 교환·환불 说明. 품절이면 환불로 처리.",
+        "zh-TW": "불량 商品에 한해 교환·환불 說明. 품절이면 환불로 처리."
+      }
+    },
+    {
+      "source": "추가 확인 사항",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "추가 확인 사항",
+        "en": "Add 확인 사항",
+        "ja": "追加 확인 사항",
+        "zh": "添加 확인 사항",
+        "zh-TW": "加入 확인 사항"
+      }
+    },
+    {
+      "source": "정상가·할인 조건, 판매 종료·재입고·예약 여부, 수령 기간과 추가 비용은 미확인입니다.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "정상가·할인 조건, 판매 종료·재입고·예약 여부, 수령 기간과 추가 비용은 미확인입니다.",
+        "en": "Regular price·할인 Conditions, Sales ended·재입고·Reservation 여부, 수령 Dates과 Add 비용은 미확인입니다.",
+        "ja": "通常価格·할인 条件, 販売終了·재입고·予約 여부, 수령 開催期間과 追加 비용은 미확인입니다.",
+        "zh": "原价·할인 条件, 销售结束·재입고·预约 여부, 수령 活动日期과 添加 비용은 미확인입니다.",
+        "zh-TW": "原價·할인 條件, 銷售結束·재입고·預約 여부, 수령 活動日期과 加入 비용은 미확인입니다."
+      }
+    },
+    {
+      "source": "혜택·적용 조건",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "혜택·적용 조건",
+        "en": "Benefits & conditions",
+        "ja": "特典・適用条件",
+        "zh": "优惠与适用条件",
+        "zh-TW": "優惠與適用條件"
+      }
+    },
+    {
+      "source": "구매 조건",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "구매 조건",
+        "en": "Purchase conditions",
+        "ja": "購入条件",
+        "zh": "购买条件",
+        "zh-TW": "購買條件"
+      }
+    },
+    {
+      "source": "제공 혜택",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "제공 혜택",
+        "en": "제공 Benefits",
+        "ja": "제공 特典",
+        "zh": "제공 好处",
+        "zh-TW": "제공 好處"
+      }
+    },
+    {
+      "source": "일반 상품 포함 50,000원 이상 구매",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "일반 상품 포함 50,000원 이상 구매",
+        "en": "일반 Product 포함 50,000원 이상 구매",
+        "ja": "일반 商品 포함 50,000원 이상 구매",
+        "zh": "일반 商品 포함 50,000원 이상 구매",
+        "zh-TW": "일반 商品 포함 50,000원 이상 구매"
+      }
+    },
+    {
+      "source": "카드스티커(공식 이미지에 2종 안내)",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "카드스티커(공식 이미지에 2종 안내)",
+        "en": "Card sticker(공식 이미지에 2종 Information)",
+        "ja": "カードステッカー(공식 이미지에 2종 ご案内)",
+        "zh": "卡片贴纸(공식 이미지에 2종 说明)",
+        "zh-TW": "卡片貼紙(공식 이미지에 2종 說明)"
+      }
+    },
+    {
+      "source": "코구마르쉐 상품 포함 50,000원 이상 구매",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "코구마르쉐 상품 포함 50,000원 이상 구매",
+        "en": "코구마르쉐 Product 포함 50,000원 이상 구매",
+        "ja": "코구마르쉐 商品 포함 50,000원 이상 구매",
+        "zh": "코구마르쉐 商品 포함 50,000원 이상 구매",
+        "zh-TW": "코구마르쉐 商品 포함 50,000원 이상 구매"
+      }
+    },
+    {
+      "source": "멀티 케이스 키링",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "멀티 케이스 키링",
+        "en": "Multi-case keyring",
+        "ja": "マルチケースキーリング",
+        "zh": "多壳钥匙圈",
+        "zh-TW": "多殼鑰匙圈"
+      }
+    },
+    {
+      "source": "코구마르쉐 상품 포함 150,000원 이상 구매",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "코구마르쉐 상품 포함 150,000원 이상 구매",
+        "en": "코구마르쉐 Product 포함 150,000 won or more 구매",
+        "ja": "코구마르쉐 商品 포함 150,000ウォン以上 구매",
+        "zh": "코구마르쉐 商品 포함 150,000 韩元或以上 구매",
+        "zh-TW": "코구마르쉐 商品 포함 150,000 韓元或以上 구매"
+      }
+    },
+    {
+      "source": "플라워 봉제 인형",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "플라워 봉제 인형",
+        "en": "플라워 봉제 Plush toy",
+        "ja": "플라워 봉제 ぬいぐるみ",
+        "zh": "플라워 봉제 玩偶",
+        "zh-TW": "플라워 봉제 玩偶"
+      }
+    },
+    {
+      "source": "공통 적용 조건",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "공통 적용 조건",
+        "en": "공통 적용 Conditions",
+        "ja": "공통 적용 条件",
+        "zh": "공통 적용 条件",
+        "zh-TW": "공통 적용 條件"
+      }
+    },
+    {
+      "source": "적용 장소·기간",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "적용 장소·기간",
+        "en": "적용 Location·Dates",
+        "ja": "적용 場所·開催期間",
+        "zh": "적용 地点·活动日期",
+        "zh-TW": "적용 地點·活動日期"
+      }
+    },
+    {
+      "source": "부산 미니스토어 현장 구매 특전입니다. 행사 기간 중 특전 소진 전까지 적용됩니다.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "부산 미니스토어 현장 구매 특전입니다. 행사 기간 중 특전 소진 전까지 적용됩니다.",
+        "en": "Busan 미니스토어 현장 구매 특전입니다. 행사 Dates 중 특전 소진 전까지 적용됩니다.",
+        "ja": "釜山 미니스토어 현장 구매 특전입니다. 행사 開催期間 중 특전 소진 전까지 적용됩니다.",
+        "zh": "釜山 미니스토어 현장 구매 특전입니다. 행사 活动日期 중 특전 소진 전까지 적용됩니다.",
+        "zh-TW": "釜山 미니스토어 현장 구매 특전입니다. 행사 活動日期 중 특전 소진 전까지 적용됩니다."
+      }
+    },
+    {
+      "source": "증정 제한",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "증정 제한",
+        "en": "증정 제한",
+        "ja": "증정 제한",
+        "zh": "증정 제한",
+        "zh-TW": "증정 제한"
+      }
+    },
+    {
+      "source": "종류별 1인 1개. 총 준비 수량·1일 기준은 미확인.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "종류별 1인 1개. 총 준비 수량·1일 기준은 미확인.",
+        "en": "종류별 per person 1 item. 총 준비 수량·1일 기준은 미확인.",
+        "ja": "종류별 1名 1点. 총 준비 수량·1일 기준은 미확인.",
+        "zh": "종류별 每人 1件. 총 준비 수량·1일 기준은 미확인.",
+        "zh-TW": "종류별 每人 1件. 총 준비 수량·1일 기준은 미확인."
+      }
+    },
+    {
+      "source": "중복·합산",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "중복·합산",
+        "en": "중복·합산",
+        "ja": "중복·합산",
+        "zh": "중복·합산",
+        "zh-TW": "중복·합산"
+      }
+    },
+    {
+      "source": "종류가 다른 특전의 중복 증정 가능. 영수증 합산·분할은 미확인.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "종류가 다른 특전의 중복 증정 가능. 영수증 합산·분할은 미확인.",
+        "en": "종류가 다른 특전의 중복 증정 가능. 영수증 합산·분할은 미확인.",
+        "ja": "종류가 다른 특전의 중복 증정 가능. 영수증 합산·분할은 미확인.",
+        "zh": "종류가 다른 특전의 중복 증정 가능. 영수증 합산·분할은 미확인.",
+        "zh-TW": "종류가 다른 특전의 중복 증정 가능. 영수증 합산·분할은 미확인."
+      }
+    },
+    {
+      "source": "소진 안내",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "소진 안내",
+        "en": "소진 Information",
+        "ja": "소진 ご案内",
+        "zh": "소진 说明",
+        "zh-TW": "소진 說明"
+      }
+    },
+    {
+      "source": "소진 시 별도 공지 없이 종료될 수 있습니다. 현재 잔량은 미확인입니다.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "소진 시 별도 공지 없이 종료될 수 있습니다. 현재 잔량은 미확인입니다.",
+        "en": "소진 시 별도 공지 없이 End될 수 있습니다. 현재 잔량은 미확인입니다.",
+        "ja": "소진 시 별도 공지 없이 終了될 수 있습니다. 현재 잔량은 미확인입니다.",
+        "zh": "소진 시 별도 공지 없이 结束될 수 있습니다. 현재 잔량은 미확인입니다.",
+        "zh-TW": "소진 시 별도 공지 없이 結束될 수 있습니다. 현재 잔량은 미확인입니다."
+      }
+    },
+    {
+      "source": "수령·기타 조건",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "수령·기타 조건",
+        "en": "수령·Other Conditions",
+        "ja": "수령·その他 条件",
+        "zh": "수령·其他 条件",
+        "zh-TW": "수령·其他 條件"
+      }
+    },
+    {
+      "source": "수령 방법, 할인 전후 구매금액 기준, 쿠폰·결제수단별 제외, 반품 시 처리는 미확인입니다. 국적·회원별 추가 제한은 미확인입니다.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "수령 방법, 할인 전후 구매금액 기준, 쿠폰·결제수단별 제외, 반품 시 처리는 미확인입니다. 국적·회원별 추가 제한은 미확인입니다.",
+        "en": "수령 방법, 할인 전후 Purchase amount 기준, 쿠폰·결제수단별 제외, 반품 시 처리는 미확인입니다. 국적·회원별 Add 제한은 미확인입니다.",
+        "ja": "수령 방법, 할인 전후 購入金額 기준, 쿠폰·결제수단별 제외, 반품 시 처리는 미확인입니다. 국적·회원별 追加 제한은 미확인입니다.",
+        "zh": "수령 방법, 할인 전후 购买金额 기준, 쿠폰·결제수단별 제외, 반품 시 처리는 미확인입니다. 국적·회원별 添加 제한은 미확인입니다.",
+        "zh-TW": "수령 방법, 할인 전후 購買金額 기준, 쿠폰·결제수단별 제외, 반품 시 처리는 미확인입니다. 국적·회원별 加入 제한은 미확인입니다."
+      }
+    },
+    {
+      "source": "해외 방문객 안내",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "해외 방문객 안내",
+        "en": "International visitor information",
+        "ja": "海外からのお客様へ",
+        "zh": "外国游客指南",
+        "zh-TW": "外國旅客指南"
+      }
+    },
+    {
+      "source": "항목",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "항목",
+        "en": "Item",
+        "ja": "項目",
+        "zh": "项目",
+        "zh-TW": "項目"
+      }
+    },
+    {
+      "source": "이용 안내",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "이용 안내",
+        "en": "Use Information",
+        "ja": "利用 ご案内",
+        "zh": "使用 说明",
+        "zh-TW": "使用 說明"
+      }
+    },
+    {
+      "source": "참여·예약",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "참여·예약",
+        "en": "참여·Reservation",
+        "ja": "참여·予約",
+        "zh": "참여·预约",
+        "zh-TW": "참여·預約"
+      }
+    },
+    {
+      "source": "외국인 참여 조건, 예약 시 해외 번호·이메일 이용, 한국 번호·본인인증 필요 여부와 대체 예약 방법은 미확인입니다. 현재 일반 방문은 사전예약 없이 가능합니다.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "외국인 참여 조건, 예약 시 해외 번호·이메일 이용, 한국 번호·본인인증 필요 여부와 대체 예약 방법은 미확인입니다. 현재 일반 방문은 사전예약 없이 가능합니다.",
+        "en": "외국인 참여 Conditions, Reservation 시 해외 번호·Email Use, 한국 번호·본인인증 필요 여부와 대체 Reservation 방법은 미확인입니다. 현재 일반 방문은 사전Reservation 없이 가능합니다.",
+        "ja": "외국인 참여 条件, 予約 시 해외 번호·メールアドレス 利用, 한국 번호·본인인증 필요 여부와 대체 予約 방법은 미확인입니다. 현재 일반 방문은 사전予約 없이 가능합니다.",
+        "zh": "외국인 참여 条件, 预约 시 해외 번호·电子邮箱 使用, 한국 번호·본인인증 필요 여부와 대체 预约 방법은 미확인입니다. 현재 일반 방문은 사전预约 없이 가능합니다.",
+        "zh-TW": "외국인 참여 條件, 預約 시 해외 번호·電子郵件 使用, 한국 번호·본인인증 필요 여부와 대체 預約 방법은 미확인입니다. 현재 일반 방문은 사전預約 없이 가능합니다."
+      }
+    },
+    {
+      "source": "결제 수단",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "결제 수단",
+        "en": "결제 수단",
+        "ja": "결제 수단",
+        "zh": "결제 수단",
+        "zh-TW": "결제 수단"
+      }
+    },
+    {
+      "source": "해외 발급 카드·현금·Alipay·WeChat Pay·기타 간편결제의 팝업 이용 가능 여부는 각각 미확인입니다.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "해외 발급 카드·현금·Alipay·WeChat Pay·기타 간편결제의 팝업 이용 가능 여부는 각각 미확인입니다.",
+        "en": "해외 발급 카드·현금·Alipay·WeChat Pay·Other 간편결제의 Pop-ups Use 가능 여부는 각각 미확인입니다.",
+        "ja": "해외 발급 카드·현금·Alipay·WeChat Pay·その他 간편결제의 ポップアップ 利用 가능 여부는 각각 미확인입니다.",
+        "zh": "해외 발급 카드·현금·Alipay·WeChat Pay·其他 간편결제의 快闪 使用 가능 여부는 각각 미확인입니다.",
+        "zh-TW": "해외 발급 카드·현금·Alipay·WeChat Pay·其他 간편결제의 快閃 使用 가능 여부는 각각 미확인입니다."
+      }
+    },
+    {
+      "source": "택스 리펀",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "택스 리펀",
+        "en": "택스 리펀",
+        "ja": "택스 리펀",
+        "zh": "택스 리펀",
+        "zh-TW": "택스 리펀"
+      }
+    },
+    {
+      "source": "부산본점 1층에 Tax Refund 창구가 있습니다. 이 팝업 상품의 환급 가능 여부·기준 금액·대상은 미확인입니다.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "부산본점 1층에 Tax Refund 창구가 있습니다. 이 팝업 상품의 환급 가능 여부·기준 금액·대상은 미확인입니다.",
+        "en": "Busan본점 1층에 Tax Refund 창구가 있습니다. 이 Pop-ups Product의 환급 가능 여부·기준 금액·대상은 미확인입니다.",
+        "ja": "釜山본점 1층에 Tax Refund 창구가 있습니다. 이 ポップアップ 商品의 환급 가능 여부·기준 금액·대상은 미확인입니다.",
+        "zh": "釜山본점 1층에 Tax Refund 창구가 있습니다. 이 快闪 商品의 환급 가능 여부·기준 금액·대상은 미확인입니다.",
+        "zh-TW": "釜山본점 1층에 Tax Refund 창구가 있습니다. 이 快閃 商品의 환급 가능 여부·기준 금액·대상은 미확인입니다."
+      }
+    },
+    {
+      "source": "환급 창구 문의: 070-5070-0420 · 부산본점 1층. 행사 담당 직통번호가 아닙니다.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "환급 창구 문의: 070-5070-0420 · 부산본점 1층. 행사 담당 직통번호가 아닙니다.",
+        "en": "환급 창구 Contact: 070-5070-0420 · Busan본점 1층. 행사 담당 직통번호가 아닙니다.",
+        "ja": "환급 창구 お問い合わせ: 070-5070-0420 · 釜山본점 1층. 행사 담당 직통번호가 아닙니다.",
+        "zh": "환급 창구 咨询: 070-5070-0420 · 釜山본점 1층. 행사 담당 직통번호가 아닙니다.",
+        "zh-TW": "환급 창구 洽詢: 070-5070-0420 · 釜山본점 1층. 행사 담당 직통번호가 아닙니다."
+      }
+    },
+    {
+      "source": "여권·증빙",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "여권·증빙",
+        "en": "여권·증빙",
+        "ja": "여권·증빙",
+        "zh": "여권·증빙",
+        "zh-TW": "여권·증빙"
+      }
+    },
+    {
+      "source": "현재 입장·택스 리펀에 필요한 여권·증빙 조건은 미확인입니다.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "현재 입장·택스 리펀에 필요한 여권·증빙 조건은 미확인입니다.",
+        "en": "Current position·택스 리펀에 필요한 여권·증빙 Conditions은 미확인입니다.",
+        "ja": "現在の入場·택스 리펀에 필요한 여권·증빙 条件은 미확인입니다.",
+        "zh": "当前位置·택스 리펀에 필요한 여권·증빙 条件은 미확인입니다.",
+        "zh-TW": "目前位置·택스 리펀에 필요한 여권·증빙 條件은 미확인입니다."
+      }
+    },
+    {
+      "source": "언어 지원",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "언어 지원",
+        "en": "언어 지원",
+        "ja": "언어 지원",
+        "zh": "언어 지원",
+        "zh-TW": "언어 지원"
+      }
+    },
+    {
+      "source": "팝업 현장에서 응대 가능한 언어는 미확인입니다.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "팝업 현장에서 응대 가능한 언어는 미확인입니다.",
+        "en": "Pop-ups 현장에서 응대 가능한 언어는 미확인입니다.",
+        "ja": "ポップアップ 현장에서 응대 가능한 언어는 미확인입니다.",
+        "zh": "快闪 현장에서 응대 가능한 언어는 미확인입니다.",
+        "zh-TW": "快閃 현장에서 응대 가능한 언어는 미확인입니다."
+      }
+    },
+    {
+      "source": "기타 안내",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "기타 안내",
+        "en": "Additional information",
+        "ja": "その他のご案内",
+        "zh": "其他信息",
+        "zh-TW": "其他資訊"
+      }
+    },
+    {
+      "source": "문의 항목",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "문의 항목",
+        "en": "Contact Item",
+        "ja": "お問い合わせ 項目",
+        "zh": "咨询 项目",
+        "zh-TW": "洽詢 項目"
+      }
+    },
+    {
+      "source": "연락처·안내",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "연락처·안내",
+        "en": "연락처·Information",
+        "ja": "연락처·ご案内",
+        "zh": "연락처·说明",
+        "zh-TW": "연락처·說明"
+      }
+    },
+    {
+      "source": "공식 SNS 계정",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "공식 SNS 계정",
+        "en": "공식 SNS 계정",
+        "ja": "공식 SNS 계정",
+        "zh": "공식 SNS 계정",
+        "zh-TW": "공식 SNS 계정"
+      }
+    },
+    {
+      "source": "SNS 문의·DM 응대 가능 여부는 미확인입니다.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "SNS 문의·DM 응대 가능 여부는 미확인입니다.",
+        "en": "SNS Contact·DM 응대 가능 여부는 미확인입니다.",
+        "ja": "SNS お問い合わせ·DM 응대 가능 여부는 미확인입니다.",
+        "zh": "SNS 咨询·DM 응대 가능 여부는 미확인입니다.",
+        "zh-TW": "SNS 洽詢·DM 응대 가능 여부는 미확인입니다."
+      }
+    },
+    {
+      "source": "백화점 대표번호",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "백화점 대표번호",
+        "en": "백화점 대표번호",
+        "ja": "백화점 대표번호",
+        "zh": "백화점 대표번호",
+        "zh-TW": "백화점 대표번호"
+      }
+    },
+    {
+      "source": "롯데백화점 대표번호입니다.",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "롯데백화점 대표번호입니다.",
+        "en": "롯데백화점 대표번호입니다.",
+        "ja": "롯데백화점 대표번호입니다.",
+        "zh": "롯데백화점 대표번호입니다.",
+        "zh-TW": "롯데백화점 대표번호입니다."
+      }
+    },
+    {
+      "source": "길찾기 ↗",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "길찾기 ↗",
+        "en": "Directions ↗",
+        "ja": "ルート検索 ↗",
+        "zh": "路线导航 ↗",
+        "zh-TW": "路線導航 ↗"
+      }
+    },
+    {
+      "source": "공식 이벤트 안내 ↗",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "공식 이벤트 안내 ↗",
+        "en": "Official event information ↗",
+        "ja": "公式イベントガイド ↗",
+        "zh": "官方活动信息 ↗",
+        "zh-TW": "官方活動訊息 ↗"
+      }
+    },
+    {
+      "source": "닫기",
+      "events": [
+        "sanx-busan-202610",
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "닫기",
+        "en": "Close",
+        "ja": "閉じる",
+        "zh": "关闭",
+        "zh-TW": "關閉"
+      }
+    },
+    {
+      "source": "리락쿠마·스미코구라시 이벤트 일러스트",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "리락쿠마·스미코구라시 이벤트 일러스트",
+        "en": "Rilakkuma & Sumikko Gurashi Event illustration",
+        "ja": "リラックマ・すみっコぐらし イベントのイラスト",
+        "zh": "轻松小熊·角落小伙伴 活动插图",
+        "zh-TW": "拉拉熊·角落小夥伴 活動插圖"
+      }
+    },
+    {
+      "source": "리락쿠마 스미코구라시 PLUS by San-X 부산 미니스토어 위치 지도",
+      "events": [
+        "sanx-busan-202610"
+      ],
+      "translations": {
+        "ko": "리락쿠마 스미코구라시 PLUS by San-X 부산 미니스토어 위치 지도",
+        "en": "Rilakkuma Sumikko Gurashi PLUS by San-X Busan Mini Store Location Map",
+        "ja": "リラックマ すみっコぐらし PLUS by San-X 釜山ミニストア 場所 地図",
+        "zh": "轻松小熊 角落小伙伴 PLUS by San-X 釜山迷你店 位置 地图",
+        "zh-TW": "拉拉熊 角落小夥伴 PLUS by San-X 釜山迷你店 位置 地圖"
+      }
+    },
+    {
+      "source": "해리포터 마호도코로 부산본점 팝업스토어",
+      "events": [
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "해리포터 마호도코로 부산본점 팝업스토어",
+        "en": "Harry Potter Mahou Dokoro Busan Main Store Pop-up",
+        "ja": "ハリー・ポッター マホウドコロ 釜山本店ポップアップ",
+        "zh": "哈利·波特 Mahou Dokoro 釜山总店快闪店",
+        "zh-TW": "哈利波特 Mahou Dokoro 釜山總店快閃店"
+      }
+    },
+    {
+      "source": "해리포터 마호도코로",
+      "events": [
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "해리포터 마호도코로",
+        "en": "Harry Potter Mahou Dokoro",
+        "ja": "ハリー・ポッター マホウドコロ",
+        "zh": "哈利·波特 Mahou Dokoro",
+        "zh-TW": "哈利波特 Mahou Dokoro"
+      }
+    },
+    {
+      "source": "롯데백화점 부산본점 B1 팬덤스페이스",
+      "events": [
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "롯데백화점 부산본점 B1 팬덤스페이스",
+        "en": "Lotte Department Store Busan Main Branch B1 Fandom Space",
+        "ja": "ロッテ百貨店釜山本店B1ファンダムスペース",
+        "zh": "乐天百货釜山总店 B1 Fandom Space",
+        "zh-TW": "樂天百貨釜山總店 B1 Fandom Space"
+      }
+    },
+    {
+      "source": "현장 대기·입장 안내를 확인하세요.",
+      "events": [
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "현장 대기·입장 안내를 확인하세요.",
+        "en": "Please check the on-site waiting/admission information.",
+        "ja": "現場待機・入場案内を確認してください。",
+        "zh": "请查看现场等候/入场信息。",
+        "zh-TW": "請查看現場等候/入場資訊。"
+      }
+    },
+    {
+      "source": "부산도시철도 1·2호선 서면역 · 백화점 지하 연결통로 이용",
+      "events": [
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "부산도시철도 1·2호선 서면역 · 백화점 지하 연결통로 이용",
+        "en": "Use the underground passageway at Seomyeon Station and Department Store on Busan Metro Lines 1 and 2",
+        "ja": "釜山都市鉄道1・2号線西面駅・百貨店地下連結通路利用",
+        "zh": "使用釜山地铁 1 号线和 2 号线西面站和百货商店的地下通道",
+        "zh-TW": "使用釜山地鐵 1 號線和 2 號線西面站和百貨公司的地下通道"
+      }
+    },
+    {
+      "source": "월–목 10:30–20:00 금–일 10:30–20:30",
+      "events": [
+        "harrypotter-busan-202610",
+        "rinimochi-gwangbok-202611"
+      ],
+      "translations": {
+        "ko": "월–목 10:30–20:00 금–일 10:30–20:30",
+        "en": "Mon–Thu 10:30–20:00 Fri–Sun 10:30–20:30",
+        "ja": "月〜木 10:30–20:00 金〜日 10:30–20:30",
+        "zh": "周一至周四 10:30–20:00 周五至周日 10:30–20:30",
+        "zh-TW": "週一至週四 10:30–20:00 週五至週日 10:30–20:30"
+      }
+    },
+    {
+      "source": "백화점 일반 운영시간 기준 · 11월 9일 휴점. 팝업 최종 마감과 추가 휴점일은 방문 전 확인하세요.",
+      "events": [
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "백화점 일반 운영시간 기준 · 11월 9일 휴점. 팝업 최종 마감과 추가 휴점일은 방문 전 확인하세요.",
+        "en": "Based on department store normal operating hours · Closed on November 9. Please check the final pop-up deadline and additional closing dates before visiting.",
+        "ja": "デパート一般営業時間基準・11月9日休店。ポップアップの最終締切と追加休日は、訪問前に確認してください。",
+        "zh": "Based on department store normal operating hours · Closed on November 9. Please check the final pop-up deadline and additional closing dates before visiting.",
+        "zh-TW": "依照百貨公司正常營業時間 · 11 月 9 日公休。請在參觀前查看最終彈出截止日期和其他關閉日期。"
+      }
+    },
+    {
+      "source": "현장 대기·입장",
+      "events": [
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "현장 대기·입장",
+        "en": "Stand by and enter the site",
+        "ja": "現場待機・入場",
+        "zh": "等待并进入站点",
+        "zh-TW": "等待並進入站點"
+      }
+    },
+    {
+      "source": "11월 2일부터 오픈 전 대기는 B1 분수광장 유니클로 맞은편 출입구에서 접수해요. 08:00 시작 안내이며 안전·인원 상황에 따라 변경될 수 있어요.",
+      "events": [
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "11월 2일부터 오픈 전 대기는 B1 분수광장 유니클로 맞은편 출입구에서 접수해요. 08:00 시작 안내이며 안전·인원 상황에 따라 변경될 수 있어요.",
+        "en": "Starting from November 2nd, pre-opening registration will be accepted at the entrance opposite Uniqlo at B1 Fountain Square. This is an 08:00 start notice and may change depending on safety and personnel conditions.",
+        "ja": "11月2日からオープン前の待機は、B1噴水広場ユニクロで向かいの出入口で受け付けます。 08:00開始案内であり、安全・人員状況によって変更されることがあります。",
+        "zh": "Starting from November 2nd, pre-opening registration will be accepted at the entrance opposite Uniqlo at B1 Fountain Square. This is an 08:00 start notice and may change depending on safety and personnel conditions.",
+        "zh-TW": "11月2日起，B1噴泉廣場優衣庫對面入口處接受預開幕登記。這是 08:00 開始的通知，可能會根據安全和人員狀況而改變。"
+      }
+    },
+    {
+      "source": "오픈 후에는 팝업 매장 앞에서 접수하세요. 동반 인원을 함께 등록하고 호출 후 15분 안에 방문해주세요.",
+      "events": [
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "오픈 후에는 팝업 매장 앞에서 접수하세요. 동반 인원을 함께 등록하고 호출 후 15분 안에 방문해주세요.",
+        "en": "After opening, please apply in front of the pop-up store. Please register the number of people accompanying you and visit within 15 minutes after calling.",
+        "ja": "オープン後は、ポップアップストアの前で受け付けてください。同伴者を一緒に登録し、呼び出し後15分以内に訪問してください。",
+        "zh": "After opening, please apply in front of the pop-up store. Please register the number of people accompanying you and visit within 15 minutes after calling.",
+        "zh-TW": "開業後，請在快閃店前申請。請登記陪同人數，並在致電後15分鐘內參觀。"
+      }
+    },
+    {
+      "source": "10월 30일–11월 1일의 초기 사전예약 조건은 종료됐어요. 현재는 당일 현장 접수 안내를 확인하세요.",
+      "events": [
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "10월 30일–11월 1일의 초기 사전예약 조건은 종료됐어요. 현재는 당일 현장 접수 안내를 확인하세요.",
+        "en": "The initial pre-order period from October 30th to November 1st has ended. For now, please check the same-day on-site registration information.",
+        "ja": "10月30日～11月1日の初期事前予約条件は終了しました。現在は当日の現場受付案内をご確認ください。",
+        "zh": "10 月 30 日至 11 月 1 日的初始预购期已结束。目前请查看当日现场报名信息。",
+        "zh-TW": "10 月 30 日至 11 月 1 日的初始預購期已結束。目前請查看當天現場報名資訊。"
+      }
+    },
+    {
+      "source": "개별 이미지 미확인",
+      "events": [
+        "harrypotter-busan-202610",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "개별 이미지 미확인",
+        "en": "개별 이미지 미확인",
+        "ja": "개별 이미지 미확인",
+        "zh": "개별 이미지 미확인",
+        "zh-TW": "개별 이미지 미확인"
+      }
+    },
+    {
+      "source": "상품·온라인 쇼핑",
+      "events": [
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "상품·온라인 쇼핑",
+        "en": "Products/Online Shopping",
+        "ja": "商品・オンラインショッピング",
+        "zh": "产品/在线购物",
+        "zh-TW": "產品/線上購物"
+      }
+    },
+    {
+      "source": "가격 미확인",
+      "events": [
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "가격 미확인",
+        "en": "Price 미확인",
+        "ja": "価格 미확인",
+        "zh": "价格 미확인",
+        "zh-TW": "價格 미확인"
+      }
+    },
+    {
+      "source": "가방·파우치·양말 등 신상품이 소개돼 있어요. 품목별 현재 가격과 입고·재고는 매장에서 확인하세요.",
+      "events": [
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "가방·파우치·양말 등 신상품이 소개돼 있어요. 품목별 현재 가격과 입고·재고는 매장에서 확인하세요.",
+        "en": "New products such as bags, pouches, and socks are introduced. Check the current price and availability/stock for each item at the store.",
+        "ja": "バッグ・ポーチ・ソックスなど新商品が紹介されています。品目別現在の価格と入庫・在庫は店頭でご確認ください。",
+        "zh": "推出包、小袋、袜子等新产品。 Check the current price and availability/stock for each item at the store.",
+        "zh-TW": "推出包包、小袋、襪子等新產品。檢查商店中每件商品的當前價格和庫存狀況/庫存。"
+      }
+    },
+    {
+      "source": "온라인 기획전과 부산점은 구매·증정 조건이 다를 수 있어요. 온라인 고객용 혜택을 부산점 혜택과 합산하지 않아요.",
+      "events": [
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "온라인 기획전과 부산점은 구매·증정 조건이 다를 수 있어요. 온라인 고객용 혜택을 부산점 혜택과 합산하지 않아요.",
+        "en": "Purchase and gift conditions may be different for the online special exhibition and the Busan branch. Benefits for online customers are not combined with benefits at the Busan branch.",
+        "ja": "オンライン企画展と釜山店は購入・贈呈条件が異なる場合があります。オンライン顧客向けの特典を釜山の特典と合算しません。",
+        "zh": "在线特别展览和釜山分店的购买和赠送条件可能有所不同。 Benefits for online customers are not combined with benefits at the Busan branch.",
+        "zh-TW": "線上特別展覽和釜山分店的購買和贈送條件可能有所不同。線上客戶的福利不與釜山分行的福利合併。"
+      }
+    },
+    {
+      "source": "구매·참여 조건",
+      "events": [
+        "harrypotter-busan-202610",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "구매·참여 조건",
+        "en": "구매·참여 Conditions",
+        "ja": "구매·참여 条件",
+        "zh": "구매·참여 条件",
+        "zh-TW": "구매·참여 條件"
+      }
+    },
+    {
+      "source": "부산점 구매·방문 사은품 · 1만원 이상 구매",
+      "events": [
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "부산점 구매·방문 사은품 · 1만원 이상 구매",
+        "en": "Free gift for purchase and visit to Busan branch · Purchase over 10,000 won",
+        "ja": "釜山店購入・訪問謝恩品 · 1万ウォン以上購入",
+        "zh": "购买并参观釜山分店即可获赠精美礼品 · 购买超过 10,000 韩元",
+        "zh-TW": "購買並參觀釜山分店即可獲得精美禮品 · 購買超過 10,000 韓元"
+      }
+    },
+    {
+      "source": "혜택: 25주년 금박 스티커",
+      "events": [
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "혜택: 25주년 금박 스티커",
+        "en": "Benefits: 25th Anniversary Gold Foil Sticker",
+        "ja": "特典: 25周年金箔ステッカー",
+        "zh": "好处: 25周年金箔贴纸",
+        "zh-TW": "好處: 25週年金箔貼紙"
+      }
+    },
+    {
+      "source": "부산점 구매·방문 사은품 · 5만원 이상 구매",
+      "events": [
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "부산점 구매·방문 사은품 · 5만원 이상 구매",
+        "en": "Free gift for purchase and visit to Busan branch · Purchase over 50,000 won",
+        "ja": "釜山店購入・訪問謝恩品 · 5万ウォン以上購入",
+        "zh": "购买并参观釜山分店即可获赠精美礼品 · 购买超过 50,000 韩元",
+        "zh-TW": "購買並參觀釜山分店即可獲得精美禮品 · 購買超過 50,000 韓元"
+      }
+    },
+    {
+      "source": "혜택: 기숙사 마스킹테이프 4종 중 랜덤 1개",
+      "events": [
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "혜택: 기숙사 마스킹테이프 4종 중 랜덤 1개",
+        "en": "Benefits: 1 random out of 4 types of dormitory masking tape",
+        "ja": "特典: 寮マスキングテープ4種のうちランダム1個",
+        "zh": "好处: 1 random out of 4 types of dormitory masking tape",
+        "zh-TW": "好處: 4 種宿舍遮蔽膠帶中隨機 1 種"
+      }
+    },
+    {
+      "source": "부산점 구매·방문 사은품 · 매장 방문 + 팝콘디플레이 관심 IP 등록",
+      "events": [
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "부산점 구매·방문 사은품 · 매장 방문 + 팝콘디플레이 관심 IP 등록",
+        "en": "Free gift for purchase and visit to Busan branch · Visit store + Register IP of interest at Popcorn Display",
+        "ja": "釜山店購入・訪問謝恩品 · 店舗訪問+ポップコンディプレイ興味IP登録",
+        "zh": "购买并参观釜山分店即可获赠精美礼品 · 访问商店 + 在 Popcorn Display 注册感兴趣的 IP",
+        "zh-TW": "購買並參觀釜山分店即可獲得精美禮品 · 造訪商店 + 在 Popcorn Display 註冊有興趣的 IP"
+      }
+    },
+    {
+      "source": "혜택: 점착메모지",
+      "events": [
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "혜택: 점착메모지",
+        "en": "Benefits: Sticky note",
+        "ja": "特典: 粘着メモ",
+        "zh": "好处: 便签",
+        "zh-TW": "好處: 便條"
+      }
+    },
+    {
+      "source": "공통·개별 적용 조건",
+      "events": [
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "공통·개별 적용 조건",
+        "en": "공통·개별 적용 Conditions",
+        "ja": "공통·개별 적용 条件",
+        "zh": "공통·개별 적용 条件",
+        "zh-TW": "공통·개별 적용 條件"
+      }
+    },
+    {
+      "source": "부산점 구매·방문 사은품",
+      "events": [
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "부산점 구매·방문 사은품",
+        "en": "Free gift for purchase and visit to Busan branch",
+        "ja": "釜山店購入・訪問謝恩品",
+        "zh": "购买并参观釜山分店即可获赠精美礼品",
+        "zh-TW": "購買並參觀釜山分店即可獲得精美禮品"
+      }
+    },
+    {
+      "source": "· 구매금액별 사은품은 중복 증정되지 않으며 한정 수량으로 소진될 수 있어요. 관심 IP 등록은 방문 메모지 혜택의 조건이에요.",
+      "events": [
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "· 구매금액별 사은품은 중복 증정되지 않으며 한정 수량으로 소진될 수 있어요. 관심 IP 등록은 방문 메모지 혜택의 조건이에요.",
+        "en": "· Free gifts for each purchase amount cannot be given multiple times and may be sold out in limited quantities. Registering an IP of interest is a condition of the visit memo benefit.",
+        "ja": "· 購入金額別の贈り物は重複していません。興味IP登録は訪問メモ用紙の特典の条件です。",
+        "zh": "· 每笔购买金额的免费赠品不能多次赠送，并且可能会限量售完。 Registering an IP of interest is a condition of the visit memo benefit.",
+        "zh-TW": "· 每筆購買金額的免費贈品不能多次贈送，並且可能會限量售完。註冊感興趣的 IP 是獲得存取備忘錄權益的條件。"
+      }
+    },
+    {
+      "source": "문의 전화",
+      "events": [
+        "harrypotter-busan-202610",
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "문의 전화",
+        "en": "Contact 전화",
+        "ja": "お問い合わせ 전화",
+        "zh": "咨询 전화",
+        "zh-TW": "洽詢 전화"
+      }
+    },
+    {
+      "source": "해리포터 마호도코로 이벤트 일러스트",
+      "events": [
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "해리포터 마호도코로 이벤트 일러스트",
+        "en": "Harry Potter Mahou Dokoro Event illustration",
+        "ja": "ハリー・ポッター マホウドコロ イベントのイラスト",
+        "zh": "哈利·波特 Mahou Dokoro 活动插图",
+        "zh-TW": "哈利波特 Mahou Dokoro 活動插圖"
+      }
+    },
+    {
+      "source": "해리포터 마호도코로 부산본점 팝업스토어 위치 지도",
+      "events": [
+        "harrypotter-busan-202610"
+      ],
+      "translations": {
+        "ko": "해리포터 마호도코로 부산본점 팝업스토어 위치 지도",
+        "en": "Harry Potter Mahou Dokoro Busan Main Store Pop-up Location Map",
+        "ja": "ハリー・ポッター マホウドコロ 釜山本店ポップアップ 場所 地図",
+        "zh": "哈利·波特 Mahou Dokoro 釜山总店快闪店 位置 地图",
+        "zh-TW": "哈利波特 Mahou Dokoro 釜山總店快閃店 位置 地圖"
+      }
+    },
+    {
+      "source": "제13회 해운대 빛축제",
+      "events": [
+        "haeundae-light-2026"
+      ],
+      "translations": {
+        "ko": "제13회 해운대 빛축제",
+        "en": "13th Haeundae Light Festival",
+        "ja": "第13回海雲台光の祭り",
+        "zh": "第13届海云台灯光节",
+        "zh-TW": "第13屆海雲臺燈光節"
+      }
+    },
+    {
+      "source": "해운대 빛축제",
+      "events": [
+        "haeundae-light-2026"
+      ],
+      "translations": {
+        "ko": "해운대 빛축제",
+        "en": "13th Haeundae Light Festival",
+        "ja": "第13回海雲台光の祭り",
+        "zh": "第13届海云台灯光节",
+        "zh-TW": "第13屆海雲臺燈光節"
+      }
+    },
+    {
+      "source": "해운대 구남로 · 해운대해수욕장",
+      "events": [
+        "haeundae-light-2026"
+      ],
+      "translations": {
+        "ko": "해운대 구남로 · 해운대해수욕장",
+        "en": "Gunam-ro and Haeundae Beach",
+        "ja": "海雲台クナム路・海雲台海水浴場",
+        "zh": "海云台龟南路及海云台海水浴场",
+        "zh-TW": "海雲臺龜南路及海雲臺海水浴場"
+      }
+    },
+    {
+      "source": "부산광역시 해운대구 중동 1411-14 일원",
+      "events": [
+        "haeundae-light-2026"
+      ],
+      "translations": {
+        "ko": "부산광역시 해운대구 중동 1411-14 일원",
+        "en": "Around 1411-14 Jung-dong, Haeundae-gu, Busan",
+        "ja": "釜山広域市 海雲台区 中洞1411-14周辺",
+        "zh": "釜山广域市海云台区中洞1411-14一带",
+        "zh-TW": "釜山廣域市海雲臺區中洞1411-14一帶"
+      }
+    },
+    {
+      "source": "무료",
+      "events": [
+        "haeundae-light-2026"
+      ],
+      "translations": {
+        "ko": "무료",
+        "en": "Free admission",
+        "ja": "無料",
+        "zh": "免费",
+        "zh-TW": "免費"
+      }
+    },
+    {
+      "source": "구남로와 백사장에서 심해를 테마로 한 빛 조형물과 미디어아트를 관람할 수 있습니다.",
+      "events": [
+        "haeundae-light-2026"
+      ],
+      "translations": {
+        "ko": "구남로와 백사장에서 심해를 테마로 한 빛 조형물과 미디어아트를 관람할 수 있습니다.",
+        "en": "See deep-sea-themed light installations and media art along Gunam-ro and the beach.",
+        "ja": "クナム路と砂浜で深海をテーマにした光のオブジェやメディアアートを楽しめます。",
+        "zh": "龟南路和沙滩展出深海主题灯光装置及媒体艺术。",
+        "zh-TW": "龜南路與沙灘展出深海主題燈光裝置及媒體藝術。"
+      }
+    },
+    {
+      "source": "공개 문의 번호 ·",
+      "events": [
+        "haeundae-light-2026",
+        "millak-luce-festa-2026",
+        "attack-on-titan-busan-202611"
+      ],
+      "translations": {
+        "ko": "공개 문의 번호 ·",
+        "en": "공개 Contact 번호 ·",
+        "ja": "공개 お問い合わせ 번호 ·",
+        "zh": "공개 咨询 번호 ·",
+        "zh-TW": "공개 洽詢 번호 ·"
+      }
+    },
+    {
+      "source": "공식 안내 ↗",
+      "events": [
+        "haeundae-light-2026",
+        "moif-centum-nov-2026",
+        "millak-luce-festa-2026",
+        "seomyeon-light-2026",
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "공식 안내 ↗",
+        "en": "Official information ↗",
+        "ja": "公式案内 ↗",
+        "zh": "官方信息 ↗",
+        "zh-TW": "官方資訊 ↗"
+      }
+    },
+    {
+      "source": "해운대 빛축제 이벤트 일러스트",
+      "events": [
+        "haeundae-light-2026"
+      ],
+      "translations": {
+        "ko": "해운대 빛축제 이벤트 일러스트",
+        "en": "13th Haeundae Light Festival Event illustration",
+        "ja": "第13回海雲台光の祭り イベントのイラスト",
+        "zh": "第13届海云台灯光节 活动插图",
+        "zh-TW": "第13屆海雲臺燈光節 活動插圖"
+      }
+    },
+    {
+      "source": "해운대 구남로 · 해운대해수욕장 위치 지도",
+      "events": [
+        "haeundae-light-2026"
+      ],
+      "translations": {
+        "ko": "해운대 구남로 · 해운대해수욕장 위치 지도",
+        "en": "Gunam-ro and Haeundae Beach Location Map",
+        "ja": "海雲台クナム路・海雲台海水浴場 場所 地図",
+        "zh": "海云台龟南路及海云台海水浴场 位置 地图",
+        "zh-TW": "海雲臺龜南路及海雲臺海水浴場 位置 地圖"
+      }
+    },
+    {
+      "source": "모이프 팝업스토어",
+      "events": [
+        "moif-centum-nov-2026"
+      ],
+      "translations": {
+        "ko": "모이프 팝업스토어",
+        "en": "moif Pop-up Store",
+        "ja": "moif ポップアップストア",
+        "zh": "moif 快闪店",
+        "zh-TW": "moif 快閃店"
+      }
+    },
+    {
+      "source": "모이프",
+      "events": [
+        "moif-centum-nov-2026"
+      ],
+      "translations": {
+        "ko": "모이프",
+        "en": "moif Pop-up Store",
+        "ja": "moif ポップアップストア",
+        "zh": "moif 快闪店",
+        "zh-TW": "moif 快閃店"
+      }
+    },
+    {
+      "source": "신세계 센텀시티 백화점 지하2층",
+      "events": [
+        "moif-centum-nov-2026"
+      ],
+      "translations": {
+        "ko": "신세계 센텀시티 백화점 지하2층",
+        "en": "Shinsegae Centum City, B2",
+        "ja": "新世界百貨店センタムシティ店地下2階",
+        "zh": "新世界百货Centum City店地下2层",
+        "zh-TW": "新世界百貨 Centum City 店地下2樓"
+      }
+    },
+    {
+      "source": "부산광역시 해운대구 센텀남대로 35",
+      "events": [
+        "moif-centum-nov-2026",
+        "shinsegae-centum-holiday-2026"
+      ],
+      "translations": {
+        "ko": "부산광역시 해운대구 센텀남대로 35",
+        "en": "35 Centumnam-daero, Haeundae-gu, Busan",
+        "ja": "釜山広域市海雲台区センタム南大路35",
+        "zh": "釜山广域市海云台区Centumnam大路35",
+        "zh-TW": "釜山廣域市海雲臺區Centumnam大路35"
+      }
+    },
+    {
+      "source": "신세계 센텀시티 백화점 지하2층에서 모이프 팝업스토어가 열립니다.",
+      "events": [
+        "moif-centum-nov-2026"
+      ],
+      "translations": {
+        "ko": "신세계 센텀시티 백화점 지하2층에서 모이프 팝업스토어가 열립니다.",
+        "en": "Visit the moif pop-up on B2 of Shinsegae Centum City.",
+        "ja": "新世界百貨店センタムシティ店地下2階でmoifのポップアップが開催されます。",
+        "zh": "moif 快闪店设于新世界百货Centum City店地下2层。",
+        "zh-TW": "moif 快閃店設於新世界百貨 Centum City 店地下2樓。"
+      }
+    },
+    {
+      "source": "모이프 이벤트 일러스트",
+      "events": [
+        "moif-centum-nov-2026"
+      ],
+      "translations": {
+        "ko": "모이프 이벤트 일러스트",
+        "en": "moif Pop-up Store Event illustration",
+        "ja": "moif ポップアップストア イベントのイラスト",
+        "zh": "moif 快闪店 活动插图",
+        "zh-TW": "moif 快閃店 活動插圖"
+      }
+    },
+    {
+      "source": "신세계 센텀시티 백화점 지하2층 위치 지도",
+      "events": [
+        "moif-centum-nov-2026"
+      ],
+      "translations": {
+        "ko": "신세계 센텀시티 백화점 지하2층 위치 지도",
+        "en": "Shinsegae Centum City, B2 Location Map",
+        "ja": "新世界百貨店センタムシティ店地下2階 場所 地図",
+        "zh": "新世界百货Centum City店地下2层 位置 地图",
+        "zh-TW": "新世界百貨 Centum City 店地下2樓 位置 地圖"
+      }
+    },
+    {
+      "source": "제3회 밀락루체페스타 · 동백개화전",
+      "events": [
+        "millak-luce-festa-2026"
+      ],
+      "translations": {
+        "ko": "제3회 밀락루체페스타 · 동백개화전",
+        "en": "3rd Millak Luce Festa · Camellia Light Exhibition",
+        "ja": "第3回ミルラク・ルーチェフェスタ・椿の光展",
+        "zh": "第三届民乐灯光庆典 · 山茶花灯光展",
+        "zh-TW": "第三屆民樂燈光慶典 · 山茶花燈光展"
+      }
+    },
+    {
+      "source": "밀락루체페스타",
+      "events": [
+        "millak-luce-festa-2026"
+      ],
+      "translations": {
+        "ko": "밀락루체페스타",
+        "en": "Millak Luce Festa",
+        "ja": "ミルラク・ルーチェフェスタ",
+        "zh": "民乐灯光庆典",
+        "zh-TW": "民樂燈光慶典"
+      }
+    },
+    {
+      "source": "민락수변공원 일원",
+      "events": [
+        "millak-luce-festa-2026"
+      ],
+      "translations": {
+        "ko": "민락수변공원 일원",
+        "en": "Millak Waterside Park",
+        "ja": "民楽水辺公園一帯",
+        "zh": "民乐水边公园一带",
+        "zh-TW": "民樂水邊公園一帶"
+      }
+    },
+    {
+      "source": "부산광역시 수영구 민락동 110-19 일원",
+      "events": [
+        "millak-luce-festa-2026"
+      ],
+      "translations": {
+        "ko": "부산광역시 수영구 민락동 110-19 일원",
+        "en": "Around 110-19 Millak-dong, Suyeong-gu, Busan",
+        "ja": "釜山広域市 水営区 民楽洞110-19周辺",
+        "zh": "釜山广域市水营区民乐洞110-19一带",
+        "zh-TW": "釜山廣域市水營區民樂洞110-19一帶"
+      }
+    },
+    {
+      "source": "공원 일반 이용은 무료입니다. 이벤트 내 별도 프로그램 요금은 확인 전입니다.",
+      "events": [
+        "millak-luce-festa-2026"
+      ],
+      "translations": {
+        "ko": "공원 일반 이용은 무료입니다. 이벤트 내 별도 프로그램 요금은 확인 전입니다.",
+        "en": "공원 일반 Use은 Free admission입니다. Events 내 별도 Program 요금은 Not confirmed입니다.",
+        "ja": "공원 일반 利用은 無料입니다. イベント 내 별도 プログラム 요금은 未確認입니다.",
+        "zh": "공원 일반 使用은 免费입니다. 活动 내 별도 程序 요금은 待确认입니다.",
+        "zh-TW": "공원 일반 使用은 免費입니다. 活動 내 별도 程序 요금은 待確認입니다."
+      }
+    },
+    {
+      "source": "금주구역",
+      "events": [
+        "millak-luce-festa-2026"
+      ],
+      "translations": {
+        "ko": "금주구역",
+        "en": "금주구역",
+        "ja": "금주구역",
+        "zh": "금주구역",
+        "zh-TW": "금주구역"
+      }
+    },
+    {
+      "source": "이벤트 장소인 공원은 금주구역입니다.",
+      "events": [
+        "millak-luce-festa-2026"
+      ],
+      "translations": {
+        "ko": "이벤트 장소인 공원은 금주구역입니다.",
+        "en": "Events Location인 공원은 금주구역입니다.",
+        "ja": "イベント 場所인 공원은 금주구역입니다.",
+        "zh": "活动 地点인 공원은 금주구역입니다.",
+        "zh-TW": "活動 地點인 공원은 금주구역입니다."
+      }
+    },
+    {
+      "source": "점등시간 17:00–23:30",
+      "events": [
+        "millak-luce-festa-2026"
+      ],
+      "translations": {
+        "ko": "점등시간 17:00–23:30",
+        "en": "Lighting hours 17:00–23:30",
+        "ja": "点灯時間 17:00–23:30",
+        "zh": "亮灯时间 17:00–23:30",
+        "zh-TW": "亮燈時間 17:00–23:30"
+      }
+    },
+    {
+      "source": "민락수변공원에서 동백꽃을 모티프로 한 빛과 바다의 야경을 만나는 겨울 이벤트입니다.",
+      "events": [
+        "millak-luce-festa-2026"
+      ],
+      "translations": {
+        "ko": "민락수변공원에서 동백꽃을 모티프로 한 빛과 바다의 야경을 만나는 겨울 이벤트입니다.",
+        "en": "A winter waterfront event with camellia-themed lights and sea views at Millak Waterside Park.",
+        "ja": "民楽水辺公園で椿をモチーフにした光と海の夜景を楽しむ冬のイベントです。",
+        "zh": "在民乐水边公园欣赏山茶花主题灯光与海景的冬季活动。",
+        "zh-TW": "在民樂水邊公園欣賞山茶花主題燈光與海景的冬季活動。"
+      }
+    },
+    {
+      "source": "밀락루체페스타 이벤트 일러스트",
+      "events": [
+        "millak-luce-festa-2026"
+      ],
+      "translations": {
+        "ko": "밀락루체페스타 이벤트 일러스트",
+        "en": "Millak Luce Festa Event illustration",
+        "ja": "ミルラク・ルーチェフェスタ イベントのイラスト",
+        "zh": "民乐灯光庆典 活动插图",
+        "zh-TW": "民樂燈光慶典 活動插圖"
+      }
+    },
+    {
+      "source": "민락수변공원 일원 위치 지도",
+      "events": [
+        "millak-luce-festa-2026"
+      ],
+      "translations": {
+        "ko": "민락수변공원 일원 위치 지도",
+        "en": "Millak Waterside Park Location Map",
+        "ja": "民楽水辺公園一帯 場所 地図",
+        "zh": "民乐水边公园一带 位置 地图",
+        "zh-TW": "民樂水邊公園一帶 位置 地圖"
+      }
+    },
+    {
+      "source": "리니모찌 상하이 수제 생과일 모찌 Pop-Up",
+      "events": [
+        "rinimochi-gwangbok-202611"
+      ],
+      "translations": {
+        "ko": "리니모찌 상하이 수제 생과일 모찌 Pop-Up",
+        "en": "리니모찌 상하이 수제 생과일 모찌 Pop-Up",
+        "ja": "리니모찌 상하이 수제 생과일 모찌 Pop-Up",
+        "zh": "리니모찌 상하이 수제 생과일 모찌 Pop-Up",
+        "zh-TW": "리니모찌 상하이 수제 생과일 모찌 Pop-Up"
+      }
+    },
+    {
+      "source": "리니모찌",
+      "events": [
+        "rinimochi-gwangbok-202611"
+      ],
+      "translations": {
+        "ko": "리니모찌",
+        "en": "리니모찌",
+        "ja": "리니모찌",
+        "zh": "리니모찌",
+        "zh-TW": "리니모찌"
+      }
+    },
+    {
+      "source": "롯데백화점 광복점 B1 이벤트장",
+      "events": [
+        "rinimochi-gwangbok-202611"
+      ],
+      "translations": {
+        "ko": "롯데백화점 광복점 B1 이벤트장",
+        "en": "롯데백화점 Gwangbok Branch B1 Venue",
+        "ja": "롯데백화점 光復点B1 会場",
+        "zh": "롯데백화점 光复店 B1 活动场地",
+        "zh-TW": "롯데백화점 光復店 B1 活動場地"
+      }
+    },
+    {
+      "source": "부산광역시 중구 중앙대로 2",
+      "events": [
+        "rinimochi-gwangbok-202611"
+      ],
+      "translations": {
+        "ko": "부산광역시 중구 중앙대로 2",
+        "en": "2 Jungang-daero, Jung-gu, Busan",
+        "ja": "釜山広域市中区中央大路2・ロッテ百貨店光復店B1食品イベント場（ポールバセット前）",
+        "zh": "釜山市中区中央大路2·乐天百货光福店B1美食活动中心（保罗·巴塞特前面）",
+        "zh-TW": "釜山市中區中央大路2·樂天百貨光福店B1美食活動中心（保羅·巴塞特前面）"
+      }
+    },
+    {
+      "source": "백화점 영업시간 기준. 팝업 별도 마감 미확인.",
+      "events": [
+        "rinimochi-gwangbok-202611"
+      ],
+      "translations": {
+        "ko": "백화점 영업시간 기준. 팝업 별도 마감 미확인.",
+        "en": "백화점 영업시간 기준. Pop-ups 별도 마감 미확인.",
+        "ja": "백화점 영업시간 기준. ポップアップ 별도 마감 미확인.",
+        "zh": "백화점 영업시간 기준. 快闪 별도 마감 미확인.",
+        "zh-TW": "백화점 영업시간 기준. 快閃 별도 마감 미확인."
+      }
+    },
+    {
+      "source": "생과일과 크림을 얇은 떡피로 감싼 모찌 팝업.",
+      "events": [
+        "rinimochi-gwangbok-202611"
+      ],
+      "translations": {
+        "ko": "생과일과 크림을 얇은 떡피로 감싼 모찌 팝업.",
+        "en": "생과일과 크림을 얇은 떡피로 감싼 모찌 Pop-ups.",
+        "ja": "생과일과 크림을 얇은 떡피로 감싼 모찌 ポップアップ.",
+        "zh": "생과일과 크림을 얇은 떡피로 감싼 모찌 快闪.",
+        "zh-TW": "생과일과 크림을 얇은 떡피로 감싼 모찌 快閃."
+      }
+    },
+    {
+      "source": "메뉴 · 가격",
+      "events": [
+        "rinimochi-gwangbok-202611"
+      ],
+      "translations": {
+        "ko": "메뉴 · 가격",
+        "en": "Menu · Price",
+        "ja": "メニュー · 価格",
+        "zh": "菜单 · 价格",
+        "zh-TW": "選單 · 價格"
+      }
+    },
+    {
+      "source": "딸기 크림속 모찌",
+      "events": [
+        "rinimochi-gwangbok-202611"
+      ],
+      "translations": {
+        "ko": "딸기 크림속 모찌",
+        "en": "딸기 크림속 모찌",
+        "ja": "딸기 크림속 모찌",
+        "zh": "딸기 크림속 모찌",
+        "zh-TW": "딸기 크림속 모찌"
+      }
+    },
+    {
+      "source": "9,900원",
+      "events": [
+        "rinimochi-gwangbok-202611"
+      ],
+      "translations": {
+        "ko": "9,900원",
+        "en": "9,900원",
+        "ja": "9,900원",
+        "zh": "9,900원",
+        "zh-TW": "9,900원"
+      }
+    },
+    {
+      "source": "딸기 팥속 모찌",
+      "events": [
+        "rinimochi-gwangbok-202611"
+      ],
+      "translations": {
+        "ko": "딸기 팥속 모찌",
+        "en": "딸기 팥속 모찌",
+        "ja": "딸기 팥속 모찌",
+        "zh": "딸기 팥속 모찌",
+        "zh-TW": "딸기 팥속 모찌"
+      }
+    },
+    {
+      "source": "귤 과즙 팡팡 모찌",
+      "events": [
+        "rinimochi-gwangbok-202611"
+      ],
+      "translations": {
+        "ko": "귤 과즙 팡팡 모찌",
+        "en": "귤 과즙 팡팡 모찌",
+        "ja": "귤 과즙 팡팡 모찌",
+        "zh": "귤 과즙 팡팡 모찌",
+        "zh-TW": "귤 과즙 팡팡 모찌"
+      }
+    },
+    {
+      "source": "귤 과즙 팥 달콤 모찌",
+      "events": [
+        "rinimochi-gwangbok-202611"
+      ],
+      "translations": {
+        "ko": "귤 과즙 팥 달콤 모찌",
+        "en": "귤 과즙 팥 달콤 모찌",
+        "ja": "귤 과즙 팥 달콤 모찌",
+        "zh": "귤 과즙 팥 달콤 모찌",
+        "zh-TW": "귤 과즙 팥 달콤 모찌"
+      }
+    },
+    {
+      "source": "딸바 초코 모찌",
+      "events": [
+        "rinimochi-gwangbok-202611"
+      ],
+      "translations": {
+        "ko": "딸바 초코 모찌",
+        "en": "딸바 초코 모찌",
+        "ja": "딸바 초코 모찌",
+        "zh": "딸바 초코 모찌",
+        "zh-TW": "딸바 초코 모찌"
+      }
+    },
+    {
+      "source": "바나나 초코 꿀조합 모찌",
+      "events": [
+        "rinimochi-gwangbok-202611"
+      ],
+      "translations": {
+        "ko": "바나나 초코 꿀조합 모찌",
+        "en": "바나나 초코 꿀조합 모찌",
+        "ja": "바나나 초코 꿀조합 모찌",
+        "zh": "바나나 초코 꿀조합 모찌",
+        "zh-TW": "바나나 초코 꿀조합 모찌"
+      }
+    },
+    {
+      "source": "7,900원",
+      "events": [
+        "rinimochi-gwangbok-202611"
+      ],
+      "translations": {
+        "ko": "7,900원",
+        "en": "KRW 7,900",
+        "ja": "7,900ウォン",
+        "zh": "7,900韩元",
+        "zh-TW": "7,900韓元"
+      }
+    },
+    {
+      "source": "암버터에 빠진 모찌",
+      "events": [
+        "rinimochi-gwangbok-202611"
+      ],
+      "translations": {
+        "ko": "암버터에 빠진 모찌",
+        "en": "암버터에 빠진 모찌",
+        "ja": "암버터에 빠진 모찌",
+        "zh": "암버터에 빠진 모찌",
+        "zh-TW": "암버터에 빠진 모찌"
+      }
+    },
+    {
+      "source": "샤인 팥 품은 모찌",
+      "events": [
+        "rinimochi-gwangbok-202611"
+      ],
+      "translations": {
+        "ko": "샤인 팥 품은 모찌",
+        "en": "샤인 팥 품은 모찌",
+        "ja": "샤인 팥 품은 모찌",
+        "zh": "샤인 팥 품은 모찌",
+        "zh-TW": "샤인 팥 품은 모찌"
+      }
+    },
+    {
+      "source": "공통·개별 상품 조건",
+      "events": [
+        "rinimochi-gwangbok-202611",
+        "attack-on-titan-busan-202611",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "공통·개별 상품 조건",
+        "en": "공통·개별 Product Conditions",
+        "ja": "공통·개별 商品 条件",
+        "zh": "공통·개별 商品 条件",
+        "zh-TW": "공통·개별 商品 條件"
+      }
+    },
+    {
+      "source": "참고 가격이며, 단위·재고는 현장에서 달라질 수 있어요.",
+      "events": [
+        "rinimochi-gwangbok-202611"
+      ],
+      "translations": {
+        "ko": "참고 가격이며, 단위·재고는 현장에서 달라질 수 있어요.",
+        "en": "Reference price이며, 단위·재고는 현장에서 달라질 수 있어요.",
+        "ja": "参考価格이며, 단위·재고는 현장에서 달라질 수 있어요.",
+        "zh": "参考价格이며, 단위·재고는 현장에서 달라질 수 있어요.",
+        "zh-TW": "參考價格이며, 단위·재고는 현장에서 달라질 수 있어요."
+      }
+    },
+    {
+      "source": "롯데백화점 대표번호 ·",
+      "events": [
+        "rinimochi-gwangbok-202611"
+      ],
+      "translations": {
+        "ko": "롯데백화점 대표번호 ·",
+        "en": "롯데백화점 대표번호 ·",
+        "ja": "롯데백화점 대표번호 ·",
+        "zh": "롯데백화점 대표번호 ·",
+        "zh-TW": "롯데백화점 대표번호 ·"
+      }
+    },
+    {
+      "source": "롯데 광복점 공식 ↗",
+      "events": [
+        "rinimochi-gwangbok-202611"
+      ],
+      "translations": {
+        "ko": "롯데 광복점 공식 ↗",
+        "en": "롯데 광복점 공식 ↗",
+        "ja": "롯데 광복점 공식 ↗",
+        "zh": "롯데 광복점 공식 ↗",
+        "zh-TW": "롯데 광복점 공식 ↗"
+      }
+    },
+    {
+      "source": "롯데백화점 광복점 B1 이벤트장 위치 지도",
+      "events": [
+        "rinimochi-gwangbok-202611"
+      ],
+      "translations": {
+        "ko": "롯데백화점 광복점 B1 이벤트장 위치 지도",
+        "en": "롯데백화점 Gwangbok Branch B1 Venue Location Map",
+        "ja": "롯데백화점 光復点B1 会場 場所 地図",
+        "zh": "롯데백화점 光复店 B1 活动场地 位置 地图",
+        "zh-TW": "롯데백화점 光復店 B1 活動場地 位置 地圖"
+      }
+    },
+    {
+      "source": "진격의 거인展 FINAL 부산",
+      "events": [
+        "attack-on-titan-busan-202611"
+      ],
+      "translations": {
+        "ko": "진격의 거인展 FINAL 부산",
+        "en": "진격의 거인展 FINAL Busan",
+        "ja": "진격의 거인展 FINAL 釜山",
+        "zh": "진격의 거인展 FINAL 釜山",
+        "zh-TW": "진격의 거인展 FINAL 釜山"
+      }
+    },
+    {
+      "source": "진격의거인",
+      "events": [
+        "attack-on-titan-busan-202611"
+      ],
+      "translations": {
+        "ko": "진격의거인",
+        "en": "진격의거인",
+        "ja": "진격의거인",
+        "zh": "진격의거인",
+        "zh-TW": "진격의거인"
+      }
+    },
+    {
+      "source": "덕스 부산 · 더샵센트럴스타 B1",
+      "events": [
+        "attack-on-titan-busan-202611"
+      ],
+      "translations": {
+        "ko": "덕스 부산 · 더샵센트럴스타 B1",
+        "en": "덕스 Busan · 더샵센트럴스타 B1",
+        "ja": "덕스 釜山 · 더샵센트럴스타 B1",
+        "zh": "덕스 釜山 · 더샵센트럴스타 B1",
+        "zh-TW": "덕스 釜山 · 더샵센트럴스타 B1"
+      }
+    },
+    {
+      "source": "부산광역시 부산진구 중앙대로666번길 50 · 더샵센트럴스타 B1",
+      "events": [
+        "attack-on-titan-busan-202611"
+      ],
+      "translations": {
+        "ko": "부산광역시 부산진구 중앙대로666번길 50 · 더샵센트럴스타 B1",
+        "en": "Busan광역시 Busanjin-gu 중앙대로666번길 50 · 더샵센트럴스타 B1",
+        "ja": "釜山광역시 釜山神宮 중앙대로666번길 50 · 더샵센트럴스타 B1",
+        "zh": "釜山광역시 釜山镇区 중앙대로666번길 50 · 더샵센트럴스타 B1",
+        "zh-TW": "釜山광역시 釜山鎮區 중앙대로666번길 50 · 더샵센트럴스타 B1"
+      }
+    },
+    {
+      "source": "초등학생 이상 관람 가능.",
+      "events": [
+        "attack-on-titan-busan-202611"
+      ],
+      "translations": {
+        "ko": "초등학생 이상 관람 가능.",
+        "en": "초등학생 이상 관람 가능.",
+        "ja": "초등학생 이상 관람 가능.",
+        "zh": "초등학생 이상 관람 가능.",
+        "zh-TW": "초등학생 이상 관람 가능."
+      }
+    },
+    {
+      "source": "할인 대상은 증빙서류 필요.",
+      "events": [
+        "attack-on-titan-busan-202611"
+      ],
+      "translations": {
+        "ko": "할인 대상은 증빙서류 필요.",
+        "en": "할인 대상은 증빙서류 필요.",
+        "ja": "할인 대상은 증빙서류 필요.",
+        "zh": "할인 대상은 증빙서류 필요.",
+        "zh-TW": "할인 대상은 증빙서류 필요."
+      }
+    },
+    {
+      "source": "성인 26,000원",
+      "events": [
+        "attack-on-titan-busan-202611"
+      ],
+      "translations": {
+        "ko": "성인 26,000원",
+        "en": "Adult KRW 26,000",
+        "ja": "大人 26,000ウォン",
+        "zh": "成人 26,000韩元",
+        "zh-TW": "成人 26,000韓元"
+      }
+    },
+    {
+      "source": "청소년·어린이 22,000원",
+      "events": [
+        "attack-on-titan-busan-202611"
+      ],
+      "translations": {
+        "ko": "청소년·어린이 22,000원",
+        "en": "Youth·Children KRW 22,000",
+        "ja": "青少年·子供 22,000ウォン",
+        "zh": "青年·孩子们 22,000韩元",
+        "zh-TW": "青年·孩子們 22,000韓元"
+      }
+    },
+    {
+      "source": "장애인·국가유공자 15,000원",
+      "events": [
+        "attack-on-titan-busan-202611"
+      ],
+      "translations": {
+        "ko": "장애인·국가유공자 15,000원",
+        "en": "장애인·국가유공자 KRW 15,000",
+        "ja": "장애인·국가유공자 15,000ウォン",
+        "zh": "장애인·국가유공자 15,000韩元",
+        "zh-TW": "장애인·국가유공자 15,000韓元"
+      }
+    },
+    {
+      "source": "할인 증빙 미지참 시 차액 지불. 취소는 2027-04-03 23:59까지 수수료 없음.",
+      "events": [
+        "attack-on-titan-busan-202611"
+      ],
+      "translations": {
+        "ko": "할인 증빙 미지참 시 차액 지불. 취소는 2027-04-03 23:59까지 수수료 없음.",
+        "en": "할인 증빙 미지참 시 차액 지불. Cancel는 2027-04-03 23:59까지 수수료 없음.",
+        "ja": "할인 증빙 미지참 시 차액 지불. キャンセル는 2027-04-03 23:59까지 수수료 없음.",
+        "zh": "할인 증빙 미지참 시 차액 지불. 取消는 2027-04-03 23:59까지 수수료 없음.",
+        "zh-TW": "할인 증빙 미지참 시 차액 지불. 取消는 2027-04-03 23:59까지 수수료 없음."
+      }
+    },
+    {
+      "source": "부산광역시 부산진구 중앙대로666번길 50",
+      "events": [
+        "attack-on-titan-busan-202611"
+      ],
+      "translations": {
+        "ko": "부산광역시 부산진구 중앙대로666번길 50",
+        "en": "Busan광역시 Busanjin-gu 중앙대로666번길 50",
+        "ja": "釜山광역시 釜山神宮 중앙대로666번길 50",
+        "zh": "釜山광역시 釜山镇区 중앙대로666번길 50",
+        "zh-TW": "釜山광역시 釜山鎮區 중앙대로666번길 50"
+      }
+    },
+    {
+      "source": "전포역 3번 출구 350m. 상가주차장 이용 가능 (아파트주차장 불가).",
+      "events": [
+        "attack-on-titan-busan-202611"
+      ],
+      "translations": {
+        "ko": "전포역 3번 출구 350m. 상가주차장 이용 가능 (아파트주차장 불가).",
+        "en": "Jeonpo역 3번 출구 350m. 상가Parking장 Use 가능 (아파트Parking장 불가).",
+        "ja": "戦布역 3번 출구 350m. 상가駐車場장 利用 가능 (아파트駐車場장 불가).",
+        "zh": "全浦역 3번 출구 350m. 상가停车장 使用 가능 (아파트停车장 불가).",
+        "zh-TW": "全浦역 3번 출구 350m. 상가停車장 使用 가능 (아파트停車장 불가)."
+      }
+    },
+    {
+      "source": "운영시간 11:00–18:00",
+      "events": [
+        "attack-on-titan-busan-202611"
+      ],
+      "translations": {
+        "ko": "운영시간 11:00–18:00",
+        "en": "Hours 11:00–18:00",
+        "ja": "営業時間 11:00–18:00",
+        "zh": "开放时间 11:00–18:00",
+        "zh-TW": "開放時間 11:00–18:00"
+      }
+    },
+    {
+      "source": "입장 마감 17:20.",
+      "events": [
+        "attack-on-titan-busan-202611"
+      ],
+      "translations": {
+        "ko": "입장 마감 17:20.",
+        "en": "Last admission 17:20.",
+        "ja": "最終入場 17:20.",
+        "zh": "停止入场 17:20.",
+        "zh-TW": "停止入場 17:20."
+      }
+    },
+    {
+      "source": "복제 원화·영상·실물 전시·입체 공간으로 구성된 공식 전시. 굿즈샵·콜라보 카페 운영.",
+      "events": [
+        "attack-on-titan-busan-202611"
+      ],
+      "translations": {
+        "ko": "복제 원화·영상·실물 전시·입체 공간으로 구성된 공식 전시. 굿즈샵·콜라보 카페 운영.",
+        "en": "복제 원화·영상·실물 Exhibition·입체 공간으로 Configuration된 공식 Exhibition. Merch샵·콜라보 카페 운영.",
+        "ja": "복제 원화·영상·실물 展覧会·입체 공간으로 設定된 공식 展覧会. グッズ샵·콜라보 카페 운영.",
+        "zh": "복제 원화·영상·실물 展览·입체 공간으로 配置된 공식 展览. 周边샵·콜라보 카페 운영.",
+        "zh-TW": "복제 원화·영상·실물 展覽·입체 공간으로 配置된 공식 展覽. 周邊샵·콜라보 카페 운영."
+      }
+    },
+    {
+      "source": "관람 요금",
+      "events": [
+        "attack-on-titan-busan-202611"
+      ],
+      "translations": {
+        "ko": "관람 요금",
+        "en": "관람 요금",
+        "ja": "관람 요금",
+        "zh": "관람 요금",
+        "zh-TW": "관람 요금"
+      }
+    },
+    {
+      "source": "성인",
+      "events": [
+        "attack-on-titan-busan-202611"
+      ],
+      "translations": {
+        "ko": "성인",
+        "en": "Adult",
+        "ja": "大人",
+        "zh": "成人",
+        "zh-TW": "成人"
+      }
+    },
+    {
+      "source": "26,000원",
+      "events": [
+        "attack-on-titan-busan-202611"
+      ],
+      "translations": {
+        "ko": "26,000원",
+        "en": "KRW 26,000",
+        "ja": "26,000ウォン",
+        "zh": "26,000韩元",
+        "zh-TW": "26,000韓元"
+      }
+    },
+    {
+      "source": "청소년·어린이",
+      "events": [
+        "attack-on-titan-busan-202611"
+      ],
+      "translations": {
+        "ko": "청소년·어린이",
+        "en": "Youth·Children",
+        "ja": "青少年·子供",
+        "zh": "青年·孩子们",
+        "zh-TW": "青年·孩子們"
+      }
+    },
+    {
+      "source": "22,000원",
+      "events": [
+        "attack-on-titan-busan-202611"
+      ],
+      "translations": {
+        "ko": "22,000원",
+        "en": "KRW 22,000",
+        "ja": "22,000ウォン",
+        "zh": "22,000韩元",
+        "zh-TW": "22,000韓元"
+      }
+    },
+    {
+      "source": "장애인·국가유공자",
+      "events": [
+        "attack-on-titan-busan-202611"
+      ],
+      "translations": {
+        "ko": "장애인·국가유공자",
+        "en": "장애인·국가유공자",
+        "ja": "장애인·국가유공자",
+        "zh": "장애인·국가유공자",
+        "zh-TW": "장애인·국가유공자"
+      }
+    },
+    {
+      "source": "15,000원",
+      "events": [
+        "attack-on-titan-busan-202611"
+      ],
+      "translations": {
+        "ko": "15,000원",
+        "en": "KRW 15,000",
+        "ja": "15,000ウォン",
+        "zh": "15,000韩元",
+        "zh-TW": "15,000韓元"
+      }
+    },
+    {
+      "source": "공식 판매 공지 기준. 취소는 2027-04-03 23:59까지 수수료 없음.",
+      "events": [
+        "attack-on-titan-busan-202611"
+      ],
+      "translations": {
+        "ko": "공식 판매 공지 기준. 취소는 2027-04-03 23:59까지 수수료 없음.",
+        "en": "공식 판매 공지 기준. Cancel는 2027-04-03 23:59까지 수수료 없음.",
+        "ja": "공식 판매 공지 기준. キャンセル는 2027-04-03 23:59까지 수수료 없음.",
+        "zh": "공식 판매 공지 기준. 取消는 2027-04-03 23:59까지 수수료 없음.",
+        "zh-TW": "공식 판매 공지 기준. 取消는 2027-04-03 23:59까지 수수료 없음."
+      }
+    },
+    {
+      "source": "공식 예약 ↗",
+      "events": [
+        "attack-on-titan-busan-202611"
+      ],
+      "translations": {
+        "ko": "공식 예약 ↗",
+        "en": "Official booking ↗",
+        "ja": "公式予約 ↗",
+        "zh": "官方预约 ↗",
+        "zh-TW": "官方預約 ↗"
+      }
+    },
+    {
+      "source": "2026 서면 빛 축제",
+      "events": [
+        "seomyeon-light-2026"
+      ],
+      "translations": {
+        "ko": "2026 서면 빛 축제",
+        "en": "Seomyeon Light Festival 2026",
+        "ja": "2026 西面光祭り",
+        "zh": "2026西面灯光节",
+        "zh-TW": "2026西面燈光節"
+      }
+    },
+    {
+      "source": "서면 빛축제",
+      "events": [
+        "seomyeon-light-2026"
+      ],
+      "translations": {
+        "ko": "서면 빛축제",
+        "en": "Seomyeon Light Festival",
+        "ja": "西面光祭り",
+        "zh": "西面灯光节",
+        "zh-TW": "西面燈光節"
+      }
+    },
+    {
+      "source": "서면1번가 · 중앙대로691번길·서면로 일원",
+      "events": [
+        "seomyeon-light-2026"
+      ],
+      "translations": {
+        "ko": "서면1번가 · 중앙대로691번길·서면로 일원",
+        "en": "Seomyeon 1st Street · Jungang-daero 691beon-gil & Seomyeon-ro",
+        "ja": "西面1番街・中央大路691番キル／西面路一帯",
+        "zh": "西面一号街·中央大路691号街与西面路一带",
+        "zh-TW": "西面一號街・中央大路691號街與西面路一帶"
+      }
+    },
+    {
+      "source": "부산광역시 부산진구 중앙대로691번길·서면로 일원",
+      "events": [
+        "seomyeon-light-2026"
+      ],
+      "translations": {
+        "ko": "부산광역시 부산진구 중앙대로691번길·서면로 일원",
+        "en": "Jungang-daero 691beon-gil & Seomyeon-ro, Busanjin-gu, Busan",
+        "ja": "釜山広域市釜山鎮区・中央大路691番キル／西面路一帯",
+        "zh": "釜山广域市釜山镇区中央大路691号街与西面路一带",
+        "zh-TW": "釜山廣域市釜山鎮區中央大路691號街與西面路一帶"
+      }
+    },
+    {
+      "source": "점등시간 18:00–00:00",
+      "events": [
+        "seomyeon-light-2026"
+      ],
+      "translations": {
+        "ko": "점등시간 18:00–00:00",
+        "en": "Lighting hours 18:00–00:00",
+        "ja": "点灯時間 18:00–00:00",
+        "zh": "亮灯时间 18:00–00:00",
+        "zh-TW": "亮燈時間 18:00–00:00"
+      }
+    },
+    {
+      "source": "종료 시각 00:00은 다음 날 자정입니다.",
+      "events": [
+        "seomyeon-light-2026"
+      ],
+      "translations": {
+        "ko": "종료 시각 00:00은 다음 날 자정입니다.",
+        "en": "00:00 means midnight at the end of the day.",
+        "ja": "終了時刻00:00は翌日の午前0時です。",
+        "zh": "结束时间00:00为次日零点。",
+        "zh-TW": "結束時間00:00為次日零點。"
+      }
+    },
+    {
+      "source": "빛 조형물·포토존",
+      "events": [
+        "seomyeon-light-2026"
+      ],
+      "translations": {
+        "ko": "빛 조형물·포토존",
+        "en": "Light installations & photo spots",
+        "ja": "光のオブジェ・フォトスポット",
+        "zh": "灯光装置与拍照区",
+        "zh-TW": "燈光裝置與拍照區"
+      }
+    },
+    {
+      "source": "서면1번가 일원에 빛 조형물과 포토존, 참여 프로그램이 안내되어 있습니다.",
+      "events": [
+        "seomyeon-light-2026"
+      ],
+      "translations": {
+        "ko": "서면1번가 일원에 빛 조형물과 포토존, 참여 프로그램이 안내되어 있습니다.",
+        "en": "The official announcement lists light installations, photo spots and participatory programs around Seomyeon 1st Street.",
+        "ja": "西面1番街一帯で光のオブジェ、フォトスポット、参加型プログラムが案内されています。",
+        "zh": "官方介绍包括西面一号街的灯光装置、拍照区及参与活动。",
+        "zh-TW": "官方介紹包括西面一號街的燈光裝置、拍照區及參與活動。"
+      }
+    },
+    {
+      "source": "부산진구청 축제 문의 ·",
+      "events": [
+        "seomyeon-light-2026"
+      ],
+      "translations": {
+        "ko": "부산진구청 축제 문의 ·",
+        "en": "Busanjin-gu festival inquiries ·",
+        "ja": "釜山鎮区役所・祭り問い合わせ ·",
+        "zh": "釜山镇区厅庆典咨询 ·",
+        "zh-TW": "釜山鎮區廳慶典諮詢 ·"
+      }
+    },
+    {
+      "source": "서면 빛축제 이벤트 일러스트",
+      "events": [
+        "seomyeon-light-2026"
+      ],
+      "translations": {
+        "ko": "서면 빛축제 이벤트 일러스트",
+        "en": "Seomyeon Light Festival Event illustration",
+        "ja": "西面光祭り イベントのイラスト",
+        "zh": "西面灯光节 活动插图",
+        "zh-TW": "西面燈光節 活動插圖"
+      }
+    },
+    {
+      "source": "신세계 센텀시티 홀리데이 마켓",
+      "events": [
+        "shinsegae-centum-holiday-2026"
+      ],
+      "translations": {
+        "ko": "신세계 센텀시티 홀리데이 마켓",
+        "en": "Shinsegae Centum City Holiday Market",
+        "ja": "新世界センタムシティ ホリデーマーケット",
+        "zh": "新世界Centum City假日市集",
+        "zh-TW": "新世界Centum City假日市集"
+      }
+    },
+    {
+      "source": "센텀 홀리데이 마켓",
+      "events": [
+        "shinsegae-centum-holiday-2026"
+      ],
+      "translations": {
+        "ko": "센텀 홀리데이 마켓",
+        "en": "Centum Holiday Market",
+        "ja": "センタム ホリデーマーケット",
+        "zh": "Centum假日市集",
+        "zh-TW": "Centum假日市集"
+      }
+    },
+    {
+      "source": "신세계 센텀시티 · B2 중앙광장(보도 기준)",
+      "events": [
+        "shinsegae-centum-holiday-2026"
+      ],
+      "translations": {
+        "ko": "신세계 센텀시티 · B2 중앙광장(보도 기준)",
+        "en": "Shinsegae Centum City · B2 central plaza (reported)",
+        "ja": "新世界センタムシティ B2中央広場（報道）",
+        "zh": "新世界Centum City·B2中央广场（报道）",
+        "zh-TW": "新世界Centum City・B2中央廣場（報導）"
+      }
+    },
+    {
+      "source": "지도는 건물 대표 위치입니다. 실제 팝업 부스나 입구 위치와 다를 수 있습니다.",
+      "events": [
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "지도는 건물 대표 위치입니다. 실제 팝업 부스나 입구 위치와 다를 수 있습니다.",
+        "en": "The map marks the building, not the precise pop-up booth or entrance.",
+        "ja": "地図は建物の代表位置です。ブースや入口の位置とは異なる場合があります。",
+        "zh": "地图标示建筑物位置，可能与快闪展位或入口不同。",
+        "zh-TW": "地圖標示建築物位置，可能與快閃展位或入口不同。"
+      }
+    },
+    {
+      "source": "정상영업 · 시설 일반 안내 10:30–20:00 연장영업 · 시설 일반 안내 10:30–20:30",
+      "events": [
+        "shinsegae-centum-holiday-2026"
+      ],
+      "translations": {
+        "ko": "정상영업 · 시설 일반 안내 10:30–20:00 연장영업 · 시설 일반 안내 10:30–20:30",
+        "en": "Regular opening · facility guidance 10:30–20:00 Extended opening · facility guidance 10:30–20:30",
+        "ja": "通常営業・施設の一般案内 10:30–20:00 延長営業・施設の一般案内 10:30–20:30",
+        "zh": "正常营业·场馆一般说明 10:30–20:00 延长营业·场馆一般说明 10:30–20:30",
+        "zh-TW": "正常營業・場館一般說明 10:30–20:00 延長營業・場館一般說明 10:30–20:30"
+      }
+    },
+    {
+      "source": "시설 일반 운영시간입니다. 행사별 시간·휴점·특별영업 예외는 방문 전 확인하세요.",
+      "events": [
+        "shinsegae-centum-holiday-2026",
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "시설 일반 운영시간입니다. 행사별 시간·휴점·특별영업 예외는 방문 전 확인하세요.",
+        "en": "These are general facility hours. Check event hours, closures and special schedules before visiting.",
+        "ja": "施設の一般営業時間です。イベントの時間、休業、特別営業は来場前にご確認ください。",
+        "zh": "以上为场馆一般营业时间，请提前确认活动时间、休店及特别营业安排。",
+        "zh-TW": "以上為場館一般營業時間，請提前確認活動時間、休店及特別營業安排。"
+      }
+    },
+    {
+      "source": "팝업 내용",
+      "events": [
+        "shinsegae-centum-holiday-2026"
+      ],
+      "translations": {
+        "ko": "팝업 내용",
+        "en": "About this pop-up",
+        "ja": "ポップアップ内容",
+        "zh": "快闪内容",
+        "zh-TW": "快閃內容"
+      }
+    },
+    {
+      "source": "크리스마스 소품과 선물 브랜드를 만나는 시즌 마켓입니다.",
+      "events": [
+        "shinsegae-centum-holiday-2026"
+      ],
+      "translations": {
+        "ko": "크리스마스 소품과 선물 브랜드를 만나는 시즌 마켓입니다.",
+        "en": "A seasonal market for Christmas decorations and gifts.",
+        "ja": "クリスマスの雑貨やギフトを扱う季節限定マーケットです。",
+        "zh": "汇集圣诞装饰及礼物的季节限定市集。",
+        "zh-TW": "匯集聖誕裝飾及禮物的季節限定市集。"
+      }
+    },
+    {
+      "source": "신세계백화점 대표전화 · 팝업 직통 미확인 ·",
+      "events": [
+        "shinsegae-centum-holiday-2026"
+      ],
+      "translations": {
+        "ko": "신세계백화점 대표전화 · 팝업 직통 미확인 ·",
+        "en": "Shinsegae main line · pop-up direct line unverified ·",
+        "ja": "新世界百貨店 代表 / 専用窓口は未確認 ·",
+        "zh": "新世界百货总机·快闪专线未确认 ·",
+        "zh-TW": "新世界百貨總機・快閃專線未確認 ·"
+      }
+    },
+    {
+      "source": "센텀 홀리데이 마켓 이벤트 일러스트",
+      "events": [
+        "shinsegae-centum-holiday-2026"
+      ],
+      "translations": {
+        "ko": "센텀 홀리데이 마켓 이벤트 일러스트",
+        "en": "Centum Holiday Market Event illustration",
+        "ja": "センタム ホリデーマーケット イベントのイラスト",
+        "zh": "Centum假日市集 活动插图",
+        "zh-TW": "Centum假日市集 活動插圖"
+      }
+    },
+    {
+      "source": "신세계 센텀시티 · B2 중앙광장(보도 기준) 위치 지도",
+      "events": [
+        "shinsegae-centum-holiday-2026"
+      ],
+      "translations": {
+        "ko": "신세계 센텀시티 · B2 중앙광장(보도 기준) 위치 지도",
+        "en": "Shinsegae Centum City · B2 central plaza (reported) Location Map",
+        "ja": "新世界センタムシティ B2中央広場（報道） 場所 地図",
+        "zh": "新世界Centum City·B2中央广场（报道） 位置 地图",
+        "zh-TW": "新世界Centum City・B2中央廣場（報導） 位置 地圖"
+      }
+    },
+    {
+      "source": "타네무라 아리나 30주년 × 애니메이트 카페 부산점",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "타네무라 아리나 30주년 × 애니메이트 카페 부산점",
+        "en": "Arina Tanemura 30th Anniversary × Animate Cafe Busan",
+        "ja": "種村有菜30周年 × アニメイトカフェ釜山店",
+        "zh": "种村有菜30周年×Animate Cafe釜山店",
+        "zh-TW": "種村有菜30週年×Animate Cafe釜山店"
+      }
+    },
+    {
+      "source": "타네무라 아리나 카페",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "타네무라 아리나 카페",
+        "en": "Arina Tanemura Cafe",
+        "ja": "種村有菜カフェ",
+        "zh": "种村有菜咖啡厅",
+        "zh-TW": "種村有菜咖啡廳"
+      }
+    },
+    {
+      "source": "롯데백화점 부산본점 B1 애니메이트 카페 부산점",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "롯데백화점 부산본점 B1 애니메이트 카페 부산점",
+        "en": "Animate Cafe Busan · Lotte Busan Main Store B1",
+        "ja": "アニメイトカフェ釜山店 ロッテ百貨店釜山本店B1",
+        "zh": "Animate Cafe釜山店·乐天百货釜山总店B1",
+        "zh-TW": "Animate Cafe釜山店・樂天百貨釜山總店B1"
+      }
+    },
+    {
+      "source": "굿즈 단독 구매 불가",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "굿즈 단독 구매 불가",
+        "en": "No merchandise-only purchases",
+        "ja": "グッズのみの購入不可",
+        "zh": "不可单独购买周边",
+        "zh-TW": "不可單獨購買周邊"
+      }
+    },
+    {
+      "source": "굿즈 구매 시 드링크 또는 디저트 메뉴를 함께 구매해야 합니다. 혼잡 시 매장 배포 이용권이 필요할 수 있습니다.",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "굿즈 구매 시 드링크 또는 디저트 메뉴를 함께 구매해야 합니다. 혼잡 시 매장 배포 이용권이 필요할 수 있습니다.",
+        "en": "Merchandise purchases require a drink or dessert order. During busy periods, a store-issued admission ticket may be needed.",
+        "ja": "グッズ購入にはドリンクまたはデザートの注文が必要です。混雑時は店舗配布の利用券が必要になる場合があります。",
+        "zh": "购买周边时须同时购买饮料或甜点，繁忙时可能需领取门店发放的入场券。",
+        "zh-TW": "購買周邊時須同時購買飲料或甜點，繁忙時可能需領取門市發放的入場券。"
+      }
+    },
+    {
+      "source": "월–목 · 카페 일반 영업시간 10:30–20:00 금–일·공휴일 · 카페 일반 영업시간 10:30–20:30",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "월–목 · 카페 일반 영업시간 10:30–20:00 금–일·공휴일 · 카페 일반 영업시간 10:30–20:30",
+        "en": "Mon–Thu · general cafe hours 10:30–20:00 Fri–Sun & holidays · general cafe hours 10:30–20:30",
+        "ja": "月～木・カフェ一般営業時間 10:30–20:00 金～日・祝日・カフェ一般営業時間 10:30–20:30",
+        "zh": "周一至周四·咖啡厅一般营业时间 10:30–20:00 周五至周日及节假日·咖啡厅一般营业时间 10:30–20:30",
+        "zh-TW": "週一至週四・咖啡廳一般營業時間 10:30–20:00 週五至週日及假日・咖啡廳一般營業時間 10:30–20:30"
+      }
+    },
+    {
+      "source": "작가 데뷔 30주년을 기념한 콜라보 메뉴·굿즈·특전 행사입니다.",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "작가 데뷔 30주년을 기념한 콜라보 메뉴·굿즈·특전 행사입니다.",
+        "en": "A cafe collaboration with menus, merchandise and gifts celebrating the artist’s 30th anniversary.",
+        "ja": "作家デビュー30周年を記念したコラボメニュー、グッズ、特典のイベントです。",
+        "zh": "纪念作者出道30周年的联名餐饮、周边及特典活动。",
+        "zh-TW": "紀念作者出道30週年的聯名餐飲、周邊及特典活動。"
+      }
+    },
+    {
+      "source": "콜라보 메뉴 11종",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "콜라보 메뉴 11종",
+        "en": "11 collaboration menu items",
+        "ja": "コラボメニュー11種",
+        "zh": "11款联名餐饮",
+        "zh-TW": "11款聯名餐飲"
+      }
+    },
+    {
+      "source": "신풍괴도 잔느 · 바다가 정한 나의 숙명",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "신풍괴도 잔느 · 바다가 정한 나의 숙명",
+        "en": "Kamikaze Kaito Jeanne · My Destiny",
+        "ja": "Kamikaze Kaito Jeanne · My Destiny",
+        "zh": "Kamikaze Kaito Jeanne · My Destiny",
+        "zh-TW": "Kamikaze Kaito Jeanne · My Destiny"
+      }
+    },
+    {
+      "source": "7,000원",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "7,000원",
+        "en": "KRW 7,000",
+        "ja": "7,000ウォン",
+        "zh": "7,000韩元",
+        "zh-TW": "7,000韓元"
+      }
+    },
+    {
+      "source": "신풍괴도 잔느 · 순수한 마음",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "신풍괴도 잔느 · 순수한 마음",
+        "en": "Kamikaze Kaito Jeanne · Pure Heart",
+        "ja": "Kamikaze Kaito Jeanne · Pure Heart",
+        "zh": "Kamikaze Kaito Jeanne · Pure Heart",
+        "zh-TW": "Kamikaze Kaito Jeanne · Pure Heart"
+      }
+    },
+    {
+      "source": "신풍괴도 잔느 · 세인트 러버즈의 부적 드링크",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "신풍괴도 잔느 · 세인트 러버즈의 부적 드링크",
+        "en": "Kamikaze Kaito Jeanne · Saint Lovers Charm Drink",
+        "ja": "Kamikaze Kaito Jeanne · Saint Lovers Charm Drink",
+        "zh": "Kamikaze Kaito Jeanne · Saint Lovers Charm Drink",
+        "zh-TW": "Kamikaze Kaito Jeanne · Saint Lovers Charm Drink"
+      }
+    },
+    {
+      "source": "달빛천사 · New Future",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "달빛천사 · New Future",
+        "en": "Full Moon · New Future",
+        "ja": "Full Moon · New Future",
+        "zh": "Full Moon · New Future",
+        "zh-TW": "Full Moon · New Future"
+      }
+    },
+    {
+      "source": "달빛천사 · 밀크쉐이크☆레모네이드",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "달빛천사 · 밀크쉐이크☆레모네이드",
+        "en": "Full Moon · Milkshake Lemonade",
+        "ja": "Full Moon · Milkshake Lemonade",
+        "zh": "Full Moon · Milkshake Lemonade",
+        "zh-TW": "Full Moon · Milkshake Lemonade"
+      }
+    },
+    {
+      "source": "달빛천사 · 에이치의 카페라테",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "달빛천사 · 에이치의 카페라테",
+        "en": "Full Moon · Eichi Cafe Latte",
+        "ja": "Full Moon · Eichi Cafe Latte",
+        "zh": "Full Moon · Eichi Cafe Latte",
+        "zh-TW": "Full Moon · Eichi Cafe Latte"
+      }
+    },
+    {
+      "source": "신사동맹 Cross · THE HAPPY END",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "신사동맹 Cross · THE HAPPY END",
+        "en": "The Gentlemen’s Alliance Cross · THE HAPPY END",
+        "ja": "The Gentlemen’s Alliance Cross · THE HAPPY END",
+        "zh": "The Gentlemen’s Alliance Cross · THE HAPPY END",
+        "zh-TW": "The Gentlemen’s Alliance Cross · THE HAPPY END"
+      }
+    },
+    {
+      "source": "사쿠라공주 전설 · 목숨보다 소중한 것",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "사쿠라공주 전설 · 목숨보다 소중한 것",
+        "en": "Sakura Hime · More Precious Than Life",
+        "ja": "Sakura Hime · More Precious Than Life",
+        "zh": "Sakura Hime · More Precious Than Life",
+        "zh-TW": "Sakura Hime · More Precious Than Life"
+      }
+    },
+    {
+      "source": "달빛천사 · 미츠키와 타쿠토의 안미츠 파르페",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "달빛천사 · 미츠키와 타쿠토의 안미츠 파르페",
+        "en": "Full Moon · Mitsuki & Takuto Anmitsu Parfait",
+        "ja": "Full Moon · Mitsuki & Takuto Anmitsu Parfait",
+        "zh": "Full Moon · Mitsuki & Takuto Anmitsu Parfait",
+        "zh-TW": "Full Moon · Mitsuki & Takuto Anmitsu Parfait"
+      }
+    },
+    {
+      "source": "10,500원",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "10,500원",
+        "en": "KRW 10,500",
+        "ja": "10,500ウォン",
+        "zh": "10,500韩元",
+        "zh-TW": "10,500韓元"
+      }
+    },
+    {
+      "source": "신풍괴도 잔느 · 남자의 약속♡핫케이크",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "신풍괴도 잔느 · 남자의 약속♡핫케이크",
+        "en": "Kamikaze Kaito Jeanne · Promise Pancakes",
+        "ja": "Kamikaze Kaito Jeanne · Promise Pancakes",
+        "zh": "Kamikaze Kaito Jeanne · Promise Pancakes",
+        "zh-TW": "Kamikaze Kaito Jeanne · Promise Pancakes"
+      }
+    },
+    {
+      "source": "11,000원",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "11,000원",
+        "en": "KRW 11,000",
+        "ja": "11,000ウォン",
+        "zh": "11,000韩元",
+        "zh-TW": "11,000韓元"
+      }
+    },
+    {
+      "source": "12,000원",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "12,000원",
+        "en": "KRW 12,000",
+        "ja": "12,000ウォン",
+        "zh": "12,000韩元",
+        "zh-TW": "12,000韓元"
+      }
+    },
+    {
+      "source": "콜라보 굿즈·유상 추가 상품",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "콜라보 굿즈·유상 추가 상품",
+        "en": "Collaboration goods & paid add-ons",
+        "ja": "コラボグッズ・有料追加商品",
+        "zh": "联名周边及付费加购品",
+        "zh-TW": "聯名周邊及付費加購品"
+      }
+    },
+    {
+      "source": "아크릴 스탠드 · 전 8종",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "아크릴 스탠드 · 전 8종",
+        "en": "Acrylic Stand · 8 designs",
+        "ja": "Acrylic Stand · 8 designs",
+        "zh": "Acrylic Stand · 8 designs",
+        "zh-TW": "Acrylic Stand · 8 designs"
+      }
+    },
+    {
+      "source": "30,000원",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "30,000원",
+        "en": "KRW 30,000",
+        "ja": "30,000ウォン",
+        "zh": "30,000韩元",
+        "zh-TW": "30,000韓元"
+      }
+    },
+    {
+      "source": "CoLotta HERO ver. · 랜덤 8종",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "CoLotta HERO ver. · 랜덤 8종",
+        "en": "CoLotta HERO ver. · 8 random designs",
+        "ja": "CoLotta HERO ver. · 8 random designs",
+        "zh": "CoLotta HERO ver. · 8 random designs",
+        "zh-TW": "CoLotta HERO ver. · 8 random designs"
+      }
+    },
+    {
+      "source": "13,500원",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "13,500원",
+        "en": "KRW 13,500",
+        "ja": "13,500ウォン",
+        "zh": "13,500韩元",
+        "zh-TW": "13,500韓元"
+      }
+    },
+    {
+      "source": "CoLotta Title MIX ver. · 랜덤 8종",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "CoLotta Title MIX ver. · 랜덤 8종",
+        "en": "CoLotta Title MIX ver. · 8 random designs",
+        "ja": "CoLotta Title MIX ver. · 8 random designs",
+        "zh": "CoLotta Title MIX ver. · 8 random designs",
+        "zh-TW": "CoLotta Title MIX ver. · 8 random designs"
+      }
+    },
+    {
+      "source": "캔뱃지 · 랜덤 8종",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "캔뱃지 · 랜덤 8종",
+        "en": "Can Badge · 8 random designs",
+        "ja": "Can Badge · 8 random designs",
+        "zh": "Can Badge · 8 random designs",
+        "zh-TW": "Can Badge · 8 random designs"
+      }
+    },
+    {
+      "source": "8,300원",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "8,300원",
+        "en": "KRW 8,300",
+        "ja": "8,300ウォン",
+        "zh": "8,300韩元",
+        "zh-TW": "8,300韓元"
+      }
+    },
+    {
+      "source": "명대사 스티커 2매 세트 · 랜덤 8종",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "명대사 스티커 2매 세트 · 랜덤 8종",
+        "en": "Quote Sticker 2-pack · 8 random designs",
+        "ja": "Quote Sticker 2-pack · 8 random designs",
+        "zh": "Quote Sticker 2-pack · 8 random designs",
+        "zh-TW": "Quote Sticker 2-pack · 8 random designs"
+      }
+    },
+    {
+      "source": "11,300원",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "11,300원",
+        "en": "KRW 11,300",
+        "ja": "11,300ウォン",
+        "zh": "11,300韩元",
+        "zh-TW": "11,300韓元"
+      }
+    },
+    {
+      "source": "포트레이트 A4 · 랜덤 13종",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "포트레이트 A4 · 랜덤 13종",
+        "en": "A4 Portrait · 13 random designs",
+        "ja": "A4 Portrait · 13 random designs",
+        "zh": "A4 Portrait · 13 random designs",
+        "zh-TW": "A4 Portrait · 13 random designs"
+      }
+    },
+    {
+      "source": "아크릴 비주얼 패널 A5",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "아크릴 비주얼 패널 A5",
+        "en": "A5 Acrylic Visual Panel",
+        "ja": "A5 Acrylic Visual Panel",
+        "zh": "A5 Acrylic Visual Panel",
+        "zh-TW": "A5 Acrylic Visual Panel"
+      }
+    },
+    {
+      "source": "45,000원",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "45,000원",
+        "en": "KRW 45,000",
+        "ja": "45,000ウォン",
+        "zh": "45,000韩元",
+        "zh-TW": "45,000韓元"
+      }
+    },
+    {
+      "source": "메뉴 구매 시 추가 아크릴 코스터",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "메뉴 구매 시 추가 아크릴 코스터",
+        "en": "Acrylic Coaster Add-on with Menu Purchase",
+        "ja": "Acrylic Coaster Add-on with Menu Purchase",
+        "zh": "Acrylic Coaster Add-on with Menu Purchase",
+        "zh-TW": "Acrylic Coaster Add-on with Menu Purchase"
+      }
+    },
+    {
+      "source": "7,500원",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "7,500원",
+        "en": "KRW 7,500",
+        "ja": "7,500ウォン",
+        "zh": "7,500韩元",
+        "zh-TW": "7,500韓元"
+      }
+    },
+    {
+      "source": "조건:",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "조건:",
+        "en": "Conditions:",
+        "ja": "条件:",
+        "zh": "条件:",
+        "zh-TW": "條件:"
+      }
+    },
+    {
+      "source": "공개 안내에 표시된 가격입니다. 옵션별 가격·재고·행사 조건은 매장에서 확인하세요.",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "공개 안내에 표시된 가격입니다. 옵션별 가격·재고·행사 조건은 매장에서 확인하세요.",
+        "en": "These are advertised prices. Check option prices, stock and promotion terms with the store.",
+        "ja": "公開案内の表示価格です。オプション別価格・在庫・条件は店舗にご確認ください。",
+        "zh": "以上为公开标示价格，具体选项价格、库存和优惠条件请向门店确认。",
+        "zh-TW": "以上為公開標示價格，具體選項價格、庫存和優惠條件請向門市確認。"
+      }
+    },
+    {
+      "source": "구매·이용 특전",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "구매·이용 특전",
+        "en": "Purchase & menu benefits",
+        "ja": "購入・利用特典",
+        "zh": "购物及点单特典",
+        "zh-TW": "購物及點餐特典"
+      }
+    },
+    {
+      "source": "메뉴 1개 구매 시 종이 코스터 전 16종 중 랜덤 1종 증정. 히어로 8종 또는 히로인 8종 그룹을 선택한 뒤 해당 그룹에서 랜덤 증정합니다. Milky Way Plate 구매 시 데코픽 전 8종 중 1종을 랜덤 증정합니다. 메뉴 구매 시 한국 한정 포토카드 전 8종 중 랜덤 1장. 당일 영수증 기준 1인 1일 1회이며 여러 영수증으로 중복 수령할 수 없습니다. 재고 소진 시 종료됩니다. 콜라보 메뉴·상품 구매 20,000원당 스탬프 1개. 10개를 모으면 히어로 8종 또는 히로인 8종 코스터 세트 중 한 그룹을 선택해 교환합니다. 스탬프 카드는 본인만 사용하며 홍대·부산 양 점포 합산 가능합니다. 수령은 당일 1일 1회이고, 사용한 카드는 매장에서 회수합니다. 재고 소진 시 종료됩니다. 콜라보 메뉴·상품 구매 50,000원당 추첨권 1장. 미니 등신대 전 8종 중 랜덤 당첨이며 캐릭터 선택은 불가합니다. 경품은 당첨 매장에서만 수령합니다.",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "메뉴 1개 구매 시 종이 코스터 전 16종 중 랜덤 1종 증정. 히어로 8종 또는 히로인 8종 그룹을 선택한 뒤 해당 그룹에서 랜덤 증정합니다. Milky Way Plate 구매 시 데코픽 전 8종 중 1종을 랜덤 증정합니다. 메뉴 구매 시 한국 한정 포토카드 전 8종 중 랜덤 1장. 당일 영수증 기준 1인 1일 1회이며 여러 영수증으로 중복 수령할 수 없습니다. 재고 소진 시 종료됩니다. 콜라보 메뉴·상품 구매 20,000원당 스탬프 1개. 10개를 모으면 히어로 8종 또는 히로인 8종 코스터 세트 중 한 그룹을 선택해 교환합니다. 스탬프 카드는 본인만 사용하며 홍대·부산 양 점포 합산 가능합니다. 수령은 당일 1일 1회이고, 사용한 카드는 매장에서 회수합니다. 재고 소진 시 종료됩니다. 콜라보 메뉴·상품 구매 50,000원당 추첨권 1장. 미니 등신대 전 8종 중 랜덤 당첨이며 캐릭터 선택은 불가합니다. 경품은 당첨 매장에서만 수령합니다.",
+        "en": "Each menu purchase includes one random paper coaster. Choose the hero or heroine group of eight designs; the design within that group is random. A Milky Way Plate purchase includes one random decorative pick from eight designs. Menu buyers receive one random Korea-exclusive photo card from eight designs. Limited to once per person per day using a same-day receipt; multiple receipts do not permit duplicate claims. While stocks last. Earn one stamp per KRW 20,000 in collaboration menu and merchandise purchases. Ten stamps can be exchanged for an eight-coaster hero or heroine set of your choice. Stamp cards are personal and stamps from Hongdae and Busan may be combined. Redemption is limited to once per day; used cards are collected by the store. While stocks last. Receive one lottery entry per KRW 50,000 spent on collaboration menus and goods. Prizes are random mini standees from eight designs; character selection is unavailable. Collect prizes only at the winning store.",
+        "ja": "メニュー1点につき紙コースターをランダムで1枚進呈。ヒーロー8種かヒロイン8種のグループを選び、絵柄はランダムです。 Milky Way Plate購入で全8種のデコピックをランダムで1枚進呈します。 メニュー購入で韓国限定フォトカード全8種からランダム1枚。当日レシートで1人1日1回、複数レシートによる重複受取不可。在庫限りです。 コラボメニュー・商品20,000ウォンごとにスタンプ1個。10個でヒーローかヒロインの8種セットを選んで交換できます。 スタンプカードは本人のみ使用可で、弘大・釜山両店の合算が可能。受取は当日1日1回で使用済みカードは回収します。在庫限りです。 コラボメニュー・商品50,000ウォンごとに抽選券1枚。ミニスタンディ全8種からランダム当選でキャラクター選択不可。景品は当選店舗でのみ受取可能です。",
+        "zh": "每购买1份餐饮随机赠纸杯垫1款，可选英雄或女主角组各8款，组内随机。 购买Milky Way Plate随机赠8款装饰签中的1款。 购买餐饮随机赠8款韩国限定照片卡中的1张，凭当日小票每人每天限领1次，不可用多张小票重复领取，送完即止。 联名餐饮及周边每满20,000韩元获1枚印章，集满10枚可选择英雄或女主角8款杯垫套装兑换。 集章卡仅限本人使用，可合并弘大及釜山两店印章，每日限兑换1次，使用后由门店回收，送完即止。 联名餐饮及周边每满50,000韩元获1张抽奖券，随机抽取8款迷你立牌，不可选角色，奖品仅限在中奖门店领取。",
+        "zh-TW": "每購買1份餐飲隨機贈紙杯墊1款，可選英雄或女主角組各8款，組內隨機。 購買Milky Way Plate隨機贈8款裝飾籤中的1款。 購買餐飲隨機贈8款韓國限定照片卡中的1張，憑當日收據每人每天限領1次，不可用多張收據重複領取，送完即止。 聯名餐飲及周邊每滿20,000韓元獲1枚印章，集滿10枚可選擇英雄或女主角8款杯墊套裝兌換。 集章卡僅限本人使用，可合併弘大及釜山兩店印章，每日限兌換1次，使用後由門市回收，送完即止。 聯名餐飲及周邊每滿50,000韓元獲1張抽獎券，隨機抽取8款迷你立牌，不可選角色，獎品僅限在中獎門市領取。"
+      }
+    },
+    {
+      "source": "애니메이트 카페 부산점 매장 문의 ·",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "애니메이트 카페 부산점 매장 문의 ·",
+        "en": "Animate Cafe Busan store inquiries ·",
+        "ja": "アニメイトカフェ釜山店 問い合わせ ·",
+        "zh": "Animate Cafe釜山店咨询 ·",
+        "zh-TW": "Animate Cafe釜山店諮詢 ·"
+      }
+    },
+    {
+      "source": "타네무라 아리나 카페 이벤트 일러스트",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "타네무라 아리나 카페 이벤트 일러스트",
+        "en": "Arina Tanemura Cafe Event illustration",
+        "ja": "種村有菜カフェ イベントのイラスト",
+        "zh": "种村有菜咖啡厅 活动插图",
+        "zh-TW": "種村有菜咖啡廳 活動插圖"
+      }
+    },
+    {
+      "source": "롯데백화점 부산본점 B1 애니메이트 카페 부산점 위치 지도",
+      "events": [
+        "arina-animatecafe-busan-202611"
+      ],
+      "translations": {
+        "ko": "롯데백화점 부산본점 B1 애니메이트 카페 부산점 위치 지도",
+        "en": "Animate Cafe Busan · Lotte Busan Main Store B1 Location Map",
+        "ja": "アニメイトカフェ釜山店 ロッテ百貨店釜山本店B1 場所 地図",
+        "zh": "Animate Cafe釜山店·乐天百货釜山总店B1 位置 地图",
+        "zh-TW": "Animate Cafe釜山店・樂天百貨釜山總店B1 位置 地圖"
+      }
+    }
+  ]
+}

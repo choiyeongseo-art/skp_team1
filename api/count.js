@@ -16,9 +16,9 @@ const ALLOWED_PAGES = new Set([
   '/busandrop/login',
   '/busandrop/home',
   '/busandrop/stores',
-  '/busandrop/drop-plan',
+  '/busandrop/dropplan',
   '/busandrop/saved',
-  '/busandrop/my',
+  '/busandrop/profile',
 ]);
 
 const ALLOWED_ACTIONS = new Set(['view', 'save']);
@@ -44,8 +44,10 @@ module.exports = async (req, res) => {
   const page = body.page;
   const eventId = body.event_id ? sanitize(body.event_id) : null;
   const action = body.action ? String(body.action) : null;
+  const platform = body.platform === 'ios' ? 'ios' : body.platform === 'android' ? 'android' : 'web';
 
-  if (!ALLOWED_PAGES.has(page) && !eventId) {
+
+  if (!ALLOWED_PAGES.has(page) || (eventId && !ALLOWED_ACTIONS.has(action)) || (!eventId && action)) {
     return res.status(400).json({ error: 'invalid_page' });
   }
 
@@ -67,22 +69,23 @@ module.exports = async (req, res) => {
 
   try {
     if (eventId && ALLOWED_ACTIONS.has(action)) {
-      await fetch(`${url}/rest/v1/rpc/busan_increment_event_interaction`, {
+      const upstream = await fetch(`${url}/rest/v1/rpc/busan_increment_event_interaction`, {
         method: 'POST',
         headers,
-        body: JSON.stringify({ p_event_id: eventId, p_action: action, p_date: date }),
+        body: JSON.stringify({ p_event_id: eventId, p_action: action, p_date: date, p_platform: platform }),
         signal: AbortSignal.timeout(8000),
       });
+      if (!upstream.ok) return res.status(502).json({ error: 'upstream_error' });
     }
 
-    if (ALLOWED_PAGES.has(page)) {
+    if (!eventId && ALLOWED_PAGES.has(page)) {
       const country = sanitize(req.headers['x-vercel-ip-country'] || '');
       const utmSource = page === '/busandrop/login' ? sanitize(body.utm_source) : '';
       const utmMedium = page === '/busandrop/login' ? sanitize(body.utm_medium) : '';
       const utmCampaign = page === '/busandrop/login' ? sanitize(body.utm_campaign) : '';
       const utmContent = page === '/busandrop/login' ? sanitize(body.utm_content) : '';
 
-      await fetch(`${url}/rest/v1/rpc/busan_increment_page_view`, {
+      const upstream = await fetch(`${url}/rest/v1/rpc/busan_increment_page_view`, {
         method: 'POST',
         headers,
         body: JSON.stringify({
@@ -93,9 +96,11 @@ module.exports = async (req, res) => {
           p_utm_content: utmContent,
           p_country: country,
           p_date: date,
+          p_platform: platform,
         }),
         signal: AbortSignal.timeout(8000),
       });
+      if (!upstream.ok) return res.status(502).json({ error: 'upstream_error' });
     }
 
     return res.status(204).end();

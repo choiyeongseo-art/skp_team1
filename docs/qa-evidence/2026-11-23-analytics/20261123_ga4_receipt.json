@@ -1,0 +1,83 @@
+[
+  {
+    "status": 204,
+    "event": "page_view",
+    "path": "https://busandrop.vercel.app/busandrop/home",
+    "source": "qa_verification",
+    "medium": "test",
+    "campaign": "ga4_20261123",
+    "content": "receipt"
+  },
+  {
+    "status": 204,
+    "event": "scroll",
+    "path": "https://busandrop.vercel.app/busandrop/home?bd-internal=1&utm_source=qa_verification&utm_medium=test&utm_campaign=ga4_20261123&utm_content=receipt",
+    "source": "qa_verification",
+    "medium": "test",
+    "campaign": "ga4_20261123",
+    "content": "receipt"
+  },
+  {
+    "status": 204,
+    "event": "plan_view_events",
+    "path": "https://busandrop.vercel.app/busandrop/home?bd-internal=1&utm_source=qa_verification&utm_medium=test&utm_campaign=ga4_20261123&utm_content=receipt",
+    "source": "qa_verification",
+    "medium": "test",
+    "campaign": "ga4_20261123",
+    "content": "receipt"
+  },
+  {
+    "status": 204,
+    "event": "page_view",
+    "path": "https://busandrop.vercel.app/busandrop/dropplan",
+    "source": "qa_verification",
+    "medium": "test",
+    "campaign": "ga4_20261123",
+    "content": "receipt"
+  },
+  {
+    "status": 204,
+    "event": "page_view",
+    "path": "https://busandrop.vercel.app/busandrop/profile",
+    "source": "qa_verification",
+    "medium": "test",
+    "campaign": "ga4_20261123",
+    "content": "receipt"
+  },
+  {
+    "status": 204,
+    "event": "page_view",
+    "path": "https://busandrop.vercel.app/busandrop/saved",
+    "source": "qa_verification",
+    "medium": "test",
+    "campaign": "ga4_20261123",
+    "content": "receipt"
+  },
+  {
+    "status": 204,
+    "event": "event_detail_viewed",
+    "path": "https://busandrop.vercel.app/busandrop/saved",
+    "source": "qa_verification",
+    "medium": "test",
+    "campaign": "ga4_20261123",
+    "content": "receipt"
+  },
+  {
+    "status": 204,
+    "event": "event_like_added",
+    "path": "https://busandrop.vercel.app/busandrop/saved",
+    "source": "qa_verification",
+    "medium": "test",
+    "campaign": "ga4_20261123",
+    "content": "receipt"
+  },
+  {
+    "status": 204,
+    "event": "plan_saved",
+    "path": "https://busandrop.vercel.app/busandrop/saved",
+    "source": "qa_verification",
+    "medium": "test",
+    "campaign": "ga4_20261123",
+    "content": "receipt"
+  }
+]

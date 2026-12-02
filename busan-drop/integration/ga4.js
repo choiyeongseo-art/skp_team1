@@ -14,7 +14,7 @@
       campaign['campaign_' + (name === 'campaign' ? 'name' : name)] = value;
     }
   }
-  const safePath = pathname => /^\/busandrop\/(home|stores|drop-plan|saved|my|login)\/?$/.test(pathname)
+  const safePath = pathname => /^\/busandrop\/(home|stores|dropplan|drop-plan|saved|profile|my|login)\/?$/.test(pathname)
     ? pathname.replace(/\/$/, '') : '/busandrop/login';
   let initialized = false;
   let previousPath;

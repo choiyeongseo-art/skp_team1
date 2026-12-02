@@ -3,7 +3,13 @@
  const consentKey='busan-analytics-consent-v1';
  const readConsent=()=>{try{return JSON.parse(localStorage.getItem(consentKey));}catch{return null;}};
  let consent=readConsent(),started=false;
- const labels={"ko": ["서비스 이용 통계 (선택)", "행사 탐색·플랜 흐름 개선과 오류 확인을 위해 임의 방문자·세션 ID, 로그인 상태·방식·계정 ID(로그인 시), 화면·클릭·좋아요·플랜 단계·길찾기·방문 완료·오류 기록, 기기 종류·언어·유입 호스트·캠페인값·시각을 Supabase에 기록합니다. 이메일·이름·비밀번호·IP 주소·정밀 위치는 분석 항목에 넣지 않습니다. 일반 이벤트는 90일 초과 후 매일 삭제(최대 약 91일)하며, 플랜 작성 요약은 마지막 활동 기준이고 참조 세션은 연결 기록 정리 시까지 유지합니다. 거부해도 주요 기능을 이용할 수 있고, 마이 → 통계 수집 설정에서 철회할 수 있습니다. 철회는 이후 수집을 중지하며 기존 서버 기록을 즉시 삭제하지는 않습니다.", "허용", "허용 안함"], "en": ["Usage analytics (optional)", "To improve discovery and plans and diagnose errors, we send random visitor/session IDs, login status/method and account ID (when signed in), screen/click/like/plan/directions/visit/error records, device type, language, referrer host, campaign tags and timestamps to Supabase. Analytics fields exclude email, name, passwords, IP addresses and precise location. Events are deleted daily after 90 days (up to about 91 days); draft summaries use last activity and referenced sessions remain until linked records are cleared. Declining does not block core features. Withdraw under My → Analytics preferences to stop future collection; existing server records are not immediately deleted.", "Allow", "Do not allow"], "ja": ["利用状況の分析（任意）", "イベント探し・プランの改善とエラー確認のため、ランダムな訪問者・セッションID、ログイン状態・方法・アカウントID（ログイン時）、画面・クリック・お気に入り・プラン段階・経路検索・訪問完了・エラー、端末種別・言語・参照元ホスト・キャンペーン値・時刻をSupabaseに送信します。分析項目にメール・氏名・パスワード・IPアドレス・正確な位置は含めません。イベントは90日超過後に毎日削除（最大約91日）。下書き集計は最終操作を基準とし、関連セッションは参照記録の削除まで保持します。拒否しても主要機能を利用できます。マイ→分析データの設定で撤回すると以後の収集を停止しますが、既存のサーバー記録は即時削除されません。", "許可", "許可しない"], "zh": ["使用情况统计（可选）", "为改善活动探索、行程流程及排查错误，我们向Supabase发送随机访客和会话ID、登录状态与方式、账户ID（登录时）、页面、点击、收藏、行程步骤、路线、到访完成和错误记录，以及设备类型、语言、来源主机、活动标记和时间。统计字段不含邮箱、姓名、密码、IP地址或精确位置。事件超过90天后每日清理（最长约91天）；草稿摘要按最后操作计算，关联会话保留至引用记录清理。拒绝不影响主要功能。可在“我的→统计收集设置”撤回，停止后续收集；已发送的服务器记录不会立即删除。", "允许", "不允许"], "zh-TW": ["使用情況統計（選用）", "為改善活動探索、行程流程及排查錯誤，我們向Supabase傳送隨機訪客及工作階段ID、登入狀態與方式、帳戶ID（登入時）、頁面、點擊、收藏、行程步驟、路線、到訪完成及錯誤紀錄，以及裝置類型、語言、來源主機、活動標記及時間。統計欄位不含信箱、姓名、密碼、IP位址或精確位置。事件超過90天後每日清理（最長約91天）；草稿摘要依最後操作計算，關聯工作階段保留至引用紀錄清理。拒絕不影響主要功能。可在「我的→統計蒐集設定」撤回，停止後續蒐集；已傳送的伺服器紀錄不會立即刪除。", "允許", "不允許"]};
+ const optionCopy = {
+  ko: ['서비스 이용 통계', '이벤트 조회와 플랜 이용 기록으로 서비스를 개선해요.', '쿠키와 방문 정보로 유입 경로를 분석해요.'],
+  en: ['Service usage analytics', 'We use event and plan activity to improve the service.', 'Google uses cookies and visit data to measure traffic sources.'],
+  ja: ['サービス利用統計', 'イベント閲覧やプランの利用記録をサービス改善に使います。', 'Cookieと訪問情報から流入元を分析します。'],
+  zh: ['服务使用统计', '使用活动浏览和行程记录改善服务。', '使用 Cookie 和访问数据分析流量来源。'],
+  'zh-TW': ['服務使用統計', '使用活動瀏覽與行程紀錄改善服務。', '使用 Cookie 和造訪資料分析流量來源。']
+ };
  const settingsCopy = {
   ko: ['통계 수집 설정', '통계 수집은 선택 사항이며 항목별로 설정할 수 있어요.', '모두 허용', '모두 거부', '선택 저장', '개인정보처리방침'],
   en: ['Analytics preferences', 'Analytics is optional. You can manage each option separately.', 'Allow all', 'Reject all', 'Save choices', 'Privacy policy'],
@@ -23,7 +29,8 @@
   const existing = document.querySelector(panelSelector);
   const language = state.language;
   const [title, intro, allow, deny, save, privacy] = settingsCopy[language] || settingsCopy.en;
-  const [usage, usageDescription] = labels[language] || labels.en;
+  const [usage, usageDescription, gaDescription] = optionCopy[language] || optionCopy.en;
+  const closeLabel = {ko: '닫기', en: 'Close', ja: '閉じる', zh: '关闭', 'zh-TW': '關閉'}[language] || 'Close';
   const gaConsent = window.BUSAN_GA4?.consent;
   const analyticsChecked = existing?.querySelector('[name="usage"]')?.checked ?? consent;
   const gaChecked = existing?.querySelector('[name="ga"]')?.checked ?? gaConsent?.get();
@@ -32,27 +39,27 @@
   node.setAttribute('translate', 'no');
   node.setAttribute('role', 'dialog');
   node.setAttribute('aria-label', title);
-  node.style.cssText = 'position:absolute;z-index:95;left:12px;right:12px;bottom:calc(90px + env(safe-area-inset-bottom,0px));background:#fff;color:#191919;border:1px solid #ddd;border-radius:16px;padding:16px;box-shadow:0 8px 30px #0002;font-size:13px;line-height:1.5;max-height:65%;overflow:auto';
-  const option = (name, label, description, checked, link = '') => `
-   <div style="padding:10px 0;border-top:1px solid #ddd">
-    <label style="display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:30px">
-     <strong>${label}</strong><input type="checkbox" name="${name}" ${checked ? 'checked' : ''}>
-    </label>
-    <p style="margin:4px 0;color:#414141">${description}</p>${link}
-   </div>`;
+  const option = (name, label, description, checked) => `
+   <label class="analytics-consent-option">
+    <span><strong>${label}</strong><small>${description}</small></span>
+    <input type="checkbox" name="${name}" ${checked ? 'checked' : ''}>
+   </label>`;
   const gaCopy = gaConsent?.copy(language);
-  const button = 'flex:1;min-height:44px;border:0;border-radius:8px;padding:6px;color:#191919;';
   node.innerHTML = `
-   <strong style="font-size:17px">${title}</strong>
-   <p style="margin:4px 0 12px">${intro}</p>
+   <button type="button" class="analytics-consent-close" data-analytics-consent-close aria-label="${closeLabel}">×</button>
+   <strong class="analytics-consent-title">${title}</strong>
+   <p class="analytics-consent-intro">${intro}</p>
    <form data-analytics-consent-form>
     ${option('usage', usage, usageDescription, analyticsChecked)}
-    ${gaCopy ? option('ga', gaCopy[0], gaCopy[1], gaChecked, `<a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">${gaCopy[4]}</a>`) : ''}
-    <p style="margin:8px 0 12px"><a href="/busandrop/privacy.html" target="_blank" rel="noopener">${privacy}</a></p>
-    <div style="display:flex;gap:6px">
-     <button type="submit" value="deny" style="${button}background:#f4f4f5">${deny}</button>
-     <button type="submit" value="allow" style="${button}background:#f4f4f5">${allow}</button>
-     <button type="submit" value="save" style="${button}background:#FFD628;font-weight:700">${save}</button>
+    ${gaCopy ? option('ga', gaCopy[0], gaDescription, gaChecked) : ''}
+    <div class="analytics-consent-links">
+     <button type="button" data-bd-document="privacy">${privacy}</button>
+     ${gaCopy ? `<a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">${gaCopy[4]}</a>` : ''}
+    </div>
+    <div class="analytics-consent-actions">
+     <button type="submit" value="allow">${allow}</button>
+     <button type="submit" value="save">${save}</button>
+     <button type="submit" value="deny">${deny}</button>
     </div>
    </form>`;
   if (existing) existing.replaceWith(node);
@@ -63,8 +70,12 @@
  }
  window.BUSAN_ANALYTICS_SETTINGS = {open: panel, allowed: () => consent === true};
  document.addEventListener('click', event => {
+  if (event.target.closest('[data-analytics-consent-close]')) document.querySelector(panelSelector)?.remove();
   if (event.target.closest('[data-analytics-settings]')) panel();
   if (event.target.closest('[data-language-enter]')) refreshPanelLanguage();
+ });
+ document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') document.querySelector(panelSelector)?.remove();
  });
  document.addEventListener('submit', event => {
   const form = event.target;
@@ -89,7 +100,7 @@
   completeDraft:(id,data)=>{window.BUSAN_GA4?.track('plan_saved',data);completeUsage(id,data);},
   get newId(){return consent===true||window.BUSAN_GA4?.allowed()?uuid:undefined;}
  };
- const originalOpen=window.BUSAN_OPEN_EVENT_DETAIL;if(originalOpen)window.BUSAN_OPEN_EVENT_DETAIL=item=>{const result=originalOpen(item);if(item&&!window.BUSAN_EVENT_WINDOW?.locationExpired(item)&&document.querySelector('.event-detail-dialog'))track('event_detail_viewed',{event_id:window.BUSAN_EVENT_CATALOG.find(e=>e.brand===item.brand)?.id,store_id:item.id});return result;};
+ const originalOpen=window.BUSAN_OPEN_EVENT_DETAIL;if(originalOpen)window.BUSAN_OPEN_EVENT_DETAIL=(item,eventId)=>{const willOpen=item&&!window.BUSAN_EVENT_WINDOW?.locationExpired(item);const result=originalOpen(item);if(willOpen)track('event_detail_viewed',{event_id:(window.BUSAN_EVENT_CATALOG.find(e=>e.id===eventId&&e.brand===item.brand)||window.BUSAN_EVENT_CATALOG.find(e=>e.brand===item.brand&&!window.BUSAN_EVENT_WINDOW?.isExpired(e)))?.id,store_id:item.id});return result;};
  window.addEventListener('busan-ga4-enabled',()=>{window.BUSAN_ANALYTICS=analytics;});
  function start(){
  window.BUSAN_ANALYTICS=analytics;
@@ -100,7 +111,7 @@
  const visitor=load(localStorage,'busan-analytics-visitor-v1',null)||uuid();put(localStorage,'busan-analytics-visitor-v1',visitor);
  let session=load(sessionStorage,'busan-analytics-session-v1',null),queue=load(localStorage,'busan-analytics-queue-v1',[]),running=false,lastScreen='',lastUser=null,authResolved=false,draftTimers=new Map();
  const safeTag=x=>typeof x==='string'&&/^[a-zA-Z0-9_.-]{1,80}$/.test(x)?x:null;
- function activeSession(){const now=Date.now();if(!session||now-session.last>1800000||session.environment!==environment){const query=new URLSearchParams(location.search);let referrer=null;try{referrer=new URL(document.referrer).hostname;}catch{}session={session_id:uuid(),visitor_id:visitor,secret:uuid(),environment,device_type:/iPad|Tablet|Android(?!.*Mobile)/i.test(navigator.userAgent)||navigator.maxTouchPoints>1&&/Macintosh/.test(navigator.userAgent)?'tablet':/iPhone|Android.*Mobile/i.test(navigator.userAgent)?'mobile':'desktop',language:['ko','en','ja','zh','zh-TW'].includes(state.language)?state.language:'ko',referrer_host:referrer,utm_source:safeTag(query.get('utm_source')),utm_medium:safeTag(query.get('utm_medium')),utm_campaign:safeTag(query.get('utm_campaign')),last:now};lastScreen='';}session.last=now;put(sessionStorage,'busan-analytics-session-v1',session);return {...session};}
+ function activeSession(){const now=Date.now();if(!session||now-session.last>1800000||session.environment!==environment){const query=new URLSearchParams(location.search);let referrer=null;try{referrer=new URL(document.referrer).hostname;}catch{}session={session_id:uuid(),visitor_id:visitor,secret:uuid(),environment,device_type:/iPad|Tablet|Android(?!.*Mobile)/i.test(navigator.userAgent)||navigator.maxTouchPoints>1&&/Macintosh/.test(navigator.userAgent)?'tablet':/iPhone|Android.*Mobile/i.test(navigator.userAgent)?'mobile':'desktop',language:['ko','en','ja','zh','zh-TW'].includes(state.language)?state.language:'ko',referrer_host:referrer,utm_source:safeTag(query.get('utm_source')),utm_medium:safeTag(query.get('utm_medium')),utm_campaign:safeTag(query.get('utm_campaign')),platform:(function(){if(['ios','android'].includes(window.BUSAN_NATIVE_PLATFORM))return window.BUSAN_NATIVE_PLATFORM;var _ua=navigator.userAgent;if(/BusanDropApp/.test(_ua))return /Android/.test(_ua)?'android':'ios';return 'web';})(),last:now};lastScreen='';}session.last=now;put(sessionStorage,'busan-analytics-session-v1',session);return {...session};}
  function method(){const user=window.BUSAN_AUTH?.getUser();if(!user)return 'guest';const known=load(sessionStorage,'busan-analytics-auth-method-v1',null),value=known?.id===user.id?known.method:user.app_metadata?.provider;return ['google','apple','email'].includes(value)?value:'unknown';}
  function record(name,data={}){if(consent!==true)return;try{if(name==='login_failed')data={...data,source:load(sessionStorage,'busan-analytics-login-v1',null)?.method||data.source};const user=window.BUSAN_AUTH?.getUser(),s=activeSession(),event={id:uuid(),occurred_at:new Date().toISOString(),event_name:name,authenticated:!!user,auth_method:method(),screen:state.screen||'unknown'};
   for(const key of ['event_id','store_id','plan_id','draft_id'])if(data[key])event[key]=String(data[key]);

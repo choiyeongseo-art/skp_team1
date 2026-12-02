@@ -1,0 +1,405 @@
+{
+  "results": [
+    {
+      "language": "ko",
+      "venueId": "signiel-busan",
+      "title": "시그니엘 부산 · 숙박·다이닝·디저트",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "westin-josun-busan",
+      "title": "웨스틴 조선 부산 · 연말 이벤트",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "paradise-christmas-cake-2026-venue",
+      "title": "THE WONDER OF CHRISTMAS · 크리스마스 케이크",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "lotte-pusan-in-busan-2026-venue",
+      "title": "롯데호텔 부산 Pusan in Busan",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 예약 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "iruma-club-devil-busan-202611-venue",
+      "title": "악마에 입문했습니다! 이루마 군 「클럽★데빌」 부산 페어",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "anpanman-winter-busan-202612-venue",
+      "title": "호빵맨의 겨울빵학 in BUSAN",
+      "missing": [],
+      "overflow": 0,
+      "actions": "공식 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "sunny-wool-centum-202611-venue",
+      "title": "써니양모 팝업 · 최대 70% 할인",
+      "missing": [],
+      "overflow": 0,
+      "actions": "공식 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "paradise-daniels-truth-202612-venue",
+      "title": "SCENT YOUR PARADISE with DANIEL’S TRUTH",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "sanabi-aniplus-busan-202611-venue",
+      "title": "산나비 3주년 콜라보 카페 · 부산 서면",
+      "missing": [],
+      "overflow": 0,
+      "actions": "공식 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "hyatt-place-yeonsan-cake-202612-venue",
+      "title": "하얏트 플레이스 부산 연산 크리스마스 케이크",
+      "missing": [],
+      "overflow": 0,
+      "actions": "안내 출처 ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "signiel-busan",
+      "title": "SIGNIEL BUSAN · Stays, dining & desserts",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "westin-josun-busan",
+      "title": "The Westin Josun Busan · Year-end event",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "paradise-christmas-cake-2026-venue",
+      "title": "THE WONDER OF CHRISTMAS · Christmas cakes",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "lotte-pusan-in-busan-2026-venue",
+      "title": "LOTTE HOTEL BUSAN: Pusan in Busan",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial booking ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "iruma-club-devil-busan-202611-venue",
+      "title": "Welcome to Demon School! Iruma-kun · Club Devil Busan Fair",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "anpanman-winter-busan-202612-venue",
+      "title": "Anpanman Winter Bread Academy in BUSAN",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Official information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "sunny-wool-centum-202611-venue",
+      "title": "Sunny Wool pop-up · up to 70% off",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Official information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "paradise-daniels-truth-202612-venue",
+      "title": "SCENT YOUR PARADISE with DANIEL’S TRUTH",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "sanabi-aniplus-busan-202611-venue",
+      "title": "SANABI 3rd Anniversary Cafe · Busan Seomyeon",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Official information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "hyatt-place-yeonsan-cake-202612-venue",
+      "title": "Hyatt Place Busan Yeonsan Christmas cakes",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Information source ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "signiel-busan",
+      "title": "シグニエル釜山・宿泊・ダイニング・デザート",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "westin-josun-busan",
+      "title": "ウェスティン朝鮮釜山・年末イベント",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "paradise-christmas-cake-2026-venue",
+      "title": "THE WONDER OF CHRISTMAS・クリスマスケーキ",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "lotte-pusan-in-busan-2026-venue",
+      "title": "ロッテホテル釜山 Pusan in Busan",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式予約 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "iruma-club-devil-busan-202611-venue",
+      "title": "魔入りました！入間くん「クラブ★デビル」釜山フェア",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "anpanman-winter-busan-202612-venue",
+      "title": "アンパンマン 冬のパン学 in BUSAN",
+      "missing": [],
+      "overflow": 0,
+      "actions": "公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "sunny-wool-centum-202611-venue",
+      "title": "サニーウール ポップアップ・最大70%割引",
+      "missing": [],
+      "overflow": 0,
+      "actions": "公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "paradise-daniels-truth-202612-venue",
+      "title": "SCENT YOUR PARADISE with DANIEL’S TRUTH",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "sanabi-aniplus-busan-202611-venue",
+      "title": "SANABI 3周年コラボカフェ・釜山西面",
+      "missing": [],
+      "overflow": 0,
+      "actions": "公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "hyatt-place-yeonsan-cake-202612-venue",
+      "title": "ハイアットプレイス釜山蓮山 クリスマスケーキ",
+      "missing": [],
+      "overflow": 0,
+      "actions": "案内の出典 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "signiel-busan",
+      "title": "SIGNIEL BUSAN·住宿、餐饮与甜点",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "westin-josun-busan",
+      "title": "釜山威斯汀朝鲜酒店·年末活动",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "paradise-christmas-cake-2026-venue",
+      "title": "THE WONDER OF CHRISTMAS·圣诞蛋糕",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "lotte-pusan-in-busan-2026-venue",
+      "title": "釜山乐天酒店 Pusan in Busan",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方预约 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "iruma-club-devil-busan-202611-venue",
+      "title": "入间同学入魔了！Club Devil釜山活动",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "anpanman-winter-busan-202612-venue",
+      "title": "面包超人冬日面包学堂in BUSAN",
+      "missing": [],
+      "overflow": 0,
+      "actions": "官方信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "sunny-wool-centum-202611-venue",
+      "title": "Sunny羊毛快闪·最高减70%",
+      "missing": [],
+      "overflow": 0,
+      "actions": "官方信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "paradise-daniels-truth-202612-venue",
+      "title": "SCENT YOUR PARADISE with DANIEL’S TRUTH",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "sanabi-aniplus-busan-202611-venue",
+      "title": "SANABI三周年联名咖啡厅·釜山西面",
+      "missing": [],
+      "overflow": 0,
+      "actions": "官方信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "hyatt-place-yeonsan-cake-202612-venue",
+      "title": "釜山莲山凯悦嘉轩圣诞蛋糕",
+      "missing": [],
+      "overflow": 0,
+      "actions": "信息来源 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "signiel-busan",
+      "title": "SIGNIEL BUSAN・住宿、餐飲與甜點",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "westin-josun-busan",
+      "title": "釜山威斯汀朝鮮酒店・年末活動",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "paradise-christmas-cake-2026-venue",
+      "title": "THE WONDER OF CHRISTMAS・聖誕蛋糕",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "lotte-pusan-in-busan-2026-venue",
+      "title": "釜山樂天飯店 Pusan in Busan",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方預約 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "iruma-club-devil-busan-202611-venue",
+      "title": "入間同學入魔了！Club Devil釜山活動",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "anpanman-winter-busan-202612-venue",
+      "title": "麵包超人冬日麵包學堂in BUSAN",
+      "missing": [],
+      "overflow": 0,
+      "actions": "官方資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "sunny-wool-centum-202611-venue",
+      "title": "Sunny羊毛快閃・最高減70%",
+      "missing": [],
+      "overflow": 0,
+      "actions": "官方資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "paradise-daniels-truth-202612-venue",
+      "title": "SCENT YOUR PARADISE with DANIEL’S TRUTH",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "sanabi-aniplus-busan-202611-venue",
+      "title": "SANABI三週年聯名咖啡廳・釜山西面",
+      "missing": [],
+      "overflow": 0,
+      "actions": "官方資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "hyatt-place-yeonsan-cake-202612-venue",
+      "title": "釜山蓮山凱悅嘉軒聖誕蛋糕",
+      "missing": [],
+      "overflow": 0,
+      "actions": "資訊來源 ↗"
+    }
+  ],
+  "errors": []
+}

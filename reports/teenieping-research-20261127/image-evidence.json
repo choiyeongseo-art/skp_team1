@@ -1,0 +1,89 @@
+{
+  "source": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+  "checked_at": "2026-11-27",
+  "files": {
+    "intro.png": "10b4d0d6-c9f9-47eb-9784-88a283ba2726/c03d74fae41f4c9d.png",
+    "md-list.jpg": "0c5519f7-f1c4-4705-a4d1-3a56bd07c111/2d6ae0608fdd648c.jpg",
+    "photo-time.jpg": "f09f6b70-4937-4cce-be62-9b981f3121c6/74d20e830259ba6f.jpg",
+    "game.jpg": "0c5519f7-f1c4-4705-a4d1-3a56bd07c111/c39927e16eed4cff.jpg",
+    "gifts.jpg": "0c5519f7-f1c4-4705-a4d1-3a56bd07c111/2159d2fa9a400750.jpg",
+    "figures.jpg": "5e2e75be-3657-4c54-b2d6-9d404eaf2c2c/430778b7069e1fa2.jpg",
+    "jewel-phone.jpg": "5e2e75be-3657-4c54-b2d6-9d404eaf2c2c/32aecf1a022bdfa0.jpg",
+    "period.jpg": "0c5519f7-f1c4-4705-a4d1-3a56bd07c111/a09d949461289707.jpg"
+  },
+  "productRegions": [
+    {
+      "title": "티니핑7 로열핑 피규어",
+      "image": "assets/events/teenieping-20261127/md-list.jpg",
+      "region": {
+        "x": 560,
+        "y": 850,
+        "width": 470,
+        "height": 390,
+        "sourceWidth": 2250,
+        "sourceHeight": 2813
+      }
+    },
+    {
+      "title": "티니핑7 쥬얼스타 기차",
+      "image": "assets/events/teenieping-20261127/md-list.jpg",
+      "region": {
+        "x": 1185,
+        "y": 900,
+        "width": 490,
+        "height": 340,
+        "sourceWidth": 2250,
+        "sourceHeight": 2813
+      }
+    },
+    {
+      "title": "티니핑7 하트샤인 로드",
+      "image": "assets/events/teenieping-20261127/md-list.jpg",
+      "region": {
+        "x": 690,
+        "y": 1430,
+        "width": 210,
+        "height": 340,
+        "sourceWidth": 2250,
+        "sourceHeight": 2813
+      }
+    },
+    {
+      "title": "티니핑7 쥬얼스타폰",
+      "image": "assets/events/teenieping-20261127/md-list.jpg",
+      "region": {
+        "x": 1240,
+        "y": 1440,
+        "width": 390,
+        "height": 320,
+        "sourceWidth": 2250,
+        "sourceHeight": 2813
+      }
+    },
+    {
+      "title": "티니핑7 쥬얼스타 호텔",
+      "image": "assets/events/teenieping-20261127/md-list.jpg",
+      "region": {
+        "x": 590,
+        "y": 1980,
+        "width": 410,
+        "height": 300,
+        "sourceWidth": 2250,
+        "sourceHeight": 2813
+      }
+    },
+    {
+      "title": "티니핑7 타포린백",
+      "image": "assets/events/teenieping-20261127/md-list.jpg",
+      "region": {
+        "x": 1260,
+        "y": 1950,
+        "width": 345,
+        "height": 330,
+        "sourceWidth": 2250,
+        "sourceHeight": 2813
+      }
+    }
+  ],
+  "note": "원본 보존. SVG viewBox로 상품별 영역을 표시하며 이미지 생성·내용 변경 없음. 공지 가격과 현재 재고는 구분."
+}

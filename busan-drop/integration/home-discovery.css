@@ -42,3 +42,33 @@
 #phone.home .home-event-grid--rail>.home-event-card{scroll-snap-align:start}
 #phone.home .home-event-grid--rail>.home-category-empty{grid-column:auto;width:100%}
 #phone.home .home-event-grid--rail:has(>.home-category-empty){grid-auto-columns:100%}
+
+#phone.home .home-event-section:not([data-home-section="팝업"]) .home-event-card{grid-template-rows:auto 17px 21px;align-self:start}
+
+/* Full-width yellow category bar directly beneath the poster. */
+#phone.home .home-feature-band{padding-bottom:0;margin-bottom:0}
+#phone.home .home-feature-band::after,#phone.home .home-feature-band::before{display:none}
+#phone.home .home-discovery-tabs{display:flex;align-items:stretch;gap:20px;width:100%;height:50px;box-sizing:border-box;padding:0 15px;background:#fff;overflow-x:auto;scrollbar-width:none}
+#phone.home .home-discovery-tabs::-webkit-scrollbar{display:none}
+#phone.home .home-discovery-tabs>button{position:relative;flex:none;border:0;border-radius:0;padding:0;background:transparent;color:#191919;font-size:15px;font-weight:500;white-space:nowrap}
+#phone.home .home-discovery-tabs>button[aria-selected="true"]{color:#191919;font-weight:700}
+#phone.home .home-discovery-tabs>button[aria-selected="true"]::after{content:"";position:absolute;bottom:0;left:0;right:0;height:3px;background:#FFD628}
+#phone.home .home-discovery-tabs>button:focus-visible{outline:2px solid #191919;outline-offset:-2px}
+
+
+#phone.home .home-discovery-tabs{position:sticky;top:0;z-index:20}
+#phone.home .home-discovery{padding-top:24px}
+#phone.home .home-event-section{scroll-margin-top:74px}
+
+#phone.home .home-section-description{margin:6px 0 0;font-size:14px;line-height:1.5;font-weight:400;color:#666;word-break:keep-all}
+
+#phone.home .home-popup-heading h3{font-size:20px;font-weight:700;line-height:1.4}
+
+/* Keep the complete poster visible in every home discovery card. */
+#phone.home .home-card-artwork{aspect-ratio:3 / 4}
+#phone.home .home-card-artwork>img{width:100%;height:100%;aspect-ratio:auto;object-fit:contain;object-position:center}
+
+/* Extend each poster into the unused space with a blurred copy. */
+#phone.home .home-card-artwork{isolation:isolate}
+#phone.home .home-card-artwork>img.home-card-backdrop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(14px) brightness(.75);transform:scale(1.2);z-index:0;pointer-events:none}
+#phone.home .home-card-artwork>img.home-card-poster{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;object-position:center;filter:none;transform:none}

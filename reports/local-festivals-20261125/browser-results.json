@@ -1,0 +1,1692 @@
+{
+  "cards": [
+    {
+      "id": "gwangbok-sanbok-light-2026",
+      "text": "부산 이벤트 · 자갈치\n2026 광복로 겨울빛 트리축제 & 산복하늘 빛의 거리 · 운영계획\n진행 예정\n입장료 미확인\n점등 예정 기간\n2026.12.04 – 2027.01.31"
+    },
+    {
+      "id": "seomyeon-light-2026",
+      "text": "부산 이벤트 · 서면\n2026 서면 빛 축제\n진행 중\n입장료 미확인\n2026.10.29 – 2027.02.14"
+    },
+    {
+      "id": "oncheoncheon-light-4-2026",
+      "text": "부산 이벤트 · 동래\n제4회 온천천 빛축제 · 운영계획\n진행 예정\n입장료 미확인\n점등 예정 기간\n2026.12.18 – 2027.01.31"
+    },
+    {
+      "id": "haeundae-santa-run-20261206",
+      "text": "부산 이벤트 · 해운대\n런 웨스틴: 해운대 산타런\n진행 예정\n입장료 미확인\n2026.12.06 – 2026.12.06"
+    },
+    {
+      "id": "bimf-christmas-2026",
+      "text": "부산 이벤트 · 벡스코·서면\n2026 부산국제매직페스티벌 크리스마스특집 매직갈라쇼\n진행 예정\n유료입장\n2026.12.12–12.13 / 2026.12.25–12.26"
+    }
+  ],
+  "details": [
+    {
+      "id": "gwangbok-sanbok-light-2026-gwangbok",
+      "width": 320,
+      "locale": "ko",
+      "title": "2026 광복로 겨울빛 트리축제 & 산복하늘 빛의 거리 · 운영계획",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-sanbok",
+      "width": 320,
+      "locale": "ko",
+      "title": "2026 광복로 겨울빛 트리축제 & 산복하늘 빛의 거리 · 운영계획",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "seomyeon-light-2026-venue",
+      "width": 320,
+      "locale": "ko",
+      "title": "2026 서면 빛 축제",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "oncheoncheon-light-4-2026-venue",
+      "width": 320,
+      "locale": "ko",
+      "title": "제4회 온천천 빛축제 · 운영계획",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "haeundae-santa-run-20261206-venue",
+      "width": 320,
+      "locale": "ko",
+      "title": "런 웨스틴: 해운대 산타런",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-cinema",
+      "width": 320,
+      "locale": "ko",
+      "title": "매직프레젠트",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-citizen",
+      "width": 320,
+      "locale": "ko",
+      "title": "버라이어티 판타지아",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-gwangbok",
+      "width": 320,
+      "locale": "en",
+      "title": "2026 Gwangbok-ro Winter Tree Festival & Sanbok Sky Lights · Planned",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-sanbok",
+      "width": 320,
+      "locale": "en",
+      "title": "2026 Gwangbok-ro Winter Tree Festival & Sanbok Sky Lights · Planned",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "seomyeon-light-2026-venue",
+      "width": 320,
+      "locale": "en",
+      "title": "Seomyeon Light Festival 2026",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "oncheoncheon-light-4-2026-venue",
+      "width": 320,
+      "locale": "en",
+      "title": "4th Oncheoncheon Light Festival · Planned",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "haeundae-santa-run-20261206-venue",
+      "width": 320,
+      "locale": "en",
+      "title": "Run Westin: Haeundae Santa Run",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-cinema",
+      "width": 320,
+      "locale": "en",
+      "title": "Magic Present",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-citizen",
+      "width": 320,
+      "locale": "en",
+      "title": "Variety Fantasia",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-gwangbok",
+      "width": 320,
+      "locale": "ja",
+      "title": "2026 光復路冬のツリー祭り＆山腹スカイライト通り・計画段階",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-sanbok",
+      "width": 320,
+      "locale": "ja",
+      "title": "2026 光復路冬のツリー祭り＆山腹スカイライト通り・計画段階",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "seomyeon-light-2026-venue",
+      "width": 320,
+      "locale": "ja",
+      "title": "2026 西面光祭り",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "oncheoncheon-light-4-2026-venue",
+      "width": 320,
+      "locale": "ja",
+      "title": "第4回温泉川光祭り・計画段階",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "haeundae-santa-run-20261206-venue",
+      "width": 320,
+      "locale": "ja",
+      "title": "Run Westin：海雲台サンタラン",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-cinema",
+      "width": 320,
+      "locale": "ja",
+      "title": "マジックプレゼント",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-citizen",
+      "width": 320,
+      "locale": "ja",
+      "title": "バラエティ・ファンタジア",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-gwangbok",
+      "width": 320,
+      "locale": "zh",
+      "title": "2026光复路冬日树灯节与山腹天空灯光街·计划",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-sanbok",
+      "width": 320,
+      "locale": "zh",
+      "title": "2026光复路冬日树灯节与山腹天空灯光街·计划",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "seomyeon-light-2026-venue",
+      "width": 320,
+      "locale": "zh",
+      "title": "2026西面灯光节",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "oncheoncheon-light-4-2026-venue",
+      "width": 320,
+      "locale": "zh",
+      "title": "第4届温泉川灯光节·计划",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "haeundae-santa-run-20261206-venue",
+      "width": 320,
+      "locale": "zh",
+      "title": "Run Westin：海云台圣诞老人跑",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-cinema",
+      "width": 320,
+      "locale": "zh",
+      "title": "魔术礼物",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-citizen",
+      "width": 320,
+      "locale": "zh",
+      "title": "奇幻综艺",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-gwangbok",
+      "width": 320,
+      "locale": "zh-TW",
+      "title": "2026光復路冬日樹燈節與山腹天空燈光街・計畫",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-sanbok",
+      "width": 320,
+      "locale": "zh-TW",
+      "title": "2026光復路冬日樹燈節與山腹天空燈光街・計畫",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "seomyeon-light-2026-venue",
+      "width": 320,
+      "locale": "zh-TW",
+      "title": "2026西面燈光節",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "oncheoncheon-light-4-2026-venue",
+      "width": 320,
+      "locale": "zh-TW",
+      "title": "第4屆溫泉川燈光節・計畫",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "haeundae-santa-run-20261206-venue",
+      "width": 320,
+      "locale": "zh-TW",
+      "title": "Run Westin：海雲臺聖誕老人路跑",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-cinema",
+      "width": 320,
+      "locale": "zh-TW",
+      "title": "魔術禮物",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-citizen",
+      "width": 320,
+      "locale": "zh-TW",
+      "title": "奇幻綜藝",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-gwangbok",
+      "width": 390,
+      "locale": "ko",
+      "title": "2026 광복로 겨울빛 트리축제 & 산복하늘 빛의 거리 · 운영계획",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-sanbok",
+      "width": 390,
+      "locale": "ko",
+      "title": "2026 광복로 겨울빛 트리축제 & 산복하늘 빛의 거리 · 운영계획",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "seomyeon-light-2026-venue",
+      "width": 390,
+      "locale": "ko",
+      "title": "2026 서면 빛 축제",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "oncheoncheon-light-4-2026-venue",
+      "width": 390,
+      "locale": "ko",
+      "title": "제4회 온천천 빛축제 · 운영계획",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "haeundae-santa-run-20261206-venue",
+      "width": 390,
+      "locale": "ko",
+      "title": "런 웨스틴: 해운대 산타런",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-cinema",
+      "width": 390,
+      "locale": "ko",
+      "title": "매직프레젠트",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-citizen",
+      "width": 390,
+      "locale": "ko",
+      "title": "버라이어티 판타지아",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-gwangbok",
+      "width": 390,
+      "locale": "en",
+      "title": "2026 Gwangbok-ro Winter Tree Festival & Sanbok Sky Lights · Planned",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-sanbok",
+      "width": 390,
+      "locale": "en",
+      "title": "2026 Gwangbok-ro Winter Tree Festival & Sanbok Sky Lights · Planned",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "seomyeon-light-2026-venue",
+      "width": 390,
+      "locale": "en",
+      "title": "Seomyeon Light Festival 2026",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "oncheoncheon-light-4-2026-venue",
+      "width": 390,
+      "locale": "en",
+      "title": "4th Oncheoncheon Light Festival · Planned",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "haeundae-santa-run-20261206-venue",
+      "width": 390,
+      "locale": "en",
+      "title": "Run Westin: Haeundae Santa Run",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-cinema",
+      "width": 390,
+      "locale": "en",
+      "title": "Magic Present",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-citizen",
+      "width": 390,
+      "locale": "en",
+      "title": "Variety Fantasia",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-gwangbok",
+      "width": 390,
+      "locale": "ja",
+      "title": "2026 光復路冬のツリー祭り＆山腹スカイライト通り・計画段階",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-sanbok",
+      "width": 390,
+      "locale": "ja",
+      "title": "2026 光復路冬のツリー祭り＆山腹スカイライト通り・計画段階",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "seomyeon-light-2026-venue",
+      "width": 390,
+      "locale": "ja",
+      "title": "2026 西面光祭り",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "oncheoncheon-light-4-2026-venue",
+      "width": 390,
+      "locale": "ja",
+      "title": "第4回温泉川光祭り・計画段階",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "haeundae-santa-run-20261206-venue",
+      "width": 390,
+      "locale": "ja",
+      "title": "Run Westin：海雲台サンタラン",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-cinema",
+      "width": 390,
+      "locale": "ja",
+      "title": "マジックプレゼント",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-citizen",
+      "width": 390,
+      "locale": "ja",
+      "title": "バラエティ・ファンタジア",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-gwangbok",
+      "width": 390,
+      "locale": "zh",
+      "title": "2026光复路冬日树灯节与山腹天空灯光街·计划",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-sanbok",
+      "width": 390,
+      "locale": "zh",
+      "title": "2026光复路冬日树灯节与山腹天空灯光街·计划",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "seomyeon-light-2026-venue",
+      "width": 390,
+      "locale": "zh",
+      "title": "2026西面灯光节",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "oncheoncheon-light-4-2026-venue",
+      "width": 390,
+      "locale": "zh",
+      "title": "第4届温泉川灯光节·计划",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "haeundae-santa-run-20261206-venue",
+      "width": 390,
+      "locale": "zh",
+      "title": "Run Westin：海云台圣诞老人跑",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-cinema",
+      "width": 390,
+      "locale": "zh",
+      "title": "魔术礼物",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-citizen",
+      "width": 390,
+      "locale": "zh",
+      "title": "奇幻综艺",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-gwangbok",
+      "width": 390,
+      "locale": "zh-TW",
+      "title": "2026光復路冬日樹燈節與山腹天空燈光街・計畫",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-sanbok",
+      "width": 390,
+      "locale": "zh-TW",
+      "title": "2026光復路冬日樹燈節與山腹天空燈光街・計畫",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "seomyeon-light-2026-venue",
+      "width": 390,
+      "locale": "zh-TW",
+      "title": "2026西面燈光節",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "oncheoncheon-light-4-2026-venue",
+      "width": 390,
+      "locale": "zh-TW",
+      "title": "第4屆溫泉川燈光節・計畫",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "haeundae-santa-run-20261206-venue",
+      "width": 390,
+      "locale": "zh-TW",
+      "title": "Run Westin：海雲臺聖誕老人路跑",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-cinema",
+      "width": 390,
+      "locale": "zh-TW",
+      "title": "魔術禮物",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-citizen",
+      "width": 390,
+      "locale": "zh-TW",
+      "title": "奇幻綜藝",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-gwangbok",
+      "width": 1280,
+      "locale": "ko",
+      "title": "2026 광복로 겨울빛 트리축제 & 산복하늘 빛의 거리 · 운영계획",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-sanbok",
+      "width": 1280,
+      "locale": "ko",
+      "title": "2026 광복로 겨울빛 트리축제 & 산복하늘 빛의 거리 · 운영계획",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "seomyeon-light-2026-venue",
+      "width": 1280,
+      "locale": "ko",
+      "title": "2026 서면 빛 축제",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "oncheoncheon-light-4-2026-venue",
+      "width": 1280,
+      "locale": "ko",
+      "title": "제4회 온천천 빛축제 · 운영계획",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "haeundae-santa-run-20261206-venue",
+      "width": 1280,
+      "locale": "ko",
+      "title": "런 웨스틴: 해운대 산타런",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-cinema",
+      "width": 1280,
+      "locale": "ko",
+      "title": "매직프레젠트",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-citizen",
+      "width": 1280,
+      "locale": "ko",
+      "title": "버라이어티 판타지아",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-gwangbok",
+      "width": 1280,
+      "locale": "en",
+      "title": "2026 Gwangbok-ro Winter Tree Festival & Sanbok Sky Lights · Planned",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-sanbok",
+      "width": 1280,
+      "locale": "en",
+      "title": "2026 Gwangbok-ro Winter Tree Festival & Sanbok Sky Lights · Planned",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "seomyeon-light-2026-venue",
+      "width": 1280,
+      "locale": "en",
+      "title": "Seomyeon Light Festival 2026",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "oncheoncheon-light-4-2026-venue",
+      "width": 1280,
+      "locale": "en",
+      "title": "4th Oncheoncheon Light Festival · Planned",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "haeundae-santa-run-20261206-venue",
+      "width": 1280,
+      "locale": "en",
+      "title": "Run Westin: Haeundae Santa Run",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-cinema",
+      "width": 1280,
+      "locale": "en",
+      "title": "Magic Present",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-citizen",
+      "width": 1280,
+      "locale": "en",
+      "title": "Variety Fantasia",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-gwangbok",
+      "width": 1280,
+      "locale": "ja",
+      "title": "2026 光復路冬のツリー祭り＆山腹スカイライト通り・計画段階",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-sanbok",
+      "width": 1280,
+      "locale": "ja",
+      "title": "2026 光復路冬のツリー祭り＆山腹スカイライト通り・計画段階",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "seomyeon-light-2026-venue",
+      "width": 1280,
+      "locale": "ja",
+      "title": "2026 西面光祭り",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "oncheoncheon-light-4-2026-venue",
+      "width": 1280,
+      "locale": "ja",
+      "title": "第4回温泉川光祭り・計画段階",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "haeundae-santa-run-20261206-venue",
+      "width": 1280,
+      "locale": "ja",
+      "title": "Run Westin：海雲台サンタラン",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-cinema",
+      "width": 1280,
+      "locale": "ja",
+      "title": "マジックプレゼント",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-citizen",
+      "width": 1280,
+      "locale": "ja",
+      "title": "バラエティ・ファンタジア",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-gwangbok",
+      "width": 1280,
+      "locale": "zh",
+      "title": "2026光复路冬日树灯节与山腹天空灯光街·计划",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-sanbok",
+      "width": 1280,
+      "locale": "zh",
+      "title": "2026光复路冬日树灯节与山腹天空灯光街·计划",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "seomyeon-light-2026-venue",
+      "width": 1280,
+      "locale": "zh",
+      "title": "2026西面灯光节",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "oncheoncheon-light-4-2026-venue",
+      "width": 1280,
+      "locale": "zh",
+      "title": "第4届温泉川灯光节·计划",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "haeundae-santa-run-20261206-venue",
+      "width": 1280,
+      "locale": "zh",
+      "title": "Run Westin：海云台圣诞老人跑",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-cinema",
+      "width": 1280,
+      "locale": "zh",
+      "title": "魔术礼物",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-citizen",
+      "width": 1280,
+      "locale": "zh",
+      "title": "奇幻综艺",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-gwangbok",
+      "width": 1280,
+      "locale": "zh-TW",
+      "title": "2026光復路冬日樹燈節與山腹天空燈光街・計畫",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-sanbok",
+      "width": 1280,
+      "locale": "zh-TW",
+      "title": "2026光復路冬日樹燈節與山腹天空燈光街・計畫",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "seomyeon-light-2026-venue",
+      "width": 1280,
+      "locale": "zh-TW",
+      "title": "2026西面燈光節",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "oncheoncheon-light-4-2026-venue",
+      "width": 1280,
+      "locale": "zh-TW",
+      "title": "第4屆溫泉川燈光節・計畫",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "haeundae-santa-run-20261206-venue",
+      "width": 1280,
+      "locale": "zh-TW",
+      "title": "Run Westin：海雲臺聖誕老人路跑",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "content",
+        "benefits",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-cinema",
+      "width": 1280,
+      "locale": "zh-TW",
+      "title": "魔術禮物",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    },
+    {
+      "id": "bimf-christmas-2026-citizen",
+      "width": 1280,
+      "locale": "zh-TW",
+      "title": "奇幻綜藝",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ],
+      "overflow": 0,
+      "offenders": []
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,825 @@
+[
+  {
+    "brand": "올리브영",
+    "sources": [
+      [
+        "entry"
+      ],
+      [
+        "sections.1.items.0",
+        "sections.1.items.1"
+      ],
+      [
+        "sections.2.items.1",
+        "sections.2.items.2"
+      ]
+    ],
+    "originalPoints": 0,
+    "populated": 3
+  },
+  {
+    "brand": "몬치치",
+    "sources": [
+      [
+        "entry"
+      ],
+      [
+        "previsitChecklist.0"
+      ],
+      []
+    ],
+    "originalPoints": 1,
+    "populated": 2
+  },
+  {
+    "brand": "와키윌리",
+    "sources": [
+      [],
+      [
+        "sections.0.visitorNote"
+      ],
+      []
+    ],
+    "originalPoints": 0,
+    "populated": 1
+  },
+  {
+    "brand": "참치학교",
+    "sources": [
+      [],
+      [],
+      [
+        "previsitChecklist.0"
+      ]
+    ],
+    "originalPoints": 1,
+    "populated": 1
+  },
+  {
+    "brand": "원피스 무기와라 스토어",
+    "sources": [
+      [
+        "entry"
+      ],
+      [
+        "sections.0.items.1"
+      ],
+      [
+        "sections.0.items.4"
+      ]
+    ],
+    "originalPoints": 0,
+    "populated": 3
+  },
+  {
+    "brand": "와이잭",
+    "sources": [
+      [],
+      [
+        "notice"
+      ],
+      []
+    ],
+    "originalPoints": 0,
+    "populated": 1
+  },
+  {
+    "brand": "젤라또 피케",
+    "sources": [
+      [],
+      [
+        "sections.1.visitorNote"
+      ],
+      [
+        "sections.2.visitorNote"
+      ]
+    ],
+    "originalPoints": 0,
+    "populated": 2
+  },
+  {
+    "brand": "리락쿠마·스미코구라시",
+    "sources": [
+      [
+        "detailReview.sections.alerts.checkpoints.0",
+        "detailReview.sections.alerts.checkpoints.1"
+      ],
+      [
+        "detailReview.sections.alerts.checkpoints.2"
+      ],
+      []
+    ],
+    "originalPoints": 3,
+    "populated": 2
+  },
+  {
+    "brand": "메이플스토리",
+    "sources": [
+      [
+        "entry"
+      ],
+      [
+        "previsitChecklist.0"
+      ],
+      []
+    ],
+    "originalPoints": 1,
+    "populated": 2
+  },
+  {
+    "brand": "시그니엘 부산",
+    "sources": [
+      [
+        "previsitChecklist.0"
+      ],
+      [],
+      []
+    ],
+    "originalPoints": 1,
+    "populated": 1
+  },
+  {
+    "brand": "웨스틴 조선 부산",
+    "sources": [
+      [
+        "previsitChecklist.0"
+      ],
+      [],
+      []
+    ],
+    "originalPoints": 1,
+    "populated": 1
+  },
+  {
+    "brand": "그랜드 조선 부산",
+    "sources": [
+      [
+        "previsitChecklist.0"
+      ],
+      [],
+      []
+    ],
+    "originalPoints": 1,
+    "populated": 1
+  },
+  {
+    "brand": "해리포터 마호도코로",
+    "sources": [
+      [
+        "detailReview.sections.alerts.checkpoints.0"
+      ],
+      [
+        "detailReview.sections.alerts.checkpoints.1"
+      ],
+      [
+        "detailReview.sections.alerts.checkpoints.2"
+      ]
+    ],
+    "originalPoints": 3,
+    "populated": 3
+  },
+  {
+    "brand": "히나쿠우",
+    "sources": [
+      [
+        "sections.2.items.0"
+      ],
+      [
+        "sections.2.items.2",
+        "sections.2.items.3"
+      ],
+      [
+        "sections.3.items.0"
+      ]
+    ],
+    "originalPoints": 0,
+    "populated": 3
+  },
+  {
+    "brand": "달달더마켓",
+    "sources": [
+      [
+        "entry"
+      ],
+      [],
+      []
+    ],
+    "originalPoints": 0,
+    "populated": 1
+  },
+  {
+    "brand": "광안리 M 드론×레이저쇼",
+    "sources": [
+      [
+        "entry"
+      ],
+      [],
+      [
+        "previsitChecklist.0"
+      ]
+    ],
+    "originalPoints": 1,
+    "populated": 2
+  },
+  {
+    "brand": "G-STAR",
+    "sources": [
+      [
+        "entry"
+      ],
+      [
+        "sections.1.items.1",
+        "sections.1.items.2"
+      ],
+      [
+        "notice"
+      ]
+    ],
+    "originalPoints": 0,
+    "populated": 3
+  },
+  {
+    "brand": "부산 핸드메이드페어",
+    "sources": [
+      [
+        "entry"
+      ],
+      [
+        "notice"
+      ],
+      []
+    ],
+    "originalPoints": 0,
+    "populated": 2
+  },
+  {
+    "brand": "부산국제아동도서전",
+    "sources": [
+      [
+        "entry"
+      ],
+      [
+        "previsitChecklist.0"
+      ],
+      []
+    ],
+    "originalPoints": 1,
+    "populated": 2
+  },
+  {
+    "brand": "크리스마스 빌리지 부산",
+    "sources": [
+      [
+        "detailReview.sections.alerts.checkpoints.0"
+      ],
+      [
+        "detailReview.sections.alerts.checkpoints.1"
+      ],
+      [
+        "detailReview.sections.alerts.checkpoints.2"
+      ]
+    ],
+    "originalPoints": 3,
+    "populated": 3
+  },
+  {
+    "brand": "오토니엘",
+    "sources": [
+      [],
+      [],
+      [
+        "notice"
+      ]
+    ],
+    "originalPoints": 0,
+    "populated": 1
+  },
+  {
+    "brand": "캡랩",
+    "sources": [
+      [],
+      [],
+      []
+    ],
+    "originalPoints": 0,
+    "populated": 0
+  },
+  {
+    "brand": "노배드바이브스",
+    "sources": [
+      [],
+      [],
+      []
+    ],
+    "originalPoints": 0,
+    "populated": 0
+  },
+  {
+    "brand": "라푀유",
+    "sources": [
+      [],
+      [],
+      []
+    ],
+    "originalPoints": 0,
+    "populated": 0
+  },
+  {
+    "brand": "캐치! 티니핑",
+    "sources": [
+      [],
+      [
+        "detailReview.sections.alerts.checkpoints.0"
+      ],
+      [
+        "detailReview.sections.alerts.checkpoints.1"
+      ]
+    ],
+    "originalPoints": 2,
+    "populated": 2
+  },
+  {
+    "brand": "해운대 빛축제",
+    "sources": [
+      [],
+      [
+        "detailReview.sections.alerts.checkpoints.0"
+      ],
+      [
+        "detailReview.sections.alerts.checkpoints.1"
+      ]
+    ],
+    "originalPoints": 2,
+    "populated": 2
+  },
+  {
+    "brand": "광복로 스트릿페스타",
+    "sources": [
+      [],
+      [],
+      []
+    ],
+    "originalPoints": 0,
+    "populated": 0
+  },
+  {
+    "brand": "부산브릿지마라톤",
+    "sources": [
+      [
+        "entry"
+      ],
+      [],
+      []
+    ],
+    "originalPoints": 0,
+    "populated": 1
+  },
+  {
+    "brand": "케이펫페어 부산",
+    "sources": [
+      [
+        "entry"
+      ],
+      [],
+      []
+    ],
+    "originalPoints": 0,
+    "populated": 1
+  },
+  {
+    "brand": "모이프",
+    "sources": [
+      [],
+      [],
+      []
+    ],
+    "originalPoints": 0,
+    "populated": 0
+  },
+  {
+    "brand": "랑콤",
+    "sources": [
+      [],
+      [],
+      []
+    ],
+    "originalPoints": 0,
+    "populated": 0
+  },
+  {
+    "brand": "라부르켓",
+    "sources": [
+      [],
+      [],
+      []
+    ],
+    "originalPoints": 0,
+    "populated": 0
+  },
+  {
+    "brand": "부산식품박람회",
+    "sources": [
+      [
+        "entry"
+      ],
+      [
+        "previsitChecklist.0"
+      ],
+      []
+    ],
+    "originalPoints": 1,
+    "populated": 2
+  },
+  {
+    "brand": "부산국제주류&와인박람회",
+    "sources": [
+      [
+        "entry"
+      ],
+      [
+        "previsitChecklist.0"
+      ],
+      []
+    ],
+    "originalPoints": 1,
+    "populated": 2
+  },
+  {
+    "brand": "파라다이스 부티크",
+    "sources": [
+      [
+        "sections.1.items.0"
+      ],
+      [],
+      []
+    ],
+    "originalPoints": 0,
+    "populated": 1
+  },
+  {
+    "brand": "롯데호텔 부산",
+    "sources": [
+      [
+        "entry"
+      ],
+      [],
+      [
+        "notice"
+      ]
+    ],
+    "originalPoints": 0,
+    "populated": 2
+  },
+  {
+    "brand": "세상은 어떻게 읽히는가",
+    "sources": [
+      [
+        "detailReview.sections.alerts.checkpoints.0"
+      ],
+      [
+        "detailReview.sections.alerts.checkpoints.1"
+      ],
+      [
+        "detailReview.sections.alerts.checkpoints.2"
+      ]
+    ],
+    "originalPoints": 3,
+    "populated": 3
+  },
+  {
+    "brand": "밀락루체페스타",
+    "sources": [
+      [],
+      [
+        "previsitChecklist.0"
+      ],
+      []
+    ],
+    "originalPoints": 1,
+    "populated": 1
+  },
+  {
+    "brand": "해운대 북극곰축제",
+    "sources": [
+      [
+        "detailReview.sections.alerts.checkpoints.0"
+      ],
+      [
+        "detailReview.sections.alerts.checkpoints.1",
+        "detailReview.sections.alerts.checkpoints.2"
+      ],
+      [
+        "detailReview.sections.alerts.checkpoints.3"
+      ]
+    ],
+    "originalPoints": 4,
+    "populated": 3
+  },
+  {
+    "brand": "이환 애니메이트 부산",
+    "sources": [
+      [],
+      [],
+      []
+    ],
+    "originalPoints": 0,
+    "populated": 0
+  },
+  {
+    "brand": "리니모찌",
+    "sources": [
+      [],
+      [],
+      [
+        "sections.0.visitorNote"
+      ]
+    ],
+    "originalPoints": 0,
+    "populated": 1
+  },
+  {
+    "brand": "명가떡집",
+    "sources": [
+      [],
+      [],
+      [
+        "notice"
+      ]
+    ],
+    "originalPoints": 0,
+    "populated": 1
+  },
+  {
+    "brand": "올드굿마켓",
+    "sources": [
+      [],
+      [],
+      [
+        "previsitChecklist.0"
+      ]
+    ],
+    "originalPoints": 1,
+    "populated": 1
+  },
+  {
+    "brand": "정서불안김햄찌",
+    "sources": [
+      [
+        "entry"
+      ],
+      [
+        "previsitChecklist.0"
+      ],
+      []
+    ],
+    "originalPoints": 1,
+    "populated": 2
+  },
+  {
+    "brand": "진격의거인",
+    "sources": [
+      [
+        "detailReview.sections.alerts.checkpoints.0"
+      ],
+      [
+        "detailReview.sections.alerts.checkpoints.1"
+      ],
+      [
+        "detailReview.sections.alerts.checkpoints.2"
+      ]
+    ],
+    "originalPoints": 3,
+    "populated": 3
+  },
+  {
+    "brand": "광복로·산복하늘 빛축제",
+    "sources": [
+      [],
+      [],
+      [
+        "notice"
+      ]
+    ],
+    "originalPoints": 0,
+    "populated": 1
+  },
+  {
+    "brand": "서면 빛축제",
+    "sources": [
+      [],
+      [],
+      []
+    ],
+    "originalPoints": 0,
+    "populated": 0
+  },
+  {
+    "brand": "온천천 빛축제",
+    "sources": [
+      [],
+      [],
+      [
+        "notice"
+      ]
+    ],
+    "originalPoints": 0,
+    "populated": 1
+  },
+  {
+    "brand": "해운대 산타런",
+    "sources": [
+      [
+        "entry"
+      ],
+      [],
+      []
+    ],
+    "originalPoints": 0,
+    "populated": 1
+  },
+  {
+    "brand": "부산국제매직페스티벌 크리스마스",
+    "sources": [
+      [],
+      [
+        "notice"
+      ],
+      []
+    ],
+    "originalPoints": 0,
+    "populated": 1
+  },
+  {
+    "brand": "센텀 홀리데이 마켓",
+    "sources": [
+      [],
+      [],
+      []
+    ],
+    "originalPoints": 0,
+    "populated": 0
+  },
+  {
+    "brand": "파티스크루",
+    "sources": [
+      [],
+      [],
+      []
+    ],
+    "originalPoints": 0,
+    "populated": 0
+  },
+  {
+    "brand": "UGG 부산 팝업",
+    "sources": [
+      [],
+      [
+        "sections.1.rows.0.2",
+        "sections.1.rows.1.2"
+      ],
+      [
+        "sections.1.note"
+      ]
+    ],
+    "originalPoints": 0,
+    "populated": 2
+  },
+  {
+    "brand": "SUBU 부산 팝업",
+    "sources": [
+      [],
+      [],
+      [
+        "sections.0.items.0"
+      ]
+    ],
+    "originalPoints": 0,
+    "populated": 1
+  },
+  {
+    "brand": "빈티지뮤지엄",
+    "sources": [
+      [],
+      [],
+      [
+        "sections.0.note"
+      ]
+    ],
+    "originalPoints": 0,
+    "populated": 1
+  },
+  {
+    "brand": "아프리시테",
+    "sources": [
+      [],
+      [],
+      [
+        "sections.0.items.0"
+      ]
+    ],
+    "originalPoints": 0,
+    "populated": 1
+  },
+  {
+    "brand": "이루마 군 클럽데빌",
+    "sources": [
+      [],
+      [],
+      [
+        "previsitChecklist.0"
+      ]
+    ],
+    "originalPoints": 1,
+    "populated": 1
+  },
+  {
+    "brand": "호빵맨 겨울빵학",
+    "sources": [
+      [
+        "bookingSummary"
+      ],
+      [],
+      []
+    ],
+    "originalPoints": 0,
+    "populated": 1
+  },
+  {
+    "brand": "폴뮤지엄",
+    "sources": [
+      [],
+      [],
+      [
+        "sections.0.note"
+      ]
+    ],
+    "originalPoints": 0,
+    "populated": 1
+  },
+  {
+    "brand": "타네무라 아리나 카페",
+    "sources": [
+      [],
+      [
+        "previsitChecklist.0"
+      ],
+      []
+    ],
+    "originalPoints": 1,
+    "populated": 1
+  },
+  {
+    "brand": "써니양모",
+    "sources": [
+      [],
+      [
+        "sections.1.items.0"
+      ],
+      []
+    ],
+    "originalPoints": 0,
+    "populated": 1
+  },
+  {
+    "brand": "DANIEL’S TRUTH × PARADISE",
+    "sources": [
+      [
+        "sections.3.items.0"
+      ],
+      [
+        "previsitChecklist.0"
+      ],
+      []
+    ],
+    "originalPoints": 1,
+    "populated": 2
+  },
+  {
+    "brand": "산나비 × 애니플러스",
+    "sources": [
+      [
+        "sections.3.items.0"
+      ],
+      [],
+      [
+        "sections.4.items.0"
+      ]
+    ],
+    "originalPoints": 0,
+    "populated": 2
+  },
+  {
+    "brand": "하얏트 플레이스 부산 연산",
+    "sources": [
+      [
+        "sections.1.items.0"
+      ],
+      [],
+      [
+        "sections.0.items.0"
+      ]
+    ],
+    "originalPoints": 0,
+    "populated": 2
+  }
+]

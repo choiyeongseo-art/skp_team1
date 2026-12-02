@@ -1,0 +1,74 @@
+{
+  "S1": {
+    "title": "공식 행사 개요",
+    "url": "https://www.popcondplay.com/ip/news/view/728",
+    "kind": "official",
+    "checked_at": "2026-11-26"
+  },
+  "S2": {
+    "title": "공식 입장 안내·첨부 이미지",
+    "url": "https://www.popcondplay.com/ip/news/view/738",
+    "kind": "official",
+    "checked_at": "2026-11-26"
+  },
+  "S3": {
+    "title": "공식 상품·특전 안내·첨부 이미지 3장",
+    "url": "https://www.popcondplay.com/ip/news/view/736",
+    "kind": "official",
+    "checked_at": "2026-11-26"
+  },
+  "S4": {
+    "title": "공식 포토회 안내·첨부 이미지",
+    "url": "https://www.popcondplay.com/ip/news/view/739",
+    "kind": "official",
+    "checked_at": "2026-11-26"
+  },
+  "S5": {
+    "title": "롯데 부산본점 지점·시간·교통·지도",
+    "url": "https://www.lotteshopping.com/store/main?cstrCd=0005",
+    "kind": "official",
+    "checked_at": "2026-11-26"
+  },
+  "S6": {
+    "title": "롯데 부산본점 편의시설",
+    "url": "https://www.lotteshopping.com/store/convenience?cstrCd=0005",
+    "kind": "official",
+    "checked_at": "2026-11-26"
+  },
+  "S7": {
+    "title": "롯데백화점 상담실 안내",
+    "url": "https://www.lotteshopping.com/cscenter/consultInformation",
+    "kind": "official",
+    "checked_at": "2026-11-26"
+  },
+  "S8": {
+    "title": "공식 운영사 홈페이지·푸터",
+    "url": "https://www.popcondplay.com",
+    "kind": "official",
+    "checked_at": "2026-11-26"
+  },
+  "S9": {
+    "title": "부산본점 층별 안내",
+    "url": "https://www.lotteshopping.com/store/floor?cstrCd=0005",
+    "kind": "official",
+    "checked_at": "2026-11-26"
+  },
+  "S10": {
+    "title": "롯데백화점 FAQ",
+    "url": "https://www.lotteshopping.com/cscenter/faq",
+    "kind": "official",
+    "checked_at": "2026-11-26"
+  },
+  "S11": {
+    "title": "공식 안내가 지정한 SNS 프로필·본문 접근 제한",
+    "url": "https://www.instagram.com/kawaiitomo_/",
+    "kind": "official",
+    "checked_at": "2026-11-26"
+  },
+  "S12": {
+    "title": "공식 포토회 안내의 예약 연결·현재 상세 미열람",
+    "url": "https://naver.me/FlBVWBJk",
+    "kind": "official",
+    "checked_at": "2026-11-26"
+  }
+}

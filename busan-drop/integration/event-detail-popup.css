@@ -16,7 +16,6 @@
 .event-date-card>span { color:#aeb4bc; font-size:13px; display:block; margin-bottom:8px; }
 .event-date-card>strong { display:block; font-size:18px; letter-spacing:-.3px; }
 .event-date-card>small { display:block; margin-top:10px; color:#aeb4bc; font-size:13px; line-height:1.6; }
-.event-closure { margin-top:12px; padding:10px; border-radius:8px; color:#FFD628; background:#FFD62812; font-size:14px; line-height:1.6; }
 .event-info-section { padding:22px 0; border-bottom:1px solid #ffffff14; }
 .event-info-section:last-child { border-bottom:0; }
 .event-info-section h3 { color:var(--accent); margin:0 0 12px; font-size:18px; line-height:1.5; }
@@ -109,7 +108,7 @@
 #phone .event-flow-v3 .event-flow-summary{margin:0;display:grid;gap:0;border:1px solid var(--event-rule);border-radius:14px;padding:2px 14px;background:#f8f9fa}
 #phone .event-flow-v3 .event-flow-summary>div{display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--event-rule)}
 #phone .event-flow-v3 .event-flow-summary>div:last-child{border:0}
-#phone .event-flow-v3 .event-flow-summary dt{font-size:13px;line-height:1.7;color:var(--event-secondary)}
+#phone .event-flow-v3 .event-flow-summary dt{font-size:13px;line-height:1.7;color:var(--event-secondary);white-space:pre-line;word-break:keep-all}
 #phone .event-flow-v3 .event-flow-summary dd{margin:0;min-width:0;font-size:14px;line-height:1.75;color:#242424;overflow-wrap:anywhere}
 #phone .event-flow-v3 .event-summary-value{display:block}
 #phone .event-flow-v3 .event-summary-value+.event-summary-value{margin-top:6px}
@@ -117,7 +116,7 @@
 #phone .event-flow-v3 .event-flow-section-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
 #phone .event-flow-v3 .event-flow-section-heading>h3{margin:0;min-width:0}
 #phone .event-flow-v3 .event-flow-section-heading .event-address-copy{margin:0;flex:none;min-height:44px;padding:8px 12px;font-size:13px;font-weight:600;border-radius:9px;background:#f8f9fa;border:1px solid var(--event-rule);color:#34383d}
-#phone .event-flow-v3 :is(.event-place-kv,.event-hours-kv){margin:0;border-top:1px solid var(--event-rule)}
+#phone .event-flow-v3 :is(.event-place-kv,.event-hours-kv){margin:0;border-top:0}
 #phone .event-flow-v3 :is(.event-place-kv,.event-hours-kv)>div{display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px;align-items:start;padding:13px 0;border-bottom:1px solid var(--event-rule)}
 #phone .event-flow-v3 .event-hours-kv>div{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
 #phone .event-flow-v3 :is(.event-place-kv,.event-hours-kv) dt{font-size:13px;color:var(--event-secondary);line-height:1.75;overflow-wrap:anywhere}
@@ -137,7 +136,6 @@
 #phone .event-flow-v3 .event-flow-more{margin-top:12px}
 #phone .event-flow-v3 .event-flow-more summary{min-height:44px;display:list-item;padding:10px 0;font-size:14px;line-height:1.7;font-weight:650;color:#424950;list-style-position:inside}
 #phone .event-flow-v3 .event-flow-more[open]>summary{margin-bottom:8px}
-#phone .event-flow-v3 .event-closure{margin:0 0 12px;padding:12px 14px;border-radius:10px;font-size:14px;line-height:1.75}
 #phone .event-flow-v3 .event-flow-contact{margin:18px 0 0;padding-top:12px;border-top:1px solid var(--event-rule)}
 #phone .event-flow-v3 .event-flow-contact>div{display:flex;align-items:center;justify-content:space-between;gap:16px}
 #phone .event-flow-v3 .event-flow-contact dt{font-size:13px;color:#626870}
@@ -168,3 +166,314 @@
 #phone .event-flow-v3 .event-detail-actions button.event-official:disabled{background:#fff9d6;border-color:#f4e6a0;color:#715b00;cursor:default}
 
 .event-place-source{margin:16px 0 0;font-size:12px;line-height:1.6;color:#59616b}.event-place-source .event-contact{font-size:inherit;overflow-wrap:anywhere}
+
+/* Branded check-point label for practical yellow guidance. */
+#phone .event-flow-v3 .event-info-section small.event-guidance-callout{padding:14px 15px 16px;border-left-width:3px}
+#phone .event-flow-v3 .event-guidance-callout::before{content:"✓  CHECK POINT!";display:table;margin:0 0 10px;padding:2px 6px;background:linear-gradient(transparent 48%,#FFD628 48%);color:#191919;font-size:15px;font-weight:900;font-style:italic;line-height:1.35;letter-spacing:-.3px;white-space:nowrap;transform:rotate(-2deg);transform-origin:left center}
+
+#phone .event-flow-v3 .event-detail-banner>.event-social-actions{position:absolute;right:14px;bottom:14px;z-index:2;display:flex;gap:8px;margin:0}
+#phone .event-flow-v3 .event-detail-banner>.event-social-actions button{background:rgba(255,255,255,.94);border:1px solid #d9dde2;color:#252a30;box-shadow:0 2px 8px #0002;backdrop-filter:blur(8px)}
+#phone .event-flow-v3 .event-detail-banner>.event-social-actions button.is-saved{background:#191919;color:#FFD628;border-color:#191919}
+#phone .event-flow-v3 .event-flow-heading>.event-social-actions{justify-content:flex-end;margin-bottom:12px}
+
+/* Event detail: keep all practical checkpoints together before venue details. */
+#phone .event-flow-v3 .event-flow-summary .event-summary-closed{background:#fff4b8;border-radius:10px;padding:12px 14px;margin:4px -4px;border-bottom:0;color:#191919}
+#phone .event-flow-v3 .event-summary-closed dt{color:#725900;font-weight:700}
+#phone .event-flow-v3 .event-summary-closed dd{font-weight:700}
+#phone .event-flow-v3 .event-previsit-checklist{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:12px}
+#phone .event-flow-v3 .event-previsit-checklist li{position:relative;padding:12px 14px 12px 38px;background:#fff9de;border-radius:10px;line-height:1.75;white-space:pre-line;color:#30343a}
+#phone .event-flow-v3 .event-previsit-checklist li::before{content:"✓";position:absolute;left:14px;top:12px;color:#826500;font-weight:800}
+
+#phone .event-flow-v3 .event-phone-contact{margin:0;padding:0;border:0}
+#phone .event-flow-v3 .event-phone-contact>div{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:8px}
+#phone .event-flow-v3 .event-phone-contact dd{display:flex;flex-direction:column;align-items:flex-start;gap:8px;font-size:15px;line-height:1.8}
+#phone .event-flow-v3 .event-phone-contact dd>br{display:none}
+#phone .event-flow-v3 .event-flow-contact+.event-phone-contact{margin-top:18px}
+
+#phone .event-flow-v3 .event-phone-contact>div{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:12px}
+#phone .event-flow-v3 .event-phone-contact dd{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;font-size:13px}
+#phone .event-flow-v3 .event-phone-contact dd>a{white-space:nowrap}
+#phone .event-flow-v3 .event-product-list{display:grid;gap:0}
+#phone .event-flow-v3 :is(.event-product-row,.event-benefit-card){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:start;gap:14px;padding:16px 0;border-bottom:1px solid var(--event-rule)}
+#phone .event-flow-v3 .event-product-row:last-child{border-bottom:0}
+#phone .event-flow-v3 :is(.event-product-image,.event-benefit-thumb){aspect-ratio:1;display:grid;place-items:center;overflow:hidden;border:1px solid #e7e9ec;border-radius:10px;background:#fafafa}
+#phone .event-flow-v3 .event-product-image img{width:100%;height:100%;object-fit:contain}
+#phone .event-flow-v3 .event-product-image>span{font-size:11px;color:#7b828c;text-align:center}
+#phone .event-flow-v3 .event-product-status{display:inline-block;margin-bottom:6px;padding:3px 7px;border-radius:5px;background:#fff4b8;color:#725900;font-size:11px;line-height:1.5}
+#phone .event-flow-v3 .event-product-info h4{margin:0 0 6px;font-size:15px;overflow-wrap:anywhere}
+#phone .event-flow-v3 .event-product-price{font-size:15px;color:#191919;line-height:1.6}
+#phone .event-flow-v3 .event-product-info .event-detail-list{font-size:13px;margin-top:8px}
+
+#phone .event-flow-v3 .event-checkpoint-heading{margin:6px 0 20px;color:#e4b700;font-size:32px;font-weight:900;font-style:italic;letter-spacing:-1px;line-height:1.25}
+#phone .event-flow-v3 .event-numbered-checkpoints{list-style:none;margin:0;padding:0;display:grid}
+#phone .event-flow-v3 .event-numbered-checkpoints>li{display:grid;grid-template-columns:54px minmax(0,1fr);align-items:start;gap:14px;padding:18px 0;border-bottom:1px solid var(--event-rule)}
+#phone .event-flow-v3 .event-numbered-checkpoints>li:last-child{border:0}
+#phone .event-flow-v3 .event-point-number{display:flex;flex-direction:column;align-items:center;justify-content:center;width:54px;height:54px;background:#FFD628;border-radius:50%;color:#191919;line-height:1}
+#phone .event-flow-v3 .event-point-number strong{font-size:25px;font-weight:900}
+#phone .event-flow-v3 .event-numbered-checkpoints h4{margin:0 0 6px;font-size:17px;color:#191919}
+#phone .event-flow-v3 .event-section-note{margin-top:12px;font-size:13px;color:#626870}
+
+/* Home wordmark-style vertical wipe, without moving the checklist below it. */
+#phone .event-flow-v3 .event-checkpoint-heading{position:relative;isolation:isolate;display:table;width:fit-content;max-width:100%;font-size:30px;line-height:1.25;font-weight:900;letter-spacing:-1px;font-style:normal;color:#e4b700}
+#phone .event-flow-v3 .event-checkpoint-original{display:block;padding:6px 10px}
+#phone .event-flow-v3 .event-checkpoint-fill{position:absolute;inset:0;display:block;padding:6px 10px;background:#191919;color:#FFD628;pointer-events:none;clip-path:inset(0 0 0 0);animation:event-checkpoint-wipe 6s cubic-bezier(.45,0,.2,1) infinite}
+@keyframes event-checkpoint-wipe{0%,28%,100%{clip-path:inset(0 0 0 0)}44%,72%{clip-path:inset(100% 0 0 0)}}
+@media(prefers-reduced-motion:reduce){#phone .event-flow-v3 .event-checkpoint-fill{animation:none;clip-path:inset(0 0 0 0)}}
+
+/* Shared KV columns, with a stronger closed-day highlight. */
+#phone .event-flow-v3 .event-flow-summary{background:#fff}
+#phone .event-flow-v3 .event-flow-summary .event-summary-closed{background:#FFD628;padding:12px 4px;margin:4px -4px;color:#000}
+#phone .event-flow-v3 .event-summary-closed dt,#phone .event-flow-v3 .event-summary-closed dd{color:#000;font-weight:700}
+
+/* Shared detail hierarchy: section 18 / subheading 16 / body 14 / secondary 13. */
+#phone .event-flow-v3{--event-font-section:18px;--event-font-subtitle:16px;--event-font-body:14px;--event-font-secondary:13px}
+#phone .event-flow-v3 .event-info-section{padding-block:24px}
+#phone .event-flow-v3 .event-info-section>h3,#phone .event-flow-v3 .event-flow-section-heading>h3{font-size:var(--event-font-section);line-height:1.5;font-weight:750}
+#phone .event-flow-v3 .event-info-section>h3{margin:0 0 16px}
+#phone .event-flow-v3 .event-flow-section-heading{margin-bottom:16px}
+#phone .event-flow-v3 .event-flow-section-heading>h3{margin:0}
+#phone .event-flow-v3 .event-info-section h4{font-size:var(--event-font-subtitle);line-height:1.5;font-weight:700;margin:0 0 8px}
+#phone .event-flow-v3 .event-flow-article+.event-flow-article{margin-top:20px}
+#phone .event-flow-v3 .event-info-section p,#phone .event-flow-v3 .event-detail-list li{font-size:var(--event-font-body);line-height:1.75;font-weight:400}
+#phone .event-flow-v3 .event-info-section p.event-section-note{margin:12px 0 0;font-size:var(--event-font-secondary);line-height:1.75;color:#626870;font-weight:400;white-space:pre-line}
+#phone .event-flow-v3 :is(.event-flow-summary,.event-place-kv,.event-hours-kv)>div{padding-block:12px}
+#phone .event-flow-v3 :is(.event-flow-summary,.event-place-kv,.event-hours-kv) dt{font-size:var(--event-font-secondary);line-height:1.75}
+#phone .event-flow-v3 :is(.event-flow-summary,.event-place-kv,.event-hours-kv) dd{font-size:var(--event-font-body);line-height:1.75}
+#phone .event-flow-v3 .event-product-info h4,#phone .event-flow-v3 .event-numbered-checkpoints h4{font-size:var(--event-font-subtitle);line-height:1.5;margin:0 0 8px}
+#phone .event-flow-v3 .event-product-price{font-size:var(--event-font-body);line-height:1.75}
+#phone .event-flow-v3 .event-product-info .event-detail-list li{font-size:var(--event-font-secondary)}
+#phone .event-flow-v3 .event-numbered-checkpoints>li{padding-block:16px;gap:16px}
+#phone .event-flow-v3 .event-checkpoint-heading{margin:0 0 16px}
+#phone .event-flow-v3 .event-phone-contact :is(dt,dd,.event-contact){font-size:var(--event-font-secondary);line-height:1.75}
+
+/* Open summary layout and an inset highlight with stable KV alignment. */
+#phone .event-flow-v3 .event-flow-summary{border:0}
+#phone .event-flow-v3 .event-flow-summary .event-summary-closed{position:relative;isolation:isolate;background:transparent;margin:4px 0;padding:12px 0}
+#phone .event-flow-v3 .event-summary-closed::before{content:"";position:absolute;inset:0 -12px;z-index:-1;background:#FFD628;border-radius:10px;pointer-events:none}
+
+#phone .event-flow-v3 [data-flow-section="benefits"] .event-flow-article>h4{margin-bottom:16px}
+
+/* Program details: continuous numbering, rectangular cards and a left rail. */
+#phone .event-flow-v3 [data-flow-section="content"]{counter-reset:event-program}
+#phone .event-flow-v3 .event-program-list{display:grid;gap:14px;border-left:1px solid #b9bec5;padding:0 0 0 18px;margin:12px 0 0}
+#phone .event-flow-v3 .event-program-card{position:relative;counter-increment:event-program;min-width:0;padding:16px 0 16px 70px;background:#fff;border-radius:0}
+#phone .event-flow-v3 .event-program-card::before{content:counter(event-program,decimal-leading-zero);position:absolute;left:0;top:16px;display:flex;align-items:center;justify-content:center;width:54px;height:54px;border-radius:50%;background:#FFD628;font-size:25px;font-weight:900;line-height:1;color:#000;font-variant-numeric:tabular-nums}
+#phone .event-flow-v3 .event-program-card .event-table-wrap{border-top:0}
+#phone .event-flow-v3 .event-program-card .event-detail-list{margin-top:8px}
+@media(max-width:360px){#phone .event-flow-v3 .event-program-list{padding-left:12px}#phone .event-flow-v3 .event-program-card{padding:14px 0 14px 66px}#phone .event-flow-v3 .event-program-card::before{left:0;top:14px}}
+
+#phone .event-flow-v3 :is([data-flow-section="benefits"],[data-flow-section="international"]) .event-table-wrap thead th{background:#FFD628}
+
+#phone .event-flow-v3 .event-program-card,#phone .event-flow-v3 .event-program-card :is(p,li,h4,strong,span,td,th),#phone .event-flow-v3 .event-program-card::before{color:#000}
+
+#phone .event-flow-v3 :is([data-flow-section="benefits"],[data-flow-section="international"]) .event-table-wrap{border-top:0}
+#phone .event-flow-v3 :is([data-flow-section="benefits"],[data-flow-section="international"]) .event-table-wrap :is(th,td){color:#000}
+#phone .event-flow-v3 :is([data-flow-section="benefits"],[data-flow-section="international"]) .event-table-wrap thead th{border-top:0;border-bottom:0}
+
+#phone .event-flow-v3 .event-sight-checkpoints .event-place-kv{border:0}
+#phone .event-flow-v3 .event-sight-checkpoints .event-place-kv>div:last-child{border-bottom:0}
+#phone .event-flow-v3 .event-sight-map{padding-top:24px;border-bottom:0}
+#phone .event-flow-v3 .event-sight-map .event-venue-map{margin-top:0}
+
+#phone .event-flow-v3 .event-sight-value-line{display:block}
+#phone .event-flow-v3 .event-sight-value-line+.event-sight-value-line{margin-top:6px}
+#phone .event-flow-v3 .event-sight-recommendations{display:grid;gap:24px}
+#phone .event-flow-v3 .event-sight-recommendation h4{margin:0;font-size:var(--event-font-subtitle);font-weight:750}
+#phone .event-flow-v3 .event-sight-recommendation .event-overview-list{margin-top:0}
+#phone .event-flow-v3 .event-sight-recommendation-copy{align-self:center;min-width:0;overflow-wrap:anywhere}
+#phone .event-flow-v3 .event-sight-recommendation-copy h5{margin:0;font-size:var(--event-font-subtitle);font-weight:750;line-height:1.5}
+#phone .event-flow-v3 .event-overview-item>.event-sight-recommendation-copy p{margin-top:6px}
+
+#phone .event-flow-v3 .event-sight-hours{display:grid;gap:8px}
+#phone .event-flow-v3 .event-sight-hours-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);align-items:start;gap:12px}
+#phone .event-flow-v3 .event-sight-hours-row.is-unlabelled{grid-template-columns:minmax(0,1fr)}
+#phone .event-flow-v3 .event-sight-hours-label,#phone .event-flow-v3 .event-sight-hours-time{min-width:0;overflow-wrap:anywhere}
+
+/* Sight and food detail photos follow their intrinsic dimensions without cropping. */
+#phone .event-detail-dialog.event-flow-v3 .event-detail-banner.event-place-banner{height:auto;min-height:0;max-height:none;aspect-ratio:auto;overflow:visible;background:#fff}
+#phone .event-detail-dialog.event-flow-v3 .event-place-banner>img{display:block;position:static;width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:auto;object-fit:contain;object-position:center;transform:none;clip-path:none}
+
+/* Researched table headers use the saturated brand yellow. */
+.event-flow-v3 .event-table-wrap thead th{background:#FFD628;color:#000;border-top:0;border-bottom:0}
+
+
+/* Visit-summary closures: one upcoming date, remaining dates in a native disclosure. */
+#phone .event-flow-v3 .event-closure-dates{min-width:0}
+#phone .event-flow-v3 .event-closure-dates>summary{display:block;list-style:none;cursor:pointer;border-radius:4px}
+#phone .event-flow-v3 .event-closure-dates>summary::-webkit-details-marker{display:none}
+#phone .event-flow-v3 .event-closure-dates>summary:focus-visible{outline:2px solid #000;outline-offset:4px}
+#phone .event-flow-v3 .event-closure-date{display:block}
+#phone .event-flow-v3 .event-closure-toggle{display:flex;align-items:center;gap:5px;min-height:44px;font-size:var(--event-font-secondary,13px);font-weight:500;line-height:1.5}
+#phone .event-flow-v3 .event-closure-chevron{display:inline-block;flex:0 0 6px;width:6px;height:6px;margin-left:3px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg)}
+#phone .event-flow-v3 .event-closure-dates[open] .event-closure-chevron{transform:rotate(225deg)}
+#phone .event-flow-v3 .event-closure-dates:not([open])>.event-closure-remaining{display:none}
+#phone .event-flow-v3 .event-closure-remaining{display:grid;gap:8px;margin-top:4px;padding-top:10px;border-top:1px solid rgba(0,0,0,.18)}
+
+
+/* Full-field review shares the existing event typography and section order. */
+#phone .event-flow-v3 .event-review-kv{margin:0;min-width:0}
+#phone .event-flow-v3 .event-review-kv>div{display:grid;grid-template-columns:minmax(72px,28%) minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--event-rule,#e3e5e7)}
+#phone .event-flow-v3 .event-review-kv>div:last-child{border-bottom:0}
+#phone .event-flow-v3 .event-review-kv dt{min-width:0;font-size:13px;line-height:1.65;font-weight:500;color:var(--event-secondary,#666);overflow-wrap:anywhere}
+#phone .event-flow-v3 .event-review-kv dd{margin:0;min-width:0;font-size:14px;line-height:1.75;color:#242424;overflow-wrap:anywhere}
+#phone .event-flow-v3 .event-review-note{display:block;margin-top:5px;font-size:12px;line-height:1.6;color:#666}
+#phone .event-flow-v3 .event-review-unknown{color:#777}
+#phone .event-flow-v3 .event-review-program h4{margin:0 0 10px}
+#phone .event-flow-v3 .event-review-program .event-review-kv>div{grid-template-columns:minmax(68px,28%) minmax(0,1fr)}
+#phone .event-flow-v3 .event-review-program .event-review-kv>div:not(:last-child){border-bottom:2px solid #000}
+#phone .event-flow-v3 .event-numbered-checkpoints .event-review-kv>div{display:block;padding:8px 0}
+#phone .event-flow-v3 .event-numbered-checkpoints .event-review-kv dt{margin-bottom:3px}
+#phone .event-flow-v3 .event-review-product,#phone .event-flow-v3 .event-review-benefit{padding:16px 0;border-bottom:1px solid var(--event-rule,#e3e5e7)}
+#phone .event-flow-v3 .event-review-product:last-child,#phone .event-flow-v3 .event-review-benefit:last-child{border-bottom:0}
+#phone .event-flow-v3 .event-review-image-unknown{display:grid;place-content:center;height:100%;min-height:100px;padding:8px;text-align:center;font-size:12px;line-height:1.6;color:#777;background:#f5f5f5}
+#phone .event-flow-v3 .event-review-unit{font-size:13px;color:#666}
+#phone .event-flow-v3 .event-research-more{margin-top:10px;min-width:0}
+#phone .event-flow-v3 .event-research-more>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;list-style:none}
+#phone .event-flow-v3 .event-research-more>summary::-webkit-details-marker{display:none}
+#phone .event-flow-v3 .event-research-more>summary::after{content:"⌄";font-size:16px}
+#phone .event-flow-v3 .event-research-more[open]>summary::after{content:"⌃"}
+#phone .event-flow-v3 .event-research-more>summary:focus-visible{outline:2px solid #000;outline-offset:2px;border-radius:4px}
+#phone .event-flow-v3 .event-review-benefit h4{margin:0 0 10px}
+
+/* Separate field values remain visible, including after language switching. */
+#phone .event-flow-v3 p,
+#phone .event-flow-v3 dd,
+#phone .event-flow-v3 td,
+#phone .event-flow-v3 .event-detail-list li,
+#phone .event-flow-v3 .event-review-note,
+#phone .event-flow-v3 .event-benefit-value,
+#phone .event-flow-v3 .event-benefit-condition,
+#phone .event-flow-v3 .event-summary-value { white-space: pre-line; }
+
+/* Detail reading text, field labels and supporting notes share solid black. */
+#phone .event-flow-v3 .event-detail-content,
+#phone .event-flow-v3 .event-detail-content :is(h1,h2,h3,h4,p,dt,dd,small,summary,li,th,td,a,strong,span,button):not(.event-checkpoint-fill,.event-product-status-ended) { color: #000 !important; }
+
+/* Separate the benefits comparison from its shared conditions. */
+#phone .event-flow-v3 [data-flow-section="benefits"] .event-benefit-comparison + h4 {
+  margin-top: 32px;
+  margin-bottom: 20px;
+}
+
+#phone .event-flow-v3 .event-field-table tbody th[scope="row"] { width: 30%; background: transparent; vertical-align: top; }
+
+/* Override the scoped default gray table header for both information tables. */
+#phone .event-flow-v3 .event-field-table thead th { background: #FFD628; color: #000; }
+
+/* Official source-image regions; originals and source credits are retained. */
+#phone .event-flow-v3 .event-evidence-region{display:block;width:100%;height:100%;overflow:hidden}
+#phone .event-flow-v3 .event-benefit-image{width:80px;height:80px;max-width:100%;margin-bottom:12px;background:#fff}
+#phone .event-flow-v3 .event-benefit-image img{width:100%;height:100%;object-fit:contain}
+#phone .event-flow-v3 .event-program-poster{max-width:220px;margin:16px 0}
+#phone .event-flow-v3 .event-program-poster img{display:block;width:100%;height:auto}
+
+#phone .event-flow-v3 .event-program-poster figcaption{margin-top:8px;font-size:12px;line-height:1.5;color:#000;white-space:pre-line}
+
+.event-tax-refund-kv{margin:0;display:grid;gap:12px}.event-tax-refund-kv>div{display:grid;gap:4px}.event-tax-refund-kv dt{font-size:12px;color:#666;font-weight:600}.event-tax-refund-kv dd{margin:0}.event-tax-refund-kv a{color:inherit}
+
+.event-payment-methods{margin:0;display:grid;gap:12px}.event-payment-methods>div{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.event-payment-methods dt{font-weight:500}.event-payment-methods dd{margin:0;white-space:nowrap;font-weight:600}.event-payment-methods [data-payment-status="unknown"] dd{color:#717784}
+
+.event-participation-fields{margin:0;display:grid;gap:12px}.event-participation-fields>div{display:grid;gap:4px}.event-participation-fields dt{font-size:12px;font-weight:600;color:#666}.event-participation-fields dd{margin:0}
+
+/* Benefit layout follows product cards: evidence at left, benefit before eligibility. */
+#phone .event-flow-v3 .event-benefit-card:last-child{border-bottom:0}
+#phone .event-flow-v3 .event-benefit-thumb{width:100%;height:auto;min-width:0;color:#7b828c;text-align:center;font-size:11px}
+#phone .event-flow-v3 .event-benefit-thumb :is(img,svg){width:100%;height:100%;object-fit:contain;display:block}
+#phone .event-flow-v3 .event-benefit-copy{min-width:0}
+#phone .event-flow-v3 .event-benefit-value{font-size:16px;font-weight:750;line-height:1.5;overflow-wrap:anywhere}
+#phone .event-flow-v3 .event-benefit-condition{margin-top:14px;font-size:14px;line-height:1.65;overflow-wrap:anywhere}
+#phone .event-flow-v3 .event-benefit-label{display:block;font-size:12px;font-weight:600;color:#717784;margin-bottom:4px}
+#phone .event-flow-v3 .event-benefit-value .event-review-note{font-weight:400}
+#phone .event-flow-v3 .event-common-conditions{margin-top:20px}
+
+/* Flat visitor guidance, without nested tables. */
+#phone .event-flow-v3 .event-visitor-groups{display:grid;gap:20px}
+#phone .event-flow-v3 .event-visitor-group{padding:18px 16px;background:#f7f8fa;border-radius:14px;min-width:0}
+#phone .event-flow-v3 .event-visitor-group>h4{margin:0 0 18px;font-size:16px}
+#phone .event-flow-v3 .event-visitor-group :is(.event-participation-fields,.event-tax-refund-kv){display:grid;gap:14px}
+#phone .event-flow-v3 .event-visitor-group :is(.event-participation-fields,.event-tax-refund-kv)>div{display:grid;grid-template-columns:minmax(75px,.85fr) minmax(0,1.5fr);gap:12px;align-items:baseline}
+#phone .event-flow-v3 .event-visitor-group dt{color:#555b64;font-size:13px;font-weight:500}
+#phone .event-flow-v3 .event-visitor-group dd{font-size:14px;line-height:1.6;overflow-wrap:anywhere}
+#phone .event-flow-v3 .event-payment-methods dd{font-size:12px;border-radius:6px;padding:2px 8px;background:#e9ecf0;color:#646b76}
+#phone .event-flow-v3 [data-payment-status="available"] dd{background:#e0f1e8;color:#17643c}
+#phone .event-flow-v3 [data-payment-status="unavailable"] dd{background:#f9e7e7;color:#963333}
+#phone .event-flow-v3 .event-visitor-action{display:inline-block;margin-top:16px;padding:9px 14px;background:#FFD628;border-radius:8px;color:#141414;font-size:13px;font-weight:700;text-decoration:none}
+#phone .event-flow-v3 .event-visitor-extra{margin-top:22px}
+#phone .event-flow-v3 .event-visitor-extra-fields{display:grid;gap:18px;margin:18px 0 0}
+#phone .event-flow-v3 .event-visitor-extra-fields dt{font-size:12px;color:#666;font-weight:600;margin-bottom:6px}
+#phone .event-flow-v3 .event-visitor-extra-fields dd{margin:0;line-height:1.7;font-size:14px}
+
+/* Yellow table headers have no grey rules above or below. */
+#phone .event-flow-v3 .event-table-wrap:has(thead){border-top:0}
+#phone .event-flow-v3 .event-table-wrap thead,#phone .event-flow-v3 .event-table-wrap thead tr,#phone .event-flow-v3 .event-table-wrap thead th{border-top:0;border-bottom:0}
+
+/* Give the payment guidance and each payment method room to scan. */
+#phone .event-flow-v3 .event-visitor-group.event-visitor-payment{display:grid;gap:22px;padding-block:24px}
+#phone .event-flow-v3 .event-visitor-group.event-visitor-payment>h4{margin:0}
+#phone .event-flow-v3 .event-visitor-group>.event-payment-methods{row-gap:20px}
+
+/* Align payment values to the same content column as the other visitor fields. */
+#phone .event-flow-v3 .event-visitor-group .event-payment-methods>div{display:grid;grid-template-columns:minmax(75px,.85fr) minmax(0,1.5fr);gap:12px;align-items:baseline}
+#phone .event-flow-v3 .event-payment-methods dd{justify-self:start;text-align:left}
+
+#phone .event-flow-v3 .event-venue-map{background:#f3f5f7;color:#626870}
+#phone .event-flow-v3 .event-map-unavailable{display:grid;place-items:center;text-align:center;padding:28px;line-height:1.7}
+
+/* Other information shares the visitor cards' insets and value-column grid. */
+#phone .event-flow-v3 .event-contact-group{padding:18px 16px;background:#f7f8fa;border-radius:14px;min-width:0}
+#phone .event-flow-v3 .event-contact-fields{margin:0;display:grid;gap:18px}
+#phone .event-flow-v3 .event-contact-fields>div{display:grid;grid-template-columns:minmax(75px,.85fr) minmax(0,1.5fr);gap:12px;align-items:baseline}
+#phone .event-flow-v3 .event-contact-fields dt{color:#555b64;font-size:13px;font-weight:500;line-height:1.6;overflow-wrap:anywhere}
+#phone .event-flow-v3 .event-contact-fields dd{margin:0;font-size:14px;line-height:1.6;overflow-wrap:anywhere;min-width:0}
+#phone .event-flow-v3 .event-contact-fields a{color:inherit}
+
+/* Concise event introductions reuse the Check Point circle and row dividers. */
+#phone .event-flow-v3 .event-overview-list{list-style:none;padding:0;margin:12px 0 0}
+#phone .event-flow-v3 .event-overview-item{display:grid;grid-template-columns:54px minmax(0,1fr);gap:16px;align-items:start;padding:16px 0}
+#phone .event-flow-v3 .event-overview-item+.event-overview-item{border-top:1px solid #e1e4e8}
+#phone .event-flow-v3 .event-overview-number{display:flex;align-items:center;justify-content:center;width:54px;height:54px;border-radius:50%;background:#FFD628;color:#000;font-size:25px;font-weight:900;line-height:1;font-variant-numeric:tabular-nums}
+#phone .event-flow-v3 .event-overview-item p{margin:0;color:#000}
+
+/* Keep the animated introduction heading at the same scale as Check Point. */
+#phone .event-flow-v3 .event-info-section>h3.event-content-heading{font-size:30px;line-height:1.25;font-weight:900;letter-spacing:-1px}
+
+#phone .event-flow-v3 .event-title-primary,#phone .event-flow-v3 .event-title-secondary{display:block;word-break:keep-all}
+#phone .event-flow-v3 .event-title-secondary{margin-top:4px;font-size:20px;font-weight:700}
+
+#phone .event-flow-v3 .event-flow-section-heading>h3.event-content-heading{font-size:30px;line-height:1.25;font-weight:900;letter-spacing:-1px;margin:0}
+
+#phone .event-flow-v3 .event-operation-group{padding:18px 0}
+#phone .event-flow-v3 .event-overview-item>.event-operation-group{padding:0;min-width:0}
+#phone .event-flow-v3 .event-operation-group+.event-operation-group{border-top:1px solid var(--event-rule)}
+#phone .event-flow-v3 .event-operation-group .event-review-kv{margin-top:10px}
+#phone .event-flow-v3 .event-operation-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px;max-width:660px}
+#phone .event-flow-v3 .event-operation-gallery img{display:block;width:100%;height:auto;border-radius:10px}
+#phone .event-flow-v3 .event-operation-gallery img:only-child{grid-column:1/-1;max-width:360px}
+
+
+/* Common disclosures: a full-width button with a stable down/up chevron. */
+#phone .event-flow-v3 .event-common-conditions>summary{box-sizing:border-box;justify-content:space-between;gap:16px;min-height:50px;padding:12px 16px;border:1px solid #d9dde2;border-radius:10px;background:#fff;line-height:1.5}
+#phone .event-flow-v3 .event-common-conditions>summary::after{content:"";display:block;flex:0 0 9px;width:9px;height:9px;box-sizing:border-box;border:solid #69737e;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);margin-right:3px;font-size:0}
+#phone .event-flow-v3 .event-common-conditions[open]>summary{border-color:#aeb7c1}
+#phone .event-flow-v3 .event-common-conditions[open]>summary::after{content:"";transform:translateY(2px) rotate(225deg)}
+
+#phone .event-flow-v3 .event-product-price-note{font-size:13px;font-weight:400;line-height:1.6;margin:0 0 16px}
+
+/* Visitor-specific decisions and direct, published contact actions. */
+#phone .event-flow-v3 .event-info-section p.event-visitor-scope{font-size:13px;line-height:1.65;margin:16px 0 0;padding-top:12px;border-top:1px solid #e1e4e8}
+#phone .event-flow-v3 .event-contact-actions{display:grid;gap:18px}
+#phone .event-flow-v3 .event-contact-action{display:flex;gap:12px;align-items:center;min-height:68px;box-sizing:border-box;padding:16px;border:1px solid #d9dde2;border-radius:12px;background:#fff;text-decoration:none;color:#000}
+#phone .event-flow-v3 .event-contact-action>svg{width:24px;height:24px;flex:0 0 24px}
+#phone .event-flow-v3 .event-contact-action-copy{display:grid;gap:5px;min-width:0;flex:1}
+#phone .event-flow-v3 .event-contact-action-copy strong{font-size:15px;line-height:1.5}
+#phone .event-flow-v3 .event-contact-action-copy>span{font-size:14px;line-height:1.5;overflow-wrap:anywhere}
+#phone .event-flow-v3 .event-contact-action-arrow{flex:0 0 auto;font-size:20px}
+#phone .event-flow-v3 .event-info-section p.event-contact-caption{font-size:12px;line-height:1.6;margin:10px 4px 0}
+#phone .event-flow-v3 .event-contact-action:focus-visible{outline:2px solid #000;outline-offset:3px}
+
+#phone .event-flow-v3 .event-info-section .event-common-conditions+h4{margin-top:20px}
+#phone .event-flow-v3 .event-common-conditions[open]>summary+*{margin-top:16px}
+
+#phone .event-flow-v3 .event-detail-actions button.event-directions:disabled{font-family:inherit;opacity:.45;cursor:default}
+
+#phone .event-flow-v3 .event-product-status-ended{background:#fde8e7;color:#a11916}

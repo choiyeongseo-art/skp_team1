@@ -1,0 +1,32 @@
+✔ San-X full review renders all ten sections, required unknown rows and explicit checkpoint items (46.831209ms)
+✔ product and gift conditions survive review rendering instead of deduping repeated rules away (7.991666ms)
+✔ past-only photo dates and old booking restrictions retain their scope (8.13875ms)
+✔ generic review mode safely escapes field data and rejects executable links (7.9305ms)
+✔ all registered event venues use the shared location, hours and information layout (30.408875ms)
+✔ sentences start on separate lines without corrupting dates, prices, links or abbreviations (6.787042ms)
+✔ checkpoint prose and review field notes render sentence breaks (7.262833ms)
+✔ location presents three visitor tasks while retaining research evidence privately (6.7235ms)
+✔ operating hours show only four fields and distinguish store hours from popup hours (7.648041ms)
+✔ program section removes repeated visit information and collapses past programs (6.927333ms)
+✔ product rows retain unique facts on the right and shared terms appear once at the end (7.983083ms)
+✔ benefits compare three rewards in one table with shared conditions only once (8.044709ms)
+✔ international guidance groups related unknowns without implying supported payment or tax eligibility (8.155417ms)
+✔ international and contact sections use header tables and contacts contain SNS and the published department store number (8.307167ms)
+✔ legacy section facts, prices and branch exceptions survive the reference layout migration (62.523916ms)
+✔ sale prices remain distinct from comparison prices and product conditions are consolidated by scope (6.715792ms)
+✔ official product regions match nine goods entries and three rewards without claiming current stock (7.778ms)
+✔ malformed source-image regions fall back to an image and cannot inject SVG attributes (6.457667ms)
+✔ Harry Potter research keeps local products, new November items and current entry conditions separate (8.081291ms)
+✔ Haeundae Light uses current official dates, opening show slots and design images without inventing fees or rewards (6.413ms)
+✔ AOT Busan preserves ticket scope, age requirements, explicit no-closure and current rewards (8.137416ms)
+✔ no-closure wording is explicit and dates still override it (7.330167ms)
+✔ Christmas Village keeps tickets, pickup locations, alcohol eligibility and channel-specific limits separate (7.00975ms)
+✔ Teenieping Busan keeps photo purchase limits, staggered goods releases and six sourced prices (6.705375ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 435.672542

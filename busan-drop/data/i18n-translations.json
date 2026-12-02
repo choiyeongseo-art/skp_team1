@@ -743,7 +743,7 @@
     "zh-CN": "进行中",
     "zh-TW": "進行中"
   },
-  "행사 종료": {
+  "이벤트 종료": {
     "en": "Event ends",
     "ja": "イベント終了",
     "zh-CN": "活动结束",
@@ -779,7 +779,7 @@
     "zh-CN": "●所有年轻的好朋友·",
     "zh-TW": "●所有年輕的好朋友·"
   },
-  "행사 기간 2026.11.01 – 11.07 · 한국 시간 기준": {
+  "이벤트 기간 2026.11.01 – 11.07 · 한국 시간 기준": {
     "en": "Event period 2026.11.01 – 11.07 · Korean time",
     "ja": "イベント期間 2026.11.01 – 11.07 · 韓国時間基準",
     "zh-CN": "活动期间 2026.11.01 – 11.07 · 韩国时间",
@@ -833,7 +833,7 @@
     "zh-CN": "黑色星期五期间",
     "zh-TW": "黑色星期五期間"
   },
-  "11.02 확인 · 옵션별 가격 상이. 행사 종료와 상품 할인 종료는 다를 수 있습니다. 연출 이미지.": {
+  "11.02 확인 · 옵션별 가격 상이. 이벤트 종료와 상품 할인 종료는 다를 수 있습니다. 연출 이미지.": {
     "en": "Confirmed 11.02 · Prices vary by option. Event end and product discount end may vary. Directed image.",
     "ja": "11.02 確認・オプション別価格差。イベント終了と商品割引終了は異なる場合があります。演出画像。",
     "zh-CN": "已确认 11.02 · 价格因选项而异。活动结束和产品折扣结束可能会有所不同。定向图像。",
@@ -845,7 +845,7 @@
     "zh-CN": "\" target=\"_blank\" rel=\"noopener noreferrer\">价格来源 ↗",
     "zh-TW": "\" target=\"_blank\" rel=\"noopener noreferrer\">價格來源 ↗"
   },
-  "행사 출처 ↗": {
+  "이벤트 출처 ↗": {
     "en": "Event source ↗",
     "ja": "イベント出典↗",
     "zh-CN": "事件来源 ↗",
@@ -917,7 +917,7 @@
     "zh-CN": "你什么时候来釜山？",
     "zh-TW": "你什麼時候來釜山？"
   },
-  "방문 기간에 열리는 행사를 모아드려요.": {
+  "방문 기간에 열리는 이벤트를 모아드려요.": {
     "en": "We will collect events held during your visit.",
     "ja": "訪問期間中に開催されるイベントを収集します。",
     "zh-CN": "我们将收集您访问期间举办的活动。",
@@ -977,7 +977,7 @@
     "zh-CN": "我们将在正式宣布后宣布登陆日。",
     "zh-TW": "我們將在正式宣布後宣布登陸日。"
   },
-  "행사 시작까지": {
+  "이벤트 시작까지": {
     "en": "Until the start of the event",
     "ja": "イベントの開始まで",
     "zh-CN": "直至活动开始",
@@ -989,7 +989,7 @@
     "zh-CN": "后续消息请关注官方商城。",
     "zh-TW": "後續消息請關注官方商城。"
   },
-  "현재 진행 중 · 행사 종료까지": {
+  "현재 진행 중 · 이벤트 종료까지": {
     "en": "Currently in progress · Until event ends",
     "ja": "現在進行中・イベント終了まで",
     "zh-CN": "目前正在进行中·直到活动结束",
@@ -1007,7 +1007,7 @@
     "zh-CN": "未确认",
     "zh-TW": "未確認"
   },
-  "행사 기간 미확정": {
+  "이벤트 기간 미확정": {
     "en": "Event period not confirmed",
     "ja": "イベント期間の未確認",
     "zh-CN": "活动期间未确定",
@@ -1181,7 +1181,7 @@
     "zh-CN": "操作类型",
     "zh-TW": "操作類型"
   },
-  "행사 기간": {
+  "이벤트 기간": {
     "en": "Event dates",
     "ja": "開催期間",
     "zh-CN": "活动期间",
@@ -1277,7 +1277,7 @@
     "zh-CN": "本地品牌和快闪店的地点、时段和官方渠道信息。",
     "zh-TW": "本地品牌和快閃店的地點、時段和官方頻道資訊。"
   },
-  "방문 정보|위치 / 유형 / 행사 기간|상설 스폿과 기간 한정 행사를 구분": {
+  "방문 정보|위치 / 유형 / 이벤트 기간|상설 스폿과 기간 한정 이벤트를 구분": {
     "en": "Visit information|Location / Type / Event period|Distinguish between permanent spots and limited-time events",
     "ja": "訪問情報|場所/タイプ/イベント期間|常設スポットと期間限定イベントを区別",
     "zh-CN": "参观信息|地点/类型/活动期间|常驻景点和限时活动的区别",
@@ -1289,19 +1289,19 @@
     "zh-CN": "信息来源|官方频道链接|访问前查看最新运行情况",
     "zh-TW": "資訊來源|官方頻道連結|訪問前查看最新運行情況"
   },
-  "브랜드 행사부터 부산의 취향까지": {
+  "브랜드 이벤트부터 부산의 취향까지": {
     "en": "From brand events to Busan’s tastes",
     "ja": "ブランドイベントから釜山の好みまで",
     "zh-CN": "从品牌活动到釜山品味",
     "zh-TW": "從品牌活動到釜山品味"
   },
-  "상품 추천 배너를 브랜드 행사 캘린더로 개편했습니다.": {
+  "상품 추천 배너를 브랜드 이벤트 캘린더로 개편했습니다.": {
     "en": "The product recommendation banner has been reorganized into a brand event calendar.",
     "ja": "商品おすすめバナーをブランドイベントカレンダーに再編しました。",
     "zh-CN": "产品推荐横幅已重新组织为品牌活动日历。",
     "zh-TW": "產品推薦橫幅已重新組織為品牌活動日曆。"
   },
-  "행사 배너|브랜드별 기간과 D-day|확정 일정만 날짜 기준으로 계산": {
+  "이벤트 배너|브랜드별 기간과 D-day|확정 일정만 날짜 기준으로 계산": {
     "en": "Event banner|Period by brand and D-day|Confirmed schedule only is calculated based on date",
     "ja": "イベントバナー|ブランド別期間とD-day|確定日程のみ日付基準で計算",
     "zh-CN": "活动横幅|按品牌和诺曼底登陆日划分的时段|仅根据日期计算已确认的日程",
@@ -1319,7 +1319,7 @@
     "zh-CN": "走进釜山|品牌线第一个图标 + 底部的釜山标签|挥动釜山图标的本地导航",
     "zh-TW": "走進釜山|品牌線第一個圖示 + 底部的釜山標籤|揮舞釜山圖示的本地導航"
   },
-  "브랜드 행사와 상품": {
+  "브랜드 이벤트와 상품": {
     "en": "Brand events and products",
     "ja": "ブランドイベントと商品",
     "zh-CN": "品牌活动和产品",
@@ -1331,7 +1331,7 @@
     "zh-CN": "官方日程和未经证实的消息分别提供。",
     "zh-TW": "官方日程和未經證實的訊息分別提供。"
   },
-  "행사 확인|기간 / 검증 상태 / 출처|미확정 행사 D-day 미표시": {
+  "이벤트 확인|기간 / 검증 상태 / 출처|미확정 이벤트 D-day 미표시": {
     "en": "Event confirmation|Period / Verification status / Source|Unconfirmed Event D-day not displayed",
     "ja": "イベントの確認|期間/検証ステータス/ソース|未確認イベントD-day未表示",
     "zh-CN": "事件确认|期间/验证状态/来源|未确认的事件 D 日不显示",
@@ -1397,7 +1397,7 @@
     "zh-CN": "游览釜山当地品牌和快闪店",
     "zh-TW": "遊覽釜山當地品牌和快閃店"
   },
-  "행사 배너\">": {
+  "이벤트 배너\">": {
     "en": "Event Banner\">",
     "ja": "イベントバナー\">",
     "zh-CN": "活动横幅\">",
@@ -1427,13 +1427,13 @@
     "zh-CN": "\">查找商店",
     "zh-TW": "\">找商店"
   },
-  "행사 배너 선택": {
+  "이벤트 배너 선택": {
     "en": "Select event banner",
     "ja": "イベントバナーを選択",
     "zh-CN": "选择活动横幅",
     "zh-TW": "選擇活動橫幅"
   },
-  "행사 배너\" aria-pressed=\"": {
+  "이벤트 배너\" aria-pressed=\"": {
     "en": "Event Banner\" aria-pressed=\"",
     "ja": "イベントバナー\" aria-pressed=\"",
     "zh-CN": "活动横幅\" aria-pressed=\"",
@@ -1535,7 +1535,7 @@
     "zh-CN": "已确认 11.02 · 价格和库存可能会发生变化",
     "zh-TW": "已確認 11.02 · 價格和庫存可能會發生變化"
   },
-  "행사 일정·상품 미확정": {
+  "이벤트 일정·상품 미확정": {
     "en": "Event schedule/product not confirmed",
     "ja": "イベントイベント・商品未確定",
     "zh-CN": "活动日程/产品未确认",
@@ -1745,7 +1745,7 @@
     "zh-CN": "试用会员退出 ↗",
     "zh-TW": "試用會員退出 ↗"
   },
-  "행사 종료까지": {
+  "이벤트 종료까지": {
     "en": "Until the end of the event",
     "ja": "イベントの終了まで",
     "zh-CN": "直到活动结束",
@@ -1781,7 +1781,7 @@
     "zh-CN": "妮维雅产品详细信息",
     "zh-TW": "妮維雅產品詳細信息"
   },
-  "공식 가격과 행사 일정을 확인하고 상품 구매 페이지로 이동합니다.": {
+  "공식 가격과 이벤트 일정을 확인하고 상품 구매 페이지로 이동합니다.": {
     "en": "Check the official price and event schedule and go to the product purchase page.",
     "ja": "公式価格とイベントのスケジュールを確認し、商品購入ページに移動します。",
     "zh-CN": "查看官方价格和活动时间表，然后前往产品购买页面。",
@@ -1799,7 +1799,7 @@
     "zh-CN": "价格比较|22,500韩元 → 12,500韩元起|44%折扣·节省10,000韩元",
     "zh-TW": "價格比較|22,500韓元 → 12,500韓元起|44%折扣·省10,000韓元"
   },
-  "행사 기간|2026.11.01 – 11.07 · 한국 시간|행사 종료 카운트다운 / 종료 후 상태 변경": {
+  "이벤트 기간|2026.11.01 – 11.07 · 한국 시간|이벤트 종료 카운트다운 / 종료 후 상태 변경": {
     "en": "Event period|2026.11.01 – 11.07 · Korean time|Countdown to event end / Status change after end",
     "ja": "イベント期間|2026.11.01 – 11.07 · 韓国時間|イベント終了カウントダウン/終了後のステータス変更",
     "zh-CN": "活动期间|2026.11.01 – 11.07 · 韩国时间|活动结束倒计时/结束后状态变化",
@@ -1871,7 +1871,7 @@
     "zh-CN": "前往官方商城",
     "zh-TW": "前往官方商城"
   },
-  "실제 행사·기간·가격은 공식몰에서 확인해주세요.": {
+  "실제 이벤트·기간·가격은 공식몰에서 확인해주세요.": {
     "en": "Please check the actual event, period, and price at the official mall.",
     "ja": "実際のイベント・期間・価格は公式モールでご確認ください。",
     "zh-CN": "具体活动、时间、价格请以官方商城为准。",
@@ -1961,7 +1961,7 @@
     "zh-CN": "请检查抵达日期和最后一天。最后一天必须是抵达日期之后。",
     "zh-TW": "請檢查抵達日期和最後一天。最後一天必須是抵達日期之後。"
   },
-  "여행 기간에 맞는 행사를 모았어요.": {
+  "여행 기간에 맞는 이벤트를 모았어요.": {
     "en": "We gathered events that fit the travel period.",
     "ja": "旅行期間に合ったイベントを集めました。",
     "zh-CN": "我们收集了适合旅行期间的活动。",
@@ -1979,13 +1979,13 @@
     "zh-CN": "尝试更改搜索词或类别。",
     "zh-TW": "嘗試變更搜尋字詞或類別。"
   },
-  "행사 종료 · 현재가 확인": {
+  "이벤트 종료 · 현재가 확인": {
     "en": "Event ended · Check current price",
     "ja": "イベント終了・現在が確認",
     "zh-CN": "活动结束·查看当前价格",
     "zh-TW": "活動結束·查看當前價格"
   },
-  "행사 끝나기 전에": {
+  "이벤트 끝나기 전에": {
     "en": "Before the event ends",
     "ja": "イベントの終了前",
     "zh-CN": "活动结束前",
@@ -2003,7 +2003,7 @@
     "zh-CN": "发现本地活动与快闪",
     "zh-TW": "發現在地活動與快閃"
   },
-  "행사 배너 아래에 로컬 카드 공간과 팝업 행사 4개를 배치했습니다.": {
+  "이벤트 배너 아래에 로컬 카드 공간과 팝업 이벤트 4개를 배치했습니다.": {
     "en": "We placed a local card space and 4 pop-up events under the event banner.",
     "ja": "イベントバナーの下に、ローカルカードスペースとポップアップイベント4つを配置しました。",
     "zh-CN": "我们在活动横幅下放置了一个本地卡片空间和 4 个弹出事件。",
@@ -2015,7 +2015,7 @@
     "zh-CN": "本地|水平滚动|暴露2张卡和下一张卡的1/4·在注册内容之前确保空间",
     "zh-TW": "本地|水平滾動|暴露2張卡片和下一張卡的1/4·在註冊內容之前確保空間"
   },
-  "팝업|2열 × 2행|이미지와 행사명 · 종료일이 가까운 확정 행사 4개": {
+  "팝업|2열 × 2행|이미지와 이벤트명 · 종료일이 가까운 확정 이벤트 4개": {
     "en": "Popup|2 columns × 2 rows|Image and event name · 4 confirmed events with close end date",
     "ja": "ポップアップ|2列×2行|画像とイベント名・終了日が近い確定イベント4個",
     "zh-CN": "弹出窗口|2 列 × 2 行|图像和事件名称 · 4 个已确认的事件以及结束日期",
@@ -2045,7 +2045,7 @@
     "zh-CN": "本地内容暂存空间",
     "zh-TW": "本機內容暫存空間"
   },
-  "등록된 팝업 행사가 없습니다.": {
+  "등록된 팝업 이벤트가 없습니다.": {
     "en": "There are no registered pop-up events.",
     "ja": "登録されたポップアップイベントはありません。",
     "zh-CN": "没有注册的弹出事件。",
@@ -2081,7 +2081,7 @@
     "zh-CN": "查看我的旅行目的地的活动",
     "zh-TW": "查看我的旅遊目的地的活動"
   },
-  "행사 위치는 정보 등록 후 표시됩니다.": {
+  "이벤트 위치는 정보 등록 후 표시됩니다.": {
     "en": "The event location will be displayed after information is registered.",
     "ja": "イベントの場所は情報登録後に表示されます。",
     "zh-CN": "注册信息后将显示活动地点。",
@@ -2111,7 +2111,7 @@
     "zh-CN": "地区",
     "zh-TW": "地區"
   },
-  "행사 지역 선택": {
+  "이벤트 지역 선택": {
     "en": "Select event area",
     "ja": "イベント地域を選択",
     "zh-CN": "选择活动区域",
@@ -2123,7 +2123,7 @@
     "zh-CN": "类别",
     "zh-TW": "類別"
   },
-  "행사 지도\">": {
+  "이벤트 지도\">": {
     "en": "Event Map\">",
     "ja": "イベントマップ\">",
     "zh-CN": "活动地图\">",
@@ -2147,31 +2147,31 @@
     "zh-CN": "缩小地图",
     "zh-TW": "縮小地圖"
   },
-  "행사 정보": {
+  "이벤트 정보": {
     "en": "Event information",
     "ja": "イベント情報",
     "zh-CN": "活动信息",
     "zh-TW": "活動訊息"
   },
-  "행사": {
+  "이벤트": {
     "en": "Events",
     "ja": "イベント",
     "zh-CN": "活动",
     "zh-TW": "活動"
   },
-  "방문할 행사를 선택하세요 ·": {
+  "방문할 이벤트를 선택하세요 ·": {
     "en": "Select the event you would like to visit ·",
     "ja": "訪問するイベントを選択してください ·",
     "zh-CN": "选择您想参加的活动·",
     "zh-TW": "選擇您想參加的活動·"
   },
-  "행사 보기": {
+  "이벤트 보기": {
     "en": "View event",
     "ja": "イベントを見る",
     "zh-CN": "查看活动",
     "zh-TW": "查看活動"
   },
-  "행사 지도": {
+  "이벤트 지도": {
     "en": "Event Map",
     "ja": "イベントマップ",
     "zh-CN": "活动地图",
@@ -2495,7 +2495,7 @@
     "zh-CN": "未注册",
     "zh-TW": "未註冊"
   },
-  "연말 행사 안내": {
+  "연말 이벤트 안내": {
     "en": "Year-end event information",
     "ja": "年末イベントのご案内",
     "zh-CN": "年终活动信息",
@@ -2513,7 +2513,7 @@
     "zh-CN": "\" aria-controls=\"viewport\">查找商店 ↗",
     "zh-TW": "\" aria-controls=\"viewport\">找商店 ↗"
   },
-  "행사 일정 안내 전": {
+  "이벤트 일정 안내 전": {
     "en": "Before event schedule information",
     "ja": "イベントスケジュールのご案内",
     "zh-CN": "活动日程信息之前",
@@ -2531,13 +2531,13 @@
     "zh-CN": "釜山 · 查看各商店的位置",
     "zh-TW": "釜山 · 查看各商店的位置"
   },
-  "브랜드 행사 배너": {
+  "브랜드 이벤트 배너": {
     "en": "Brand event banner",
     "ja": "ブランドイベントバナー",
     "zh-CN": "品牌活动横幅",
     "zh-TW": "品牌活動橫幅"
   },
-  "행사 배너\" width=\"1000\" height=\"1000\" decoding=\"async\" draggable=\"false\">": {
+  "이벤트 배너\" width=\"1000\" height=\"1000\" decoding=\"async\" draggable=\"false\">": {
     "en": "Event Banner\" width=\"1000\" height=\"1000\" decoding=\"async\" draggable=\"false\">",
     "ja": "イベントバナー\" width=\"1000\" height=\"1000\" decoding=\"async\" draggable=\"false\">",
     "zh-CN": "事件横幅“width=”1000”height=“1000”解码=“async”draggable=“false”>",
@@ -2549,13 +2549,13 @@
     "zh-CN": "品牌形象\" width=\"1000\" height=\"1000\">",
     "zh-TW": "品牌形象\" width=\"1000\" height=\"1000\">"
   },
-  "행사 일정과 상세 정보를 준비하고 있어요.": {
+  "이벤트 일정과 상세 정보를 준비하고 있어요.": {
     "en": "We are preparing the event schedule and detailed information.",
     "ja": "イベントのスケジュールと詳細情報を準備しています。",
     "zh-CN": "我们正在准备活动日程和详细信息。",
     "zh-TW": "我們正在準備活動日程和詳細資訊。"
   },
-  "캠페인 배너|종료일이 가까운 확정 행사 최대 10개|한국 날짜 기준 종료 행사 제외 · 3초마다 전환": {
+  "캠페인 배너|종료일이 가까운 확정 이벤트 최대 10개|한국 날짜 기준 종료 이벤트 제외 · 3초마다 전환": {
     "en": "Campaign Banner|Up to 10 confirmed events with close end dates|Excluding events ending based on Korean date · Switches every 3 seconds",
     "ja": "キャンペーンバナー|終了日が近い確定イベント最大10件|韓国日付基準終了イベントを除く・3秒ごとに切り替え",
     "zh-CN": "活动横幅|最多 10 个已确认的活动且结束日期|不包括基于韩国日期结束的活动 · 每 3 秒切换一次",
@@ -2567,7 +2567,7 @@
     "zh-CN": "满足冬季旅行基本要素的日常穿着",
     "zh-TW": "滿足冬季旅行基本要素的日常穿著"
   },
-  "공식 행사 표기는 10.23–11.08. 온라인은 10.22 20시 선오픈. 쿠폰 사용은 11.08 23:59까지. 제보된 11.18–11.30은 공식 일정과 다릅니다.": {
+  "공식 이벤트 표기는 10.23–11.08. 온라인은 10.22 20시 선오픈. 쿠폰 사용은 11.08 23:59까지. 제보된 11.18–11.30은 공식 일정과 다릅니다.": {
     "en": "The official event notation is 10.23–11.08. Online pre-opens at 20:00 on 10.22. Coupon can be used until 11.08 23:59. The reported 11.18–11.30 is different from the official schedule.",
     "ja": "公式イベント表記は10.23–11.08。オンラインは10.22 20時オープン。クーポン使用は11.08 23:59まで。提供された11.18–11.30は公式のスケジュールとは異なります。",
     "zh-CN": "官方事件符号为 10.23–11.08。 10.22 20:00 网上预开。优惠券有效期至11.08 23:59。报道的11.18-11.30与官方时间表不同。",
@@ -2579,7 +2579,7 @@
     "zh-CN": "十天所有产品",
     "zh-TW": "十天所有產品"
   },
-  "공식 행사 상품": {
+  "공식 이벤트 상품": {
     "en": "Official event merchandise",
     "ja": "公式イベント商品",
     "zh-CN": "官方活动商品",
@@ -2591,7 +2591,7 @@
     "zh-CN": "轻旅美",
     "zh-TW": "輕旅美"
   },
-  "공식 뉴스룸에서 확인한 행사 기간입니다. 개별 상품의 가격 유지 기간과 행사 기간은 다를 수 있습니다.": {
+  "공식 뉴스룸에서 확인한 이벤트 기간입니다. 개별 상품의 가격 유지 기간과 이벤트 기간은 다를 수 있습니다.": {
     "en": "This is the event period confirmed by the official newsroom. The price maintenance period and promotion period for individual products may vary.",
     "ja": "公式ニュースルームで確認したイベントの期間。個々の商品の価格維持期間とイベント期間は異なる場合があります。",
     "zh-CN": "这是官方新闻编辑室确认的活动期间。个别产品的价格维持期和促销期可能会有所不同。",
@@ -2603,7 +2603,7 @@
     "zh-CN": "从保暖技术到外套，轻松冬季准备",
     "zh-TW": "從保暖技術到外套，輕鬆冬季準備"
   },
-  "2026.11.02 확인한 공식 뉴스·온라인 스토어에서 해당 겨울 행사 기간을 확인하지 못했습니다. 11.20–11.27은 제보 일정이며 확정 정보가 아닙니다.": {
+  "2026.11.02 확인한 공식 뉴스·온라인 스토어에서 해당 겨울 이벤트 기간을 확인하지 못했습니다. 11.20–11.27은 제보 일정이며 확정 정보가 아닙니다.": {
     "en": "2026.11.02 The official news/online store did not confirm the winter event period. 11.20–11.27 is a tip-off schedule and is not final information.",
     "ja": "2026.11.02 確認した公式ニュース・オンラインストアで該当冬のイベント期間を確認できませんでした。 11.20–11.27は情報提供スケジュールであり、確定情報ではありません。",
     "zh-CN": "2026.11.02 官方消息/网店未确认冬季活动期间。 11.20–11.27 是一个举报时间表，并非最终信息。",
@@ -2639,7 +2639,7 @@
     "zh-CN": "你想在釜山穿的冬季剪影",
     "zh-TW": "你想在釜山穿的冬季剪影"
   },
-  "2026.11.02 확인한 한국 공식 스토어에서 11.27–12.01 행사 발표를 확인하지 못했습니다. 블랙프라이데이 날짜와 브랜드의 실제 세일 기간은 별개입니다.": {
+  "2026.11.02 확인한 한국 공식 스토어에서 11.27–12.01 이벤트 발표를 확인하지 못했습니다. 블랙프라이데이 날짜와 브랜드의 실제 세일 기간은 별개입니다.": {
     "en": "The Korean official store confirmed on 2026.11.02 could not confirm the announcement of the 11.27–12.01 event. The Black Friday date and the brand's actual sale period are separate.",
     "ja": "2026.11.02確認した韓国公式ストアで11.27–12.01イベントの発表を確認できませんでした。ブラックフライデーの日付とブランドの実際のセール期間は別々です。",
     "zh-CN": "2026.11.02确认的韩国官方商店无法确认11.27-12.01活动的公告。黑色星期五的日期和品牌的实际促销日期是分开的。",
@@ -2747,7 +2747,7 @@
     "zh-CN": "新世界Centum City百货商店地下2楼",
     "zh-TW": "新世界Centum City百貨公司地下2樓"
   },
-  "센텀 쇼핑 동선에 더하는 기간 한정 팝업. 팝업은 부산에서 열리는 행사이며 부산 로컬 브랜드라는 의미는 아닙니다.": {
+  "센텀 쇼핑 동선에 더하는 기간 한정 팝업. 팝업은 부산에서 열리는 이벤트이며 부산 로컬 브랜드라는 의미는 아닙니다.": {
     "en": "Limited-time pop-up added to the Centum shopping route. A pop-up is an event held in Busan and does not mean that it is a local Busan brand.",
     "ja": "センタムショッピング銅線に加える期間限定ポップアップ。ポップアップは釜山で開催されるイベントで、釜山のローカルブランドという意味ではありません。",
     "zh-CN": "Centum 购物路线添加限时弹出窗口。快闪店是在釜山举办的活动，并不意味着它是釜山本地品牌。",
@@ -2783,19 +2783,19 @@
     "zh-CN": "基于百货公司官方购物信息。主办此快闪店的品牌不属于釜山本地品牌。",
     "zh-TW": "基於百貨公司官方購物資訊。主辦此快閃店的品牌不屬於釜山本地品牌。"
   },
-  "부산 매장·행사 찾기": {
+  "부산 매장·이벤트 찾기": {
     "en": "Find stores and events in Busan",
     "ja": "釜山の店舗・イベントを探す",
     "zh-CN": "查找釜山的商店和活动",
     "zh-TW": "尋找釜山的商店和活動"
   },
-  "지역·카테고리·브랜드로 위치를 찾고, 핀에서 행사 상세를 확인합니다.": {
+  "지역·카테고리·브랜드로 위치를 찾고, 핀에서 이벤트 상세를 확인합니다.": {
     "en": "Find a location by region, category, or brand, and check event details from the pin.",
     "ja": "地域・カテゴリ・ブランドで位置を探し、ピンでイベント詳細を確認します。",
     "zh-CN": "按地区、类别或品牌查找位置，并通过图钉查看活动详细信息。",
     "zh-TW": "按地區、類別或品牌尋找位置，並透過圖釘查看活動詳細資訊。"
   },
-  "행사 목록|썸네일·행사명·기간·저장|브랜드별 행사를 묶고 지점별 상세 진입": {
+  "이벤트 목록|썸네일·이벤트명·기간·저장|브랜드별 이벤트를 묶고 지점별 상세 진입": {
     "en": "Event list|Thumbnail·Event name·Period·Save|Bundle events by brand and enter details by branch",
     "ja": "イベント一覧|サムネイル・イベント名・期間・保存|ブランド別イベントを結んで支店別詳細エントリー",
     "zh-CN": "活动列表|缩略图·活动名称·期间·保存|按品牌捆绑活动并按分支机构输入详细信息",
@@ -2813,7 +2813,7 @@
     "zh-CN": "搜索过滤器|位置 → 类别 → 品牌|仅显示注册的物理位置",
     "zh-TW": "搜尋篩選器|位置 → 類別 → 品牌|僅顯示註冊的實體位置"
   },
-  "행사 상세|배너·기간·장소·혜택·입장 조건|공식 확인과 간접 정보를 구분": {
+  "이벤트 상세|배너·기간·장소·혜택·입장 조건|공식 확인과 간접 정보를 구분": {
     "en": "Event details|Banner, period, location, benefits, admission conditions|Distinguish between official confirmation and indirect information",
     "ja": "イベント詳細|バナー・期間・場所・特典・入場条件|公式確認と間接情報を区分",
     "zh-CN": "活动详情|横幅、期间、地点、福利、入场条件|官方确认与间接信息的区别",
@@ -2849,7 +2849,7 @@
     "zh-CN": "路线导航",
     "zh-TW": "路線導航"
   },
-  "행사 안내": {
+  "이벤트 안내": {
     "en": "Events",
     "ja": "イベント案内",
     "zh-CN": "活动信息",
@@ -2885,7 +2885,7 @@
     "zh-CN": "在正式日程公布之前",
     "zh-TW": "在正式日程表公佈之前"
   },
-  "행사 배너\" width=\"200\" height=\"200\">": {
+  "이벤트 배너\" width=\"200\" height=\"200\">": {
     "en": "Event Banner\" width=\"200\" height=\"200\">\nCheck location at",
     "ja": "イベントバナー\" width=\"200\" height=\"200\">",
     "zh-CN": "活动横幅\" width=\"200\" height=\"200\">\n检查",
@@ -2897,13 +2897,13 @@
     "zh-CN": "点的位置",
     "zh-TW": "點的位置"
   },
-  "행사 정보 보기 ↗": {
+  "이벤트 정보 보기 ↗": {
     "en": "View event information ↗",
     "ja": "イベント情報を見る↗",
     "zh-CN": "查看活动信息 ↗",
     "zh-TW": "查看活動資訊 ↗"
   },
-  "지점 선택 · 행사 보기 ⌄": {
+  "지점 선택 · 이벤트 보기 ⌄": {
     "en": "Select branch · View event ⌄",
     "ja": "支店選択・イベントを見る⌄",
     "zh-CN": "选择分支 · 查看事件 ⌄",
@@ -2915,7 +2915,7 @@
     "zh-CN": "查看所有分支机构",
     "zh-TW": "查看所有分支機構"
   },
-  "선택한 조건의 행사가 없어요.": {
+  "선택한 조건의 이벤트가 없어요.": {
     "en": "There are no events with the selected conditions.",
     "ja": "選択した条件のイベントはありません。",
     "zh-CN": "没有符合所选条件的事件。",
@@ -2927,7 +2927,7 @@
     "zh-CN": "按其他地区或类别搜索。",
     "zh-TW": "依其他地區或類別搜尋。"
   },
-  "전체 행사 보기": {
+  "전체 이벤트 보기": {
     "en": "View all events",
     "ja": "イベント全体を見る",
     "zh-CN": "查看所有活动",
@@ -2945,13 +2945,13 @@
     "zh-CN": "加载地图失败。请使用下面的号码选择分行。",
     "zh-TW": "載入地圖失敗。請使用下面的號碼選擇分行。"
   },
-  "행사 둘러보기": {
+  "이벤트 둘러보기": {
     "en": "Explore events",
     "ja": "イベントを探す",
     "zh-CN": "浏览活动",
     "zh-TW": "瀏覽活動"
   },
-  "취향에 맞는 행사를 찾고,": {
+  "취향에 맞는 이벤트를 찾고,": {
     "en": "Find an event that suits your taste,",
     "ja": "好みに合ったイベントを探して、",
     "zh-CN": "找到适合您口味的活动，",
@@ -2981,7 +2981,7 @@
     "zh-CN": "2026 OLIVE YOUNG 黑色星期五",
     "zh-TW": "2026 OLIVE YOUNG 黑色星期五"
   },
-  "유니클로 연말 행사 안내": {
+  "유니클로 연말 이벤트 안내": {
     "en": "UNIQLO Year-end Event Updates",
     "ja": "ユニクロ年末イベント案内",
     "zh-CN": "优衣库年末活动资讯",
@@ -3005,7 +3005,7 @@
     "zh-CN": "WACKYWILLY × RESCENE Woni 快闪店",
     "zh-TW": "WACKYWILLY × RESCENE Woni 快閃店"
   },
-  "티파니앤코 행사 소식": {
+  "티파니앤코 이벤트 소식": {
     "en": "Tiffany & Co. Event Updates",
     "ja": "ティファニー イベント情報",
     "zh-CN": "Tiffany & Co. 活动资讯",
@@ -3179,7 +3179,7 @@
     "zh-CN": "限时快闪店，展示新的 Monchichi 产品和角色商品。",
     "zh-TW": "限時快閃店，展示新的 Monchichi 產品和角色商品。"
   },
-  "행사 기간은 2차 자료 기준 · 공식 원문 대조 필요": {
+  "이벤트 기간은 2차 자료 기준 · 공식 원문 대조 필요": {
     "en": "Event period is based on secondary data · Official original text needs to be checked",
     "ja": "イベント期間は二次資料基準・公式原文照合が必要",
     "zh-CN": "活动期间以二手数据为准·官方原文需查证",
@@ -3209,7 +3209,7 @@
     "zh-CN": "连接釜山2号线Centum City站·距离12号出口约130m",
     "zh-TW": "連接釜山2號線Centum City站·距離12號出口約130m"
   },
-  "B2 행사장까지의 실내 이동·대기시간은 별도입니다.": {
+  "B2 이벤트장까지의 실내 이동·대기시간은 별도입니다.": {
     "en": "Indoor travel and waiting time to B2 event venue are separate.",
     "ja": "B2イベント場までの室内移動・待機時間は別途です。",
     "zh-CN": "室内出行和前往 B2 活动场地的等待时间是分开的。",
@@ -3251,7 +3251,7 @@
     "zh-CN": "官方预订",
     "zh-TW": "官方預訂"
   },
-  "행사명·장소는 공식 예약 페이지에서 확인했습니다. 기간·입장 방식·사은품은 항목별 확인 상태를 참고해주세요.": {
+  "이벤트명·장소는 공식 예약 페이지에서 확인했습니다. 기간·입장 방식·사은품은 항목별 확인 상태를 참고해주세요.": {
     "en": "The event name and location were confirmed on the official reservation page. Please refer to the confirmation status for each item for the period, entry method, and free gift.",
     "ja": "イベント名・場所は公式予約ページで確認しました。期間・入場方式・謝恩品は項目別確認状態をご参照ください。",
     "zh-CN": "活动名称和地点已在官方预订页面上确认。期间、参加方式、赠品请参阅各商品的确认状态。",
@@ -3269,7 +3269,7 @@
     "zh-CN": "查看商店特定的特价、优惠券和限量产品新闻。网上和商店的福利可能有所不同。",
     "zh-TW": "查看商店特定的特價、優惠券和限量產品新聞。網上和商店的福利可能有所不同。"
   },
-  "메인 행사 기간 공식 확인 · 세부 기획전 기간은 다를 수 있습니다.": {
+  "메인 이벤트 기간 공식 확인 · 세부 기획전 기간은 다를 수 있습니다.": {
     "en": "Official confirmation of main event period · Detailed special exhibition period may vary.",
     "ja": "メインイベント期間公式確認・詳細企画前期間は異なる場合があります。",
     "zh-CN": "正式确认主要活动期间 · 详细的特别展览期间可能会有所不同。",
@@ -3281,13 +3281,13 @@
     "zh-CN": "所选分行的营业时间及休息日以确认前为准。",
     "zh-TW": "所選分行的營業時間及休息日以確認前為準。"
   },
-  "매장별 라스트픽·한정 상품 및 쿠폰 행사. 가격·품목·수량은 지점별로 다릅니다.": {
+  "매장별 라스트픽·한정 상품 및 쿠폰 이벤트. 가격·품목·수량은 지점별로 다릅니다.": {
     "en": "Last pick/limited product and coupon events by store. Prices, items, and quantities vary by branch.",
     "ja": "店舗別ラストピック・限定商品及びクーポンイベント。価格・品目・数量は支店ごとに異なります。",
     "zh-CN": "按商店最后挑选/限量产品和优惠券活动。价格、商品和数量因分店而异。",
     "zh-TW": "按商店最後挑選/限量產品和優惠券活動。價格、商品和數量因分店而異。"
   },
-  "선택한 지점의 행사 참여·박스 판매·재고는 별도 확인이 필요합니다. 온라인 최대 할인율을 이 매장 혜택으로 표시하지 않습니다.": {
+  "선택한 지점의 이벤트 참여·박스 판매·재고는 별도 확인이 필요합니다. 온라인 최대 할인율을 이 매장 혜택으로 표시하지 않습니다.": {
     "en": "Event participation, box sales, and inventory at the selected branch must be confirmed separately. The maximum online discount is not displayed as an offer in this store.",
     "ja": "選択した支店のイベント参加・ボックス販売・在庫は別途確認が必要です。オンラインの最大割引率はこの店舗特典として表示されません。",
     "zh-CN": "活动参与、盒子销售以及所选分店的库存必须单独确认。网上最高折扣不显示为该商店的优惠。",
@@ -3311,19 +3311,19 @@
     "zh-CN": "每人每种类型一个黑色奖品盒，并且同一天不得多次购买同一商品。今天的梦想和皮卡除外。销售点和数量必须单独确认。",
     "zh-TW": "每人每種類型一個黑色獎品盒，且同一天不得多次購買同一商品。今天的夢想和皮卡除外。銷售點和數量必須單獨確認。"
   },
-  "공식 행사 안내": {
+  "공식 이벤트 안내": {
     "en": "Official event information",
     "ja": "公式イベントガイド",
     "zh-CN": "官方活动信息",
     "zh-TW": "官方活動訊息"
   },
-  "브랜드 공통 행사 안내입니다. 이 매장의 행사 참여 및 동일 혜택 적용이 확인됐다는 뜻은 아닙니다.": {
+  "브랜드 공통 이벤트 안내입니다. 이 매장의 이벤트 참여 및 동일 혜택 적용이 확인됐다는 뜻은 아닙니다.": {
     "en": "Information on brand common events. This does not mean that this store’s participation in the event or application of the same benefits has been confirmed.",
     "ja": "ブランド共通イベント案内です。当店のイベント参加及び同等の特典の適用が確認されたという意味ではありません。",
     "zh-CN": "有关品牌常见事件的信息。这并不意味着本店已确认参加该活动或适用相同的福利。",
     "zh-TW": "有關品牌常見事件的資訊。這並不表示本店已確認參加該活動或適用相同的福利。"
   },
-  "행사장": {
+  "이벤트장": {
     "en": "Venue",
     "ja": "会場",
     "zh-CN": "会场",
@@ -3719,7 +3719,7 @@
     "zh-CN": "Kakao/Tos Pay 2,000 韩元折扣：仅适用于离线货币/积分支付。信用卡和支票卡付款不包括在内。",
     "zh-TW": "Kakao/Tos Pay 2,000 韓元折扣：僅適用於離線貨幣/積分支付。信用卡和支票卡付款不包括在內。"
   },
-  "5,000P 추첨: 행사 기간 합산 50,000원 이상 구매하고 앱에서 응모. 10,000명 추첨, 11월 27일 지급 예정으로 안내됩니다.": {
+  "5,000P 추첨: 이벤트 기간 합산 50,000원 이상 구매하고 앱에서 응모. 10,000명 추첨, 11월 27일 지급 예정으로 안내됩니다.": {
     "en": "5,000P lottery: Purchase a total of 50,000 won or more during the event period and apply through the app. It is announced that 10,000 people will be drawn and payment will be made on November 27th.",
     "ja": "5,000P抽選：イベント期間の合計50,000ウォン以上を購入し、アプリで応募。 10,000人抽選、11月27日お支払い予定に案内されます。",
     "zh-CN": "5,000P抽奖：活动期间累计购买50,000韩元以上并通过应用程序申请。宣布抽签1万人，11月27日付款。",
@@ -3761,7 +3761,7 @@
     "zh-CN": "必须在每个分店检查商店最后挑选的商品、价格、优惠券、盒装销售和库存。",
     "zh-TW": "必須在每家分店檢查商店最後挑選的商品、價格、優惠券、盒裝銷售和庫存。"
   },
-  "일부 브랜드 기획전은 메인 행사와 종료일이 다릅니다. 공식 상세 안내의 대상·기간을 확인하세요.": {
+  "일부 브랜드 기획전은 메인 이벤트와 종료일이 다릅니다. 공식 상세 안내의 대상·기간을 확인하세요.": {
     "en": "Some brand special exhibitions have different end dates from the main event. Please check the target period and period in the official detailed information.",
     "ja": "一部のブランド企画展では、メインイベントと終了日が異なります。公式詳細案内の対象・期間をご確認ください。",
     "zh-CN": "一些品牌特别展览的结束日期与主活动不同。请在官方详细信息中查看目标期限和期限。",
@@ -3785,7 +3785,7 @@
     "zh-CN": "请检查您计划前往的商店的营业时间。",
     "zh-TW": "請檢視您計劃前往的商店的營業時間。"
   },
-  "행사 대상 상품·할인 가격·쿠폰·사은품은 공식 안내를 확인해주세요.": {
+  "이벤트 대상 상품·할인 가격·쿠폰·사은품은 공식 안내를 확인해주세요.": {
     "en": "Please check the official information for event products, discount prices, coupons, and free gifts.",
     "ja": "イベント対象商品・割引価格・クーポン・謝恩品は公式案内をご確認ください。",
     "zh-CN": "活动产品、折扣价格、优惠券、赠品请查看官方信息。",
@@ -3809,7 +3809,7 @@
     "zh-CN": "申请免税时请携带护照",
     "zh-TW": "申請免稅時請攜帶護照"
   },
-  "매장 등록이 해당 행사의 참여를 의미하지는 않아요. 할인 상품·재고·쿠폰·사은품과 면세 적용 조건은 방문할 지점에 확인해주세요.": {
+  "매장 등록이 해당 이벤트의 참여를 의미하지는 않아요. 할인 상품·재고·쿠폰·사은품과 면세 적용 조건은 방문할 지점에 확인해주세요.": {
     "en": "Store registration does not mean participation in the event. Please check with the branch you plan to visit for discounted products, inventory, coupons, free gifts, and tax exemption conditions.",
     "ja": "店舗登録がイベントの参加を意味するわけではありません。割引商品・在庫・クーポン・謝恩品と免税適用条件は、訪問する地点にご確認ください。",
     "zh-CN": "店铺注册并不代表参与活动。请向您计划前往的分行查询折扣产品、库存、优惠券、免费礼品和免税条件。",
@@ -3821,7 +3821,7 @@
     "zh-CN": "优衣库官方商城",
     "zh-TW": "優衣庫官方商城"
   },
-  "행사 일정": {
+  "이벤트 일정": {
     "en": "Event Schedule",
     "ja": "イベントスケジュール",
     "zh-CN": "活动日程",
@@ -3851,19 +3851,19 @@
     "zh-CN": "福利条件",
     "zh-TW": "福利條件"
   },
-  "행사 일정 · 혜택": {
+  "이벤트 일정 · 혜택": {
     "en": "Event Schedule · Benefits",
     "ja": "イベントイベント・特典",
     "zh-CN": "活动日程·福利",
     "zh-TW": "活動行程·福利"
   },
-  "블랙프라이데이·겨울 감사제의 공식 행사명, 일정, 대상 상품과 할인 가격은 아직 확인되지 않았어요.": {
+  "블랙프라이데이·겨울 감사제의 공식 이벤트명, 일정, 대상 상품과 할인 가격은 아직 확인되지 않았어요.": {
     "en": "The official event name, schedule, target products, and discount prices for Black Friday/Winter Thanksgiving Day have not yet been confirmed.",
     "ja": "ブラックフライデー・冬の感謝祭の公式イベント名、日程、対象商品と割引価格はまだ確認されていません。",
     "zh-CN": "黑色星期五/冬季感恩节的官方活动名称、日程、目标产品和折扣价格尚未确定。",
     "zh-TW": "黑色星期五/冬季感恩節的官方活動名稱、日程、目標產品和折扣價格尚未確定。"
   },
-  "행사별 사은품·쿠폰·앱·회원 조건은 공식 안내가 나온 뒤 확인해주세요.": {
+  "이벤트별 사은품·쿠폰·앱·회원 조건은 공식 안내가 나온 뒤 확인해주세요.": {
     "en": "Please check the free gifts, coupons, apps, and membership conditions for each event after the official information is released.",
     "ja": "イベントごとの謝恩品・クーポン・アプリ・会員条件は公式案内が出てからご確認ください。",
     "zh-CN": "各活动的赠品、优惠券、应用、会员条件等请在官方信息发布后查看。",
@@ -3875,7 +3875,7 @@
     "zh-CN": "查看折扣产品",
     "zh-TW": "查看折扣產品"
   },
-  "공식몰의 기간한정 가격과 가격인하 상품을 확인할 수 있어요. 연말 행사 혜택과는 구분해서 확인해주세요.": {
+  "공식몰의 기간한정 가격과 가격인하 상품을 확인할 수 있어요. 연말 이벤트 혜택과는 구분해서 확인해주세요.": {
     "en": "You can check limited-time prices and discounted products on the official mall. Please check separately from year-end event benefits.",
     "ja": "公式モールの期間限定価格と値下げ商品を確認できます。年末イベント特典とは区別してご確認ください。",
     "zh-CN": "您可以在官方商城查看限时价格和折扣商品。请与年终活动福利分开查看。",
@@ -3923,25 +3923,25 @@
     "zh-CN": "请查看商店的官方信息，了解您光临当天的营业时间和休息时间。",
     "zh-TW": "請查看商店的官方訊息，以了解您光臨當天的營業時間和休息時間。"
   },
-  "대상 상품·할인 가격·사은품·행사 참여 지점은 공식 안내를 확인해주세요.": {
+  "대상 상품·할인 가격·사은품·이벤트 참여 지점은 공식 안내를 확인해주세요.": {
     "en": "Please check the official information for eligible products, discount prices, free gifts, and event participating branches.",
     "ja": "対象商品・割引価格・謝恩品・イベント参加地点は公式案内をご確認ください。",
     "zh-CN": "符合条件的产品、折扣价格、赠品以及活动参与分店请查看官方信息。",
     "zh-TW": "符合資格的產品、折扣價格、贈品以及活動參與分店請查看官方資訊。"
   },
-  "매장 방문과 행사별 이용 조건을 확인해주세요.": {
+  "매장 방문과 이벤트별 이용 조건을 확인해주세요.": {
     "en": "Please check the terms of use for each store visit and event.",
     "ja": "店舗の訪問とイベントごとの利用条件を確認してください。",
     "zh-CN": "请检查每次商店访问和活动的使用条款。",
     "zh-TW": "請檢查每次商店造訪和活動的使用條款。"
   },
-  "행사 당일 입장·대기·구매 수량 제한은 아직 확인되지 않았어요.": {
+  "이벤트 당일 입장·대기·구매 수량 제한은 아직 확인되지 않았어요.": {
     "en": "Entry, waiting, and purchase quantity restrictions on the day of the event have not yet been confirmed.",
     "ja": "イベント当日の入場・待機・購入数量制限はまだ確認されていません。",
     "zh-CN": "活动当天的入场、等待和购买数量限制尚未确定。",
     "zh-TW": "活動當天的入場、等待和購買數量限制尚未確定。"
   },
-  "매장 위치가 등록되어 있어도 블랙프라이데이 참여가 확정된 것은 아니에요. 행사 당일 재고·혜택·반품 예외·면세 조건은 해당 지점에 확인해주세요.": {
+  "매장 위치가 등록되어 있어도 블랙프라이데이 참여가 확정된 것은 아니에요. 이벤트 당일 재고·혜택·반품 예외·면세 조건은 해당 지점에 확인해주세요.": {
     "en": "Even if the store location is registered, participation in Black Friday is not confirmed. Please check with the relevant branch for inventory, benefits, return exceptions, and tax exemption conditions on the day of the event.",
     "ja": "店舗の場所が登録されていても、ブラックフライデーの参加が確定したわけではありません。イベント当日の在庫・特典・返品例外・免税条件は該当地点にご確認ください。",
     "zh-CN": "即使注册了商店位置，也无法确认参与黑色星期五。请于活动当天向相关分店查询库存、优惠、退货例外及免税条件。",
@@ -3965,7 +3965,7 @@
     "zh-CN": "商店购买 31 天",
     "zh-TW": "商店購買 31 天"
   },
-  "행사 일정 · 할인 상품": {
+  "이벤트 일정 · 할인 상품": {
     "en": "Event schedule · Discount products",
     "ja": "イベントイベント・割引商品",
     "zh-CN": "活动日程·折扣商品",
@@ -3983,7 +3983,7 @@
     "zh-CN": "APP/网页上线时间以及釜山店是否参与请以官方公告为准。",
     "zh-TW": "APP/網頁上線時間及釜山店是否參與請以官方公告為準。"
   },
-  "공식몰의 일반 특가 상품은 블랙프라이데이 행사와 별개예요. 매장별 가격·재고·사이즈는 방문 전에 확인하세요.": {
+  "공식몰의 일반 특가 상품은 블랙프라이데이 이벤트와 별개예요. 매장별 가격·재고·사이즈는 방문 전에 확인하세요.": {
     "en": "The official mall’s general special price products are separate from the Black Friday event. Please check the price, inventory, and size of each store before visiting.",
     "ja": "公式モールの一般特価商品はブラックフライデーイベントとは別です。店舗別の価格・在庫・サイズは訪問前にご確認ください。",
     "zh-CN": "官方商城一般特价商品与黑五活动是分开的。参观前请检查每家商店的价格、库存和尺寸。",
@@ -4073,7 +4073,7 @@
     "zh-CN": "在线购买的产品可以退回至 Zara 商店。请检查上门取货的单独条件和费用。",
     "zh-TW": "線上購買的產品可以退回至 Zara 商店。請檢查上門取貨的單獨條件和費用。"
   },
-  "일반 반품 정책 안내입니다. 행사 상품의 별도 예외가 있는지는 구매 전에 확인해주세요.": {
+  "일반 반품 정책 안내입니다. 이벤트 상품의 별도 예외가 있는지는 구매 전에 확인해주세요.": {
     "en": "General return policy information. Please check before purchasing whether there are any special exceptions to the event product.",
     "ja": "一般返品ポリシーのご案内です。イベント商品の別途例外があるかどうかは購入前にご確認ください。",
     "zh-CN": "一般退货政策信息。购买前请检查活动产品是否有特殊例外情况。",
@@ -4085,7 +4085,7 @@
     "zh-CN": "外国人·免税购物",
     "zh-TW": "外國人免稅購物"
   },
-  "외국인의 행사 참여·회원 조건과 면세 가능 여부는 지점별로 확인해주세요.": {
+  "외국인의 이벤트 참여·회원 조건과 면세 가능 여부는 지점별로 확인해주세요.": {
     "en": "Please check with each branch for event participation/membership conditions and tax exemption availability for foreigners.",
     "ja": "外国人の行事参加・会員条件と免税可否は支店別にご確認ください。",
     "zh-CN": "请向各分店查询活动参与/会员条件以及外国人的免税情况。",
@@ -4097,7 +4097,7 @@
     "zh-CN": "付款前请向工作人员询问申请免税所需的文件和护照以及是否可以同时申请折扣和免税。",
     "zh-TW": "付款前請向工作人員詢問申請免稅所需的文件和護照以及是否可以同時申請折扣和免稅。"
   },
-  "예약·입장료·대기 등록 방식은 행사장에 문의해주세요.": {
+  "예약·입장료·대기 등록 방식은 이벤트장에 문의해주세요.": {
     "en": "Please contact the event venue for reservations, admission fees, and waitlist registration methods.",
     "ja": "予約・入場料・待機登録方式はイベント会場にお問い合わせください。",
     "zh-CN": "请联系活动场地了解预订、入场费和候补登记方法。",
@@ -4163,7 +4163,7 @@
     "zh-CN": "基于价格 20% 折扣",
     "zh-TW": "基於價格 20% 折扣"
   },
-  "안내 상품 4종 · 행사 가격": {
+  "안내 상품 4종 · 이벤트 가격": {
     "en": "Information 4 types of products · Event price",
     "ja": "ご案内商品4種・イベント価格",
     "zh-CN": "4类商品信息·活动价格",
@@ -4175,7 +4175,7 @@
     "zh-CN": "比较价格",
     "zh-TW": "比較價格"
   },
-  "행사 가격": {
+  "이벤트 가격": {
     "en": "Exercise price",
     "ja": "イベントの価格",
     "zh-CN": "行使价",
@@ -4253,7 +4253,7 @@
     "zh-CN": "207,200 韩元",
     "zh-TW": "207,200 韓元"
   },
-  "20%는 안내 상품 4종의 비교가격과 행사 가격으로 계산한 값이에요. 전 품목·모든 색상·사이즈에 적용되는 할인은 아니에요.": {
+  "20%는 안내 상품 4종의 비교가격과 이벤트 가격으로 계산한 값이에요. 전 품목·모든 색상·사이즈에 적용되는 할인은 아니에요.": {
     "en": "20% is a value calculated from the comparative prices and event prices of the 4 guided products. This discount does not apply to all items, all colors, and sizes.",
     "ja": "20%は案内商品4種の比較価格とイベント価格で計算した値です。全品目・全色・サイズに適用される割引ではありません。",
     "zh-CN": "20% 是根据 4 个引导产品的比较价格和活动价格计算得出的值。此折扣不适用于所有商品、所有颜色和尺寸。",
@@ -4277,7 +4277,7 @@
     "zh-CN": "元访问、粉丝签名会、照片卡、签名、扭蛋、购买礼物的日程和条件尚未确定。",
     "zh-TW": "元訪問、粉絲簽名會、照片卡、簽名、扭蛋、購買禮物的日程和條件尚未確定。"
   },
-  "가격·재고·구매 제한과 예약·입장 조건은 행사장에 문의해주세요.": {
+  "가격·재고·구매 제한과 예약·입장 조건은 이벤트장에 문의해주세요.": {
     "en": "Please contact the event venue for price, inventory, purchase restrictions, reservation, and admission conditions.",
     "ja": "価格・在庫・購入制限と予約・入場条件はイベント会場にお問い合わせください。",
     "zh-CN": "请联系活动场地了解价格、库存、购买限制、预订和入场条件。",
@@ -4295,13 +4295,13 @@
     "zh-CN": "美食",
     "zh-TW": "美食"
   },
-  "남포에서 만나는 참치학교. 참치 뱃살회부터 참치 오마카세 상품까지, 상품별 행사 가격을 확인해보세요.": {
+  "남포에서 만나는 참치학교. 참치 뱃살회부터 참치 오마카세 상품까지, 상품별 이벤트 가격을 확인해보세요.": {
     "en": "Tuna school in Nampo. From tuna belly sashimi to tuna omakase products, check the event prices for each product.",
     "ja": "南浦で出会うマグロ学校。マグロの腹肉からマグロのおまかせ商品まで、商品別イベント価格をご確認ください。",
     "zh-CN": "南浦金枪鱼学校。从金枪鱼腹肉生鱼片到金枪鱼厨师发办产品，请查看每种产品的活动价格。",
     "zh-TW": "南浦鮪魚學校。從鮪魚腹肉生魚片到鮪魚廚師發辦產品，請查看每種產品的活動價格。"
   },
-  "롯데백화점 광복점 B1 식품행사장 · 폴바셋 앞": {
+  "롯데백화점 광복점 B1 식품이벤트장 · 폴바셋 앞": {
     "en": "Lotte Department Store Gwangbok Branch B1 Food Event Hall · In front of Paul Bassett",
     "ja": "ロッテ百貨店光復店B1食品イベント会場・ポールバセット前",
     "zh-CN": "乐天百货光复店 B1 美食活动厅 · Paul Bassett 前面",
@@ -4313,7 +4313,7 @@
     "zh-CN": "以百货公司为准，周一至周四 10:30–20:00 / 周五至周日及公众假期 10:30–20:30",
     "zh-TW": "以百貨公司為準，週一至週四 10:30–20:00 / 週五至週日及公眾假期 10:30–20:30"
   },
-  "팝업 개별 마감과 당일 재고는 행사장에 문의해주세요.": {
+  "팝업 개별 마감과 당일 재고는 이벤트장에 문의해주세요.": {
     "en": "Please contact the event venue for individual pop-up deadlines and inventory on the day.",
     "ja": "ポップアップ個別の締め切りと当日の在庫については、会場にお問い合わせください。",
     "zh-CN": "请联系活动场地了解各个快闪店的截止日期和当天的库存。",
@@ -4325,13 +4325,13 @@
     "zh-CN": "城轨1号线南浦站8号出口·连接百货店B1",
     "zh-TW": "城軌1號線南浦站8號出口·連接百貨公司B1"
   },
-  "참치 뱃살회 32,000원 / 프리미엄 참치 한상 49,000원 등 상품별 행사 가격.": {
+  "참치 뱃살회 32,000원 / 프리미엄 참치 한상 49,000원 등 상품별 이벤트 가격.": {
     "en": "Event prices for each product, including tuna belly sashimi 32,000 won / premium tuna set meal 49,000 won.",
     "ja": "マグロ腹回り32,000ウォン / プレミアムマグロ限賞49,000ウォンなど商品別イベント価格。",
     "zh-CN": "各商品活动价格，金枪鱼腹肉生鱼片32,000韩元/高级金枪鱼套餐49,000韩元。",
     "zh-TW": "各商品活動價格，鮪魚腹肉生魚片32,000韓元/高級鮪魚套餐49,000韓元。"
   },
-  "특수부위와 상품은 조기 소진될 수 있어요. 상품별 중량·인분·포장·현장 취식 방식은 행사장에 문의해주세요.": {
+  "특수부위와 상품은 조기 소진될 수 있어요. 상품별 중량·인분·포장·현장 취식 방식은 이벤트장에 문의해주세요.": {
     "en": "Special parts and products may sell out early. Please inquire at the event venue for weight, serving size, packaging, and on-site eating method for each product.",
     "ja": "特殊部位と商品は早期に使い果たされる可能性があります。商品別重量・人前・包装・現場の就食方法はイベント会場にお問い合わせください。",
     "zh-CN": "特殊零件和产品可能会提前售完。各产品重量、份量、包装及现场食用方法请向活动场地咨询。",
@@ -4367,7 +4367,7 @@
     "zh-CN": "11 月 7 日 16:00",
     "zh-TW": "11 月 7 日 16:00"
   },
-  "참치학교 · 행사 가격": {
+  "참치학교 · 이벤트 가격": {
     "en": "Tuna School · Event Price",
     "ja": "マグロ学校・イベント価格",
     "zh-CN": "金枪鱼学校·活动价格",
@@ -4463,7 +4463,7 @@
     "zh-CN": "计划于 11 月 7 日星期六下午 4 点举行解散演出。",
     "zh-TW": "計劃於 11 月 7 日星期六下午 4 點舉行解散演出。"
   },
-  "11월 14일 추가 일정과 진행 시각은 행사장에 문의해주세요.": {
+  "11월 14일 추가 일정과 진행 시각은 이벤트장에 문의해주세요.": {
     "en": "Please contact the event venue for additional schedule and time on November 14th.",
     "ja": "11月14日の追加スケジュールと進行時間はイベント会場にお問い合わせください。",
     "zh-CN": "请联系活动场地了解 11 月 14 日的其他日程和时间。",
@@ -4793,7 +4793,7 @@
     "zh-CN": "高达 80% 的折扣基于目标产品。它并不同样适用于所有项目。",
     "zh-TW": "高達 80% 的折扣是基於目標產品。它並不同樣適用於所有項目。"
   },
-  "개별 상품 가격·사이즈·색상·재고는 행사장에서 확인하세요.": {
+  "개별 상품 가격·사이즈·색상·재고는 이벤트장에서 확인하세요.": {
     "en": "Check individual product prices, sizes, colors, and inventory at the event venue.",
     "ja": "個別商品価格・サイズ・色・在庫はイベント会場でご確認ください。",
     "zh-CN": "在活动场地查看各个产品的价格、尺寸、颜色和库存。",
@@ -4835,7 +4835,7 @@
     "zh-CN": "访问信息",
     "zh-TW": "存取資訊"
   },
-  "쇼핑몰 1층 크록스 앞 행사장이에요. 메종동부산과 다른 장소입니다.": {
+  "쇼핑몰 1층 크록스 앞 이벤트장이에요. 메종동부산과 다른 장소입니다.": {
     "en": "This is the event venue in front of Crocs on the first floor of the shopping mall. It is a different place from Maison Dongbusan.",
     "ja": "ショッピングモール1階クロックス前のイベント会場です。メジョン東釜山とは違う場所です。",
     "zh-CN": "这是商场一楼Crocs前面的活动场地。这是与 Maison Dongbusan 不同的地方。",
@@ -4847,7 +4847,7 @@
     "zh-CN": "查询的主要号码是商店。请向店家查询快闪摊位的运作及库存情况。",
     "zh-TW": "查詢的主要號碼是商店。請向店家查詢快閃攤位的運作及庫存狀況。"
   },
-  "상품별 행사 가격과 구매금액별 모바일상품권·사은품을 확인하세요.": {
+  "상품별 이벤트 가격과 구매금액별 모바일상품권·사은품을 확인하세요.": {
     "en": "Check event prices for each product and mobile gift certificates and free gifts for each purchase amount.",
     "ja": "商品ごとのイベント価格と購入金額別のモバイル商品券・購入商品を確認してください。",
     "zh-CN": "查看每种产品的活动价格以及每笔购买金额的移动礼券和免费礼品。",
@@ -4877,7 +4877,7 @@
     "zh-CN": "按金额检查条件",
     "zh-TW": "按金額檢查條件"
   },
-  "룸웨어·잡화 행사 가격": {
+  "룸웨어·잡화 이벤트 가격": {
     "en": "Roomwear and miscellaneous goods event price",
     "ja": "ルームウェア・雑貨イベント価格",
     "zh-CN": "家居服及杂货活动价格",
@@ -5003,7 +5003,7 @@
     "zh-CN": "124,000 韩元",
     "zh-TW": "124,000 韓元"
   },
-  "상품별 안내 가격 기준이에요. 옵션별 가격·할인 적용과 재고는 행사장에서 확인해주세요.": {
+  "상품별 안내 가격 기준이에요. 옵션별 가격·할인 적용과 재고는 이벤트장에서 확인해주세요.": {
     "en": "This is the price guide for each product. Please check prices and discounts for each option and availability at the event venue.",
     "ja": "商品別案内価格基準です。オプション別価格・割引適用と在庫はイベント会場でご確認ください。",
     "zh-CN": "这是每种产品的价格指南。请查看活动场地每个选项的价格和折扣以及供应情况。",
@@ -5591,7 +5591,7 @@
     "zh-CN": "QR 体验所需的智能手机/数据环境和外语支持尚未确认。",
     "zh-TW": "QR 體驗所需的智慧型手機/資料環境和外語支援尚未確認。"
   },
-  "서울 잠실의 봄 시즌이나 별도 대관행사 티켓·멤버십 조건과는 달라요.": {
+  "서울 잠실의 봄 시즌이나 별도 대관이벤트 티켓·멤버십 조건과는 달라요.": {
     "en": "It is different from the ticket/membership conditions for the spring season in Jamsil, Seoul or for separately rented events.",
     "ja": "ソウル蚕室の春シーズンや別途の大使館チケット・メンバーシップ条件とは異なります。",
     "zh-CN": "与首尔蚕室春季或单独租赁活动的门票/会员条件不同。",
@@ -6221,7 +6221,7 @@
     "zh-CN": "Hinakuu 弹出窗口",
     "zh-TW": "Hinakuu 彈出視窗"
   },
-  "롯데백화점 부산본점 B1 · 행사장 위치 현장 확인": {
+  "롯데백화점 부산본점 B1 · 이벤트장 위치 현장 확인": {
     "en": "Lotte Department Store Busan Main Branch B1 · On-site confirmation of event venue location",
     "ja": "ロッテ百貨店釜山本店B1・会場の場所の現場確認",
     "zh-CN": "Lotte Department Store Busan Main Branch B1 · On-site confirmation of event venue location",
@@ -6473,13 +6473,13 @@
     "zh-CN": "评论主题标签：#Hinakuu #Hinakuu_in_BUSAN #Hinakuu_withmu_pop-up",
     "zh-TW": "評論主題標籤：#Hinakuu #Hinakuu_in_BUSAN #Hinakuu_withmu_pop-up"
   },
-  "B1 행사장 찾기": {
+  "B1 이벤트장 찾기": {
     "en": "Find B1 event venue",
     "ja": "B1 会場を探す",
     "zh-CN": "查找B1活动场地",
     "zh-TW": "尋找B1活動場地"
   },
-  "포스터는 키네틱 스테이지, 행사 본문은 팬덤스페이스로 안내돼 있어요. 부산본점 B1에서 히나쿠우 팝업의 실제 입구를 직원에게 확인해주세요.": {
+  "포스터는 키네틱 스테이지, 이벤트 본문은 팬덤스페이스로 안내돼 있어요. 부산본점 B1에서 히나쿠우 팝업의 실제 입구를 직원에게 확인해주세요.": {
     "en": "The poster is directed to Kinetic Stage, and the event text is directed to Fandom Space. Please check with the staff at B1 of the Busan main branch for the actual entrance of the Hinakuu pop-up.",
     "ja": "ポスターはキネティックステージ、イベント本文はファンダムスペースで案内されています。釜山本店B1で日向ポップアップの実際の入り口をスタッフに確認してください。",
     "zh-CN": "海报定向至 Kinetic Stage，活动文本定向至 Fandom Space。 Hinakuu快闪店的实际入口请咨询釜山总店B1的工作人员。",
@@ -6497,7 +6497,7 @@
     "zh-CN": "乐天百货光复店 · B1 喷泉区域",
     "zh-TW": "樂天百貨光復店 · B1 噴泉區域"
   },
-  "롯데백화점 광복점 영업시간 기준 · 행사장 세부 운영시간 확인 필요": {
+  "롯데백화점 광복점 영업시간 기준 · 이벤트장 세부 운영시간 확인 필요": {
     "en": "Based on business hours of Lotte Department Store Gwangbok Branch · Check detailed operating hours of the event venue",
     "ja": "ロッテ百貨店光復店営業時間基準・イベント会場詳細営業時間確認が必要",
     "zh-CN": "以乐天百货光复店营业时间为准·查看活动场地详细营业时间",
@@ -6509,7 +6509,7 @@
     "zh-CN": "釜山地铁1号线南浦站10号出口附近·百货商店连接通道",
     "zh-TW": "釜山地鐵1號線南浦站10號出口附近·百貨公司連接通道"
   },
-  "판매전 방문·구매 조건은 행사 운영사에 확인해주세요.": {
+  "판매전 방문·구매 조건은 이벤트 운영사에 확인해주세요.": {
     "en": "Please check with the event management company for visit/purchase conditions before sale.",
     "ja": "販売前訪問・購入条件はイベント運営会社にご確認ください。",
     "zh-CN": "请在销售前向活动管理公司查询参观/购买条件。",
@@ -6521,7 +6521,7 @@
     "zh-CN": "本地甜品及零食产品销售 · 个别折扣率、赠品及优惠券福利在确认前已确认",
     "zh-TW": "本地甜點及零食產品銷售 · 個別折扣率、贈品及優惠券福利在確認前已確認"
   },
-  "브랜드별 메뉴·재고·결제수단은 현장에서 확인하세요. 백화점 행사 공간이어도 해외 카드·알리페이·택스리펀이 자동 보장되지는 않아요.": {
+  "브랜드별 메뉴·재고·결제수단은 현장에서 확인하세요. 백화점 이벤트 공간이어도 해외 카드·알리페이·택스리펀이 자동 보장되지는 않아요.": {
     "en": "Check the menu, inventory, and payment method for each brand on site. Even if it is a department store event space, overseas credit cards, Alipay, and tax refunds are not automatically guaranteed.",
     "ja": "ブランド別メニュー・在庫・決済手段は現場でご確認ください。デパート行事スペースでも海外カード・アリペイ・タックスリファンが自動保証されません。",
     "zh-CN": "检查现场每个品牌的菜单、库存和付款方式。即使是百货公司的活动空间，海外信用卡、支付宝、退税也不能自动保证。",
@@ -6791,7 +6791,7 @@
     "zh-CN": "请在预订阶段检查最终付款金额（包括费用）。由于官方语言版本指南不同，您需要询问学龄前儿童免费入场的标准。",
     "zh-TW": "請在預訂階段檢查最終付款金額（包括費用）。由於官方語言版本指南不同，您需要詢問學齡前兒童免費入場的標準。"
   },
-  "행사별 이용 범위": {
+  "이벤트별 이용 범위": {
     "en": "Scope of use by event",
     "ja": "イベントごとの利用範囲",
     "zh-CN": "事件的使用范围",
@@ -6875,7 +6875,7 @@
     "zh-CN": "Connect Hyundai Busan 是一家带有黑色星期五通知的商店。前往前请先确认限定框内的优惠券使用条件及分店通知。",
     "zh-TW": "Connect Hyundai Busan 是一家有黑色星期五通知的商店。前往前請先確認限定框內的優惠券使用條件及分店通知。"
   },
-  "공식 행사 공지에 11월 1일·7일 A·B 타입 한정 박스 판매 안내": {
+  "공식 이벤트 공지에 11월 1일·7일 A·B 타입 한정 박스 판매 안내": {
     "en": "In the official event notice, it is announced that limited boxes for types A and B will be sold on November 1st and 7th.",
     "ja": "公式イベントお知らせに11月1日・7日A・Bタイプ限定ボックス販売案内",
     "zh-CN": "官方活动预告中宣布，11月1日和7日将发售A型和B型的限量盒子。",
@@ -6899,7 +6899,7 @@
     "zh-CN": "数量有限，售完即止。请咨询店家11月7日是否实际在售或有货，以及优惠券是否可以多次使用。",
     "zh-TW": "數量有限，售完為止。請諮詢店家11月7日是否實際在售或有貨，以及優惠券是否可以多次使用。"
   },
-  "이 매장 행사 안내": {
+  "이 매장 이벤트 안내": {
     "en": "Information on this store’s events",
     "ja": "この店のイベントガイド",
     "zh-CN": "有关该商店活动的信息",
@@ -7127,7 +7127,7 @@
     "zh-CN": "无现金商店·访问前检查付款方式。",
     "zh-TW": "無現金商店·訪問前檢查付款方式。"
   },
-  "등록된 매장 위치입니다. 연말 행사 적용 여부와 혜택은 지점별로 확인해주세요.": {
+  "등록된 매장 위치입니다. 연말 이벤트 적용 여부와 혜택은 지점별로 확인해주세요.": {
     "en": "This is the registered store location. Please check at each branch whether the year-end event applies and benefits.",
     "ja": "登録された店舗の場所です。年末イベントの適用可否と特典は支店別にご確認ください。",
     "zh-CN": "这是注册的商店位置。请到各分店确认年终活动是否适用及优惠。",
@@ -7247,7 +7247,7 @@
     "zh-CN": "2026 年黑色星期五/冬季感恩节的官方时间表和福利尚未确定。",
     "zh-TW": "2026 年黑色星期五/冬季感恩節的官方時間表和福利尚未確定。"
   },
-  "이 지점의 행사 참여·대상 상품·재고·쿠폰·사은품은 공식 안내에서 확인해주세요.": {
+  "이 지점의 이벤트 참여·대상 상품·재고·쿠폰·사은품은 공식 안내에서 확인해주세요.": {
     "en": "Please check the official information for this branch’s event participation, eligible products, inventory, coupons, and free gifts.",
     "ja": "この支店のイベント参加・対象商品・在庫・クーポン・謝恩品は公式案内でご確認ください。",
     "zh-CN": "该分店参与活动、符合条件的商品、库存、优惠券、赠品请以官方信息为准。",
@@ -7403,7 +7403,7 @@
     "zh-CN": "釜山海云台区 Centum 南大路 59 · 乐天百货商店 Centum City 店 2 楼",
     "zh-TW": "釜山海雲台區 Centum 南大路 59 · 樂天百貨公司 Centum City 店 2 樓"
   },
-  "11월 6–12일 공식 표시 시간입니다. 공휴일·행사일 운영시간과 휴무는 방문 전에 다시 확인해주세요.": {
+  "11월 6–12일 공식 표시 시간입니다. 공휴일·이벤트일 운영시간과 휴무는 방문 전에 다시 확인해주세요.": {
     "en": "Official display times for November 6–12. Please check operating hours and closures on public holidays and event days before visiting.",
     "ja": "11月6～12日の公式表示時間です。祝日・行事日の運営時間と休業は、訪問前に再確認してください。",
     "zh-CN": "官方展示时间为 11 月 6 日至 12 日。请在参观前查看营业时间以及公共假期和活动日的关闭情况。",
@@ -7523,13 +7523,13 @@
     "zh-CN": "釜山镇区",
     "zh-TW": "釜山鎮區"
   },
-  "백화점 건물 기준 위치 · B1 행사장 위치는 본문을 확인하세요.": {
+  "백화점 건물 기준 위치 · B1 이벤트장 위치는 본문을 확인하세요.": {
     "en": "Department store building standard location · B1 Please check the text for the location of the event hall.",
     "ja": "デパートの建物基準位置・B1会場の場所は本文をご確認ください。",
     "zh-CN": "百货大楼标准位置·B1 活动大厅位置请查看文字。",
     "zh-TW": "百貨大樓標準位置·B1 活動大廳位置請查看文字。"
   },
-  "부산광역시 중구 중앙대로 2 · 롯데백화점 광복점 B1 식품행사장 (폴바셋 앞)": {
+  "부산광역시 중구 중앙대로 2 · 롯데백화점 광복점 B1 식품이벤트장 (폴바셋 앞)": {
     "en": "2 Jungang-daero, Jung-gu, Busan · Lotte Department Store Gwangbok Branch B1 Food Event Center (in front of Paul Bassett)",
     "ja": "釜山広域市中区中央大路2・ロッテ百貨店光復店B1食品イベント場（ポールバセット前）",
     "zh-CN": "釜山市中区中央大路2·乐天百货光福店B1美食活动中心（保罗·巴塞特前面）",
@@ -7547,7 +7547,7 @@
     "zh-CN": "釜山广域市釜山镇区伽倻大路 772 号乐天百货店釜山总店 B1",
     "zh-TW": "釜山廣域市釜山鎮區伽倻大路 772 號樂天百貨公司釜山總店 B1"
   },
-  "점포 공식 지도 기준 건물 위치 · 실내 행사장 좌표는 아닙니다.": {
+  "점포 공식 지도 기준 건물 위치 · 실내 이벤트장 좌표는 아닙니다.": {
     "en": "This is not the building location or indoor event venue coordinates based on the store’s official map.",
     "ja": "店舗公式地図基準 建物位置・屋内イベント場座標ではありません。",
     "zh-CN": "这不是基于商店官方地图的建筑位置或室内活动场地坐标。",
@@ -7607,7 +7607,7 @@
     "zh-CN": "釜山市中区中央大路2·乐天百货光复店B1喷泉区",
     "zh-TW": "釜山市中區中央大路2·樂天百貨光復店B1噴泉區"
   },
-  "백화점 건물 기준 위치 · 실내 분수대 행사 부스는 현장 안내 확인": {
+  "백화점 건물 기준 위치 · 실내 분수대 이벤트 부스는 현장 안내 확인": {
     "en": "Location based on the department store building · Check on-site information for indoor fountain event booths",
     "ja": "デパートの建物基準位置・室内噴水のイベントブースは現場案内確認",
     "zh-CN": "以百货大楼为基准 · 查看室内喷泉活动摊位现场信息",
@@ -7781,13 +7781,13 @@
     "zh-CN": "这家商店的特色",
     "zh-TW": "這家商店的特色"
   },
-  "행사 상세 정보를 준비하고 있어요. 현재는 등록된 매장 위치를 안내합니다.": {
+  "이벤트 상세 정보를 준비하고 있어요. 현재는 등록된 매장 위치를 안내합니다.": {
     "en": "We are preparing detailed information for the event. Currently, registered store locations are provided.",
     "ja": "イベントの詳細を準備しています。現在は登録された店舗位置をご案内します。",
     "zh-CN": "我们正在准备该活动的详细信息。目前，已提供注册商店位置。",
     "zh-TW": "我們正在準備活動的詳細資訊。目前，已提供註冊商店位置。"
   },
-  "행사 일러스트\" width=\"1000\" height=\"1000\">": {
+  "이벤트 일러스트\" width=\"1000\" height=\"1000\">": {
     "en": "Event illustration\" width=\"1000\" height=\"1000\">",
     "ja": "イベントイラスト\" width=\"1000\" height=\"1000\">",
     "zh-CN": "活动插图\" width=\"1000\" height=\"1000\">",
@@ -7811,7 +7811,7 @@
     "zh-CN": "公共交通和出口信息尚未确认。",
     "zh-TW": "公共交通和出口資訊尚未確認。"
   },
-  "해당 매장의 행사 일정과 이용 조건은 확인 전입니다.": {
+  "해당 매장의 이벤트 일정과 이용 조건은 확인 전입니다.": {
     "en": "The store's event schedule and terms of use have not been confirmed.",
     "ja": "該当店舗のイベントスケジュールと利用条件は確認前です。",
     "zh-CN": "商店的活动时间表和使用条款尚未确认。",
@@ -7835,7 +7835,7 @@
     "zh-CN": "按住地址进行复制。",
     "zh-TW": "按住位址進行複製。"
   },
-  "행사 안내 준비 중": {
+  "이벤트 안내 준비 중": {
     "en": "Preparing event information",
     "ja": "イベント案内の準備中",
     "zh-CN": "准备事件信息",
@@ -7901,7 +7901,7 @@
     "zh-CN": "计划什么时候来釜山？",
     "zh-TW": "計劃什麼時候來釜山？"
   },
-  "여행 기간에 열리는 행사를 모두 모아드려요.": {
+  "여행 기간에 열리는 이벤트를 모두 모아드려요.": {
     "en": "See events happening during your trip.",
     "ja": "旅行期間中のイベントをまとめてご案内します。",
     "zh-CN": "查看旅行期间举办的活动。",
@@ -7937,31 +7937,31 @@
     "zh-CN": "访问点\">",
     "zh-TW": "訪問點\">"
   },
-  "방문할 행사장 선택": {
+  "방문할 이벤트장 선택": {
     "en": "Select an event venue to visit",
     "ja": "訪問するイベント会場を選択",
     "zh-CN": "选择要参观的活动地点",
     "zh-TW": "選擇要參觀的活動地點"
   },
-  "방문할 행사장": {
+  "방문할 이벤트장": {
     "en": "Venue to visit",
     "ja": "訪問するイベント会場",
     "zh-CN": "参观地点",
     "zh-TW": "參觀地點"
   },
-  "여행 중 열리는 행사": {
+  "여행 중 열리는 이벤트": {
     "en": "Events during your trip",
     "ja": "旅行中のイベント",
     "zh-CN": "旅途中的活动",
     "zh-TW": "旅途中的活動"
   },
-  "개 행사": {
+  "개 이벤트": {
     "en": "events",
     "ja": "件のイベント",
     "zh-CN": "个活动",
     "zh-TW": "個活動"
   },
-  "가고 싶은 행사를 선택하세요. 행사마다 방문 날짜를 정할 수 있어요.": {
+  "가고 싶은 이벤트를 선택하세요. 이벤트마다 방문 날짜를 정할 수 있어요.": {
     "en": "Choose your events and set a visit date for each one.",
     "ja": "行きたいイベントを選び、各イベントの訪問日を設定してください。",
     "zh-CN": "选择想去的活动，并分别设置到访日期。",
@@ -7997,7 +7997,7 @@
     "zh-CN": "请选择访问点。",
     "zh-TW": "請選擇存取點。"
   },
-  "\">행사 자세히 보기 ↗": {
+  "\">이벤트 자세히 보기 ↗": {
     "en": "\">View event details ↗",
     "ja": "\">イベントの詳細を見る↗",
     "zh-CN": "\">查看活动详情 ↗",
@@ -8057,7 +8057,7 @@
     "zh-CN": "Drop Plan地图缩小",
     "zh-TW": "Drop Plan地圖縮小"
   },
-  "같은 장소의 행사": {
+  "같은 장소의 이벤트": {
     "en": "Event at the same location",
     "ja": "同じ場所のイベント",
     "zh-CN": "同一地点的活动",
@@ -8087,7 +8087,7 @@
     "zh-CN": "下订单”",
     "zh-TW": "下訂單”"
   },
-  "행사 고르기": {
+  "이벤트 고르기": {
     "en": "Choose events",
     "ja": "イベントを選ぶ",
     "zh-CN": "选择活动",
@@ -8111,7 +8111,7 @@
     "zh-CN": "添加美食站",
     "zh-TW": "加入美食站"
   },
-  "행사장 근처 맛집을 찾고 있어요": {
+  "이벤트장 근처 맛집을 찾고 있어요": {
     "en": "I'm looking for a restaurant near the event venue.",
     "ja": "イベント会場近くのレストランを探しています。",
     "zh-CN": "我正在寻找活动场地附近的餐厅。",
@@ -8141,7 +8141,7 @@
     "zh-CN": "重新加载 ↻",
     "zh-TW": "重新載入 ↻"
   },
-  "행사장 근처 관광지를 찾고 있어요": {
+  "이벤트장 근처 관광지를 찾고 있어요": {
     "en": "I am looking for a tourist attraction near the event venue.",
     "ja": "イベント会場近くの観光スポットを探しています",
     "zh-CN": "我正在寻找活动地点附近的旅游景点。",
@@ -8171,7 +8171,7 @@
     "zh-CN": "景点",
     "zh-TW": "景點"
   },
-  "행사장 주변 관광지 지도": {
+  "이벤트장 주변 관광지 지도": {
     "en": "Map of tourist attractions around the event venue",
     "ja": "イベント会場周辺の観光地地図",
     "zh-CN": "活动会场周边旅游景点地图",
@@ -8255,7 +8255,7 @@
     "zh-CN": "加载地图失败。请使用列表视图选择一个旅游景点。",
     "zh-TW": "載入地圖失敗。請使用清單視圖選擇一個旅遊景點。"
   },
-  "YOUR DROP · 행사장": {
+  "YOUR DROP · 이벤트장": {
     "en": "YOUR DROP · Venue",
     "ja": "YOUR DROP・イベント会場",
     "zh-CN": "你的掉落 · 地点",
@@ -8303,7 +8303,7 @@
     "zh-CN": "根据登记的正常营业时间。请向商店查询临时关闭和公共假期的信息。",
     "zh-TW": "根據登記的正常營業時間。請向商店查詢臨時關閉和公共假期的資訊。"
   },
-  "행사장 근처에서 더 만나볼 부산의 관광지.": {
+  "이벤트장 근처에서 더 만나볼 부산의 관광지.": {
     "en": "More tourist attractions in Busan that can be seen near the event venue.",
     "ja": "イベント会場の近くで会う釜山の観光地。",
     "zh-CN": "活动会场附近可以看到更多釜山旅游景点。",
@@ -8333,7 +8333,7 @@
     "zh-CN": "阶段\">",
     "zh-TW": "階段\">"
   },
-  "행사장 반경 3km · 가까운 순": {
+  "이벤트장 반경 3km · 가까운 순": {
     "en": "Within 3 km of venues · Nearest first",
     "ja": "会場から3km以内・近い順",
     "zh-CN": "场地周边3公里 · 按距离排序",
@@ -8345,7 +8345,7 @@
     "zh-CN": "加载中",
     "zh-TW": "載入中"
   },
-  "일부 행사장 조회가 지연되어 불러온 결과부터 보여드려요.": {
+  "일부 이벤트장 조회가 지연되어 불러온 결과부터 보여드려요.": {
     "en": "Due to delays in viewing some event venues, we will show you the results first.",
     "ja": "いくつかのイベント会場の照会が遅れて呼び出された結果からお見せします。",
     "zh-CN": "由于查看部分活动场地有延迟，我们将首先向您展示结果。",
@@ -8399,7 +8399,7 @@
     "zh-CN": "✓ 删除计划已保存",
     "zh-TW": "✓ 刪除計劃已儲存"
   },
-  "여행 기간에 열리는 행사가 없어요.": {
+  "여행 기간에 열리는 이벤트가 없어요.": {
     "en": "There are no events held during the trip.",
     "ja": "旅行中に開催されるイベントはありません。",
     "zh-CN": "行程期间没有举办任何活动。",
@@ -8417,7 +8417,7 @@
     "zh-CN": "我们可以先决定旅行行程吗？",
     "zh-TW": "我們可以先決定旅行行程嗎？"
   },
-  "기간을 선택하면 열리는 행사를 모아드려요.": {
+  "기간을 선택하면 열리는 이벤트를 모아드려요.": {
     "en": "We will collect events that will be held when you select a period.",
     "ja": "期間を選択すると、開かれるイベントを集めます。",
     "zh-CN": "我们将收集您选择时间段时将举行的活动。",
@@ -8525,13 +8525,13 @@
     "zh-CN": "游览顺序",
     "zh-TW": "遊覽順序"
   },
-  "· 같은 장소의 행사": {
+  "· 같은 장소의 이벤트": {
     "en": "· Event at the same location",
     "ja": "· 同じ場所のイベント",
     "zh-CN": "· 同一地点的活动",
     "zh-TW": "· 同一地點的活動"
   },
-  "행사 목록 닫기": {
+  "이벤트 목록 닫기": {
     "en": "Close event list",
     "ja": "イベントリストを閉じる",
     "zh-CN": "关闭事件列表",
@@ -8549,19 +8549,19 @@
     "zh-CN": "根据旅行期间量身定制的Drop Plan",
     "zh-TW": "根據旅行期間量身定制的Drop Plan"
   },
-  "여행 기간의 전체 행사에서 방문할 행사·지점을 선택합니다.": {
+  "여행 기간의 전체 이벤트에서 방문할 이벤트·지점을 선택합니다.": {
     "en": "Select the event/point to visit from all events during the travel period.",
     "ja": "旅行期間の全イベントで訪問するイベント・支店を選択します。",
     "zh-CN": "从旅行期间的所有活动中选择要参观的活动/地点。",
     "zh-TW": "從旅行期間的所有活動中選擇要參觀的活動/地點。"
   },
-  "방문 일정|도착일·마지막 날|여행 기간과 겹치는 확정 행사 전체 표시": {
+  "방문 일정|도착일·마지막 날|여행 기간과 겹치는 확정 이벤트 전체 표시": {
     "en": "Visit schedule|Arrival date/Last day|Show all confirmed events that overlap with the travel period",
     "ja": "訪問日程|到着日・最終日|旅行期間と重なる確定イベント全体表示",
     "zh-CN": "访问日程|到达日期/最后一天|显示与旅行期间重叠的所有已确认事件",
     "zh-TW": "訪問行程|到達日期/最後一天|顯示與旅行期間重疊的所有已確認事件"
   },
-  "코스 편집|행사·지점·방문 날짜 선택|저장 없이 선택하고 순서 편집": {
+  "코스 편집|이벤트·지점·방문 날짜 선택|저장 없이 선택하고 순서 편집": {
     "en": "Edit course|Select event/branch/visit date|Select and edit order without saving",
     "ja": "コース編集|イベント・支店・訪問日を選択|保存せずに選択して順序を編集",
     "zh-CN": "编辑课程|选择活动/分支/访问日期|选择并编辑订单而不保存",
@@ -8609,7 +8609,7 @@
     "zh-CN": "地点保存已被禁用。",
     "zh-TW": "地點保存已停用。"
   },
-  "방문할 행사·지점·날짜를 확인해주세요.": {
+  "방문할 이벤트·지점·날짜를 확인해주세요.": {
     "en": "Please check the event/branch/date you wish to visit.",
     "ja": "訪問するイベント、支店、日付を確認してください。",
     "zh-CN": "请检查您想要参观的活动/分支机构/日期。",
@@ -8627,7 +8627,7 @@
     "zh-CN": "行程已保存至“我的”。",
     "zh-TW": "行程已儲存至「我的」。"
   },
-  "선택한 행사의 지점과 방문 날짜를 확인해주세요.": {
+  "선택한 이벤트의 지점과 방문 날짜를 확인해주세요.": {
     "en": "Please check the branch and visit date of the selected event.",
     "ja": "選択したイベントの支店と訪問日を確認してください。",
     "zh-CN": "请检查所选活动的分店和参观日期。",
@@ -8657,13 +8657,13 @@
     "zh-CN": "住宿及使用提前预订确认",
     "zh-TW": "住宿及使用提前預訂確認"
   },
-  "행사 일정 확인 필요": {
+  "이벤트 일정 확인 필요": {
     "en": "Need to check event schedule",
     "ja": "イベントスケジュールの確認が必要",
     "zh-CN": "需要检查活动日程",
     "zh-TW": "需要檢查活動行程"
   },
-  "행사 시작 전": {
+  "이벤트 시작 전": {
     "en": "Before the event starts",
     "ja": "イベントの開始前",
     "zh-CN": "活动开始前",
@@ -8675,13 +8675,13 @@
     "zh-CN": "特定日期休息",
     "zh-TW": "特定日期休息"
   },
-  "지점 행사 참여 확인 필요": {
+  "지점 이벤트 참여 확인 필요": {
     "en": "Requires confirmation of participation in branch events",
     "ja": "支店イベント参加確認が必要",
     "zh-CN": "需要确认参加分支活动",
     "zh-TW": "需要確認參加分會活動"
   },
-  "행사 기간 내 방문": {
+  "이벤트 기간 내 방문": {
     "en": "Visit during the event period",
     "ja": "イベント期間内訪問",
     "zh-CN": "活动期间访问",
@@ -8693,19 +8693,19 @@
     "zh-CN": "保存 取消",
     "zh-TW": "儲存 取消"
   },
-  "행사 저장": {
+  "이벤트 저장": {
     "en": "Save event",
     "ja": "イベントを保存",
     "zh-CN": "保存事件",
     "zh-TW": "儲存事件"
   },
-  "\" aria-label=\"행사 공유\">": {
+  "\" aria-label=\"이벤트 공유\">": {
     "en": "\" aria-label=\"Share event\">",
     "ja": "\" aria-label=\"イベントの共有\">",
     "zh-CN": "\" aria-label=\"分享活动\">",
     "zh-TW": "\" aria-label=\"分享活動\">"
   },
-  "저장한 행사": {
+  "저장한 이벤트": {
     "en": "Saved events",
     "ja": "保存したイベント",
     "zh-CN": "收藏的活动",
@@ -8717,19 +8717,19 @@
     "zh-CN": "按收藏时间排序",
     "zh-TW": "依收藏時間排序"
   },
-  "저장한 행사로 드롭 플랜 만들기 ↗": {
+  "저장한 이벤트로 드롭 플랜 만들기 ↗": {
     "en": "Create a drop plan with saved events ↗",
     "ja": "保存したイベントでドロッププランを作成する↗",
     "zh-CN": "使用已保存的事件创建删除计划 ↗",
     "zh-TW": "使用已儲存的事件建立刪除計畫 ↗"
   },
-  "저장한 행사를 불러오지 못했어요.": {
+  "저장한 이벤트를 불러오지 못했어요.": {
     "en": "Failed to load the saved event.",
     "ja": "保存したイベントを読み込めませんでした。",
     "zh-CN": "无法加载已保存的事件。",
     "zh-TW": "無法載入已儲存的事件。"
   },
-  "저장한 행사를 불러오는 중이에요.": {
+  "저장한 이벤트를 불러오는 중이에요.": {
     "en": "Loading the saved event.",
     "ja": "保存したイベントを呼び出しています。",
     "zh-CN": "正在加载已保存的事件。",
@@ -8741,49 +8741,49 @@
     "zh-CN": "重新加载",
     "zh-TW": "重新載入"
   },
-  "행사 배너\" width=\"1000\" height=\"1000\">": {
+  "이벤트 배너\" width=\"1000\" height=\"1000\">": {
     "en": "Event Banner\" width=\"1000\" height=\"1000\">",
     "ja": "イベントバナー\" width=\"1000\" height=\"1000\">",
     "zh-CN": "活动横幅\" width=\"1000\" height=\"1000\">",
     "zh-TW": "活動橫幅\" width=\"1000\" height=\"1000\">"
   },
-  "행사 자세히 보기 ↗": {
+  "이벤트 자세히 보기 ↗": {
     "en": "View event details ↗",
     "ja": "イベントの詳細を見る↗",
     "zh-CN": "查看活动详情 ↗",
     "zh-TW": "查看活動詳情 ↗"
   },
-  "아직 저장한 행사가 없어요.": {
+  "아직 저장한 이벤트가 없어요.": {
     "en": "There are no events saved yet.",
     "ja": "まだ保存したイベントはありません。",
     "zh-CN": "尚未保存任何事件。",
     "zh-TW": "尚未儲存任何事件。"
   },
-  "행사 정보의 하트를 눌러 모아보세요.": {
+  "이벤트 정보의 하트를 눌러 모아보세요.": {
     "en": "Click the heart on the event information to collect it.",
     "ja": "イベント情報のハートをタップして収集します。",
     "zh-CN": "点击活动信息上的心形即可收集。",
     "zh-TW": "點選活動資訊上的心形即可收集。"
   },
-  "행사 둘러보기 ↗": {
+  "이벤트 둘러보기 ↗": {
     "en": "View event ↗",
     "ja": "イベントのツアー ↗",
     "zh-CN": "查看活动 ↗",
     "zh-TW": "查看活動 ↗"
   },
-  "저장한 행사를 다시 만나기": {
+  "저장한 이벤트를 다시 만나기": {
     "en": "Revisit saved events",
     "ja": "保存したイベントに再会する",
     "zh-CN": "重新访问已保存的事件",
     "zh-TW": "重新造訪已儲存的事件"
   },
-  "최근 저장한 행사부터 배너로 표시합니다.": {
+  "최근 저장한 이벤트부터 배너로 표시합니다.": {
     "en": "Displays the most recently saved events as a banner.",
     "ja": "最近保存したイベントからバナーとして表示します。",
     "zh-CN": "将最近保存的事件显示为横幅。",
     "zh-TW": "將最近儲存的事件顯示為橫幅。"
   },
-  "저장 행사|행사별 한 번 저장|다른 지점에서도 동일 행사 저장 상태 공유": {
+  "저장 이벤트|이벤트별 한 번 저장|다른 지점에서도 동일 이벤트 저장 상태 공유": {
     "en": "Save event|Save once for each event|Share the same event save status at other points",
     "ja": "保存イベント|イベントごとに1回保存|他のポイントでも同じイベント保存ステータスを共有する",
     "zh-CN": "保存事件|每个事件保存一次|在其他点共享相同的事件保存状态",
@@ -8801,7 +8801,7 @@
     "zh-CN": "保存数量|服务器聚合|基于浏览器的匿名用户",
     "zh-TW": "保存數量|伺服器聚合|基於瀏覽器的匿名用戶"
   },
-  "행사를 저장했어요": {
+  "이벤트를 저장했어요": {
     "en": "Saved the event",
     "ja": "イベントを保存しました",
     "zh-CN": "已保存活动",
@@ -8825,7 +8825,7 @@
     "zh-CN": "分享链接",
     "zh-TW": "分享連結"
   },
-  "행사 링크를 복사했어요": {
+  "이벤트 링크를 복사했어요": {
     "en": "I copied the event link.",
     "ja": "イベントリンクをコピーしました",
     "zh-CN": "我复制了活动链接。",
@@ -8939,7 +8939,7 @@
     "zh-CN": "半径3公里内没有餐厅",
     "zh-TW": "半徑3公里內沒有餐廳"
   },
-  "이번에는 건너뛰고 행사 중심의 계획을 저장할 수 있어요.": {
+  "이번에는 건너뛰고 이벤트 중심의 계획을 저장할 수 있어요.": {
     "en": "You can skip this time and save your event-focused plans.",
     "ja": "今回はスキップしてイベント主導の計画を保存できます。",
     "zh-CN": "您可以跳过这段时间并保存以活动为中心的计划。",
@@ -8981,7 +8981,7 @@
     "zh-CN": "地图",
     "zh-TW": "地圖"
   },
-  "행사 자세히 보기": {
+  "이벤트 자세히 보기": {
     "en": "Event details",
     "ja": "イベントの詳細",
     "zh-CN": "活动详情",
@@ -9653,13 +9653,13 @@
     "zh-CN": "访问信息",
     "zh-TW": "存取資訊"
   },
-  "위치 / 유형 / 행사 기간": {
+  "위치 / 유형 / 이벤트 기간": {
     "en": "Location / Type / Event Period",
     "ja": "場所/タイプ/イベント期間",
     "zh-CN": "地点/类型/活动期间",
     "zh-TW": "地點/類型/活動期間"
   },
-  "상설 스폿과 기간 한정 행사를 구분": {
+  "상설 스폿과 기간 한정 이벤트를 구분": {
     "en": "Distinguish between permanent spots and limited-time events",
     "ja": "常設スポットと期間限定イベントを区分",
     "zh-CN": "区分永久景点和限时活动",
@@ -9683,7 +9683,7 @@
     "zh-CN": "访问前检查最新运行状态",
     "zh-TW": "訪問前檢查最新運行狀態"
   },
-  "행사 배너": {
+  "이벤트 배너": {
     "en": "Event Banner",
     "ja": "イベントバナー",
     "zh-CN": "活动横幅",
@@ -9731,7 +9731,7 @@
     "zh-CN": "本地导航，带有波动的釜山图标",
     "zh-TW": "本地導航，帶有波動的釜山圖標"
   },
-  "행사 확인": {
+  "이벤트 확인": {
     "en": "Check event",
     "ja": "イベントの確認",
     "zh-CN": "检查事件",
@@ -9743,7 +9743,7 @@
     "zh-CN": "期间/验证状态/来源",
     "zh-TW": "期間/驗證狀態/來源"
   },
-  "미확정 행사 D-day 미표시": {
+  "미확정 이벤트 D-day 미표시": {
     "en": "Unconfirmed event D-day not displayed",
     "ja": "未確認イベントD-day未表示",
     "zh-CN": "未确认的事件 D 日不显示",
@@ -9839,7 +9839,7 @@
     "zh-CN": "2026.11.01 – 11.07 · 韩国时间",
     "zh-TW": "2026.11.01 – 11.07 · 韓國時間"
   },
-  "행사 종료 카운트다운 / 종료 후 상태 변경": {
+  "이벤트 종료 카운트다운 / 종료 후 상태 변경": {
     "en": "Countdown to event end / Status change after end",
     "ja": "イベントの終了カウントダウン/終了後のステータスの変更",
     "zh-CN": "活动结束倒计时/结束后状态更改",
@@ -9971,7 +9971,7 @@
     "zh-CN": "2 列 × 2 行",
     "zh-TW": "2 列 × 2 行"
   },
-  "이미지와 행사명 · 종료일이 가까운 확정 행사 4개": {
+  "이미지와 이벤트명 · 종료일이 가까운 확정 이벤트 4개": {
     "en": "Images and event names · 4 confirmed events with close end dates",
     "ja": "画像とイベント名・終了日が近い確定イベント4個",
     "zh-CN": "图片和活动名称 · 4 个已确认的活动，结束日期已结束",
@@ -9989,31 +9989,31 @@
     "zh-CN": "商店查找器弹出列表的链接",
     "zh-TW": "商店查找器彈出列表的鏈接"
   },
-  "종료일이 가까운 확정 행사 최대 10개": {
+  "종료일이 가까운 확정 이벤트 최대 10개": {
     "en": "Up to 10 confirmed events with close end dates",
     "ja": "終了日が近い確定イベント最大10件",
     "zh-CN": "最多 10 个已确认且结束日期已确定的活动",
     "zh-TW": "最多 10 個已確認且結束日期已確定的活動"
   },
-  "한국 날짜 기준 종료 행사 제외 · 3초마다 전환": {
+  "한국 날짜 기준 종료 이벤트 제외 · 3초마다 전환": {
     "en": "Excludes events ending based on Korean date · Switches every 3 seconds",
     "ja": "韓国日付基準終了イベントを除く・3秒ごとに切り替え",
     "zh-CN": "排除基于韩国日期结束的事件 · 每 3 秒切换一次",
     "zh-TW": "排除基於韓國日期結束的事件 · 每 3 秒切換一次"
   },
-  "행사 목록": {
+  "이벤트 목록": {
     "en": "Event List",
     "ja": "イベントリスト",
     "zh-CN": "事件列表",
     "zh-TW": "事件列表"
   },
-  "썸네일·행사명·기간·저장": {
+  "썸네일·이벤트명·기간·저장": {
     "en": "Thumbnail·Event Name·Period·Save",
     "ja": "サムネイル・イベント名・期間・保存",
     "zh-CN": "缩略图·活动名称·期间·保存",
     "zh-TW": "縮圖·活動名稱·期間·保存"
   },
-  "브랜드별 행사를 묶고 지점별 상세 진입": {
+  "브랜드별 이벤트를 묶고 지점별 상세 진입": {
     "en": "Group events by brand and enter details by branch",
     "ja": "ブランド別のイベントを結び、支店別の詳細エントリー",
     "zh-CN": "按品牌对活动进行分组并按分支机构输入详细信息",
@@ -10049,7 +10049,7 @@
     "zh-CN": "仅显示注册的实际位置",
     "zh-TW": "僅顯示註冊的實際位置"
   },
-  "행사 상세": {
+  "이벤트 상세": {
     "en": "Event details",
     "ja": "イベントの詳細",
     "zh-CN": "活动详情",
@@ -10073,7 +10073,7 @@
     "zh-CN": "抵达日期/最后一天",
     "zh-TW": "抵達日期/最後一天"
   },
-  "여행 기간과 겹치는 확정 행사 전체 표시": {
+  "여행 기간과 겹치는 확정 이벤트 전체 표시": {
     "en": "Show all confirmed events that overlap with travel period",
     "ja": "旅行期間と重なる確定イベント全体を表示",
     "zh-CN": "显示与旅行期间重叠的所有已确认事件",
@@ -10085,7 +10085,7 @@
     "zh-CN": "编辑课程",
     "zh-TW": "編輯課程"
   },
-  "행사·지점·방문 날짜 선택": {
+  "이벤트·지점·방문 날짜 선택": {
     "en": "Select event/branch/visit date",
     "ja": "イベント・支店・訪問日を選択",
     "zh-CN": "选择活动/分支机构/访问日期",
@@ -10115,19 +10115,19 @@
     "zh-CN": "Google 地图路线连接",
     "zh-TW": "Google 地圖路線連接"
   },
-  "저장 행사": {
+  "저장 이벤트": {
     "en": "Save Event",
     "ja": "保存イベント",
     "zh-CN": "保存事件",
     "zh-TW": "儲存事件"
   },
-  "행사별 한 번 저장": {
+  "이벤트별 한 번 저장": {
     "en": "Save once per event",
     "ja": "イベントごとに一度保存",
     "zh-CN": "每个事件保存一次",
     "zh-TW": "每個事件保存一次"
   },
-  "다른 지점에서도 동일 행사 저장 상태 공유": {
+  "다른 지점에서도 동일 이벤트 저장 상태 공유": {
     "en": "Share the same event save status in other branches",
     "ja": "他のポイントでも同じイベントの保存状況を共有",
     "zh-CN": "在其他分支共享相同的事件保存状态",
@@ -10289,7 +10289,7 @@
     "zh-CN": "规划依据和参考资料",
     "zh-TW": "規劃依據與參考資料"
   },
-  "‘국내 대형 쇼핑 행사 사이트 찾기’ 채팅의 부산 여행 전 쇼핑, 태그·쿠폰 모티프, SUIT 폰트, 블랙 바탕의 포인트 컬러를 반영했습니다.": {
+  "‘국내 대형 쇼핑 이벤트 사이트 찾기’ 채팅의 부산 여행 전 쇼핑, 태그·쿠폰 모티프, SUIT 폰트, 블랙 바탕의 포인트 컬러를 반영했습니다.": {
     "en": "Shopping before traveling to Busan, tag/coupon motif, SUIT font, and point color on a black background in the ‘Find a site for domestic large-scale shopping event’ chat were reflected.",
     "ja": "「国内大型ショッピングイベントサイトを探す」チャットの釜山旅行前ショッピング、タグ・クーポンモチーフ、SUITフォント、ブラックベースのポイントカラーを反映しました。",
     "zh-CN": "前往釜山之前的购物、标签/优惠券图案、SUIT字体和黑色背景上的点颜色反映在“寻找国内大型购物活动的网站”聊天中。",
@@ -10301,7 +10301,7 @@
     "zh-CN": "搜索词：优惠券应用 UI UX/黑色星期五贴纸/购物入门。我们参考公共项目描述重新解释了折扣导航和贴纸视觉效果。交通改善是一个未经验证的设计假设。",
     "zh-TW": "搜尋字詞：優惠券應用 UI UX/黑色星期五貼圖/購物入門。我們參考公共項目描述重新解釋了折扣導航和貼紙視覺效果。交通改善是一個未經驗證的設計假設。"
   },
-  "브랜드 행사와 부산 콘텐츠는 공식 출처 기준입니다.": {
+  "브랜드 이벤트와 부산 콘텐츠는 공식 출처 기준입니다.": {
     "en": "Brand events and Busan content are based on official sources.",
     "ja": "ブランドイベントと釜山のコンテンツは公式ソースの基準です。",
     "zh-CN": "品牌活动和釜山内容均基于官方来源。",
@@ -10319,7 +10319,7 @@
     "zh-CN": "根据登记的常规营业时间。临时休息及节假日变动请向餐厅确认。",
     "zh-TW": "依登記的一般營業時間。臨時公休與假日異動請向餐廳確認。"
   },
-  "저장한 행사로 드롭 플랜 만들기": {
+  "저장한 이벤트로 드롭 플랜 만들기": {
     "en": "Build a plan from saved events",
     "ja": "保存したイベントでプランを作る",
     "zh-CN": "用收藏活动规划行程",
@@ -10331,13 +10331,13 @@
     "zh-CN": "预订／销售日期",
     "zh-TW": "預訂／銷售日期"
   },
-  "지점 선택 · 행사 보기": {
+  "지점 선택 · 이벤트 보기": {
     "en": "Choose a location · View event",
     "ja": "店舗を選択・イベントを見る",
     "zh-CN": "选择门店 · 查看活动",
     "zh-TW": "選擇門店 · 查看活動"
   },
-  "행사 정보 보기": {
+  "이벤트 정보 보기": {
     "en": "View event details",
     "ja": "イベントの詳細を見る",
     "zh-CN": "查看活动详情",
@@ -10457,7 +10457,7 @@
     "zh-CN": "确认完整行程",
     "zh-TW": "確認完整行程"
   },
-  "행사·관광지·맛집의 방문 날짜와 순서를 확인해주세요. 같은 날짜 안에서 순서를 바꿀 수 있어요.": {
+  "이벤트·관광지·맛집의 방문 날짜와 순서를 확인해주세요. 같은 날짜 안에서 순서를 바꿀 수 있어요.": {
     "en": "Check the dates and order of your events, sights and food stops. Reorder stops within the same day.",
     "ja": "イベント・観光地・飲食店の訪問日と順番を確認してください。同じ日付内で順番を変更できます。",
     "zh-CN": "请确认活动、景点和餐厅的到访日期与顺序。同一天内可调整顺序。",
@@ -10631,7 +10631,7 @@
     "zh-CN": "心愿单",
     "zh-TW": "收藏清單"
   },
-  "가고 싶은 행사·장소를 모아보세요. 완성한 플랜은 마이에서 관리해요.": {
+  "가고 싶은 이벤트·장소를 모아보세요. 완성한 플랜은 마이에서 관리해요.": {
     "en": "Collect events and places here. Manage completed plans in My page.",
     "ja": "気になるイベント・スポットを保存。完成したプランはマイページで管理できます。",
     "zh-CN": "在此收藏活动与地点，完成的行程请在“我的”管理。",
@@ -10655,7 +10655,7 @@
     "zh-CN": "取消收藏",
     "zh-TW": "取消收藏"
   },
-  "관심 행사·장소 보기 ↗": {
+  "관심 이벤트·장소 보기 ↗": {
     "en": "View wishlist ↗",
     "ja": "お気に入りを見る ↗",
     "zh-CN": "查看心愿单 ↗",
@@ -10715,7 +10715,7 @@
     "zh-CN": "独立收藏夹",
     "zh-TW": "獨立收藏夾"
   },
-  "행사·관광지·맛집": {
+  "이벤트·관광지·맛집": {
     "en": "Events, sights & food",
     "ja": "イベント・観光地・飲食店",
     "zh-CN": "活动、景点与餐厅",
@@ -10949,7 +10949,7 @@
     "zh-CN": "可选",
     "zh-TW": "可選"
   },
-  "방문할 행사를 1곳 이상 선택해주세요.": {
+  "방문할 이벤트를 1곳 이상 선택해주세요.": {
     "en": "Select at least one event to visit.",
     "ja": "訪問するイベントを1件以上選んでください。",
     "zh-CN": "请至少选择一个要到访的活动。",
@@ -10997,13 +10997,13 @@
     "zh-CN": "我的",
     "zh-TW": "我的"
   },
-  "찜한 행사": {
+  "찜한 이벤트": {
     "en": "Saved events",
     "ja": "お気に入りのイベント",
     "zh-CN": "收藏的活动",
     "zh-TW": "收藏的活動"
   },
-  "찜한 행사를 모아보고 다시 찾아보세요.": {
+  "찜한 이벤트를 모아보고 다시 찾아보세요.": {
     "en": "Keep your favorite events here and revisit them anytime.",
     "ja": "お気に入りのイベントをまとめて、いつでも見返せます。",
     "zh-CN": "收藏喜欢的活动，随时回来查看。",
@@ -11015,13 +11015,13 @@
     "zh-CN": "Drop Plan保存在当前浏览器中。",
     "zh-TW": "Drop Plan儲存在目前的瀏覽器中。"
   },
-  "찜한 행사 모아보기": {
+  "찜한 이벤트 모아보기": {
     "en": "View saved events",
     "ja": "お気に入りのイベントを見る",
     "zh-CN": "查看收藏活动",
     "zh-TW": "查看收藏活動"
   },
-  "하트로 찜한 행사만 표시합니다. 저장한 드롭 플랜은 마이페이지에서 관리합니다.": {
+  "하트로 찜한 이벤트만 표시합니다. 저장한 드롭 플랜은 마이페이지에서 관리합니다.": {
     "en": "Only events saved with a heart appear here. Manage saved Drop Plans in My page.",
     "ja": "ハートでお気に入りにしたイベントを表示します。保存したDrop Planはマイページで管理します。",
     "zh-CN": "这里只显示点心形收藏的活动，已保存的Drop Plan在“我的”中管理。",
@@ -11033,7 +11033,7 @@
     "zh-CN": "不同门店共享同一收藏状态",
     "zh-TW": "不同門店共用同一收藏狀態"
   },
-  "최근 찜한 행사부터 표시": {
+  "최근 찜한 이벤트부터 표시": {
     "en": "Most recently saved events first",
     "ja": "最近お気に入りにしたイベントから表示",
     "zh-CN": "最近收藏的活动优先",
@@ -11063,25 +11063,25 @@
     "zh-CN": "与已完成的Drop Plan分开管理",
     "zh-TW": "與已完成的Drop Plan分開管理"
   },
-  "행사마다 종료일이 달라요. 각 행사의 기간을 확인하고 방문해주세요.": {
+  "이벤트마다 종료일이 달라요. 각 이벤트의 기간을 확인하고 방문해주세요.": {
     "en": "Events end on different dates. Check each event’s dates before visiting.",
     "ja": "イベントごとに終了日が異なります。各イベントの開催期間を確認してお出かけください。",
     "zh-CN": "各活动结束日期不同，请确认每个活动的日期后再前往。",
     "zh-TW": "各活動結束日期不同，請確認每個活動的日期後再前往。"
   },
-  "행사장별 플랜 확인": {
+  "이벤트장별 플랜 확인": {
     "en": "Review venue groups",
     "ja": "会場ごとのプラン確認",
     "zh-CN": "确认各会场行程",
     "zh-TW": "確認各會場行程"
   },
-  "행사장과 주변 장소를 함께 확인하세요. 방문 날짜는 따로 지정하지 않아요.": {
+  "이벤트장과 주변 장소를 함께 확인하세요. 방문 날짜는 따로 지정하지 않아요.": {
     "en": "Review each venue with its nearby stops. No visit dates are assigned.",
     "ja": "会場と周辺スポットをまとめて確認できます。訪問日は指定しません。",
     "zh-CN": "查看各会场及周边地点，无需指定到访日期。",
     "zh-TW": "查看各會場及周邊地點，無需指定到訪日期。"
   },
-  "가고 싶은 행사와 방문할 행사장을 선택하세요.": {
+  "가고 싶은 이벤트와 방문할 이벤트장을 선택하세요.": {
     "en": "Choose events and the venues you want to visit.",
     "ja": "行きたいイベントと訪問する会場を選んでください。",
     "zh-CN": "选择想去的活动及会场。",
@@ -11111,13 +11111,13 @@
     "zh-CN": "周边美食",
     "zh-TW": "周邊美食"
   },
-  "이 행사장 주변에서 들를 맛집을 골라보세요.": {
+  "이 이벤트장 주변에서 들를 맛집을 골라보세요.": {
     "en": "Choose places to eat near this venue.",
     "ja": "この会場の近くで立ち寄る飲食店を選びましょう。",
     "zh-CN": "选择此会场附近想去的餐厅。",
     "zh-TW": "選擇此會場附近想去的餐廳。"
   },
-  "행사장 중심 플랜": {
+  "이벤트장 중심 플랜": {
     "en": "Venue group",
     "ja": "会場を中心としたプラン",
     "zh-CN": "会场及周边地点",
@@ -11135,25 +11135,25 @@
     "zh-CN": "尚未添加周边地点。",
     "zh-TW": "尚未加入周邊地點。"
   },
-  "연결선은 행사장별 장소 묶음이며 실제 이동 경로는 길찾기에서 확인해주세요.": {
+  "연결선은 이벤트장별 장소 묶음이며 실제 이동 경로는 길찾기에서 확인해주세요.": {
     "en": "Lines connect stops within each venue group. Use directions for actual routes.",
     "ja": "線は会場ごとのスポットのまとまりを示しています。実際の経路はルート検索で確認してください。",
     "zh-CN": "连线表示各会场周边地点的分组，实际路线请查看导航。",
     "zh-TW": "連線表示各會場周邊地點的分組，實際路線請查看導航。"
   },
-  "행사장별 플랜 지도": {
+  "이벤트장별 플랜 지도": {
     "en": "Venue group map",
     "ja": "会場ごとのプランマップ",
     "zh-CN": "会场分组地图",
     "zh-TW": "會場分組地圖"
   },
-  "행사 선택": {
+  "이벤트 선택": {
     "en": "Choose events",
     "ja": "イベント選択",
     "zh-CN": "选择活动",
     "zh-TW": "選擇活動"
   },
-  "첫 행사장 주변 둘러보기": {
+  "첫 이벤트장 주변 둘러보기": {
     "en": "Explore the first venue",
     "ja": "最初の会場の周辺へ",
     "zh-CN": "探索第一个会场周边",
@@ -11171,13 +11171,13 @@
     "zh-CN": "查看完整行程",
     "zh-TW": "查看完整行程"
   },
-  "다음 행사장 둘러보기": {
+  "다음 이벤트장 둘러보기": {
     "en": "Explore the next venue",
     "ja": "次の会場の周辺へ",
     "zh-CN": "探索下一个会场周边",
     "zh-TW": "探索下一個會場周邊"
   },
-  "방문할 행사와 지점을 확인해주세요.": {
+  "방문할 이벤트와 지점을 확인해주세요.": {
     "en": "Check the events and venues you selected.",
     "ja": "選択したイベントと会場を確認してください。",
     "zh-CN": "请确认所选活动及会场。",
@@ -11207,13 +11207,13 @@
     "zh-CN": "今天暂无可推荐地点",
     "zh-TW": "今天暫無可推薦地點"
   },
-  "행사별 기간과 아래 장소 목록을 확인해주세요.": {
+  "이벤트별 기간과 아래 장소 목록을 확인해주세요.": {
     "en": "Check each event’s dates and the stops below.",
     "ja": "各イベントの期間と以下のスポット一覧を確認してください。",
     "zh-CN": "请查看各活动日期及下方地点列表。",
     "zh-TW": "請查看各活動日期及下方地點列表。"
   },
-  "행사별 종료일을 확인하고 원하는 행사장 묶음부터 방문하세요.": {
+  "이벤트별 종료일을 확인하고 원하는 이벤트장 묶음부터 방문하세요.": {
     "en": "Check end dates and start with the venue group you prefer.",
     "ja": "終了日を確認し、お好きな会場のまとまりから訪問してください。",
     "zh-CN": "确认结束日期，从想去的会场分组开始。",
@@ -11231,7 +11231,7 @@
     "zh-CN": "标记到访完成后会显示下一个地点，也可直接选择下方其他地点。",
     "zh-TW": "標記到訪完成後會顯示下一個地點，也可直接選擇下方其他地點。"
   },
-  "행사 운영시간·예약 조건은 방문 전에 확인해주세요.": {
+  "이벤트 운영시간·예약 조건은 방문 전에 확인해주세요.": {
     "en": "Check event hours and booking conditions before visiting.",
     "ja": "訪問前にイベントの営業時間と予約条件を確認してください。",
     "zh-CN": "前往前请确认活动营业时间及预约条件。",
@@ -11261,7 +11261,7 @@
     "zh-CN": "制定行程前请确认",
     "zh-TW": "制定行程前請確認"
   },
-  "행사마다 종료일이 달라요. 각 행사의 기간을 확인하고 플랜을 만들어주세요.": {
+  "이벤트마다 종료일이 달라요. 각 이벤트의 기간을 확인하고 플랜을 만들어주세요.": {
     "en": "Events end on different dates. Check each event’s dates when making your plan.",
     "ja": "イベントごとに終了日が異なります。各イベントの開催期間を確認してプランを作成してください。",
     "zh-CN": "各活动结束日期不同，请确认各活动日期后制定行程。",
@@ -11387,7 +11387,7 @@
     "zh-CN": "BUSAN DROP使用指南",
     "zh-TW": "BUSAN DROP使用指南"
   },
-  "여행 기간에 열리는 행사를 고르고, 행사장 주변 관광지와 맛집을 묶어 플랜을 만들어보세요.": {
+  "여행 기간에 열리는 이벤트를 고르고, 이벤트장 주변 관광지와 맛집을 묶어 플랜을 만들어보세요.": {
     "en": "Choose events during your trip and group each venue with nearby sights and food.",
     "ja": "旅行期間中のイベントを選び、会場周辺の観光スポットやグルメをまとめてプランを作りましょう。",
     "zh-CN": "选择旅行期间的活动，将各会场与附近景点及美食组合成行程。",
@@ -11399,25 +11399,25 @@
     "zh-CN": "可在我的页面修改或删除已保存的行程。",
     "zh-TW": "可在我的頁面修改或刪除已儲存的行程。"
   },
-  "행사별 기간과 운영시간·예약 조건은 방문 전에 확인해주세요.": {
+  "이벤트별 기간과 운영시간·예약 조건은 방문 전에 확인해주세요.": {
     "en": "Check each event’s dates, hours and booking conditions before visiting.",
     "ja": "訪問前に各イベントの開催期間・営業時間・予約条件を確認してください。",
     "zh-CN": "到访前请确认各活动日期、营业时间及预约条件。",
     "zh-TW": "到訪前請確認各活動日期、營業時間及預約條件。"
   },
-  "행사를 1곳 이상 선택하면 계속할 수 있어요.": {
+  "이벤트를 1곳 이상 선택하면 계속할 수 있어요.": {
     "en": "Choose at least one event to continue.",
     "ja": "イベントを1件以上選ぶと次に進めます。",
     "zh-CN": "选择至少一个活动后即可继续。",
     "zh-TW": "選擇至少一個活動後即可繼續。"
   },
-  "선택한 행사장 주변의 관광지·맛집을 추천해드려요.": {
+  "선택한 이벤트장 주변의 관광지·맛집을 추천해드려요.": {
     "en": "Find sights and food near your selected venues.",
     "ja": "選択した会場周辺の観光スポットやグルメをご紹介します。",
     "zh-CN": "为您推荐所选会场周边的景点及美食。",
     "zh-TW": "為您推薦所選會場周邊的景點及美食。"
   },
-  "선택한 행사의 방문 지점을 확인해주세요.": {
+  "선택한 이벤트의 방문 지점을 확인해주세요.": {
     "en": "Confirm a venue for each selected event.",
     "ja": "選択したイベントの訪問先をご確認ください。",
     "zh-CN": "请确认各所选活动的到访会场。",
@@ -11435,7 +11435,7 @@
     "zh-CN": "在列表中查看 ↗",
     "zh-TW": "在列表中查看 ↗"
   },
-  "행사장별 지도 보기": {
+  "이벤트장별 지도 보기": {
     "en": "View map by venue",
     "ja": "会場別に地図を見る",
     "zh-CN": "按会场查看地图",
@@ -11465,7 +11465,7 @@
     "zh-CN": "美食显示方式",
     "zh-TW": "美食顯示方式"
   },
-  "행사장 주변 맛집 지도": {
+  "이벤트장 주변 맛집 지도": {
     "en": "Restaurants near the venue",
     "ja": "会場周辺のグルメマップ",
     "zh-CN": "会场周边美食地图",
@@ -11477,7 +11477,7 @@
     "zh-CN": "所选餐厅介绍",
     "zh-TW": "所選餐廳介紹"
   },
-  "핀은 장소 종류를 표시해요. 연결선은 같은 행사장 주변의 장소 묶음이에요.": {
+  "핀은 장소 종류를 표시해요. 연결선은 같은 이벤트장 주변의 장소 묶음이에요.": {
     "en": "Pins show place types. Lines group places around the same event venue.",
     "ja": "ピンはスポットの種類、線は同じ会場周辺のまとまりを示します。",
     "zh-CN": "标记表示地点类型，连线表示同一会场周边的地点组合。",
@@ -11525,7 +11525,7 @@
     "zh-CN": "调整游览顺序",
     "zh-TW": "調整遊覽順序"
   },
-  "위·아래 버튼으로 행사장별 방문 순서를 조정하세요.": {
+  "위·아래 버튼으로 이벤트장별 방문 순서를 조정하세요.": {
     "en": "Use the up and down buttons to arrange visits within each venue group.",
     "ja": "上下ボタンで会場ごとの訪問順を調整してください。",
     "zh-CN": "使用上下按钮调整每个会场组合内的游览顺序。",
@@ -11849,7 +11849,7 @@
     "zh-CN": "要删除此地点吗？",
     "zh-TW": "要刪除此地點嗎？"
   },
-  "이 행사와 묶인 관광지·맛집을 플랜에서 삭제해요.": {
+  "이 이벤트와 묶인 관광지·맛집을 플랜에서 삭제해요.": {
     "en": "This removes the event and its nearby sights and restaurants from your plan.",
     "ja": "このイベントと関連する観光地・飲食店をプランから削除します。",
     "zh-CN": "将从行程中删除此活动及其关联的景点和餐厅。",

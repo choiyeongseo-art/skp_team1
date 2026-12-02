@@ -1,0 +1,93 @@
+{
+  "catalog": 69,
+  "details": 69,
+  "venues": 84,
+  "checked": [
+    {
+      "id": "signiel-busan",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ]
+    },
+    {
+      "id": "westin-josun-busan",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "products",
+        "benefits",
+        "trust"
+      ]
+    },
+    {
+      "id": "paradise-christmas-cake-2026-venue",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ]
+    },
+    {
+      "id": "sunny-wool-centum-202611-venue",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "products",
+        "benefits",
+        "trust"
+      ]
+    },
+    {
+      "id": "paradise-daniels-truth-202612-venue",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "content",
+        "benefits",
+        "trust"
+      ]
+    },
+    {
+      "id": "sanabi-aniplus-busan-202611-venue",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ]
+    },
+    {
+      "id": "hyatt-place-yeonsan-cake-202612-venue",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "trust"
+      ]
+    }
+  ],
+  "missing": {}
+}

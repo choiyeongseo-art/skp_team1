@@ -1,0 +1,134 @@
+[
+  {
+    "width": 320,
+    "sections": 10,
+    "programs": 4,
+    "products": 3,
+    "images": [
+      {
+        "src": "assets/banners/home-20261105/aot-busan-official-20261127.jpg",
+        "width": 438,
+        "height": 600
+      },
+      {
+        "src": "assets/events/aot-busan-20261127/press2-2.jpg",
+        "width": 600,
+        "height": 398
+      },
+      {
+        "src": "assets/events/aot-busan-20261127/press2-4.jpg",
+        "width": 469,
+        "height": 600
+      },
+      {
+        "src": "assets/events/aot-busan-20261127/press2-3.jpg",
+        "width": 600,
+        "height": 424
+      },
+      {
+        "src": "assets/events/aot-busan-20261127/busan-2.jpg",
+        "width": 700,
+        "height": 15718
+      },
+      {
+        "src": "assets/events/aot-busan-20261127/nol-2.jpg",
+        "width": 750,
+        "height": 1330
+      }
+    ],
+    "overflow": [],
+    "clientWidth": 318,
+    "scrollWidth": 318,
+    "endedClosed": true,
+    "closure": true,
+    "pageErrors": []
+  },
+  {
+    "width": 390,
+    "sections": 10,
+    "programs": 4,
+    "products": 3,
+    "images": [
+      {
+        "src": "assets/banners/home-20261105/aot-busan-official-20261127.jpg",
+        "width": 438,
+        "height": 600
+      },
+      {
+        "src": "assets/events/aot-busan-20261127/press2-2.jpg",
+        "width": 600,
+        "height": 398
+      },
+      {
+        "src": "assets/events/aot-busan-20261127/press2-4.jpg",
+        "width": 469,
+        "height": 600
+      },
+      {
+        "src": "assets/events/aot-busan-20261127/press2-3.jpg",
+        "width": 600,
+        "height": 424
+      },
+      {
+        "src": "assets/events/aot-busan-20261127/busan-2.jpg",
+        "width": 700,
+        "height": 15718
+      },
+      {
+        "src": "assets/events/aot-busan-20261127/nol-2.jpg",
+        "width": 750,
+        "height": 1330
+      }
+    ],
+    "overflow": [],
+    "clientWidth": 388,
+    "scrollWidth": 388,
+    "endedClosed": true,
+    "closure": true,
+    "pageErrors": []
+  },
+  {
+    "width": 1200,
+    "sections": 10,
+    "programs": 4,
+    "products": 3,
+    "images": [
+      {
+        "src": "assets/banners/home-20261105/aot-busan-official-20261127.jpg",
+        "width": 438,
+        "height": 600
+      },
+      {
+        "src": "assets/events/aot-busan-20261127/press2-2.jpg",
+        "width": 600,
+        "height": 398
+      },
+      {
+        "src": "assets/events/aot-busan-20261127/press2-4.jpg",
+        "width": 469,
+        "height": 600
+      },
+      {
+        "src": "assets/events/aot-busan-20261127/press2-3.jpg",
+        "width": 600,
+        "height": 424
+      },
+      {
+        "src": "assets/events/aot-busan-20261127/busan-2.jpg",
+        "width": 700,
+        "height": 15718
+      },
+      {
+        "src": "assets/events/aot-busan-20261127/nol-2.jpg",
+        "width": 750,
+        "height": 1330
+      }
+    ],
+    "overflow": [],
+    "clientWidth": 428,
+    "scrollWidth": 428,
+    "endedClosed": true,
+    "closure": true,
+    "pageErrors": []
+  }
+]

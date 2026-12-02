@@ -1,0 +1,405 @@
+{
+  "results": [
+    {
+      "language": "ko",
+      "venueId": "bexco-exhibition-center-1",
+      "title": "2026 부산 핸드메이드페어 윈터",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 이벤트 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "bexco-exhibition-center-1-hall-2",
+      "title": "2026 부산국제아동도서전",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 이벤트 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "busan-cinema-center-outdoor",
+      "title": "크리스마스 빌리지 부산 2026",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 티켓 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "f1963-seokcheon-moonlight",
+      "title": "장-미셸 오토니엘 《사랑 안의 미로》",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 이벤트 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "gwangbok-street-dec-2026-venue",
+      "title": "12월 스트릿페스타 앤 발코니뮤직쇼",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "busan-bridge-marathon-2026-venue",
+      "title": "2026 부산브릿지마라톤",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "kpet-busan-dec-2026-venue",
+      "title": "2026 케이펫페어 부산 시즌2",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 예약 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "food-fair-busan-nov-2026-venue",
+      "title": "2026 부산식품박람회 & 유기농·귀농귀촌 박람회",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n부산식품박람회 공식 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "busan-wine-spirits-2026-venue",
+      "title": "2026 부산국제주류&와인박람회",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 예약 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "moca-reading-world-202612-venue",
+      "title": "세상은 어떻게 읽히는가",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 안내 ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "bexco-exhibition-center-1",
+      "title": "2026 Busan Handmade Fair Winter",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial event information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "bexco-exhibition-center-1-hall-2",
+      "title": "2026 Busan International Children's Book Fair",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial event information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "busan-cinema-center-outdoor",
+      "title": "Christmas Village Busan 2026",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial ticket information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "f1963-seokcheon-moonlight",
+      "title": "Jean-Michel Othoniel: Labyrinth of Love",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial event information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "gwangbok-street-dec-2026-venue",
+      "title": "December Street Festa and Balcony Music Show",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "busan-bridge-marathon-2026-venue",
+      "title": "2026 Busan Bridge Marathon",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "kpet-busan-dec-2026-venue",
+      "title": "2026 K-PET FAIR Busan Season 2",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial booking ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "food-fair-busan-nov-2026-venue",
+      "title": "2026 Busan Food Fair & Organic Products and Rural Relocation Fair",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial Busan Food Fair information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "busan-wine-spirits-2026-venue",
+      "title": "2026 Busan International Wines & Spirits Expo",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial booking ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "moca-reading-world-202612-venue",
+      "title": "The Labor of Reading the World",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial information ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "bexco-exhibition-center-1",
+      "title": "2026釜山ハンドメイドフェア 冬",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式イベントガイド ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "bexco-exhibition-center-1-hall-2",
+      "title": "2026釜山国際児童図書展",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式イベントガイド ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "busan-cinema-center-outdoor",
+      "title": "クリスマスビレッジ釜山2026",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式チケット案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "f1963-seokcheon-moonlight",
+      "title": "ジャン＝ミシェル・オトニエル《愛の迷宮》",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式イベントガイド ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "gwangbok-street-dec-2026-venue",
+      "title": "12月ストリートフェスタ＆バルコニーミュージックショー",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "busan-bridge-marathon-2026-venue",
+      "title": "2026釜山ブリッジマラソン",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "kpet-busan-dec-2026-venue",
+      "title": "2026 K-PET FAIR 釜山シーズン2",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式予約 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "food-fair-busan-nov-2026-venue",
+      "title": "2026釜山食品博覧会＆オーガニック・農業就業・農村移住博覧会",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n釜山食品博覧会公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "busan-wine-spirits-2026-venue",
+      "title": "2026釜山国際酒類＆ワイン博覧会",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式予約 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "moca-reading-world-202612-venue",
+      "title": "世界をどう読むのか",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式案内 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "bexco-exhibition-center-1",
+      "title": "2026釜山冬季手工艺博览会",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方活动信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "bexco-exhibition-center-1-hall-2",
+      "title": "2026釜山国际儿童图书展",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方活动信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "busan-cinema-center-outdoor",
+      "title": "2026釜山圣诞村",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方购票信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "f1963-seokcheon-moonlight",
+      "title": "让-米歇尔·奥托尼耶《爱之迷宫》",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方活动信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "gwangbok-street-dec-2026-venue",
+      "title": "12月街头庆典与阳台音乐秀",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "busan-bridge-marathon-2026-venue",
+      "title": "2026釜山跨桥马拉松",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "kpet-busan-dec-2026-venue",
+      "title": "2026 K-PET FAIR 釜山第二季",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方预约 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "food-fair-busan-nov-2026-venue",
+      "title": "2026釜山食品博览会暨有机产品、返乡务农及乡村移居博览会",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n釜山食品博览会官方说明 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "busan-wine-spirits-2026-venue",
+      "title": "2026釜山国际酒类及葡萄酒博览会",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方预约 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "moca-reading-world-202612-venue",
+      "title": "如何阅读世界",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方信息 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "bexco-exhibition-center-1",
+      "title": "2026釜山冬季手工藝博覽會",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方活動訊息 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "bexco-exhibition-center-1-hall-2",
+      "title": "2026釜山國際兒童圖書展",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方活動訊息 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "busan-cinema-center-outdoor",
+      "title": "2026釜山聖誕村",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方購票資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "f1963-seokcheon-moonlight",
+      "title": "尚-米榭・歐托尼耶《愛之迷宮》",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方活動訊息 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "gwangbok-street-dec-2026-venue",
+      "title": "12月街頭慶典與陽臺音樂秀",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "busan-bridge-marathon-2026-venue",
+      "title": "2026釜山跨橋馬拉松",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "kpet-busan-dec-2026-venue",
+      "title": "2026 K-PET FAIR 釜山第二季",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方預約 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "food-fair-busan-nov-2026-venue",
+      "title": "2026釜山食品博覽會暨有機產品、返鄉務農及鄉村移居博覽會",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n釜山食品博覽會官方說明 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "busan-wine-spirits-2026-venue",
+      "title": "2026釜山國際酒類及葡萄酒博覽會",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方預約 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "moca-reading-world-202612-venue",
+      "title": "如何閱讀世界",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方資訊 ↗"
+    }
+  ],
+  "errors": []
+}

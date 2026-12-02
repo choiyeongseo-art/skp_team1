@@ -13,9 +13,20 @@ function initialLanguage(savedLanguage, device = typeof navigator === 'undefined
   }
   return 'en';
 }
+function isNativeLaunch() {
+  return ['ios','android'].includes(window.BUSAN_NATIVE_PLATFORM)||/BusanDropApp/.test(navigator.userAgent||'');
+}
+function showLaunchLanguage() {
+  if(window.BUSAN_RETURNING_VISITOR||state.languageReady||languageOptions.some(option=>option.code===stored.language))return false;
+  if(state.screen==='language'&&state.languageNext==='login')return true;
+  state.pendingLanguage=state.language;
+  state.languageNext='login';
+  nav('language');
+  return true;
+}
 const languageWelcome={ko:['사용할 언어를<br>선택해주세요.','부산 여행, 편한 언어로 시작하세요.','선택한 언어로 시작하기'],ja:['言語を<br>選択してください。','使い慣れた言語で、釜山の旅を。','この言語で始める'],zh:['请选择<br>您的语言。','用熟悉的语言，开启釜山之旅。','以此语言开始'],en:['Your trip.<br>Your language.','Explore Busan in your preferred language.','Continue in English']};
 languageWelcome['zh-TW']=['請選擇<br>您的語言。','用熟悉的語言，開啟釜山之旅。','以此語言開始'];
-function languagePicker(){const lang=state.pendingLanguage||'ko',copy=languageWelcome[lang]||languageWelcome.ko;return `<section class="language-screen"><button class="iconbtn" data-action="back" aria-label="뒤로">${icon('back')}</button><div class="language-intro">${head().match(/<div class="wordmark[\s\S]*?<\/div>/)?.[0]||'BUSAN DROP ↘'}<h2 lang="${lang}">${copy[0]}</h2></div><div class="language-options" role="group" aria-label="Language">${languageOptions.map(l=>`<button data-language-choice="${l.code}" aria-pressed="${lang===l.code}" class="${lang===l.code?'selected':''}"><span><strong lang="${l.code}">${l.native}</strong><small>${l.label}</small></span><span class="language-check" aria-hidden="true">${lang===l.code?'✓':''}</span></button>`).join('')}</div><button class="primary language-enter" data-language-enter="true" lang="${lang}">${copy[2]} ${icon('arrow')}</button></section>`}
+function languagePicker(){const lang=state.pendingLanguage||'ko',copy=languageWelcome[lang]||languageWelcome.ko;return `<section class="language-screen">${state.languageNext==='login'?'':'<button class="language-back" data-action="back">뒤로가기</button>'}<div class="language-intro"><h2 lang="${lang}">${copy[0]}</h2></div><div class="language-options" role="group" aria-label="Language">${languageOptions.map(l=>`<button data-language-choice="${l.code}" aria-pressed="${lang===l.code}" class="${lang===l.code?'selected':''}"><span><strong lang="${l.code}">${l.native}</strong><small>${l.label}</small></span><span class="language-check" aria-hidden="true">${lang===l.code?'✓':''}</span></button>`).join('')}</div><button class="primary language-enter" data-language-enter="true" lang="${lang}">${copy[2]} ${icon('arrow')}</button></section>`}
 /* Translate interface labels; product names and sourced information retain their original wording. */
 const interfaceTranslations=[['드롭 플랜','ドロッププラン','日程计划','Drop Plan'],['나만의 드롭 플랜 만들기','自分だけのドロッププランを作る','创建我的 Drop Plan','Create my Drop Plan'],
 ['부산에 있는 매장 찾기','釜山の店舗を探す','查找釜山门店','Find stores in Busan'],

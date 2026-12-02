@@ -1,0 +1,353 @@
+[
+  {
+    "width": 320,
+    "brand": "리락쿠마·스미코구라시",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 1,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 320,
+    "brand": "몬치치",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 1,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 320,
+    "brand": "와키윌리",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 1,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 320,
+    "brand": "올리브영",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 1,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 320,
+    "brand": "타네무라 아리나 카페",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 1,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 320,
+    "brand": "시그니엘 부산",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 1,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 320,
+    "brand": "산나비 × 애니플러스",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 0,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 320,
+    "brand": "롯데호텔 부산",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 1,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 320,
+    "brand": "해운대 빛축제",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 1,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 390,
+    "brand": "리락쿠마·스미코구라시",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 1,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 390,
+    "brand": "몬치치",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 1,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 390,
+    "brand": "와키윌리",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 1,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 390,
+    "brand": "올리브영",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 1,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 390,
+    "brand": "타네무라 아리나 카페",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 1,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 390,
+    "brand": "시그니엘 부산",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 1,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 390,
+    "brand": "산나비 × 애니플러스",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 0,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 390,
+    "brand": "롯데호텔 부산",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 1,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 390,
+    "brand": "해운대 빛축제",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 1,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 1200,
+    "brand": "리락쿠마·스미코구라시",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 1,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 1200,
+    "brand": "몬치치",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 1,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 1200,
+    "brand": "와키윌리",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 1,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 1200,
+    "brand": "올리브영",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 1,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 1200,
+    "brand": "타네무라 아리나 카페",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 1,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 1200,
+    "brand": "시그니엘 부산",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 1,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 1200,
+    "brand": "산나비 × 애니플러스",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 0,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 1200,
+    "brand": "롯데호텔 부산",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 1,
+    "footerOutsideScroll": true
+  },
+  {
+    "width": 1200,
+    "brand": "해운대 빛축제",
+    "overflow": 0,
+    "headerColors": [
+      "rgb(255, 214, 40)"
+    ],
+    "labelColors": [
+      "rgb(0, 0, 0)"
+    ],
+    "directions": 1,
+    "footerOutsideScroll": true
+  }
+]

@@ -1,0 +1,3267 @@
+[
+  {
+    "source": "이벤트 일러스트",
+    "before": {
+      "en": "Event illustration",
+      "ja": "イベントのイラスト",
+      "zh-CN": "活动插图",
+      "zh-TW": "活動插圖"
+    },
+    "after": {
+      "en": "event illustration",
+      "ja": "イベントのイラスト",
+      "zh-CN": "活动插图",
+      "zh-TW": "活動插圖"
+    }
+  },
+  {
+    "source": "카카오톡 예약하기에서 ‘무기와라 스토어’를 검색하세요.",
+    "before": {
+      "en": "Search for Mugiwara Store in KakaoTalk Reservations.",
+      "ja": "カカオトーク予約で「麦わらストア」を検索してください。",
+      "zh-CN": "请在KakaoTalk预约中搜索“Mugiwara Store”。",
+      "zh-TW": "請在KakaoTalk預約中搜尋「Mugiwara Store」。"
+    },
+    "after": {
+      "en": "Search KakaoTalk Reservations for “무기와라 스토어” (Mugiwara Store).",
+      "ja": "KakaoTalk予約で「무기와라 스토어」（麦わらストア）を検索してください。",
+      "zh-CN": "请在KakaoTalk预约中搜索“무기와라 스토어”（草帽商店）。",
+      "zh-TW": "請在KakaoTalk預約中搜尋「무기와라 스토어」（草帽商店）。"
+    }
+  },
+  {
+    "source": "부산광역시 부산진구 중앙대로702번길 33",
+    "before": {
+      "en": "1st floor, 33, Jungang-daero 702beon-gil, Busanjin-gu, Busan",
+      "ja": "釜山広域市釜山神宮中央大路702番道33・1階",
+      "zh-CN": "釜山广域市釜山镇区中央大路702街33号1楼",
+      "zh-TW": "釜山廣域市釜山鎮區中央大路702街33號1樓"
+    },
+    "after": {
+      "en": "33 Jungang-daero 702beon-gil, Busanjin-gu, Busan",
+      "ja": "釜山広域市釜山鎮区中央大路702番キル33",
+      "zh-CN": "釜山广域市釜山镇区中央大路702号街33号",
+      "zh-TW": "釜山廣域市釜山鎮區中央大路702號街33號"
+    }
+  },
+  {
+    "source": "랑콤",
+    "before": {
+      "en": "Lancôme 2026 Holiday Sets",
+      "ja": "ランコム 2026年ホリデーセット",
+      "zh-CN": "兰蔻2026节日套装",
+      "zh-TW": "蘭蔻2026節日套組"
+    },
+    "after": {
+      "en": "Lancôme",
+      "ja": "ランコム",
+      "zh-CN": "兰蔻",
+      "zh-TW": "蘭蔻"
+    }
+  },
+  {
+    "source": "라부르켓",
+    "before": {
+      "en": "L:A Bruket New Product Launch",
+      "ja": "L:A Bruket 新商品発売",
+      "zh-CN": "L:A Bruket 新品发布",
+      "zh-TW": "L:A Bruket 新品上市"
+    },
+    "after": {
+      "en": "L:A Bruket",
+      "ja": "L:A Bruket",
+      "zh-CN": "L:A Bruket",
+      "zh-TW": "L:A Bruket"
+    }
+  },
+  {
+    "source": "무신사 스탠다드",
+    "before": {
+      "en": "MUSINSA STANDARD Winter Black Friday · Busan details pending",
+      "ja": "MUSINSA STANDARD 冬のブラックフライデー・釜山の詳細は確認中",
+      "zh-CN": "MUSINSA STANDARD 冬季黑色星期五 · 釜山详情待确认",
+      "zh-TW": "MUSINSA STANDARD 冬季黑色星期五 · 釜山詳情待確認"
+    },
+    "after": {
+      "en": "MUSINSA STANDARD",
+      "ja": "MUSINSA STANDARD",
+      "zh-CN": "MUSINSA STANDARD",
+      "zh-TW": "MUSINSA STANDARD"
+    }
+  },
+  {
+    "source": "윈터 샌들",
+    "before": {
+      "en": "Winter Sandals",
+      "ja": "Winter Sandals",
+      "zh-CN": "Winter Sandals",
+      "zh-TW": "Winter Sandals"
+    },
+    "after": {
+      "en": "Winter sandals",
+      "ja": "冬用サンダル",
+      "zh-CN": "冬季凉鞋",
+      "zh-TW": "冬季涼鞋"
+    }
+  },
+  {
+    "source": "유니클로 롯데백화점 서면점",
+    "before": null,
+    "after": {
+      "en": "Uniqlo Lotte Department Store Seomyeon Branch",
+      "ja": "ユニクロロッテ百貨店西面店",
+      "zh-CN": "优衣库乐天百货西面店",
+      "zh-TW": "優衣庫樂天百貨西面店"
+    }
+  },
+  {
+    "source": "부산광역시 부산진구 가야대로 772 롯데백화점 서면점 지하 1F 유니클로",
+    "before": null,
+    "after": {
+      "en": "UNIQLO, Basement 1F, Seomyeon Branch, Lotte Department Store, 772 Gaya-daero, Busanjin-gu, Busan",
+      "ja": "釜山広域市釜山神宮ヶ谷通り772ロッテ百貨店西面店地下1Fユニクロ",
+      "zh-CN": "釜山广域市釜山镇区伽倻大路 772 号乐天百货西面店地下 1 层优衣库",
+      "zh-TW": "釜山廣域市釜山鎮區伽倻大路 772 號樂天百貨西面店地下 1 層優衣庫"
+    }
+  },
+  {
+    "source": "롯데백화점 서면점 방문 안내",
+    "before": null,
+    "after": {
+      "en": "Information on visiting Lotte Department Store Seomyeon branch",
+      "ja": "ロッテ百貨店西面店訪問ガイド",
+      "zh-CN": "乐天百货西面店参观信息",
+      "zh-TW": "樂天百貨西面店參觀訊息"
+    }
+  },
+  {
+    "source": "롯데백화점 서면점은 즉시 환급·사후 면세 모두 이용할 수 없어요.",
+    "before": null,
+    "after": {
+      "en": "Neither immediate nor post-purchase tax refunds are available at Lotte Department Store Seomyeon Branch.",
+      "ja": "ロッテ百貨店西面店は即時・事後の税金還付とも利用できません。",
+      "zh-CN": "乐天百货西面店不提供即时及购物后退税。",
+      "zh-TW": "樂天百貨西面店不提供即時及購物後退稅。"
+    }
+  },
+  {
+    "source": "서면의 삼정타워점과 다른 매장입니다. 면세 쇼핑을 원하면 방문할 지점을 먼저 확인하세요.",
+    "before": null,
+    "after": {
+      "en": "This is a different store from the Samjeong Tower branch in Seomyeon. If you want to shop tax-free, check which branch you plan to visit first.",
+      "ja": "西面のサムジョンタワー店とは異なる店舗です。免税ショッピングをご希望の場合は、まず訪問先を確認してください。",
+      "zh-CN": "这是一家与西面三井塔店不同的商店。如果您想免税购物，请先检查您打算前往哪家分店。",
+      "zh-TW": "這是一家與西面三井塔店不同的商店。如果您想免稅購物，請先檢查您打算前往哪家分店。"
+    }
+  },
+  {
+    "source": "유니클로 롯데백화점 서면점 위치 지도",
+    "before": null,
+    "after": {
+      "en": "Uniqlo Lotte Department Store Seomyeon Branch Location Map",
+      "ja": "ユニクロロッテ百貨店西面店 場所 地図",
+      "zh-CN": "优衣库乐天百货西面店 位置 地图",
+      "zh-TW": "優衣庫樂天百貨西面店 位置 地圖"
+    }
+  },
+  {
+    "source": "유니클로 롯데마트 화명점",
+    "before": null,
+    "after": {
+      "en": "Uniqlo Lotte Mart Hwamyeong Branch",
+      "ja": "ユニクロロッテマートのファミョン店",
+      "zh-CN": "优衣库乐天玛特华明店",
+      "zh-TW": "優衣庫樂天瑪特華明店"
+    }
+  },
+  {
+    "source": "롯데마트 화명점 방문 안내",
+    "before": null,
+    "after": {
+      "en": "Information on visiting Lotte Mart Hwamyeong branch",
+      "ja": "ロッテマートのファミョン店訪問ガイド",
+      "zh-CN": "乐天玛特华明店参观信息",
+      "zh-TW": "樂天瑪特華明店參觀訊息"
+    }
+  },
+  {
+    "source": "유니클로 롯데마트 화명점 위치 지도",
+    "before": null,
+    "after": {
+      "en": "Uniqlo Lotte Mart Hwamyeong Branch Location Map",
+      "ja": "ユニクロロッテマートのファミョン店 場所 地図",
+      "zh-CN": "优衣库乐天玛特华明店 位置 地图",
+      "zh-TW": "優衣庫樂天瑪特華明店 位置 地圖"
+    }
+  },
+  {
+    "source": "유니클로 롯데마트 동래점",
+    "before": null,
+    "after": {
+      "en": "Uniqlo Lotte Mart Dongrae Branch",
+      "ja": "ユニクロロッテマート東莱店",
+      "zh-CN": "优衣库乐天玛特东莱店",
+      "zh-TW": "優衣庫樂天瑪特東萊店"
+    }
+  },
+  {
+    "source": "부산광역시 동래구 중앙대로 1393 롯데마트 동래점",
+    "before": null,
+    "after": {
+      "en": "Lotte Mart Dongrae Branch, 1393 Jungang-daero, Dongnae-gu, Busan",
+      "ja": "釜山広域市東レ区中央大路1393ロッテマート東莱店",
+      "zh-CN": "釜山广域市东莱区中央大路 1393 乐天玛特东莱店",
+      "zh-TW": "釜山廣域市東萊區中央大路 1393 樂天瑪特東萊店"
+    }
+  },
+  {
+    "source": "롯데마트 동래점 방문 안내",
+    "before": null,
+    "after": {
+      "en": "Information on visiting Lotte Mart Dongrae branch",
+      "ja": "ロッテマート東莱店訪問ガイド",
+      "zh-CN": "乐天玛特东莱分店参观信息",
+      "zh-TW": "樂天瑪特東萊分店參觀訊息"
+    }
+  },
+  {
+    "source": "유니클로 롯데마트 동래점 위치 지도",
+    "before": null,
+    "after": {
+      "en": "Uniqlo Lotte Mart Dongrae Branch Location Map",
+      "ja": "ユニクロロッテマート東莱店 場所 地図",
+      "zh-CN": "优衣库乐天玛特东莱店 位置 地图",
+      "zh-TW": "優衣庫樂天瑪特東萊店 位置 地圖"
+    }
+  },
+  {
+    "source": "유니클로 롯데백화점 센텀시티점",
+    "before": null,
+    "after": {
+      "en": "Uniqlo Lotte Department Store Centum City Branch",
+      "ja": "ユニクロロッテ百貨店センタムシティ店",
+      "zh-CN": "优衣库乐天百货 Centum City 店",
+      "zh-TW": "優衣庫樂天百貨 Centum City 店"
+    }
+  },
+  {
+    "source": "부산광역시 해운대구 센텀남대로 59 롯데백화점 센텀시티점 지하 2층",
+    "before": null,
+    "after": {
+      "en": "B2F, Lotte Department Store Centum City Branch, 59 Centumnam-daero, Haeundae-gu, Busan",
+      "ja": "釜山広域市海雲台区センタム南大路59ロッテ百貨店センタムシティ店地下2階",
+      "zh-CN": "釜山海云台区 Centumnam 大路 59 号乐天百货 Centum City 店 B2 楼",
+      "zh-TW": "釜山海雲台區 Centumnam 大路 59 號樂天百貨 Centum City 店 B2 樓"
+    }
+  },
+  {
+    "source": "부산 2호선 센텀시티역 · 지하 2층",
+    "before": null,
+    "after": {
+      "en": "Busan Line 2 Centum City Station · Basement 2",
+      "ja": "釜山2号線センタムシティ駅・地下2階",
+      "zh-CN": "釜山2号线Centum City站·地下2层",
+      "zh-TW": "釜山2號線Centum City站·地下2層"
+    }
+  },
+  {
+    "source": "롯데백화점 센텀시티점 방문 안내",
+    "before": null,
+    "after": {
+      "en": "Information on visiting Lotte Department Store Centum City Branch",
+      "ja": "ロッテ百貨店センタムシティ店訪問ガイド",
+      "zh-CN": "乐天百货 Centum City 店参观信息",
+      "zh-TW": "樂天百貨 Centum City 店參觀訊息"
+    }
+  },
+  {
+    "source": "유니클로 롯데백화점 센텀시티점 위치 지도",
+    "before": null,
+    "after": {
+      "en": "Uniqlo Lotte Department Store Centum City Branch Location Map",
+      "ja": "ユニクロロッテ百貨店センタムシティ店 場所 地図",
+      "zh-CN": "优衣库乐天百货 Centum City 店 位置 地图",
+      "zh-TW": "優衣庫樂天百貨 Centum City 店 位置 地圖"
+    }
+  },
+  {
+    "source": "자라 롯데백화점 센텀시티점",
+    "before": null,
+    "after": {
+      "en": "Zara Lotte Department Store Centum City Branch",
+      "ja": "ザラロッテ百貨店センタムシティ店",
+      "zh-CN": "Zara乐天百货Centum City店",
+      "zh-TW": "Zara樂天百貨Centum City店"
+    }
+  },
+  {
+    "source": "부산광역시 해운대구 센텀남대로 59 · 롯데백화점 센텀시티점 2층",
+    "before": null,
+    "after": {
+      "en": "59 Centum Nam-daero, Haeundae-gu, Busan · 2nd floor, Lotte Department Store Centum City Branch",
+      "ja": "釜山広域市海雲台区センタム南大路59・ロッテ百貨店センタムシティ店2階",
+      "zh-CN": "釜山海云台区 Centum 南大路 59 · 乐天百货商店 Centum City 店 2 楼",
+      "zh-TW": "釜山海雲台區 Centum 南大路 59 · 樂天百貨公司 Centum City 店 2 樓"
+    }
+  },
+  {
+    "source": "자라 롯데백화점 센텀시티점 · 롯데백화점 센텀시티점 2층",
+    "before": null,
+    "after": {
+      "en": "Zara Lotte Department Store Centum City Branch · Lotte Department Store Centum City Branch 2nd floor",
+      "ja": "ザラロッテ百貨店センタムシティ店 · ロッテ百貨店センタムシティ店2階",
+      "zh-CN": "Zara乐天百货Centum City店 · 乐天百货Centum City店2楼",
+      "zh-TW": "Zara樂天百貨Centum City店 · 樂天百貨Centum City店2樓"
+    }
+  },
+  {
+    "source": "센텀시티에서 온 가족 패션 쇼핑",
+    "before": null,
+    "after": {
+      "en": "Family fashion shopping in Centum City",
+      "ja": "センタムシティからの家族のファッションショッピング",
+      "zh-CN": "Centum City 的家庭时尚购物",
+      "zh-TW": "Centum City 的家庭時尚購物"
+    }
+  },
+  {
+    "source": "롯데백화점 센텀시티점 2층",
+    "before": null,
+    "after": {
+      "en": "Lotte Department Store Centum City Branch 2nd floor",
+      "ja": "ロッテ百貨店センタムシティ店2階",
+      "zh-CN": "乐天百货Centum City店2楼",
+      "zh-TW": "樂天百貨Centum City店2樓"
+    }
+  },
+  {
+    "source": "자라 롯데백화점 센텀시티점 위치 지도",
+    "before": null,
+    "after": {
+      "en": "Zara Lotte Department Store Centum City Branch Location Map",
+      "ja": "ザラロッテ百貨店センタムシティ店 場所 地図",
+      "zh-CN": "Zara乐天百货Centum City店 位置 地图",
+      "zh-TW": "Zara樂天百貨Centum City店 位置 地圖"
+    }
+  },
+  {
+    "source": "자라 서면점",
+    "before": null,
+    "after": {
+      "en": "ZARA Seomyeon Branch",
+      "ja": "ZARA西面店",
+      "zh-CN": "ZARA西面店",
+      "zh-TW": "ZARA西面店"
+    }
+  },
+  {
+    "source": "자라 서면점 · 1층",
+    "before": null,
+    "after": {
+      "en": "ZARA Seomyeon · 1F",
+      "ja": "ZARA西面店・1階",
+      "zh-CN": "ZARA西面店·1层",
+      "zh-TW": "ZARA西面店・1樓"
+    }
+  },
+  {
+    "source": "서면에서 여성·남성 컬렉션 둘러보기",
+    "before": null,
+    "after": {
+      "en": "Browse women’s and men’s collections in Seomyeon",
+      "ja": "西面で女性・男性コレクションツアー",
+      "zh-CN": "浏览西面的女装和男装系列",
+      "zh-TW": "瀏覽西面的女裝與男裝系列"
+    }
+  },
+  {
+    "source": "서면 권역 매장",
+    "before": null,
+    "after": {
+      "en": "Stores in Seomyeon area",
+      "ja": "西面圏域の店舗",
+      "zh-CN": "西面地区商店",
+      "zh-TW": "西面地區商店"
+    }
+  },
+  {
+    "source": "자라 서면점 위치 지도",
+    "before": null,
+    "after": {
+      "en": "Map of ZARA Seomyeon Branch",
+      "ja": "ZARA西面店の地図",
+      "zh-CN": "ZARA西面店地图",
+      "zh-TW": "ZARA西面店地圖"
+    }
+  },
+  {
+    "source": "자라 롯데몰 동부산점",
+    "before": null,
+    "after": {
+      "en": "Zara Lotte Mall Dongbusan Branch",
+      "ja": "ZARAロッテモール東釜山店",
+      "zh-CN": "Zara乐天购物中心东部山店",
+      "zh-TW": "Zara樂天購物中心東部山店"
+    }
+  },
+  {
+    "source": "자라 롯데몰 동부산점 위치 지도",
+    "before": null,
+    "after": {
+      "en": "Zara Lotte Mall Dongbusan Branch Location Map",
+      "ja": "ZARAロッテモール東釜山店 場所 地図",
+      "zh-CN": "Zara乐天购物中心东部山店 位置 地图",
+      "zh-TW": "Zara樂天購物中心東部山店 位置 地圖"
+    }
+  },
+  {
+    "source": "서면에서 만나는 포근한 룸웨어. 젤라또 피케의 룸웨어와 잡화, 구매금액별 사은품을 만나보세요.",
+    "before": null,
+    "after": {
+      "en": "Discover cozy roomwear in Seomyeon, with gelato pique clothing, accessories and spending-tier gifts.",
+      "ja": "西面で出会う心地よいルームウェア。ジェラートピケの服・雑貨・購入金額別特典をご覧ください。",
+      "zh-CN": "在西面选购gelato pique舒适家居服、杂货及消费档位赠品。",
+      "zh-TW": "在西面選購gelato pique舒適居家服、雜貨及消費級距贈品。"
+    }
+  },
+  {
+    "source": "지점 참여 확인",
+    "before": null,
+    "after": {
+      "en": "Confirm branch participation",
+      "ja": "店舗の参加状況を確認",
+      "zh-CN": "确认门店是否参与",
+      "zh-TW": "確認門市是否參與"
+    }
+  },
+  {
+    "source": "등록된 매장 위치만으로 연말 이벤트 참여가 확정되는 것은 아닙니다.",
+    "before": null,
+    "after": {
+      "en": "A registered store location does not confirm participation in the year-end event.",
+      "ja": "店舗所在地の登録だけで、年末イベントへの参加が確定するわけではありません。",
+      "zh-CN": "已登记门店位置并不代表该店确认参与年末活动。",
+      "zh-TW": "已登記門市位置並不代表該店確認參與年末活動。"
+    }
+  },
+  {
+    "source": "해외 이용 세부 조건",
+    "before": null,
+    "after": {
+      "en": "Detailed terms for international visitors",
+      "ja": "海外からのお客様向けの詳細条件",
+      "zh-CN": "外国游客详细使用条件",
+      "zh-TW": "外國旅客詳細使用條件"
+    }
+  },
+  {
+    "source": "등록된 매장 위치만으로 블랙프라이데이 참여가 확정되는 것은 아닙니다.",
+    "before": null,
+    "after": {
+      "en": "A registered store location does not confirm Black Friday participation.",
+      "ja": "店舗所在地の登録だけで、ブラックフライデーへの参加が確定するわけではありません。",
+      "zh-CN": "已登记门店位置并不代表该店确认参与黑色星期五活动。",
+      "zh-TW": "已登記門市位置並不代表該店確認參與黑色星期五活動。"
+    }
+  },
+  {
+    "source": "상품별 구매 제한",
+    "before": null,
+    "after": {
+      "en": "Item-specific purchase limits",
+      "ja": "商品別の購入制限",
+      "zh-CN": "各商品限购要求",
+      "zh-TW": "各商品限購要求"
+    }
+  },
+  {
+    "source": "일부 상품은 종류별 1인 2개 구매 제한이 안내되어 있어요.",
+    "before": null,
+    "after": {
+      "en": "Some items are advertised as limited to 2 of each type per person.",
+      "ja": "一部商品は各種1人2点までと案内されています。",
+      "zh-CN": "部分商品公告为每款每人限购2件。",
+      "zh-TW": "部分商品公告為每款每人限購2件。"
+    }
+  },
+  {
+    "source": "신세계백화점 센텀시티 · B2 하이퍼스테이지 · 신세계 센텀시티 B2 하이퍼스테이지",
+    "before": null,
+    "after": {
+      "en": "Shinsegae Centum City · B2 Hyperstage",
+      "ja": "新世界百貨店センタムシティ店・B2ハイパーステージ",
+      "zh-CN": "新世界百货Centum City店·B2 Hyperstage",
+      "zh-TW": "新世界百貨Centum City店・B2 Hyperstage"
+    }
+  },
+  {
+    "source": "조기 소진 가능",
+    "before": null,
+    "after": {
+      "en": "May sell out early",
+      "ja": "早期売切れの場合あり",
+      "zh-CN": "可能提前售罄",
+      "zh-TW": "可能提前售罄"
+    }
+  },
+  {
+    "source": "특수부위와 상품은 당일 준비 수량에 따라 조기 소진될 수 있어요.",
+    "before": null,
+    "after": {
+      "en": "Special cuts and products may sell out early depending on the quantity prepared that day.",
+      "ja": "希少部位や商品は当日の用意数によって早期に売り切れる場合があります。",
+      "zh-CN": "特殊部位及商品可能因当天准备数量有限而提前售罄。",
+      "zh-TW": "特殊部位及商品可能因當天準備數量有限而提前售罄。"
+    }
+  },
+  {
+    "source": "롯데백화점 광복점 B1 식품이벤트장 · 폴바셋 앞 · 롯데백화점 광복점 B1 식품이벤트장 (폴바셋 앞)",
+    "before": null,
+    "after": {
+      "en": "Lotte Department Store Gwangbok Branch B1 food event area, in front of Paul Bassett",
+      "ja": "ロッテ百貨店光復店B1食品イベント会場・ポールバセット前",
+      "zh-CN": "乐天百货光复店B1食品活动区，Paul Bassett前",
+      "zh-TW": "樂天百貨光復店B1食品活動區，Paul Bassett前"
+    }
+  },
+  {
+    "source": "별도 비용 확인",
+    "before": null,
+    "after": {
+      "en": "Check additional charges",
+      "ja": "別途料金を確認",
+      "zh-CN": "确认额外费用",
+      "zh-TW": "確認額外費用"
+    }
+  },
+  {
+    "source": "파크 입장권에 상품·먹거리·유료 기기·빠른 탑승권 비용이 모두 포함되는 것은 아닙니다.",
+    "before": null,
+    "after": {
+      "en": "Park admission does not necessarily include all merchandise, food, paid machine or fast-access pass costs.",
+      "ja": "パーク入場券に商品・飲食・有料機器・優先搭乗券の費用がすべて含まれるわけではありません。",
+      "zh-CN": "乐园门票并不一定包含所有商品、餐饮、付费设备及快速乘坐通行证费用。",
+      "zh-TW": "樂園門票並不一定包含所有商品、餐飲、付費設備及快速乘坐通行證費用。"
+    }
+  },
+  {
+    "source": "찾아가기 상세",
+    "before": null,
+    "after": {
+      "en": "Detailed directions",
+      "ja": "詳しいアクセス",
+      "zh-CN": "详细交通指引",
+      "zh-TW": "詳細交通指引"
+    }
+  },
+  {
+    "source": "기상에 따른 변경",
+    "before": null,
+    "after": {
+      "en": "Weather-related changes",
+      "ja": "天候による変更",
+      "zh-CN": "天气导致的变更",
+      "zh-TW": "天氣導致的變更"
+    }
+  },
+  {
+    "source": "기상·통신 상황에 따라 공연이 취소되거나 지연될 수 있어요.",
+    "before": null,
+    "after": {
+      "en": "Performances may be cancelled or delayed due to weather or communications conditions.",
+      "ja": "天候・通信状況により公演が中止または遅延する場合があります。",
+      "zh-CN": "演出可能因天气或通信情况取消或延迟。",
+      "zh-TW": "演出可能因天氣或通訊情況取消或延遲。"
+    }
+  },
+  {
+    "source": "지스타 BTC · 벡스코 제1전시장 · 벡스코 제1전시장 1~3홀",
+    "before": null,
+    "after": {
+      "en": "G-STAR BTC · BEXCO Exhibition Center 1, Halls 1–3",
+      "ja": "G-STAR BTC・BEXCO第1展示場1–3ホール",
+      "zh-CN": "G-STAR BTC·BEXCO第一展馆1–3号厅",
+      "zh-TW": "G-STAR BTC・BEXCO第一展館1–3號廳"
+    }
+  },
+  {
+    "source": "지스타 BTC · 벡스코 제2전시장 · 벡스코 제2전시장 1층 4홀",
+    "before": null,
+    "after": {
+      "en": "G-STAR BTC · BEXCO Exhibition Center 2, 1F Hall 4",
+      "ja": "G-STAR BTC・BEXCO第2展示場1階4ホール",
+      "zh-CN": "G-STAR BTC·BEXCO第二展馆1层4号厅",
+      "zh-TW": "G-STAR BTC・BEXCO第二展館1樓4號廳"
+    }
+  },
+  {
+    "source": "도시철도 1·2호선 서면역 이용. 매장까지의 도보 시간은 확인 전입니다.",
+    "before": null,
+    "after": {
+      "en": "Take Metro Line 1 or 2 to Seomyeon Station. Walking time to the store is unconfirmed.",
+      "ja": "地下鉄1・2号線西面駅をご利用ください。店舗までの徒歩所要時間は未確認です。",
+      "zh-CN": "乘地铁1或2号线至西面站，到店步行时间未确认。",
+      "zh-TW": "搭地鐵1或2號線至西面站，到店步行時間未確認。"
+    }
+  },
+  {
+    "source": "전포명가떡집 부산본점 팝업",
+    "before": null,
+    "after": {
+      "en": "Jeonpo Myeongga Rice Cake Shop · Busan Main Branch Pop-up",
+      "ja": "田浦ミョンガ餅店・釜山本店ポップアップ",
+      "zh-CN": "田浦Myeongga糕点店·釜山总店快闪",
+      "zh-TW": "田浦Myeongga糕點店・釜山總店快閃"
+    }
+  },
+  {
+    "source": "명가떡집",
+    "before": null,
+    "after": {
+      "en": "Myeongga Rice Cake Shop",
+      "ja": "ミョンガ餅店",
+      "zh-CN": "Myeongga糕点店",
+      "zh-TW": "Myeongga糕點店"
+    }
+  },
+  {
+    "source": "롯데백화점 부산본점",
+    "before": null,
+    "after": {
+      "en": "Lotte Department Store Busan Main Branch",
+      "ja": "ロッテ百貨店釜山本店",
+      "zh-CN": "乐天百货釜山总店",
+      "zh-TW": "樂天百貨釜山總店"
+    }
+  },
+  {
+    "source": "이벤트 층수(B1·B2) 방문 전 확인 필요.",
+    "before": null,
+    "after": {
+      "en": "Confirm the event floor (B1 or B2) before visiting.",
+      "ja": "来場前に開催階（B1・B2）をご確認ください。",
+      "zh-CN": "到访前须确认活动楼层为B1还是B2。",
+      "zh-TW": "到訪前須確認活動樓層為B1還是B2。"
+    }
+  },
+  {
+    "source": "앙꼬절편 등 떡을 판매하는 서면 백화점 팝업.",
+    "before": null,
+    "after": {
+      "en": "A department store pop-up in Seomyeon selling Korean rice cakes such as red-bean-filled jeolpyeon.",
+      "ja": "あん入りジョルピョンなどの韓国餅を販売する、西面の百貨店ポップアップです。",
+      "zh-CN": "在西面百货店销售红豆馅切糕等韩式米糕的快闪店。",
+      "zh-TW": "在西面百貨公司販售紅豆餡切糕等韓式米糕的快閃店。"
+    }
+  },
+  {
+    "source": "판매 메뉴",
+    "before": null,
+    "after": {
+      "en": "Menu for sale",
+      "ja": "販売メニュー",
+      "zh-CN": "销售菜单",
+      "zh-TW": "販售菜單"
+    }
+  },
+  {
+    "source": "앙꼬절편",
+    "before": null,
+    "after": {
+      "en": "Red-bean-filled jeolpyeon rice cake",
+      "ja": "あん入りジョルピョン",
+      "zh-CN": "红豆馅切糕",
+      "zh-TW": "紅豆餡切糕"
+    }
+  },
+  {
+    "source": "인절미",
+    "before": null,
+    "after": {
+      "en": "Injeolmi rice cake",
+      "ja": "インジョルミ",
+      "zh-CN": "韩式黄豆粉糯米糕",
+      "zh-TW": "韓式黃豆粉糯米糕"
+    }
+  },
+  {
+    "source": "흑임자",
+    "before": null,
+    "after": {
+      "en": "Black sesame",
+      "ja": "黒ごま",
+      "zh-CN": "黑芝麻",
+      "zh-TW": "黑芝麻"
+    }
+  },
+  {
+    "source": "카스테라",
+    "before": null,
+    "after": {
+      "en": "Castella",
+      "ja": "カステラ",
+      "zh-CN": "卡斯特拉蛋糕",
+      "zh-TW": "卡斯特拉蛋糕"
+    }
+  },
+  {
+    "source": "초코설기 (평일)",
+    "before": null,
+    "after": {
+      "en": "Chocolate seolgi rice cake (weekdays)",
+      "ja": "チョコソルギ（平日）",
+      "zh-CN": "巧克力松糕（工作日）",
+      "zh-TW": "巧克力鬆糕（平日）"
+    }
+  },
+  {
+    "source": "2차 자료 기준. 메뉴·가격·재고는 현장 확인이 필요합니다.",
+    "before": null,
+    "after": {
+      "en": "Based on secondary sources. Confirm the menu, prices and stock at the venue.",
+      "ja": "二次資料に基づきます。メニュー・価格・在庫は現地でご確認ください。",
+      "zh-CN": "依据二手资料，菜单、价格及库存须现场确认。",
+      "zh-TW": "依據二手資料，菜單、價格及庫存須現場確認。"
+    }
+  },
+  {
+    "source": "롯데백화점 부산본점 위치 지도",
+    "before": null,
+    "after": {
+      "en": "Map of Lotte Department Store Busan Main Branch",
+      "ja": "ロッテ百貨店釜山本店の地図",
+      "zh-CN": "乐天百货釜山总店地图",
+      "zh-TW": "樂天百貨釜山總店地圖"
+    }
+  },
+  {
+    "source": "17th OLDGOOD Market × 이유있는 술집",
+    "before": null,
+    "after": {
+      "en": "17th OLDGOOD Market × Iyuitneun Suljip",
+      "ja": "第17回OLDGOOD Market × イユインヌン酒場",
+      "zh-CN": "第17届OLDGOOD Market × Iyuitneun Suljip",
+      "zh-TW": "第17屆OLDGOOD Market × Iyuitneun Suljip"
+    }
+  },
+  {
+    "source": "올드굿마켓",
+    "before": null,
+    "after": {
+      "en": "OLDGOOD Market",
+      "ja": "OLDGOOD Market",
+      "zh-CN": "OLDGOOD Market",
+      "zh-TW": "OLDGOOD Market"
+    }
+  },
+  {
+    "source": "포도 전포점 야외",
+    "before": null,
+    "after": {
+      "en": "Outside PODO Jeonpo",
+      "ja": "PODO田浦店の屋外",
+      "zh-CN": "PODO田浦店户外",
+      "zh-TW": "PODO田浦店戶外"
+    }
+  },
+  {
+    "source": "부산광역시 부산진구 서전로46번길 64",
+    "before": null,
+    "after": {
+      "en": "64 Seojeon-ro 46beon-gil, Busanjin-gu, Busan",
+      "ja": "釜山広域市釜山鎮区西田路46番キル64",
+      "zh-CN": "釜山广域市釜山镇区西田路46号街64号",
+      "zh-TW": "釜山廣域市釜山鎮區西田路46號街64號"
+    }
+  },
+  {
+    "source": "우천 시 운영 변경",
+    "before": null,
+    "after": {
+      "en": "Changes in case of rain",
+      "ja": "雨天時の変更",
+      "zh-CN": "雨天变更安排",
+      "zh-TW": "雨天變更安排"
+    }
+  },
+  {
+    "source": "야외 이벤트로 우천 시 취소되거나 운영이 변경될 수 있습니다.",
+    "before": null,
+    "after": {
+      "en": "This outdoor event may be cancelled or have its operation changed in case of rain.",
+      "ja": "屋外イベントのため、雨天時は中止・運営変更の場合があります。",
+      "zh-CN": "户外活动遇雨可能取消或调整运营安排。",
+      "zh-TW": "戶外活動遇雨可能取消或調整營運安排。"
+    }
+  },
+  {
+    "source": "야외 이벤트. 우천 시 운영 취소·변경 가능. 방문 전 공지 확인.",
+    "before": null,
+    "after": {
+      "en": "Outdoor event. Rain may cause cancellation or operational changes; check announcements before visiting.",
+      "ja": "屋外イベントです。雨天時は中止・運営変更の可能性があるため、来場前に告知をご確認ください。",
+      "zh-CN": "户外活动，雨天可能取消或调整运营，到访前请查看公告。",
+      "zh-TW": "戶外活動，雨天可能取消或調整營運，到訪前請查看公告。"
+    }
+  },
+  {
+    "source": "빈티지 숍과 전통주 셀렉션을 함께 만나는 전포 야외 마켓.",
+    "before": null,
+    "after": {
+      "en": "An outdoor market in Jeonpo featuring vintage shops and a selection of traditional Korean liquors.",
+      "ja": "ヴィンテージショップと韓国伝統酒のセレクションを楽しめる田浦の屋外マーケットです。",
+      "zh-CN": "汇集古着店与韩国传统酒精选的田浦户外市集。",
+      "zh-TW": "匯集古著店與韓國傳統酒精選的田浦戶外市集。"
+    }
+  },
+  {
+    "source": "이유있는 술집 전통주 구매 시 무료 안주 제공.",
+    "before": null,
+    "after": {
+      "en": "Receive a complimentary snack when purchasing traditional Korean liquor from Iyuitneun Suljip.",
+      "ja": "イユインヌン酒場の韓国伝統酒購入で、おつまみを無料提供。",
+      "zh-CN": "购买Iyuitneun Suljip的韩国传统酒可获免费下酒菜。",
+      "zh-TW": "購買Iyuitneun Suljip的韓國傳統酒可獲免費下酒菜。"
+    }
+  },
+  {
+    "source": "최소 금액·대상 술·수량 조건 미확인. 테이블은 만석 시 이용 제한.",
+    "before": null,
+    "after": {
+      "en": "Minimum spend, eligible drinks and quantity limits are unconfirmed. Table access is limited when all seats are occupied.",
+      "ja": "最低購入金額・対象の酒・数量条件は未確認です。満席時はテーブル利用が制限されます。",
+      "zh-CN": "最低消费、适用酒款及数量条件未确认，满座时桌位使用受限。",
+      "zh-TW": "最低消費、適用酒款及數量條件未確認，滿座時桌位使用受限。"
+    }
+  },
+  {
+    "source": "정서불안 김햄찌 부산 POP-UP STORE 〈오늘도 출근햄니데이〉",
+    "before": null,
+    "after": {
+      "en": "Anxious Kim Hamzzi Busan Pop-up Store · “Off to Work Again Today”",
+      "ja": "情緒不安キムハムッチ釜山ポップアップストア「今日も出勤するハム」",
+      "zh-CN": "焦虑金仓鼠釜山快闪店“今天也要上班”",
+      "zh-TW": "焦慮金倉鼠釜山快閃店「今天也要上班」"
+    }
+  },
+  {
+    "source": "정서불안김햄찌",
+    "before": null,
+    "after": {
+      "en": "Anxious Kim Hamzzi",
+      "ja": "情緒不安キムハムッチ",
+      "zh-CN": "焦虑金仓鼠",
+      "zh-TW": "焦慮金倉鼠"
+    }
+  },
+  {
+    "source": "신세계백화점 센텀시티 B1 이벤트홀",
+    "before": null,
+    "after": {
+      "en": "Shinsegae Centum City B1 event hall",
+      "ja": "新世界百貨店センタムシティ店B1イベントホール",
+      "zh-CN": "新世界百货Centum City店B1活动厅",
+      "zh-TW": "新世界百貨Centum City店B1活動廳"
+    }
+  },
+  {
+    "source": "네이버 사전예약 우선 입장.",
+    "before": null,
+    "after": {
+      "en": "Priority admission for advance reservations through Naver.",
+      "ja": "Naver事前予約者が優先入場。",
+      "zh-CN": "Naver提前预约者优先入场。",
+      "zh-TW": "Naver提前預約者優先入場。"
+    }
+  },
+  {
+    "source": "현장 웨이팅 가능 (호출 후 15분 내 입장).",
+    "before": null,
+    "after": {
+      "en": "On-site waiting is available; enter within 15 minutes of being called.",
+      "ja": "現地での待機受付可。呼び出し後15分以内に入場。",
+      "zh-CN": "可现场排队，叫号后15分钟内入场。",
+      "zh-TW": "可現場排隊，叫號後15分鐘內入場。"
+    }
+  },
+  {
+    "source": "1인 1회 예약, 본인 명의 예약, 예약내역·신분증 지참. 14세 미만은 보호자 1인 동반. 퇴장 후 재입장 불가.",
+    "before": null,
+    "after": {
+      "en": "One reservation per person, in your own name. Bring your booking record and ID. Visitors under 14 must be accompanied by 1 guardian. No re-entry after leaving.",
+      "ja": "1人1回、本人名義で予約。予約内容・身分証を持参。14歳未満は保護者1人の同伴が必要です。退場後の再入場不可。",
+      "zh-CN": "每人限预约1次，须用本人姓名预约并携预约记录及身份证件。未满14岁须有1名监护人陪同，离场后不可再次入场。",
+      "zh-TW": "每人限預約1次，須用本人姓名預約並攜預約紀錄及身分證件。未滿14歲須有1名監護人陪同，離場後不可再次入場。"
+    }
+  },
+  {
+    "source": "본인 예약·재입장 제한",
+    "before": null,
+    "after": {
+      "en": "Own-name booking and no re-entry",
+      "ja": "本人名義の予約・再入場制限",
+      "zh-CN": "本人预约及再次入场限制",
+      "zh-TW": "本人預約及再次入場限制"
+    }
+  },
+  {
+    "source": "본인 명의 예약 내역과 신분증을 준비하세요. 14세 미만은 보호자 1인 동반이며, 퇴장 후 재입장은 불가합니다.",
+    "before": null,
+    "after": {
+      "en": "Bring the reservation in your own name and ID. Visitors under 14 must be accompanied by 1 guardian. Re-entry is not allowed after leaving.",
+      "ja": "本人名義の予約内容と身分証をご用意ください。14歳未満は保護者1人の同伴が必要で、退場後の再入場はできません。",
+      "zh-CN": "请准备本人姓名的预约记录及身份证件。未满14岁须有1名监护人陪同，离场后不可再次入场。",
+      "zh-TW": "請準備本人姓名的預約紀錄及身分證件。未滿14歲須有1名監護人陪同，離場後不可再次入場。"
+    }
+  },
+  {
+    "source": "부산 단독 에디션·오피스 굿즈·포토이즘을 만나는 센텀시티 캐릭터 팝업.",
+    "before": null,
+    "after": {
+      "en": "A Centum City character pop-up with Busan-exclusive editions, office merchandise and Photoism.",
+      "ja": "釜山限定エディション、オフィスグッズ、Photoismを楽しめるセンタムシティのキャラクターポップアップです。",
+      "zh-CN": "Centum City角色快闪店，带来釜山限定款、办公周边及Photoism。",
+      "zh-TW": "Centum City角色快閃店，帶來釜山限定款、辦公周邊及Photoism。"
+    }
+  },
+  {
+    "source": "2027 캘린더",
+    "before": null,
+    "after": {
+      "en": "2027 calendar",
+      "ja": "2027年カレンダー",
+      "zh-CN": "2027年日历",
+      "zh-TW": "2027年月曆"
+    }
+  },
+  {
+    "source": "광안리 배경 마우스패드",
+    "before": null,
+    "after": {
+      "en": "Gwangalli-themed mouse pad",
+      "ja": "広安里を背景にしたマウスパッド",
+      "zh-CN": "广安里背景鼠标垫",
+      "zh-TW": "廣安里背景滑鼠墊"
+    }
+  },
+  {
+    "source": "어묵탕 햄찌 젤펜",
+    "before": null,
+    "after": {
+      "en": "Hamzzi fish-cake-soup gel pen",
+      "ja": "おでんスープのハムッチ・ジェルペン",
+      "zh-CN": "鱼饼汤仓鼠中性笔",
+      "zh-TW": "魚板湯倉鼠中性筆"
+    }
+  },
+  {
+    "source": "6,500원",
+    "before": null,
+    "after": {
+      "en": "KRW 6,500",
+      "ja": "6,500ウォン",
+      "zh-CN": "6,500韩元",
+      "zh-TW": "6,500韓元"
+    }
+  },
+  {
+    "source": "부산 익스클루시브 후디",
+    "before": null,
+    "after": {
+      "en": "Busan-exclusive hoodie",
+      "ja": "釜山限定パーカー",
+      "zh-CN": "釜山限定连帽衫",
+      "zh-TW": "釜山限定連帽衫"
+    }
+  },
+  {
+    "source": "58,000원",
+    "before": null,
+    "after": {
+      "en": "KRW 58,000",
+      "ja": "58,000ウォン",
+      "zh-CN": "58,000韩元",
+      "zh-TW": "58,000韓元"
+    }
+  },
+  {
+    "source": "포토이즘 일반",
+    "before": null,
+    "after": {
+      "en": "Photoism standard",
+      "ja": "Photoism通常サイズ",
+      "zh-CN": "Photoism标准版",
+      "zh-TW": "Photoism標準版"
+    }
+  },
+  {
+    "source": "6,000원",
+    "before": null,
+    "after": {
+      "en": "KRW 6,000",
+      "ja": "6,000ウォン",
+      "zh-CN": "6,000韩元",
+      "zh-TW": "6,000韓元"
+    }
+  },
+  {
+    "source": "포토이즘 와이드",
+    "before": null,
+    "after": {
+      "en": "Photoism wide",
+      "ja": "Photoismワイドサイズ",
+      "zh-CN": "Photoism宽版",
+      "zh-TW": "Photoism寬版"
+    }
+  },
+  {
+    "source": "2차 자료 기준 참고 가격. 재고·수량 제한은 현장에서 확인해주세요.",
+    "before": null,
+    "after": {
+      "en": "Reference prices from secondary sources. Confirm stock and quantity limits at the venue.",
+      "ja": "二次資料に基づく参考価格です。在庫・数量制限は現地でご確認ください。",
+      "zh-CN": "依据二手资料的参考价格，库存及限购须现场确认。",
+      "zh-TW": "依據二手資料的參考價格，庫存及限購須現場確認。"
+    }
+  },
+  {
+    "source": "방문 혜택",
+    "before": null,
+    "after": {
+      "en": "Visit benefits",
+      "ja": "来店特典",
+      "zh-CN": "到访特典",
+      "zh-TW": "到訪特典"
+    }
+  },
+  {
+    "source": "사전예약 방문: 김햄찌 L-홀더 (수량 한정, 소진 시 종료). 일반 방문: 책갈피 1인 1회 한정 수량. 3만원 이상 구매: 포토카드 5종 중 랜덤 1종. 17시 이후 SNS 인증: 아크릴 마커·L-홀더·A4 포스터 중 1종 선착순.",
+    "before": null,
+    "after": {
+      "en": "Advance-booking visitors: Kim Hamzzi L-folder (limited stock, while supplies last). General visitors: a bookmark, limited to once per person and subject to stock. Spend KRW 30,000 or more for 1 random photo card from 5 designs. After 17:00, verify an SNS post for 1 first-come gift: an acrylic marker, L-folder or A4 poster.",
+      "ja": "事前予約来店：キムハムッチLホルダー（数量限定、なくなり次第終了）。通常来店：しおりを1人1回、数量限定。30,000ウォン以上購入でフォトカード5種からランダム1枚。17時以降のSNS投稿確認で、アクリルマーカー・Lホルダー・A4ポスターのうち1種を先着順で進呈。",
+      "zh-CN": "提前预约到访：金仓鼠L型文件夹（数量有限，赠完即止）；普通到访：书签每人限领1次，数量有限。消费满30,000韩元随机赠5款照片卡中的1款。17:00后验证社交平台发布内容，可按先到先得获赠亚克力标记牌、L型文件夹或A4海报中的1款。",
+      "zh-TW": "提前預約到訪：金倉鼠L型資料夾（數量有限，贈完即止）；一般到訪：書籤每人限領1次，數量有限。消費滿30,000韓元隨機贈5款照片卡中的1款。17:00後驗證社群平台發布內容，可按先到先得獲贈壓克力標記牌、L型資料夾或A4海報中的1款。"
+    }
+  },
+  {
+    "source": "· 수량 소진 시 조기 종료. 조건 상세는 공식 안내 확인.",
+    "before": null,
+    "after": {
+      "en": "· Offers may end early when stock runs out. Check official information for detailed conditions.",
+      "ja": "・数量がなくなり次第、早期終了します。詳しい条件は公式案内をご確認ください。",
+      "zh-CN": "· 数量用完即提前结束，具体条件请查看官方说明。",
+      "zh-TW": "・數量用完即提前結束，具體條件請查看官方說明。"
+    }
+  },
+  {
+    "source": "신세계백화점 센텀시티 B1 이벤트홀 위치 지도",
+    "before": null,
+    "after": {
+      "en": "Map of Shinsegae Centum City B1 event hall",
+      "ja": "新世界百貨店センタムシティ店B1イベントホールの地図",
+      "zh-CN": "新世界百货Centum City店B1活动厅地图",
+      "zh-TW": "新世界百貨Centum City店B1活動廳地圖"
+    }
+  },
+  {
+    "source": "쿠폰 발급·본인인증·최소 구매금액·중복 사용 조건은 공식 안내에서 확인해주세요.",
+    "before": null,
+    "after": {
+      "en": "Check official terms for coupon issuance, identity verification, minimum spend and combining coupons.",
+      "ja": "クーポン発行・本人認証・最低購入金額・併用条件は公式案内をご確認ください。",
+      "zh-CN": "优惠券发放、身份验证、最低消费及叠加使用条件请查看官方说明。",
+      "zh-TW": "優惠券發放、身分驗證、最低消費及疊加使用條件請查看官方說明。"
+    }
+  },
+  {
+    "source": "커넥트현대 부산의 블랙프라이데이 공지가 있는 입점 매장입니다. 한정 박스와 지점 공지의 쿠폰 조건을 확인하고 방문해보세요.",
+    "before": null,
+    "after": {
+      "en": "This tenant store has a Black Friday announcement from Connect Hyundai Busan. Check the limited-edition boxes and the branch’s coupon terms before visiting.",
+      "ja": "コネクト現代釜山でブラックフライデーの告知がある入居店舗です。限定ボックスと店舗告知のクーポン条件をご確認ください。",
+      "zh-CN": "这是Connect Hyundai釜山公布黑五活动的入驻门店。到访前请确认限量礼盒及门店公告中的优惠券条件。",
+      "zh-TW": "這是Connect Hyundai釜山公布黑五活動的進駐門市。到訪前請確認限量禮盒及門市公告中的優惠券條件。"
+    }
+  },
+  {
+    "source": "한정 수량으로 소진 시 종료됩니다. 11월 7일 실제 판매·입고 여부와 쿠폰 중복 사용 여부는 매장에 확인해주세요.",
+    "before": null,
+    "after": {
+      "en": "Limited quantities; sales end when stock runs out. Ask the store about actual sales or arrivals on 11/7 and whether coupons can be combined.",
+      "ja": "数量限定で、なくなり次第終了。11月7日の実際の販売・入荷状況とクーポン併用可否は店舗へご確認ください。",
+      "zh-CN": "数量有限，售罄即止。11月7日实际销售、到货及优惠券能否叠加须向门店确认。",
+      "zh-TW": "數量有限，售罄即止。11月7日實際銷售、到貨及優惠券能否疊加須向門市確認。"
+    }
+  },
+  {
+    "source": "선착순 랜덤 쿠폰: 매일 00시·18시, 계정당 하루 한 번 발급, 발급 당일 사용. 50,000원 이상 구매 시 3,000원·5,000원·7,000원·10,000원 중 할인. 추가 쿠폰: 공지상 일반·건강식품 20,000원 이상 구매 시 5,000원 할인. 앱에서 기간 내 1회 발급.",
+    "before": null,
+    "after": {
+      "en": "First-come random coupons are released daily at 00:00 and 18:00, limited to 1 issuance per account per day and valid that day only. Spend KRW 50,000 or more for one of KRW 3,000/5,000/7,000/10,000 off. Additional coupon: the announcement lists KRW 5,000 off general or health-food purchases of KRW 20,000 or more, issued once in the app during the event.",
+      "ja": "先着ランダムクーポンは毎日00:00・18:00に配布。1アカウント1日1回、発行当日のみ有効です。50,000ウォン以上で3,000・5,000・7,000・10,000ウォンのいずれかを割引。追加クーポンは、一般・健康食品20,000ウォン以上で5,000ウォン引きとの告知で、期間中アプリで1回発行です。",
+      "zh-CN": "先到先得随机券每日00:00及18:00开放，每账户每天限领1次，仅领取当天有效。满50,000韩元可减3,000、5,000、7,000或10,000韩元中的一种金额。附加券公告为普通或保健食品满20,000韩元减5,000韩元，活动期间在App限领1次。",
+      "zh-TW": "先到先得隨機券每日00:00及18:00開放，每帳戶每天限領1次，僅領取當天有效。滿50,000韓元可減3,000、5,000、7,000或10,000韓元中的一種金額。附加券公告為一般或保健食品滿20,000韓元減5,000韓元，活動期間在App限領1次。"
+    }
+  },
+  {
+    "source": "· 판매일 11월 1일·7일. A·B 각 1인 1개, 다른 타입 교차 구매 가능. 동일 타입 2회 구매 불가. 한정 수량·소진 시 종료.",
+    "before": null,
+    "after": {
+      "en": "· Sales on 11/1 and 11/7. Limit 1 of type A and 1 of type B per person; buying both types is allowed, but buying the same type twice is not. Limited stock; ends when sold out.",
+      "ja": "・販売日は11月1日・7日。A・B各1人1個で、異なるタイプの購入可。同一タイプの2回購入不可。数量限定、なくなり次第終了。",
+      "zh-CN": "· 销售日为11月1日和7日。A、B每款每人各限1件，可分别购买不同款，不可购买同款2次。数量有限，售罄即止。",
+      "zh-TW": "・銷售日為11月1日和7日。A、B每款每人各限1件，可分別購買不同款，不可購買同款2次。數量有限，售罄即止。"
+    }
+  },
+  {
+    "source": "올블랙 랜덤 쿠폰: 계정당 하루 1회. 매장·온라인 중 한 채널을 선택하며 중복 발급은 불가합니다. 카카오·토스페이 2,000원 할인: 오프라인 머니·포인트 결제 전용. 신용·체크카드 결제는 제외됩니다. 5,000P 추첨: 이벤트 기간 합산 50,000원 이상 구매하고 앱에서 응모. 10,000명 추첨, 11월 27일 지급 예정으로 안내됩니다.",
+    "before": null,
+    "after": {
+      "en": "All Black random coupon: 1 per account per day. Choose in-store or online; duplicate issuance is not allowed. Kakao Pay/Toss Pay KRW 2,000 off applies only to in-store balance or point payments, excluding credit and debit cards. 5,000P draw: spend a combined KRW 50,000 or more during the event and enter in the app. 10,000 winners; points are scheduled for 11/27.",
+      "ja": "オールブラックのランダムクーポンは1アカウント1日1回。店舗かオンラインの一方を選び、重複発行不可。Kakao Pay・Toss Payの2,000ウォン引きは店頭の残高・ポイント決済のみで、クレジット・デビットカードは対象外。5,000P抽選は期間中合計50,000ウォン以上購入しアプリで応募。10,000名、11月27日付与予定です。",
+      "zh-CN": "全黑随机券每账户每天1次，门店或线上选一渠道，不可重复领取。Kakao Pay及Toss Pay减2,000韩元仅适用于门店余额、积分支付，信用卡及借记卡除外。5,000P抽奖须活动期间累计满50,000韩元并在App报名，抽取10,000人，预计11月27日发放积分。",
+      "zh-TW": "全黑隨機券每帳戶每天1次，門市或線上選一管道，不可重複領取。Kakao Pay及Toss Pay減2,000韓元僅適用於門市餘額、點數付款，信用卡及簽帳卡除外。5,000P抽獎須活動期間累計滿50,000韓元並在App報名，抽取10,000人，預計11月27日發放點數。"
+    }
+  },
+  {
+    "source": "· 타입별 1인 1개, 동일 품목 당일 중복 구매 불가. 지점별 수량 상이. 오늘드림·픽업 제외. 개별 구성 제품명·용량은 미공개입니다.",
+    "before": null,
+    "after": {
+      "en": "· Limit 1 per type per person; no repeat purchase of the same item on the same day. Quantities vary by branch. O-neul Dream delivery and pickup are excluded. Individual contents’ product names and sizes are undisclosed.",
+      "ja": "・各タイプ1人1個、同一商品を同日に重複購入不可。数量は店舗ごとに異なります。オヌルドリーム配送・店舗受取は対象外。個別内容品の商品名・容量は非公開です。",
+      "zh-CN": "· 每款每人限1件，同日不可重复购买同款，数量依门店而异。O-neul Dream配送及到店取货除外，具体内含商品名称及容量未公开。",
+      "zh-TW": "・每款每人限1件，同日不可重複購買同款，數量依門市而異。O-neul Dream配送及到店取貨除外，具體內含商品名稱及容量未公開。"
+    }
+  },
+  {
+    "source": "· 포인트는 구매자 전원에게 자동 적립되는 혜택이 아닙니다. 쿠폰 최소금액·만료·중복 사용, 결제 할인 예산과 외국인 참여 자격은 별도 확인이 필요합니다.",
+    "before": null,
+    "after": {
+      "en": "· Points are not automatically awarded to every buyer. Confirm coupon minimum spend, expiry and stacking, payment-discount budgets and international visitor eligibility separately.",
+      "ja": "・すべての購入者にポイントが自動付与される特典ではありません。クーポン最低金額・有効期限・併用、決済割引の予算、外国人の参加資格は別途確認が必要です。",
+      "zh-CN": "· 积分并非所有购买者都会自动获得。优惠券最低消费、有效期及叠加、支付优惠预算与外国人资格须另行确认。",
+      "zh-TW": "・點數並非所有購買者都會自動獲得。優惠券最低消費、有效期及疊加、付款優惠預算與外國人資格須另行確認。"
+    }
+  },
+  {
+    "source": "광안리·밀락더마켓 여행과 함께하는 쇼핑 동선",
+    "before": null,
+    "after": {
+      "en": "A shopping stop alongside a Gwangalli and Millac the Market trip",
+      "ja": "広安里・ミラック・ザ・マーケット観光に合わせたショッピングルート",
+      "zh-CN": "搭配广安里及Millac the Market行程的购物路线",
+      "zh-TW": "搭配廣安里及Millac the Market行程的購物路線"
+    }
+  },
+  {
+    "source": "이벤트 일정 · 혜택",
+    "before": null,
+    "after": {
+      "en": "Event dates and benefits",
+      "ja": "イベント日程・特典",
+      "zh-CN": "活动日期及优惠",
+      "zh-TW": "活動日期及優惠"
+    }
+  },
+  {
+    "source": "유니클로 부산 범일점",
+    "before": null,
+    "after": {
+      "en": "UNIQLO Busan Beomil Branch",
+      "ja": "ユニクロ釜山ポミル店",
+      "zh-CN": "优衣库釜山Beomil店",
+      "zh-TW": "優衣庫釜山Beomil店"
+    }
+  },
+  {
+    "source": "유니클로 부산 범일점 위치 지도",
+    "before": null,
+    "after": {
+      "en": "Map of UNIQLO Busan Beomil Branch",
+      "ja": "ユニクロ釜山ポミル店の地図",
+      "zh-CN": "优衣库釜山Beomil店地图",
+      "zh-TW": "優衣庫釜山Beomil店地圖"
+    }
+  },
+  {
+    "source": "WOMEN · MEN 취급",
+    "before": null,
+    "after": {
+      "en": "Women’s and men’s ranges",
+      "ja": "ウィメンズ・メンズ取扱い",
+      "zh-CN": "销售女装及男装",
+      "zh-TW": "販售女裝及男裝"
+    }
+  },
+  {
+    "source": "즉시 환급·사후 면세 모두 이용 불가",
+    "before": null,
+    "after": {
+      "en": "Neither immediate nor post-purchase tax refunds are available",
+      "ja": "即時・事後の税金還付はいずれも利用不可",
+      "zh-CN": "即时及购物后退税均不可用",
+      "zh-TW": "即時及購物後退稅均不可用"
+    }
+  },
+  {
+    "source": "원래 상태와 모든 라벨을 유지하고 구매한 국가·지역에서 반품해야 해요.",
+    "before": null,
+    "after": {
+      "en": "Keep items in their original condition with every label attached, and return them in the country or region of purchase.",
+      "ja": "元の状態ですべてのラベルを残し、購入した国・地域で返品する必要があります。",
+      "zh-CN": "须保留商品原状及所有标签，并在购买国家或地区退货。",
+      "zh-TW": "須保留商品原狀及所有標籤，並在購買國家或地區退貨。"
+    }
+  },
+  {
+    "source": "온라인 구매 상품은 자라 매장 반품이 가능해요. 자택 수거는 별도 조건과 비용을 확인하세요.",
+    "before": null,
+    "after": {
+      "en": "Online purchases can be returned at ZARA stores. Check separate terms and fees for home collection.",
+      "ja": "オンライン購入品はZARA店舗で返品可能です。自宅集荷の条件・料金は別途ご確認ください。",
+      "zh-CN": "线上购买商品可在ZARA门店退货，上门收件条件及费用须另行确认。",
+      "zh-TW": "線上購買商品可在ZARA門市退貨，上門收件條件及費用須另行確認。"
+    }
+  },
+  {
+    "source": "자라는 공식 도움말에서 할인 코드를 제공하지 않는다고 안내해요. 비공식 쿠폰 코드를 확인 없이 사용하지 마세요.",
+    "before": null,
+    "after": {
+      "en": "ZARA’s official help states that it does not offer discount codes. Verify unofficial coupon codes before use.",
+      "ja": "ZARAの公式ヘルプでは割引コードを提供しないと案内しています。非公式コードは確認せず使用しないでください。",
+      "zh-CN": "ZARA官方帮助称不提供折扣码，请勿未经核实使用非官方优惠码。",
+      "zh-TW": "ZARA官方說明稱不提供折扣碼，請勿未經核實使用非官方優惠碼。"
+    }
+  },
+  {
+    "source": "백화점 영업시간 기준. 팝업 입장 마감 시각은 확인 전입니다.",
+    "before": null,
+    "after": {
+      "en": "Based on department store hours. Last entry for this pop-up is unconfirmed.",
+      "ja": "百貨店の営業時間が基準です。このポップアップの最終入場時刻は未確認です。",
+      "zh-CN": "以百货店营业时间为准，此快闪店最后入场时间未确认。",
+      "zh-TW": "以百貨公司營業時間為準，此快閃店最後入場時間未確認。"
+    }
+  },
+  {
+    "source": "1인 1예약·사전예약자 우선 입장으로 안내되어 있습니다.",
+    "before": null,
+    "after": {
+      "en": "Limit 1 reservation per person; advance-booking visitors receive priority admission.",
+      "ja": "1人1予約で、事前予約者が優先入場と案内されています。",
+      "zh-CN": "每人限预约1次，提前预约者优先入场。",
+      "zh-TW": "每人限預約1次，提前預約者優先入場。"
+    }
+  },
+  {
+    "source": "현장 대기는 잔여 인원이 있을 때만 가능하다는 안내입니다.",
+    "before": null,
+    "after": {
+      "en": "On-site waiting is available only if capacity remains.",
+      "ja": "空き枠がある場合に限り、現地での待機受付が可能との案内です。",
+      "zh-CN": "仅在还有剩余名额时才可现场排队。",
+      "zh-TW": "僅在還有剩餘名額時才可現場排隊。"
+    }
+  },
+  {
+    "source": "구매하면 받을 수 있는 사은품 · 100,000원 이상 구매",
+    "before": null,
+    "after": {
+      "en": "Gift with purchase · Spend KRW 100,000 or more",
+      "ja": "購入特典・100,000ウォン以上購入",
+      "zh-CN": "购物赠品·消费满100,000韩元",
+      "zh-TW": "購物贈品・消費滿100,000韓元"
+    }
+  },
+  {
+    "source": "· 선착순·소진 시 종료. 1일 수량, 현재 잔여 수량, 중복 수령 및 영수증 합산 조건은 확인 전입니다.",
+    "before": null,
+    "after": {
+      "en": "· First come, first served; ends when gifts run out. Daily quantities, current stock, combining gifts and combining receipts are unconfirmed.",
+      "ja": "・先着順、なくなり次第終了。1日の用意数・現在の残数・特典併用・レシート合算条件は未確認です。",
+      "zh-CN": "· 先到先得，赠完即止。每日数量、当前余量、赠品能否叠加及小票能否合并未确认。",
+      "zh-TW": "・先到先得，贈完即止。每日數量、目前餘量、贈品能否疊加及收據能否合併未確認。"
+    }
+  },
+  {
+    "source": "부산광역시 부산진구 가야대로 772 · 롯데백화점 부산본점 B1 키네틱 스테이지",
+    "before": null,
+    "after": {
+      "en": "Lotte Department Store Busan Main Branch B1 Kinetic Stage, 772 Gaya-daero, Busanjin-gu, Busan",
+      "ja": "釜山広域市釜山鎮区伽倻大路772・ロッテ百貨店釜山本店B1キネティックステージ",
+      "zh-CN": "釜山广域市釜山镇区伽倻大路772号·乐天百货釜山总店B1 Kinetic Stage",
+      "zh-TW": "釜山廣域市釜山鎮區伽倻大路772號・樂天百貨釜山總店B1 Kinetic Stage"
+    }
+  },
+  {
+    "source": "이번 팝업은 B1 키네틱 스테이지예요. 7층 상설 매장과 위치가 달라요.",
+    "before": null,
+    "after": {
+      "en": "This pop-up is at B1 Kinetic Stage, separate from the permanent store on 7F.",
+      "ja": "今回のポップアップはB1キネティックステージです。7階の常設店とは場所が異なります。",
+      "zh-CN": "此快闪位于B1 Kinetic Stage，与7层常设店位置不同。",
+      "zh-TW": "此快閃位於B1 Kinetic Stage，與7樓常設店位置不同。"
+    }
+  },
+  {
+    "source": "원이 방문·팬사인회·포토카드·사인품·가챠·구매 사은품 일정과 조건은 확인되지 않았어요.",
+    "before": null,
+    "after": {
+      "en": "WONI’s visit, fan signing, photo cards, signed items, gacha and purchase-gift dates and terms are unconfirmed.",
+      "ja": "WONI（ウォニ）の来店・サイン会・フォトカード・サイン品・ガチャ・購入特典の日程と条件は未確認です。",
+      "zh-CN": "WONI到访、签售会、照片卡、签名品、扭蛋及购物赠品的日期和条件未确认。",
+      "zh-TW": "WONI到訪、簽售會、照片卡、簽名品、扭蛋及購物贈品的日期和條件未確認。"
+    }
+  },
+  {
+    "source": "참다랑어 해체쇼",
+    "before": null,
+    "after": {
+      "en": "Bluefin tuna cutting demonstration",
+      "ja": "クロマグロ解体ショー",
+      "zh-CN": "蓝鳍金枪鱼分切表演",
+      "zh-TW": "黑鮪魚分切表演"
+    }
+  },
+  {
+    "source": "11월 7일(토) 오후 4시 해체쇼가 안내되어 있어요.",
+    "before": null,
+    "after": {
+      "en": "A tuna cutting demonstration is announced for Saturday, 11/7 at 16:00.",
+      "ja": "11月7日（土）16:00にマグロ解体ショーの案内があります。",
+      "zh-CN": "公告于11月7日（周六）16:00举行金枪鱼分切表演。",
+      "zh-TW": "公告於11月7日（週六）16:00舉行鮪魚分切表演。"
+    }
+  },
+  {
+    "source": "참치 뱃살회",
+    "before": null,
+    "after": {
+      "en": "Tuna belly sashimi",
+      "ja": "マグロの腹身の刺身",
+      "zh-CN": "金枪鱼腹肉刺身",
+      "zh-TW": "鮪魚腹肉刺身"
+    }
+  },
+  {
+    "source": "모듬사시미 한상",
+    "before": null,
+    "after": {
+      "en": "Assorted sashimi set",
+      "ja": "刺身盛り合わせセット",
+      "zh-CN": "什锦刺身套餐",
+      "zh-TW": "綜合刺身套餐"
+    }
+  },
+  {
+    "source": "참치 뱃살회 32,000원 / 프리미엄 참치 한상 49,000원 등 상품별 이벤트 가격.",
+    "before": null,
+    "after": {
+      "en": "Event prices include tuna belly sashimi at KRW 32,000 and a premium tuna set at KRW 49,000.",
+      "ja": "マグロ腹身の刺身32,000ウォン、プレミアムマグロセット49,000ウォンなどの商品別イベント価格です。",
+      "zh-CN": "活动价包括金枪鱼腹肉刺身32,000韩元及高级金枪鱼套餐49,000韩元等。",
+      "zh-TW": "活動價包括鮪魚腹肉刺身32,000韓元及高級鮪魚套餐49,000韓元等。"
+    }
+  },
+  {
+    "source": "카카오톡 예약하기에서 ‘무기와라 스토어’를 검색해 예약 가능 여부를 확인하세요.",
+    "before": null,
+    "after": {
+      "en": "Search KakaoTalk Reservations for “무기와라 스토어” (Mugiwara Store) to check reservation availability.",
+      "ja": "KakaoTalk予約で「무기와라 스토어」（麦わらストア）を検索して予約枠をご確認ください。",
+      "zh-CN": "请在KakaoTalk预约中搜索“무기와라 스토어”（草帽商店），确认预约名额。",
+      "zh-TW": "請在KakaoTalk預約中搜尋「무기와라 스토어」（草帽商店），確認預約名額。"
+    }
+  },
+  {
+    "source": "대기 접수는 입장 게이트 옆 키오스크에서 월–목 10:30–19:45 / 금–일 10:30–20:15에 진행돼요. 대기 상황에 따라 조기 마감될 수 있어요.",
+    "before": null,
+    "after": {
+      "en": "Queue registration is at the kiosk beside the entry gate: Mon–Thu 10:30–19:45, Fri–Sun 10:30–20:15. Registration may close early depending on the queue.",
+      "ja": "待機受付は入場ゲート横のキオスクで、月～木10:30–19:45、金～日10:30–20:15。待機状況により早期終了する場合があります。",
+      "zh-CN": "排队在入口旁自助机登记，周一至周四10:30–19:45，周五至周日10:30–20:15，可能依排队情况提前截止。",
+      "zh-TW": "排隊在入口旁自助機登記，週一至週四10:30–19:45，週五至週日10:30–20:15，可能依排隊情況提前截止。"
+    }
+  },
+  {
+    "source": "루피 간장 종지",
+    "before": null,
+    "after": {
+      "en": "Luffy soy sauce dish",
+      "ja": "ルフィの醤油小皿",
+      "zh-CN": "路飞酱油碟",
+      "zh-TW": "魯夫醬油碟"
+    }
+  },
+  {
+    "source": "쵸파 핸들 플레이트",
+    "before": null,
+    "after": {
+      "en": "Chopper handled plate",
+      "ja": "チョッパーの持ち手付きプレート",
+      "zh-CN": "乔巴带把手餐盘",
+      "zh-TW": "喬巴附把手餐盤"
+    }
+  },
+  {
+    "source": "밀짚모자일당 미니 파우치 · 랜덤",
+    "before": null,
+    "after": {
+      "en": "Straw Hat Pirates mini pouch · random",
+      "ja": "麦わらの一味ミニポーチ・ランダム",
+      "zh-CN": "草帽海贼团迷你收纳包·随机",
+      "zh-TW": "草帽海賊團迷你收納包・隨機"
+    }
+  },
+  {
+    "source": "루피·조로 머그컵 · 캐릭터별",
+    "before": null,
+    "after": {
+      "en": "Luffy and Zoro mugs · by character",
+      "ja": "ルフィ・ゾロのマグカップ・キャラクター別",
+      "zh-CN": "路飞、索隆马克杯·按角色",
+      "zh-TW": "魯夫、索隆馬克杯・按角色"
+    }
+  },
+  {
+    "source": "안내 특전: 모바일 클리너 · 2종 중 랜덤 1종",
+    "before": null,
+    "after": {
+      "en": "Advertised gift: mobile screen cleaner, 1 random design from 2",
+      "ja": "案内特典：モバイルクリーナー全2種からランダム1種",
+      "zh-CN": "公告赠品：手机屏幕擦，2款随机1款",
+      "zh-TW": "公告贈品：手機螢幕擦，2款隨機1款"
+    }
+  },
+  {
+    "source": "안내 특전: 수배서 PVC 홀더 · 10종 중 랜덤 1종",
+    "before": null,
+    "after": {
+      "en": "Advertised gift: wanted-poster PVC holder, 1 random design from 10",
+      "ja": "案内特典：手配書PVCホルダー全10種からランダム1種",
+      "zh-CN": "公告赠品：悬赏令PVC文件夹，10款随机1款",
+      "zh-TW": "公告贈品：懸賞單PVC資料夾，10款隨機1款"
+    }
+  },
+  {
+    "source": "안내 특전: 루피 누들 스토퍼",
+    "before": null,
+    "after": {
+      "en": "Advertised gift: Luffy noodle stopper",
+      "ja": "案内特典：ルフィのヌードルストッパー",
+      "zh-CN": "公告赠品：路飞泡面压盖摆件",
+      "zh-TW": "公告贈品：魯夫泡麵壓蓋擺件"
+    }
+  },
+  {
+    "source": "· 예약자 본인에게만 제공되며 단계별 중복 증정은 불가해요. 한정 수량으로 소진 시 종료됩니다.",
+    "before": null,
+    "after": {
+      "en": "· Gifts are for the reservation holder only. Gifts from different spending tiers cannot be combined. Limited stock; ends when gifts run out.",
+      "ja": "・予約者本人のみ対象で、購入金額の段階別特典は併用できません。数量限定、なくなり次第終了。",
+      "zh-CN": "· 仅限预约者本人领取，不同消费档位赠品不可叠加。数量有限，赠完即止。",
+      "zh-TW": "・僅限預約者本人領取，不同消費級距贈品不可疊加。數量有限，贈完即止。"
+    }
+  },
+  {
+    "source": "최대 80% 할인은 대상 상품 기준이에요. 전 품목에 동일하게 적용되지는 않아요.",
+    "before": null,
+    "after": {
+      "en": "Up to 80% off applies to eligible items, not uniformly to every product.",
+      "ja": "最大80%割引は対象商品に限られ、全商品に一律適用されるわけではありません。",
+      "zh-CN": "最高80%折扣仅适用于指定商品，并非所有商品均享相同折扣。",
+      "zh-TW": "最高80%折扣僅適用於指定商品，並非所有商品均享相同折扣。"
+    }
+  },
+  {
+    "source": "르세라핌 플라워 자카드 셋업",
+    "before": null,
+    "after": {
+      "en": "LE SSERAFIM flower jacquard matching set",
+      "ja": "LE SSERAFIMフラワージャカードセットアップ",
+      "zh-CN": "LE SSERAFIM花卉提花套装",
+      "zh-TW": "LE SSERAFIM花卉提花套裝"
+    }
+  },
+  {
+    "source": "머랭 DOG 후디 원피스",
+    "before": null,
+    "after": {
+      "en": "Meringue DOG hooded dress",
+      "ja": "メレンゲDOGフーディワンピース",
+      "zh-CN": "Meringue DOG连帽连衣裙",
+      "zh-TW": "Meringue DOG連帽洋裝"
+    }
+  },
+  {
+    "source": "안내 사은품: 피너츠 키링",
+    "before": null,
+    "after": {
+      "en": "Advertised gift: PEANUTS keyring",
+      "ja": "案内特典：PEANUTSキーリング",
+      "zh-CN": "公告赠品：PEANUTS钥匙扣",
+      "zh-TW": "公告贈品：PEANUTS鑰匙圈"
+    }
+  },
+  {
+    "source": "안내 사은품: 홀리데이 핸드타월",
+    "before": null,
+    "after": {
+      "en": "Advertised gift: holiday hand towel",
+      "ja": "案内特典：ホリデーハンドタオル",
+      "zh-CN": "公告赠品：节日手巾",
+      "zh-TW": "公告贈品：節日手巾"
+    }
+  },
+  {
+    "source": "안내 사은품: 룸슬리퍼",
+    "before": null,
+    "after": {
+      "en": "Advertised gift: room slippers",
+      "ja": "案内特典：ルームスリッパ",
+      "zh-CN": "公告赠品：室内拖鞋",
+      "zh-TW": "公告贈品：室內拖鞋"
+    }
+  },
+  {
+    "source": "카카오 채널을 추가한 구매 고객에게 에코백이 안내돼 있어요. 구매 고객 가챠 1회가 안내돼 있으며 경품에는 추가 5% 할인쿠폰·손거울·키링이 포함돼요. 가챠 경품은 당첨이 보장되지 않아요. 추가 5% 할인은 전원 적용 혜택이 아니에요. 앱·채널 조건은 해당 혜택에 적용돼요. 기본 할인가 구매 전체에 앱이 필수라는 뜻은 아니에요.",
+    "before": null,
+    "after": {
+      "en": "Buyers who add the Kakao channel are offered an eco-bag. Purchasers are offered 1 gacha attempt; possible prizes include an extra 5% coupon, a hand mirror and a keyring. Winning a prize is not guaranteed, and the extra 5% does not apply to everyone. App/channel requirements concern those benefits, not every purchase at the basic discounted price.",
+      "ja": "Kakaoチャンネルを追加した購入客にエコバッグの案内があります。購入者はガチャ1回、景品は追加5%クーポン・手鏡・キーリングなど。当選は保証されず、追加5%は全員適用ではありません。アプリ・チャンネル条件は該当特典に対するもので、通常の割引購入すべてにアプリが必須ではありません。",
+      "zh-CN": "购买并添加Kakao频道的顾客可获环保袋，购买者有1次扭蛋机会，奖品含额外5%券、手镜及钥匙扣。中奖不保证，额外5%并非人人适用。App及频道条件仅针对相应权益，并非按基础折扣购物都必须使用App。",
+      "zh-TW": "購買並加入Kakao頻道的顧客可獲環保袋，購買者有1次扭蛋機會，獎品含額外5%券、手鏡及鑰匙圈。中獎不保證，額外5%並非人人適用。App及頻道條件僅針對相應權益，並非按基本折扣購物都必須使用App。"
+    }
+  },
+  {
+    "source": "· 당일 영수증으로 롯데백화점 앱에서 수령하는 조건이에요. 실결제 기준과 다른 혜택 중복 적용은 현장에서 확인하세요.",
+    "before": null,
+    "after": {
+      "en": "· Claim through the Lotte Department Store app using a same-day receipt. Confirm the actual-payment threshold and whether other benefits can be combined at the venue.",
+      "ja": "・当日レシートを使いロッテ百貨店アプリで受け取る条件です。実支払額の基準と他特典の併用可否は現地でご確認ください。",
+      "zh-CN": "· 须凭当日小票在乐天百货App领取，实付金额门槛及与其他优惠能否叠加须现场确认。",
+      "zh-TW": "・須憑當日收據在樂天百貨App領取，實付金額門檻及與其他優惠能否疊加須現場確認。"
+    }
+  },
+  {
+    "source": "프로그램",
+    "before": null,
+    "after": {
+      "en": "Program",
+      "ja": "プログラム",
+      "zh-CN": "活动项目",
+      "zh-TW": "活動項目"
+    }
+  },
+  {
+    "source": "입장권 참고 정상가",
+    "before": null,
+    "after": {
+      "en": "Reference standard admission prices",
+      "ja": "入場券の参考通常料金",
+      "zh-CN": "门票参考原价",
+      "zh-TW": "門票參考原價"
+    }
+  },
+  {
+    "source": "이용권",
+    "before": null,
+    "after": {
+      "en": "Ticket type",
+      "ja": "チケット種類",
+      "zh-CN": "票种",
+      "zh-TW": "票種"
+    }
+  },
+  {
+    "source": "12개월 이상–36개월 미만 베이비 13,000원 안내는 유아시설 이용권과 연결된 조건이에요. 일반 어린이 종일권과 구분해서 확인하세요.",
+    "before": null,
+    "after": {
+      "en": "The KRW 13,000 baby option for ages 12 months and older but under 36 months relates to infant-facility access. Distinguish it from a regular child’s all-day ticket.",
+      "ja": "12か月以上36か月未満のベビー13,000ウォンは幼児施設利用券に関連する条件です。通常の子ども終日券と区別してください。",
+      "zh-CN": "满12个月且未满36个月的婴儿13,000韩元方案与幼儿设施使用券相关，须与一般儿童全日票区分。",
+      "zh-TW": "滿12個月且未滿36個月的嬰兒13,000韓元方案與幼兒設施使用券相關，須與一般兒童全日票區分。"
+    }
+  },
+  {
+    "source": "서울 잠실의 봄 시즌이나 별도 대관이벤트 티켓·멤버십 조건과는 달라요.",
+    "before": null,
+    "after": {
+      "en": "Terms differ from the spring season in Jamsil, Seoul and from separately hired-event tickets or memberships.",
+      "ja": "ソウル蚕室の春シーズンや、別途貸切イベントのチケット・会員条件とは異なります。",
+      "zh-CN": "与首尔蚕室春季活动及另行包场活动的门票、会员条件不同。",
+      "zh-TW": "與首爾蠶室春季活動及另行包場活動的門票、會員條件不同。"
+    }
+  },
+  {
+    "source": "부산광역시 해운대구 해운대해변로 292",
+    "before": null,
+    "after": {
+      "en": "292 Haeundaehaebyeon-ro, Haeundae-gu, Busan",
+      "ja": "釜山広域市海雲台区海雲台海辺路292",
+      "zh-CN": "釜山广域市海云台区海云台海滨路292号",
+      "zh-TW": "釜山廣域市海雲臺區海雲臺海濱路292號"
+    }
+  },
+  {
+    "source": "아리아 20%, 팔레드 신 지정 메뉴, 테라스292 지정 세트, 조선델리 케이크 5% 할인. 객실과 별도 예약이에요.",
+    "before": null,
+    "after": {
+      "en": "Aria 20% off; designated Palais de Chine menus and Terrace 292 sets; Josun Deli cakes 5% off. Dining reservations are separate from room reservations.",
+      "ja": "アリア20%割引、パレ・ド・シン指定メニュー、テラス292指定セット、ジョスンデリのケーキ5%割引。客室とは別途予約です。",
+      "zh-CN": "Aria享20%折扣、Palais de Chine指定菜单、Terrace 292指定套餐、Josun Deli蛋糕享5%折扣。餐饮与客房须分别预约。",
+      "zh-TW": "Aria享20%折扣、Palais de Chine指定菜單、Terrace 292指定套餐、Josun Deli蛋糕享5%折扣。餐飲與客房須分別預約。"
+    }
+  },
+  {
+    "source": "조선델리 딸기 / 치즈 케이크",
+    "before": null,
+    "after": {
+      "en": "Josun Deli strawberry cake / cheesecake",
+      "ja": "ジョスンデリの苺ケーキ／チーズケーキ",
+      "zh-CN": "Josun Deli草莓蛋糕／芝士蛋糕",
+      "zh-TW": "Josun Deli草莓蛋糕／起司蛋糕"
+    }
+  },
+  {
+    "source": "요금은 세금 10% 포함 시작가로, 날짜·재고·객실에 따라 달라져요. 기준 성인 2인·어린이 2인(0–12세). 추가 성인 77,000원·침구 33,000원/박, 추가 인원 조식 별도. 객실별 정원을 확인하세요. Room Only·Breakfast: 수영장 성인 2인·어린이 2인, 피트니스 성인 2인, 사우나 성인 2인 50% 할인. Suite: 아리아 조식·피트니스·사우나 성인 2인, 수영장·Gran J 라운지 성인 2인·어린이 2인, 식음 바우처 제공. 키즈 객실 테마는 체크인 시 무작위 배정. GAC 매월 세 번째 화요일 휴무는 호텔 전체 휴무가 아니에요.",
+    "before": null,
+    "after": {
+      "en": "Starting rates include 10% tax and vary by date, availability and room. Based on 2 adults and 2 children (ages 0–12); an extra adult is KRW 77,000 and bedding KRW 33,000 per night, with extra guests’ breakfast separate. Check room occupancy limits. Room Only/Breakfast lists pool access for 2 adults and 2 children, fitness for 2 adults, and 50% off sauna use for 2 adults. Suite lists Aria breakfast, fitness and sauna for 2 adults; pool and Gran J Lounge for 2 adults and 2 children; and a dining voucher. Kids’ room themes are assigned randomly at check-in. GAC closes on the third Tuesday monthly, not the entire hotel.",
+      "ja": "料金は税10%込み最低料金で、日付・空室・客室により変わります。大人2名・子ども2名（0–12歳）基準。追加大人77,000ウォン、寝具33,000ウォン／泊、追加人数の朝食は別。客室定員をご確認ください。Room Only・Breakfastはプール大人2名・子ども2名、フィットネス大人2名、サウナ大人2名50%割引。Suiteはアリア朝食・フィットネス・サウナ大人2名、プール・Gran Jラウンジ大人2名・子ども2名、飲食券付き。キッズ客室テーマはチェックイン時ランダム。GACの毎月第3火曜休業はホテル全体の休業ではありません。",
+      "zh-CN": "起价含10%税，依日期、余房及房型变化。以成人2人、儿童2人（0–12岁）为准，额外成人77,000韩元、寝具每晚33,000韩元，额外人员早餐另计，请确认房间人数上限。Room Only及Breakfast列有成人2人、儿童2人的泳池使用，成人2人的健身设施及成人2人桑拿50%优惠。Suite列有成人2人的Aria早餐、健身及桑拿，成人2人、儿童2人的泳池及Gran J酒廊和餐饮券。儿童房主题入住时随机分配。GAC每月第三个周二休息，并非酒店整体休业。",
+      "zh-TW": "起價含10%稅，依日期、餘房及房型變化。以成人2人、兒童2人（0–12歲）為準，額外成人77,000韓元、寢具每晚33,000韓元，額外人員早餐另計，請確認房間人數上限。Room Only及Breakfast列有成人2人、兒童2人的泳池使用，成人2人的健身設施及成人2人三溫暖50%優惠。Suite列有成人2人的Aria早餐、健身及三溫暖，成人2人、兒童2人的泳池及Gran J酒廊和餐飲券。兒童房主題入住時隨機分配。GAC每月第三個週二休息，並非飯店整體休業。"
+    }
+  },
+  {
+    "source": "포스터는 키네틱 스테이지, 이벤트 본문은 팬덤스페이스로 안내돼 있어요. 부산본점 B1에서 히나쿠우 팝업의 실제 입구를 직원에게 확인해주세요.",
+    "before": null,
+    "after": {
+      "en": "The poster names Kinetic Stage while the event text names Fandom Space. Ask staff at Busan Main Branch B1 for the actual HINAKUU pop-up entrance.",
+      "ja": "ポスターはキネティックステージ、本文はファンダムスペースの案内です。釜山本店B1でHINAKUUポップアップの実際の入口を係員にご確認ください。",
+      "zh-CN": "海报标示Kinetic Stage，活动正文标示Fandom Space。请向釜山总店B1员工确认HINAKUU快闪实际入口。",
+      "zh-TW": "海報標示Kinetic Stage，活動正文標示Fandom Space。請向釜山總店B1員工確認HINAKUU快閃實際入口。"
+    }
+  },
+  {
+    "source": "호출 후 15분 내 도착해주세요. 입장 알림 캡처본은 인정되지 않으며 재입장 시 새로 대기를 등록해야 해요.",
+    "before": null,
+    "after": {
+      "en": "Arrive within 15 minutes of being called. Entry-notification screenshots are not accepted; register a new queue entry if re-entering.",
+      "ja": "呼び出し後15分以内に到着してください。入場通知のスクリーンショットは不可で、再入場時は再度待機登録が必要です。",
+      "zh-CN": "叫号后15分钟内到场，不接受入场通知截图，再次入场须重新登记排队。",
+      "zh-TW": "叫號後15分鐘內到場，不接受入場通知截圖，再次入場須重新登記排隊。"
+    }
+  },
+  {
+    "source": "각 22,000원",
+    "before": null,
+    "after": {
+      "en": "KRW 22,000 each",
+      "ja": "各22,000ウォン",
+      "zh-CN": "每件22,000韩元",
+      "zh-TW": "每件22,000韓元"
+    }
+  },
+  {
+    "source": "랜덤 핀버튼",
+    "before": null,
+    "after": {
+      "en": "Random pin badge",
+      "ja": "ランダム缶バッジ",
+      "zh-CN": "随机徽章",
+      "zh-TW": "隨機徽章"
+    }
+  },
+  {
+    "source": "각 12,000원",
+    "before": null,
+    "after": {
+      "en": "KRW 12,000 each",
+      "ja": "各12,000ウォン",
+      "zh-CN": "每件12,000韩元",
+      "zh-TW": "每件12,000韓元"
+    }
+  },
+  {
+    "source": "미니 플레이트 / 라이스볼",
+    "before": null,
+    "after": {
+      "en": "Mini plate / rice bowl",
+      "ja": "ミニプレート／ご飯茶碗",
+      "zh-CN": "迷你餐盘／饭碗",
+      "zh-TW": "迷你餐盤／飯碗"
+    }
+  },
+  {
+    "source": "구매·후기 리워드 · MD 15만원 이상",
+    "before": null,
+    "after": {
+      "en": "Purchase/review reward · Spend KRW 150,000 or more on merchandise",
+      "ja": "購入・レビュー特典・グッズ150,000ウォン以上",
+      "zh-CN": "购买及评价特典·周边消费满150,000韩元",
+      "zh-TW": "購買及評價特典・周邊消費滿150,000韓元"
+    }
+  },
+  {
+    "source": "혜택: 포토카드 5종 중복 없이 증정",
+    "before": null,
+    "after": {
+      "en": "Gift: all 5 photo-card designs without duplicates",
+      "ja": "特典：フォトカード全5種を重複なしで進呈",
+      "zh-CN": "赠品：5款照片卡不重复赠送",
+      "zh-TW": "贈品：5款照片卡不重複贈送"
+    }
+  },
+  {
+    "source": "혜택: 부산 한정 엽서 4종 중 랜덤 1종",
+    "before": null,
+    "after": {
+      "en": "Gift: 1 random postcard from 4 Busan-exclusive designs",
+      "ja": "特典：釜山限定ポストカード4種からランダム1枚",
+      "zh-CN": "赠品：4款釜山限定明信片随机1款",
+      "zh-TW": "贈品：4款釜山限定明信片隨機1款"
+    }
+  },
+  {
+    "source": "· 단일 당일 영수증·원화 판매가 기준이며 합산·분할 불가. 기존 히나쿠우·히숭스 팝업 MD 포함 안내가 있어요. 증정품은 일일 한정으로 소진 시 마감돼요.",
+    "before": null,
+    "after": {
+      "en": "· Based on 1 same-day receipt and KRW sales prices; receipts cannot be combined or split. Existing HINAKUU and Hisungs pop-up merchandise is listed as eligible. Gifts have daily limits and end when stock runs out.",
+      "ja": "・当日の単一レシート・ウォン販売価格が基準で、合算・分割不可。既存HINAKUU・Hisungsポップアップグッズも対象との案内。特典は日別数量限定で、なくなり次第終了。",
+      "zh-CN": "· 以当日单张小票及韩元售价为准，不可合并或拆分；公告包括既有HINAKUU及Hisungs快闪周边。赠品每日数量有限，赠完即止。",
+      "zh-TW": "・以當日單張收據及韓元售價為準，不可合併或拆分；公告包括既有HINAKUU及Hisungs快閃周邊。贈品每日數量有限，贈完即止。"
+    }
+  },
+  {
+    "source": "부산광역시 중구 중앙대로 2 · 롯데백화점 광복점 B1 분수대 일원",
+    "before": null,
+    "after": {
+      "en": "2 Jungang-daero, Jung-gu, Busan · Lotte Department Store Gwangbok B1 fountain area",
+      "ja": "釜山広域市中区中央大路2・ロッテ百貨店光復店B1噴水エリア",
+      "zh-CN": "釜山广域市中区中央大路2号·乐天百货光复店B1喷泉区域",
+      "zh-TW": "釜山廣域市中區中央大路2號・樂天百貨光復店B1噴泉區域"
+    }
+  },
+  {
+    "source": "무설탕·노밀가루·글루텐프리·두부 디저트, 천연 아이스크림·베이커리·음료 소개",
+    "before": null,
+    "after": {
+      "en": "The fair introduces sugar-free, wheat-flour-free, gluten-free and tofu desserts, plus natural ice cream, baked goods and drinks.",
+      "ja": "無糖・小麦粉不使用・グルテンフリー・豆腐デザート、天然アイス、ベーカリー、ドリンクなどを紹介。",
+      "zh-CN": "介绍无糖、无小麦粉、无麸质及豆腐甜点，还有天然冰淇淋、烘焙食品及饮品。",
+      "zh-TW": "介紹無糖、無小麥粉、無麩質及豆腐甜點，還有天然冰淇淋、烘焙食品及飲品。"
+    }
+  },
+  {
+    "source": "지역 디저트·간식 상품 판매 · 개별 할인율·증정품·쿠폰 특전은 확인 전",
+    "before": null,
+    "after": {
+      "en": "Local dessert and snack sales; item-specific discounts, gifts and coupon benefits are unconfirmed.",
+      "ja": "地域のデザート・お菓子を販売。個別割引率・特典・クーポンは未確認です。",
+      "zh-CN": "销售本地甜点及零食，具体折扣、赠品及优惠券特典未确认。",
+      "zh-TW": "販售本地甜點及零食，具體折扣、贈品及優惠券特典未確認。"
+    }
+  },
+  {
+    "source": "부산도시철도 2호선 광안역 또는 금련산역에서 해변으로 이동 · 도보 약 10분 참고",
+    "before": null,
+    "after": {
+      "en": "From Gwangan or Geumnyeonsan Station on Busan Metro Line 2, walk to the beach; approximately 10 minutes as a reference.",
+      "ja": "釜山地下鉄2号線の広安駅またはクムニョンサン駅から海岸へ。参考徒歩約10分。",
+      "zh-CN": "从釜山地铁2号线广安站或金莲山站步行至海滩，参考约10分钟。",
+      "zh-TW": "從釜山地鐵2號線廣安站或金蓮山站步行至海灘，參考約10分鐘。"
+    }
+  },
+  {
+    "source": "11월 21일 공연 구성",
+    "before": null,
+    "after": {
+      "en": "Show program on 11/21",
+      "ja": "11月21日の公演構成",
+      "zh-CN": "11月21日演出安排",
+      "zh-TW": "11月21日演出安排"
+    }
+  },
+  {
+    "source": "순서",
+    "before": null,
+    "after": {
+      "en": "Sequence",
+      "ja": "順番",
+      "zh-CN": "顺序",
+      "zh-TW": "順序"
+    }
+  },
+  {
+    "source": "19:00 / 21:00 · 회당 총 약 24분. 현장 운영에 따라 달라질 수 있어요.",
+    "before": null,
+    "after": {
+      "en": "19:00 / 21:00 · approximately 24 minutes per show, subject to on-site operation.",
+      "ja": "19:00／21:00・1公演約24分。現地の運営状況により変更される場合があります。",
+      "zh-CN": "19:00／21:00，每场约24分钟，可能依现场运营调整。",
+      "zh-TW": "19:00／21:00，每場約24分鐘，可能依現場營運調整。"
+    }
+  },
+  {
+    "source": "관람 시 불필요",
+    "before": null,
+    "after": {
+      "en": "Not required to view the show",
+      "ja": "観覧には不要",
+      "zh-CN": "观看演出无需提供",
+      "zh-TW": "觀看演出無需提供"
+    }
+  },
+  {
+    "source": "부산광역시 해운대구 APEC로 55 · 벡스코 제1전시장 1~3홀",
+    "before": null,
+    "after": {
+      "en": "55 APEC-ro, Haeundae-gu, Busan · BEXCO Exhibition Center 1, Halls 1–3",
+      "ja": "釜山広域市海雲台区APEC路55・BEXCO第1展示場1–3ホール",
+      "zh-CN": "釜山广域市海云台区APEC路55号·BEXCO第一展馆1–3号厅",
+      "zh-TW": "釜山廣域市海雲臺區APEC路55號・BEXCO第一展館1–3號廳"
+    }
+  },
+  {
+    "source": "부산도시철도 2호선 센텀시티역·벡스코역 접근 · 선택한 전시장과 입구에 따라 동선이 달라요.",
+    "before": null,
+    "after": {
+      "en": "Use Centum City or BEXCO Station on Busan Metro Line 2. The route depends on the chosen hall and entrance.",
+      "ja": "釜山地下鉄2号線センタムシティ駅・BEXCO駅を利用。選んだ展示場・入口により経路が異なります。",
+      "zh-CN": "可从釜山地铁2号线Centum City站或BEXCO站前往，路线取决于所选展馆及入口。",
+      "zh-TW": "可從釜山地鐵2號線Centum City站或BEXCO站前往，路線取決於所選展館及入口。"
+    }
+  },
+  {
+    "source": "입장",
+    "before": null,
+    "after": {
+      "en": "Admission",
+      "ja": "入場",
+      "zh-CN": "入场",
+      "zh-TW": "入場"
+    }
+  },
+  {
+    "source": "수수료 포함 최종 결제액은 예매 단계에서 확인하세요. 미취학 무료 기준은 공식 언어판 안내가 달라 문의가 필요해요.",
+    "before": null,
+    "after": {
+      "en": "Check the final ticket price, including fees, during booking. Official language versions differ on free preschool admission, so ask for clarification.",
+      "ja": "手数料を含む最終支払額は予約時にご確認ください。未就学児無料の基準は公式言語版で異なるため、問い合わせが必要です。",
+      "zh-CN": "请于购票时确认含手续费的最终金额。官方不同语言版本对学龄前儿童免费的说明有差异，须咨询确认。",
+      "zh-TW": "請於購票時確認含手續費的最終金額。官方不同語言版本對學齡前兒童免費的說明有差異，須諮詢確認。"
+    }
+  },
+  {
+    "source": "부산광역시 해운대구 APEC로 30 · 벡스코 제2전시장 1층 4홀",
+    "before": null,
+    "after": {
+      "en": "30 APEC-ro, Haeundae-gu, Busan · BEXCO Exhibition Center 2, 1F Hall 4",
+      "ja": "釜山広域市海雲台区APEC路30・BEXCO第2展示場1階4ホール",
+      "zh-CN": "釜山广域市海云台区APEC路30号·BEXCO第二展馆1层4号厅",
+      "zh-TW": "釜山廣域市海雲臺區APEC路30號・BEXCO第二展館1樓4號廳"
+    }
+  },
+  {
+    "source": "매장 구매",
+    "before": null,
+    "after": {
+      "en": "In-store purchase",
+      "ja": "店舗購入",
+      "zh-CN": "门店购买",
+      "zh-TW": "門市購買"
+    }
+  },
+  {
+    "source": "이벤트 일정 · 할인 상품",
+    "before": null,
+    "after": {
+      "en": "Event dates and discounted items",
+      "ja": "イベント日程・割引商品",
+      "zh-CN": "活动日期及折扣商品",
+      "zh-TW": "活動日期及折扣商品"
+    }
+  },
+  {
+    "source": "몬치치 등장 · 스페셜 이벤트",
+    "before": null,
+    "after": {
+      "en": "MONCHHICHI character appearance · special event",
+      "ja": "モンチッチ登場・スペシャルイベント",
+      "zh-CN": "MONCHHICHI角色见面特别活动",
+      "zh-TW": "MONCHHICHI角色見面特別活動"
+    }
+  },
+  {
+    "source": "골드 몬치치·베비치치 키체인",
+    "before": null,
+    "after": {
+      "en": "Gold MONCHHICHI and Bebichhichi keychains",
+      "ja": "ゴールドのモンチッチ・ベビチッチキーチェーン",
+      "zh-CN": "金色MONCHHICHI及Bebichhichi钥匙扣",
+      "zh-TW": "金色MONCHHICHI及Bebichhichi鑰匙圈"
+    }
+  },
+  {
+    "source": "베비치치 빅헤드 키체인",
+    "before": null,
+    "after": {
+      "en": "Bebichhichi big-head keychain",
+      "ja": "ベビチッチのビッグヘッドキーチェーン",
+      "zh-CN": "Bebichhichi大头钥匙扣",
+      "zh-TW": "Bebichhichi大頭鑰匙圈"
+    }
+  },
+  {
+    "source": "원피스 루피 몬치치 키체인",
+    "before": null,
+    "after": {
+      "en": "ONE PIECE Luffy MONCHHICHI keychain",
+      "ja": "ONE PIECEルフィのモンチッチキーチェーン",
+      "zh-CN": "ONE PIECE路飞MONCHHICHI钥匙扣",
+      "zh-TW": "ONE PIECE魯夫MONCHHICHI鑰匙圈"
+    }
+  },
+  {
+    "source": "원피스 루피 몬치치 인형",
+    "before": null,
+    "after": {
+      "en": "ONE PIECE Luffy MONCHHICHI plush toy",
+      "ja": "ONE PIECEルフィのモンチッチぬいぐるみ",
+      "zh-CN": "ONE PIECE路飞MONCHHICHI玩偶",
+      "zh-TW": "ONE PIECE魯夫MONCHHICHI玩偶"
+    }
+  },
+  {
+    "source": "케이블 오픈카라 풀오버 블루",
+    "before": null,
+    "after": {
+      "en": "Cable-knit open-collar pullover · blue",
+      "ja": "ケーブル編みオープンカラープルオーバー・ブルー",
+      "zh-CN": "麻花针织开领套头衫·蓝色",
+      "zh-TW": "麻花針織開領套頭衫・藍色"
+    }
+  },
+  {
+    "source": "멜로우 후드 스웨이드 무스탕 카멜",
+    "before": null,
+    "after": {
+      "en": "Mellow hooded suede shearling-style jacket · camel",
+      "ja": "メロウ・フード付きスエードムスタンジャケット・キャメル",
+      "zh-CN": "Mellow连帽绒面革羊羔绒风格外套·驼色",
+      "zh-TW": "Mellow連帽麂皮羊羔絨風格外套・駝色"
+    }
+  },
+  {
+    "source": "방문·구매 특전 · 방문 특전",
+    "before": null,
+    "after": {
+      "en": "Visit and purchase gifts · visit gift",
+      "ja": "来店・購入特典・来店特典",
+      "zh-CN": "到访及购物赠品·到访赠品",
+      "zh-TW": "到訪及購物贈品・到訪贈品"
+    }
+  },
+  {
+    "source": "방문·구매 특전",
+    "before": null,
+    "after": {
+      "en": "Visit and purchase gifts",
+      "ja": "来店・購入特典",
+      "zh-CN": "到访及购物赠品",
+      "zh-TW": "到訪及購物贈品"
+    }
+  },
+  {
+    "source": "방문 안내",
+    "before": null,
+    "after": {
+      "en": "Visitor information",
+      "ja": "来店案内",
+      "zh-CN": "到访说明",
+      "zh-TW": "到訪說明"
+    }
+  },
+  {
+    "source": "코튼 원포인트 티셔츠",
+    "before": null,
+    "after": {
+      "en": "Cotton T-shirt with a small accent graphic",
+      "ja": "ワンポイントのコットンTシャツ",
+      "zh-CN": "棉质小图案T恤",
+      "zh-TW": "棉質小圖案T恤"
+    }
+  },
+  {
+    "source": "안내 시간",
+    "before": null,
+    "after": {
+      "en": "Advertised time",
+      "ja": "案内された時間",
+      "zh-CN": "公告时间",
+      "zh-TW": "公告時間"
+    }
+  },
+  {
+    "source": "메이플스토리: 댄스 투게더!",
+    "before": null,
+    "after": {
+      "en": "MapleStory: Dance Together!",
+      "ja": "メイプルストーリー：ダンス・トゥゲザー！",
+      "zh-CN": "冒险岛：一起跳舞！",
+      "zh-TW": "楓之谷：一起跳舞！"
+    }
+  },
+  {
+    "source": "팔레드 신 북경오리",
+    "before": null,
+    "after": {
+      "en": "Palais de Chine Peking duck",
+      "ja": "パレ・ド・シンの北京ダック",
+      "zh-CN": "Palais de Chine北京烤鸭",
+      "zh-TW": "Palais de Chine北京烤鴨"
+    }
+  },
+  {
+    "source": "바나나 쿠숭이 쿠션",
+    "before": null,
+    "after": {
+      "en": "Banana Kusungi cushion",
+      "ja": "バナナ・クスンイのクッション",
+      "zh-CN": "香蕉Kusungi抱枕",
+      "zh-TW": "香蕉Kusungi抱枕"
+    }
+  },
+  {
+    "source": "증명사진 홀더 / 부클 스티커 세트 / 럭키참",
+    "before": null,
+    "after": {
+      "en": "ID photo holder / boucle sticker set / lucky charm",
+      "ja": "証明写真ホルダー／ブークレステッカーセット／ラッキーチャーム",
+      "zh-CN": "证件照夹／圈圈绒贴纸套装／幸运挂件",
+      "zh-TW": "證件照夾／圈圈絨貼紙套裝／幸運掛飾"
+    }
+  },
+  {
+    "source": "월 11:00–20:30 화 11:00–20:30 수 11:00–20:30 목 11:00–20:30 금 11:00–21:00 토 11:00–21:00 일 11:00–21:00",
+    "before": null,
+    "after": {
+      "en": "Mon 11:00–20:30 / Tue 11:00–20:30 / Wed 11:00–20:30 / Thu 11:00–20:30 / Fri 11:00–21:00 / Sat 11:00–21:00 / Sun 11:00–21:00",
+      "ja": "月 11:00–20:30 / 火 11:00–20:30 / 水 11:00–20:30 / 木 11:00–20:30 / 金 11:00–21:00 / 土 11:00–21:00 / 日 11:00–21:00",
+      "zh-CN": "周一 11:00–20:30 / 周二 11:00–20:30 / 周三 11:00–20:30 / 周四 11:00–20:30 / 周五 11:00–21:00 / 周六 11:00–21:00 / 周日 11:00–21:00",
+      "zh-TW": "週一 11:00–20:30 / 週二 11:00–20:30 / 週三 11:00–20:30 / 週四 11:00–20:30 / 週五 11:00–21:00 / 週六 11:00–21:00 / 週日 11:00–21:00"
+    }
+  },
+  {
+    "source": "월 11:30–20:30 화 11:30–20:30 수 11:30–20:30 목 11:30–20:30 금 11:30–21:00 토 11:30–21:00 일 11:30–21:00 공휴일 10:30–20:30",
+    "before": null,
+    "after": {
+      "en": "Mon 11:30–20:30 / Tue 11:30–20:30 / Wed 11:30–20:30 / Thu 11:30–20:30 / Fri 11:30–21:00 / Sat 11:30–21:00 / Sun 11:30–21:00 / Public holidays 10:30–20:30",
+      "ja": "月 11:30–20:30 / 火 11:30–20:30 / 水 11:30–20:30 / 木 11:30–20:30 / 金 11:30–21:00 / 土 11:30–21:00 / 日 11:30–21:00 / 祝日 10:30–20:30",
+      "zh-CN": "周一 11:30–20:30 / 周二 11:30–20:30 / 周三 11:30–20:30 / 周四 11:30–20:30 / 周五 11:30–21:00 / 周六 11:30–21:00 / 周日 11:30–21:00 / 节假日 10:30–20:30",
+      "zh-TW": "週一 11:30–20:30 / 週二 11:30–20:30 / 週三 11:30–20:30 / 週四 11:30–20:30 / 週五 11:30–21:00 / 週六 11:30–21:00 / 週日 11:30–21:00 / 國定假日 10:30–20:30"
+    }
+  },
+  {
+    "source": "월 11:00–22:00 화 11:00–22:00 수 11:00–22:00 목 11:00–22:00 금 11:00–22:30 토 11:00–22:30 일 11:00–22:00",
+    "before": null,
+    "after": {
+      "en": "Mon 11:00–22:00 / Tue 11:00–22:00 / Wed 11:00–22:00 / Thu 11:00–22:00 / Fri 11:00–22:30 / Sat 11:00–22:30 / Sun 11:00–22:00",
+      "ja": "月 11:00–22:00 / 火 11:00–22:00 / 水 11:00–22:00 / 木 11:00–22:00 / 金 11:00–22:30 / 土 11:00–22:30 / 日 11:00–22:00",
+      "zh-CN": "周一 11:00–22:00 / 周二 11:00–22:00 / 周三 11:00–22:00 / 周四 11:00–22:00 / 周五 11:00–22:30 / 周六 11:00–22:30 / 周日 11:00–22:00",
+      "zh-TW": "週一 11:00–22:00 / 週二 11:00–22:00 / 週三 11:00–22:00 / 週四 11:00–22:00 / 週五 11:00–22:30 / 週六 11:00–22:30 / 週日 11:00–22:00"
+    }
+  },
+  {
+    "source": "월 10:30–20:00 화 10:30–20:00 수 10:30–20:00 목 10:30–20:00 금 10:30–20:30 토 10:30–20:30 일 10:30–20:30",
+    "before": null,
+    "after": {
+      "en": "Mon 10:30–20:00 / Tue 10:30–20:00 / Wed 10:30–20:00 / Thu 10:30–20:00 / Fri 10:30–20:30 / Sat 10:30–20:30 / Sun 10:30–20:30",
+      "ja": "月 10:30–20:00 / 火 10:30–20:00 / 水 10:30–20:00 / 木 10:30–20:00 / 金 10:30–20:30 / 土 10:30–20:30 / 日 10:30–20:30",
+      "zh-CN": "周一 10:30–20:00 / 周二 10:30–20:00 / 周三 10:30–20:00 / 周四 10:30–20:00 / 周五 10:30–20:30 / 周六 10:30–20:30 / 周日 10:30–20:30",
+      "zh-TW": "週一 10:30–20:00 / 週二 10:30–20:00 / 週三 10:30–20:00 / 週四 10:30–20:00 / 週五 10:30–20:30 / 週六 10:30–20:30 / 週日 10:30–20:30"
+    }
+  },
+  {
+    "source": "월 10:30–20:30 화 10:30–20:30 수 10:30–20:30 목 10:30–20:30 금 10:30–21:00 토 10:30–21:00 일 10:30–21:00",
+    "before": null,
+    "after": {
+      "en": "Mon 10:30–20:30 / Tue 10:30–20:30 / Wed 10:30–20:30 / Thu 10:30–20:30 / Fri 10:30–21:00 / Sat 10:30–21:00 / Sun 10:30–21:00",
+      "ja": "月 10:30–20:30 / 火 10:30–20:30 / 水 10:30–20:30 / 木 10:30–20:30 / 金 10:30–21:00 / 土 10:30–21:00 / 日 10:30–21:00",
+      "zh-CN": "周一 10:30–20:30 / 周二 10:30–20:30 / 周三 10:30–20:30 / 周四 10:30–20:30 / 周五 10:30–21:00 / 周六 10:30–21:00 / 周日 10:30–21:00",
+      "zh-TW": "週一 10:30–20:30 / 週二 10:30–20:30 / 週三 10:30–20:30 / 週四 10:30–20:30 / 週五 10:30–21:00 / 週六 10:30–21:00 / 週日 10:30–21:00"
+    }
+  },
+  {
+    "source": "#히나쿠우",
+    "before": null,
+    "after": {
+      "en": "#히나쿠우",
+      "ja": "#히나쿠우",
+      "zh-CN": "#히나쿠우",
+      "zh-TW": "#히나쿠우"
+    }
+  },
+  {
+    "source": "#히나쿠우_in_BUSAN",
+    "before": null,
+    "after": {
+      "en": "#히나쿠우_in_BUSAN",
+      "ja": "#히나쿠우_in_BUSAN",
+      "zh-CN": "#히나쿠우_in_BUSAN",
+      "zh-TW": "#히나쿠우_in_BUSAN"
+    }
+  },
+  {
+    "source": "#히나쿠우_위드뮤_팝업",
+    "before": null,
+    "after": {
+      "en": "#히나쿠우_위드뮤_팝업",
+      "ja": "#히나쿠우_위드뮤_팝업",
+      "zh-CN": "#히나쿠우_위드뮤_팝업",
+      "zh-TW": "#히나쿠우_위드뮤_팝업"
+    }
+  },
+  {
+    "source": "· 이 지점 공지 기준입니다. 다른 매장·온라인몰의 조건과 다를 수 있어요. 쿠폰끼리 중복 적용 여부와 외국인 인증·사용 조건은 별도 확인해주세요.",
+    "before": null,
+    "after": {
+      "en": "· These terms come from this branch’s announcement and may differ from other stores or online. Confirm coupon stacking and foreign visitor identity-verification and use requirements separately.",
+      "ja": "・この店舗の告知に基づき、他店・オンラインと条件が異なる場合があります。クーポン併用と外国人の認証・利用条件は別途ご確認ください。",
+      "zh-CN": "· 依据此门店公告，可能与其他门店及线上条件不同。优惠券能否叠加、外国人身份验证及使用条件须另行确认。",
+      "zh-TW": "・依據此門市公告，可能與其他門市及線上條件不同。優惠券能否疊加、外國人身分驗證及使用條件須另行確認。"
+    }
+  },
+  {
+    "source": "· 일부 브랜드 기획전은 메인 이벤트와 종료일이 다릅니다. 공식 상세 안내의 대상·기간을 확인하세요.",
+    "before": null,
+    "after": {
+      "en": "· Some brand promotions end on different dates from the main event. Check eligibility and dates in the official details.",
+      "ja": "・ブランド別企画の一部はメインイベントと終了日が異なります。公式詳細の対象・期間をご確認ください。",
+      "zh-CN": "· 部分品牌促销与主活动结束日期不同，请查看官方详情中的适用对象及期间。",
+      "zh-TW": "・部分品牌促銷與主活動結束日期不同，請查看官方詳情中的適用對象及期間。"
+    }
+  },
+  {
+    "source": "· 균일가·일부 상품은 제외됩니다. 할인 전후 금액 기준과 쿠폰 중복·적용 순서는 현장에서 확인하세요. 최대 할인율과 추가할인율을 단순 합산하지 않습니다.",
+    "before": null,
+    "after": {
+      "en": "· Fixed-price and certain items are excluded. Confirm pre/post-discount spending thresholds, coupon stacking and application order at the venue. Maximum and additional discount rates must not simply be added.",
+      "ja": "・均一価格品・一部商品は対象外。割引前後の金額基準、クーポン併用・適用順は現地で確認。最大割引率と追加割引率は単純合算しません。",
+      "zh-CN": "· 统一价及部分商品除外。折前或折后消费门槛、优惠券叠加及使用顺序须现场确认，不可简单相加最高折扣率与额外折扣率。",
+      "zh-TW": "・統一價及部分商品除外。折前或折後消費門檻、優惠券疊加及使用順序須現場確認，不可簡單相加最高折扣率與額外折扣率。"
+    }
+  },
+  {
+    "source": "예약 1인 1회. 촬영 보조 동반인 1인은 참여할 수 있지만 캐릭터와 촬영할 수 없습니다. 대리 예약 시 실제 이용자 정보를 기입해야 합니다. 포토회 운영 중 일반 고객의 포토존 이용은 제한될 수 있습니다.",
+    "before": null,
+    "after": {
+      "en": "One reservation per person. One companion may assist with photos but cannot be photographed with the character. When booking for someone else, enter the actual visitor’s details. General access to the photo zone may be restricted during the photo session.",
+      "ja": "予約は1人1回。撮影補助の同伴者1人は参加できますが、キャラクターとの撮影はできません。代理予約では実際の利用者情報を入力してください。撮影会中は一般のお客様のフォトゾーン利用が制限される場合があります。",
+      "zh-CN": "每人限预约1次。可由1名同行者协助拍摄，但同行者不可与角色合影。代预约时须填写实际使用者的信息。合影会期间，普通顾客使用拍照区可能受限。",
+      "zh-TW": "每人限預約1次。可由1名同行者協助拍攝，但同行者不可與角色合影。代預約時須填寫實際使用者資訊。合影會期間，一般顧客使用拍照區可能受限。"
+    }
+  },
+  {
+    "source": "스페셜 상품 5종",
+    "before": null,
+    "after": {
+      "en": "5 special products",
+      "ja": "スペシャル商品5種",
+      "zh-CN": "5款特别商品",
+      "zh-TW": "5款特別商品"
+    }
+  },
+  {
+    "source": "/ 판매 단위 미확인",
+    "before": null,
+    "after": {
+      "en": "/ Sales unit unconfirmed",
+      "ja": "／販売単位未確認",
+      "zh-CN": "／销售单位未确认",
+      "zh-TW": "／販售單位未確認"
+    }
+  },
+  {
+    "source": "입고 공지",
+    "before": null,
+    "after": {
+      "en": "Stock arrival announcement",
+      "ja": "入荷のお知らせ",
+      "zh-CN": "到货公告",
+      "zh-TW": "到貨公告"
+    }
+  },
+  {
+    "source": "코리락쿠마 얼굴 모양 쿠션",
+    "before": null,
+    "after": {
+      "en": "Korilakkuma face cushion",
+      "ja": "コリラックマのフェイスクッション",
+      "zh-CN": "轻松小白熊脸型抱枕",
+      "zh-TW": "懶妹臉型抱枕"
+    }
+  },
+  {
+    "source": "공식 이미지에 코리락쿠마·리락쿠마·챠이로이코구마·키이로이토리 한복 상품 표시",
+    "before": null,
+    "after": {
+      "en": "The official image shows hanbok products featuring Korilakkuma, Rilakkuma, Chairoikoguma and Kiiroitori.",
+      "ja": "公式画像にはコリラックマ・リラックマ・チャイロイコグマ・キイロイトリの韓服商品が掲載されています。",
+      "zh-CN": "官方图片展示轻松小白熊、轻松熊、茶小熊和小黄鸡的韩服商品。",
+      "zh-TW": "官方圖片展示懶妹、拉拉熊、茶小熊與小雞的韓服商品。"
+    }
+  },
+  {
+    "source": "공식 이미지에 코리락쿠마·리락쿠마 형태의 그릇 2종 표시",
+    "before": null,
+    "after": {
+      "en": "The official image shows 2 bowl designs shaped like Korilakkuma and Rilakkuma.",
+      "ja": "公式画像にはコリラックマ・リラックマの形の器2種が掲載されています。",
+      "zh-CN": "官方图片展示轻松小白熊和轻松熊造型的2款碗。",
+      "zh-TW": "官方圖片展示懶妹與拉拉熊造型的2款碗。"
+    }
+  },
+  {
+    "source": "공식 이미지에 리락쿠마·코리락쿠마 얼굴 모양 머그컵 2종 표시",
+    "before": null,
+    "after": {
+      "en": "The official image shows 2 face-shaped mugs featuring Rilakkuma and Korilakkuma.",
+      "ja": "公式画像にはリラックマ・コリラックマのフェイスマグカップ2種が掲載されています。",
+      "zh-CN": "官方图片展示轻松熊和轻松小白熊脸型的2款马克杯。",
+      "zh-TW": "官方圖片展示拉拉熊與懶妹臉型的2款馬克杯。"
+    }
+  },
+  {
+    "source": "후속 상품 확인 사항",
+    "before": null,
+    "after": {
+      "en": "Follow-up product information",
+      "ja": "追加商品の確認事項",
+      "zh-CN": "后续商品确认事项",
+      "zh-TW": "後續商品確認事項"
+    }
+  },
+  {
+    "source": "가격·판매 상태",
+    "before": null,
+    "after": {
+      "en": "Prices and sales status",
+      "ja": "価格・販売状況",
+      "zh-CN": "价格与销售状态",
+      "zh-TW": "價格與販售狀態"
+    }
+  },
+  {
+    "source": "공지에 이미지와 입고 일정만 안내되어 있습니다. 실제 입고 완료·판매 개시·가격·현재 재고는 미확인입니다.",
+    "before": null,
+    "after": {
+      "en": "The announcement lists only images and expected arrival dates. Actual arrival, sales launch, prices and current stock are unconfirmed.",
+      "ja": "告知は画像と入荷予定日のみです。実際の入荷完了・販売開始・価格・現在の在庫は未確認です。",
+      "zh-CN": "公告仅提供图片和到货安排。实际到货、开售、价格及当前库存均未确认。",
+      "zh-TW": "公告僅提供圖片與到貨安排。實際到貨、開賣、價格及目前庫存均未確認。"
+    }
+  },
+  {
+    "source": "구매·수령 조건",
+    "before": null,
+    "after": {
+      "en": "Purchase and collection conditions",
+      "ja": "購入・受取条件",
+      "zh-CN": "购买与领取条件",
+      "zh-TW": "購買與領取條件"
+    }
+  },
+  {
+    "source": "후속 상품의 구매 제한·수령·교환 조건은 미확인입니다. 아래 스페셜 상품 5종 조건을 자동 적용하지 않습니다.",
+    "before": null,
+    "after": {
+      "en": "Purchase limits, collection and exchange conditions for follow-up products are unconfirmed. The conditions for the 5 special products below do not automatically apply.",
+      "ja": "追加商品の購入制限・受取・交換条件は未確認です。下記スペシャル商品5種の条件は自動的には適用されません。",
+      "zh-CN": "后续商品的限购、领取及换货条件未确认。下方5款特别商品的条件不自动适用。",
+      "zh-TW": "後續商品的限購、領取及換貨條件未確認。下方5款特別商品的條件不自動適用。"
+    }
+  },
+  {
+    "source": "공식 공지에서 문의 계정으로 안내합니다. DM 응대 가능 여부는 미확인입니다.",
+    "before": null,
+    "after": {
+      "en": "Listed as the contact account in the official announcement. DM support is unconfirmed.",
+      "ja": "公式告知で問い合わせ先として案内されているアカウントです。DM対応の可否は未確認です。",
+      "zh-CN": "官方公告列为咨询账号。是否接受私信咨询未确认。",
+      "zh-TW": "官方公告列為諮詢帳號。是否接受私訊諮詢未確認。"
+    }
+  },
+  {
+    "source": "당일 현장예약·웨이팅",
+    "before": null,
+    "after": {
+      "en": "Same-day on-site booking and queue",
+      "ja": "当日の現地予約・順番待ち",
+      "zh-CN": "当天现场预约与排队",
+      "zh-TW": "當天現場預約與排隊"
+    }
+  },
+  {
+    "source": "오픈 전·후 접수 장소",
+    "before": null,
+    "after": {
+      "en": "Registration locations before and after opening",
+      "ja": "開店前・開店後の受付場所",
+      "zh-CN": "开店前后的登记地点",
+      "zh-TW": "開店前後的登記地點"
+    }
+  },
+  {
+    "source": "오픈 전에는 B1 분수광장 유니클로 맞은편 출입구에서 08:00부터 접수합니다. 대기 인원·안전 상황에 따라 더 일찍 시작할 수 있습니다. 오픈 후에는 팝업 매장 앞에서 접수합니다.",
+    "before": null,
+    "after": {
+      "en": "Before opening, registration starts at 08:00 at the entrance opposite UNIQLO in the B1 fountain plaza. It may start earlier depending on the queue and safety conditions. After opening, register in front of the pop-up store.",
+      "ja": "開店前はB1噴水広場のユニクロ向かいの入口で08:00から受付。待機人数や安全状況により早まる場合があります。開店後はポップアップ店舗前で受け付けます。",
+      "zh-CN": "开店前从08:00起在B1喷泉广场优衣库对面入口登记，可能因排队人数及安全状况提前开始。开店后在快闪店门前登记。",
+      "zh-TW": "開店前從08:00起在B1噴泉廣場UNIQLO對面入口登記，可能因排隊人數與安全狀況提前開始。開店後在快閃店門前登記。"
+    }
+  },
+  {
+    "source": "동반 인원 등록·15분 내 방문",
+    "before": null,
+    "after": {
+      "en": "Register all visitors; arrive within 15 minutes",
+      "ja": "同伴者の人数登録・15分以内に来店",
+      "zh-CN": "登记同行人数，15分钟内到场",
+      "zh-TW": "登記同行人數，15分鐘內到場"
+    }
+  },
+  {
+    "source": "동반 인원을 포함한 총 입장 인원수를 등록해야 합니다. 호출 후 15분 이내 방문하지 않으면 예약이 취소될 수 있습니다.",
+    "before": null,
+    "after": {
+      "en": "Register the total number of visitors, including companions. Your booking may be cancelled if you do not arrive within 15 minutes of being called.",
+      "ja": "同伴者を含む入場者の総人数を登録してください。呼び出し後15分以内に来店しない場合、予約が取り消されることがあります。",
+      "zh-CN": "须登记包含同行者在内的总入场人数。叫号后15分钟内未到场，预约可能被取消。",
+      "zh-TW": "須登記包含同行者在內的總入場人數。叫號後15分鐘內未到場，預約可能被取消。"
+    }
+  },
+  {
+    "source": "접수 조기 마감·현장 변경",
+    "before": null,
+    "after": {
+      "en": "Early registration closure and on-site changes",
+      "ja": "受付の早期終了・現地での変更",
+      "zh-CN": "登记提前截止与现场调整",
+      "zh-TW": "登記提前截止與現場調整"
+    }
+  },
+  {
+    "source": "현장예약은 당일 방문객 대상입니다. 대기 현황에 따라 접수가 일찍 마감될 수 있으며, 대기 장소와 운영 방식도 변경될 수 있습니다.",
+    "before": null,
+    "after": {
+      "en": "On-site booking is for same-day visitors. Registration may close early depending on the queue, and the waiting area and procedures may change.",
+      "ja": "現地予約は当日来店する方が対象です。待機状況により受付が早期終了する場合があり、待機場所や運営方法も変更されることがあります。",
+      "zh-CN": "现场预约面向当天访客，可能因排队情况提前截止，等候地点及安排也可能调整。",
+      "zh-TW": "現場預約面向當天訪客，可能因排隊情況提前截止，等候地點與安排也可能調整。"
+    }
+  },
+  {
+    "source": "롯데백화점 부산본점 B1F 팬덤스페이스",
+    "before": null,
+    "after": {
+      "en": "Fandom Space, B1F, Lotte Department Store Busan Main Branch",
+      "ja": "ロッテ百貨店釜山本店B1F ファンダムスペース",
+      "zh-CN": "乐天百货釜山总店B1F Fandom Space",
+      "zh-TW": "樂天百貨釜山總店B1F Fandom Space"
+    }
+  },
+  {
+    "source": "출구·도보 시간과 실내 부스 입구 동선은 미확인입니다.",
+    "before": null,
+    "after": {
+      "en": "Station exit, walking time and the indoor route to the booth entrance are unconfirmed.",
+      "ja": "駅出口・徒歩所要時間・館内ブース入口までの動線は未確認です。",
+      "zh-CN": "车站出口、步行时间及室内展位入口路线未确认。",
+      "zh-TW": "車站出口、步行時間及室內攤位入口路線未確認。"
+    }
+  },
+  {
+    "source": "건물 기준 위치입니다. 실내 부스·대기 접수 장소의 좌표는 아닙니다.",
+    "before": null,
+    "after": {
+      "en": "This is the building’s location, not the coordinates of the indoor booth or queue registration point.",
+      "ja": "建物の位置です。館内ブースや待機受付場所の座標ではありません。",
+      "zh-CN": "此位置以建筑物为准，并非室内展位或排队登记处的坐标。",
+      "zh-TW": "此位置以建築物為準，並非室內攤位或排隊登記處的座標。"
+    }
+  },
+  {
+    "source": "월–목 10:30–20:00 금–일 및 공휴일 10:30–20:30",
+    "before": null,
+    "after": {
+      "en": "Mon–Thu 10:30–20:00; Fri–Sun and public holidays 10:30–20:30",
+      "ja": "月～木10:30～20:00、金～日・祝日10:30～20:30",
+      "zh-CN": "周一至周四10:30–20:00；周五至周日及公共假日10:30–20:30",
+      "zh-TW": "週一至週四10:30–20:00；週五至週日及公共假日10:30–20:30"
+    }
+  },
+  {
+    "source": "공휴일은 연장 시간 안내를 적용합니다. 백화점 휴점·현장 변경은 별도 확인이 필요합니다.",
+    "before": null,
+    "after": {
+      "en": "Extended hours apply on public holidays. Department store closures and on-site changes require separate confirmation.",
+      "ja": "祝日は延長営業時間が適用されます。百貨店の休業日や現地での変更は別途確認が必要です。",
+      "zh-CN": "公共假日适用延长营业时间。百货休店及现场变更须另行确认。",
+      "zh-TW": "公共假日適用延長營業時間。百貨休店及現場變更須另行確認。"
+    }
+  },
+  {
+    "source": "입장 마감 시각은 미확인입니다.",
+    "before": null,
+    "after": {
+      "en": "Last admission time is unconfirmed.",
+      "ja": "最終入場時刻は未確認です。",
+      "zh-CN": "最晚入场时间未确认。",
+      "zh-TW": "最晚入場時間未確認。"
+    }
+  },
+  {
+    "source": "12월·1월 휴점 및 특별 영업일은 미확인입니다.",
+    "before": null,
+    "after": {
+      "en": "December and January closures and special opening days are unconfirmed.",
+      "ja": "12月・1月の休業日と特別営業日は未確認です。",
+      "zh-CN": "12月、1月休店及特别营业日期未确认。",
+      "zh-TW": "12月、1月休店及特別營業日期未確認。"
+    }
+  },
+  {
+    "source": "해리포터 공식 굿즈 쇼핑",
+    "before": null,
+    "after": {
+      "en": "Official Harry Potter merchandise",
+      "ja": "ハリー・ポッター公式グッズショッピング",
+      "zh-CN": "哈利·波特官方周边购物",
+      "zh-TW": "哈利波特官方周邊購物"
+    }
+  },
+  {
+    "source": "가방·파우치·양말 등 생활 잡화와 영화 25주년 기념 상품을 소개하는 팝업입니다. 11월 20일 공식 부산 공지에는 아즈카반의 죄수·불의 잔 컬렉션이 추가로 소개되었습니다.",
+    "before": null,
+    "after": {
+      "en": "This pop-up features everyday accessories such as bags, pouches and socks, plus film 25th-anniversary merchandise. The official Busan announcement on November 20 also introduced Prisoner of Azkaban and Goblet of Fire collections.",
+      "ja": "バッグ・ポーチ・靴下などの生活雑貨や映画25周年記念商品を紹介するポップアップです。11月20日の釜山公式告知では「アズカバンの囚人」「炎のゴブレット」コレクションも追加紹介されました。",
+      "zh-CN": "快闪店介绍包袋、收纳包、袜子等日用杂货及电影25周年纪念商品。11月20日釜山官方公告还追加介绍了《阿兹卡班的囚徒》和《火焰杯》系列。",
+      "zh-TW": "快閃店介紹包袋、收納包、襪子等生活雜貨及電影25週年紀念商品。11月20日釜山官方公告還追加介紹了《阿茲卡班的逃犯》與《火盃的考驗》系列。"
+    }
+  },
+  {
+    "source": "온라인 기획전과 부산점의 구분",
+    "before": null,
+    "after": {
+      "en": "Online promotion vs. Busan store",
+      "ja": "オンライン企画展と釜山店の区別",
+      "zh-CN": "线上专题活动与釜山店的区别",
+      "zh-TW": "線上專題活動與釜山店的區別"
+    }
+  },
+  {
+    "source": "부산 현장 증정과 온라인 구매 혜택은 서로 다른 조건입니다.",
+    "before": null,
+    "after": {
+      "en": "Busan on-site gifts and online purchase benefits have separate conditions.",
+      "ja": "釜山の現地特典とオンライン購入特典は条件が異なります。",
+      "zh-CN": "釜山现场赠礼与线上购买优惠适用不同条件。",
+      "zh-TW": "釜山現場贈禮與線上購買優惠適用不同條件。"
+    }
+  },
+  {
+    "source": "채널 구분",
+    "before": null,
+    "after": {
+      "en": "Sales channels",
+      "ja": "販売チャネルの区別",
+      "zh-CN": "渠道区分",
+      "zh-TW": "通路區分"
+    }
+  },
+  {
+    "source": "대원샵 온라인 기획전은 10월 30일 시작으로 안내되었습니다. 온라인 구매 고객 대상 스티커 혜택을 부산점의 구매·방문 사은품과 합산하지 않습니다.",
+    "before": null,
+    "after": {
+      "en": "The Daewon Shop online promotion was announced to start on October 30. Its sticker benefit for online customers is separate from purchase and visit gifts at the Busan store.",
+      "ja": "デウォンショップのオンライン企画展は10月30日開始と案内されました。オンライン購入者向けステッカー特典は、釜山店の購入・来店特典と合算しません。",
+      "zh-CN": "Daewon Shop线上专题活动公告于10月30日开始。线上购买者的贴纸优惠与釜山店购买及到店赠礼分开计算。",
+      "zh-TW": "Daewon Shop線上專題活動公告於10月30日開始。線上購買者的貼紙優惠與釜山店購買及到店贈禮分開計算。"
+    }
+  },
+  {
+    "source": "현재 운영",
+    "before": null,
+    "after": {
+      "en": "Current availability",
+      "ja": "現在の実施状況",
+      "zh-CN": "当前实施情况",
+      "zh-TW": "目前實施情況"
+    }
+  },
+  {
+    "source": "온라인 기획전 종료일·현재 혜택 잔량은 미확인입니다.",
+    "before": null,
+    "after": {
+      "en": "The online promotion’s end date and current remaining gift stock are unconfirmed.",
+      "ja": "オンライン企画展の終了日と現在の特典残数は未確認です。",
+      "zh-CN": "线上专题活动结束日期及当前赠品余量未确认。",
+      "zh-TW": "線上專題活動結束日期及目前贈品餘量未確認。"
+    }
+  },
+  {
+    "source": "초기 사전예약·현장예약 병행 운영",
+    "before": null,
+    "after": {
+      "en": "Initial advance and on-site booking arrangements",
+      "ja": "開幕時の事前予約・現地予約併用",
+      "zh-CN": "开业初期提前预约与现场预约并行安排",
+      "zh-TW": "開幕初期提前預約與現場預約並行安排"
+    }
+  },
+  {
+    "source": "오픈 첫 3일에 적용된 종료된 예약 운영 안내입니다. 현재 방문에 같은 시간·인원 제한을 확대하지 않습니다.",
+    "before": null,
+    "after": {
+      "en": "These booking arrangements applied only to the first 3 opening days and have ended. The same time slots and visitor limits do not automatically apply to current visits.",
+      "ja": "開幕最初の3日間に適用された、終了済みの予約案内です。同じ時間帯・人数制限を現在の来店にまで適用しません。",
+      "zh-CN": "此为开业前3天适用、现已结束的预约安排。相同时段及人数限制不延伸适用于当前到访。",
+      "zh-TW": "此為開幕前3天適用、現已結束的預約安排。相同時段與人數限制不延伸適用於目前到訪。"
+    }
+  },
+  {
+    "source": "적용 기간",
+    "before": null,
+    "after": {
+      "en": "Applicable period",
+      "ja": "適用期間",
+      "zh-CN": "适用期间",
+      "zh-TW": "適用期間"
+    }
+  },
+  {
+    "source": "2026년 10월 30일–11월 1일",
+    "before": null,
+    "after": {
+      "en": "October 30–November 1, 2026",
+      "ja": "2026年10月30日～11月1日",
+      "zh-CN": "2026年10月30日–11月1日",
+      "zh-TW": "2026年10月30日–11月1日"
+    }
+  },
+  {
+    "source": "사전예약 회차",
+    "before": null,
+    "after": {
+      "en": "Advance booking slots",
+      "ja": "事前予約枠",
+      "zh-CN": "提前预约场次",
+      "zh-TW": "提前預約場次"
+    }
+  },
+  {
+    "source": "예약·준비",
+    "before": null,
+    "after": {
+      "en": "Booking and preparation",
+      "ja": "予約・事前準備",
+      "zh-CN": "预约与准备",
+      "zh-TW": "預約與準備"
+    }
+  },
+  {
+    "source": "10월 26일 10:00 예약 오픈. 1개 ID당 본인 포함 최대 2명. 회차 10분 전 도착, 예약 화면·QR코드 준비. 지각 시 대기하거나 입장이 제한될 수 있습니다.",
+    "before": null,
+    "after": {
+      "en": "Booking opened on October 26 at 10:00. Up to 2 people per ID, including the account holder. Arrive 10 minutes before your slot and have your booking screen and QR code ready. Late arrivals may have to wait or be denied entry.",
+      "ja": "10月26日10:00に予約開始。1つのIDにつき本人を含む最大2人。予約枠の10分前に到着し、予約画面・QRコードを準備してください。遅刻時は待機または入場制限となる場合があります。",
+      "zh-CN": "10月26日10:00开放预约。每个ID最多2人（含本人）。须提前10分钟到场，准备预约页面及二维码。迟到可能需要等候或被限制入场。",
+      "zh-TW": "10月26日10:00開放預約。每個ID最多2人（含本人）。須提前10分鐘到場，準備預約頁面與QR碼。遲到可能需要等候或被限制入場。"
+    }
+  },
+  {
+    "source": "당시 현장 입장",
+    "before": null,
+    "after": {
+      "en": "On-site entry during that period",
+      "ja": "当時の現地入場",
+      "zh-CN": "当时现场入场安排",
+      "zh-TW": "當時現場入場安排"
+    }
+  },
+  {
+    "source": "원칙적으로 12:00부터 접수 순 입장하며 매장 상황에 따라 이전 호출 가능. 10:30–12:00 사전예약 고객 우선 입장.",
+    "before": null,
+    "after": {
+      "en": "Entry was generally in registration order from 12:00, with earlier calls possible depending on store conditions. Advance booking customers had priority from 10:30–12:00.",
+      "ja": "原則12:00から受付順に入場し、店舗状況により早く呼び出される場合がありました。10:30～12:00は事前予約者が優先入場。",
+      "zh-CN": "原则上从12:00起按登记顺序入场，视店内情况可能提前叫号。10:30–12:00提前预约顾客优先入场。",
+      "zh-TW": "原則上從12:00起按登記順序入場，視店內情況可能提前叫號。10:30–12:00提前預約顧客優先入場。"
+    }
+  },
+  {
+    "source": "예약 적용 한계",
+    "before": null,
+    "after": {
+      "en": "Booking limitations",
+      "ja": "予約の適用範囲",
+      "zh-CN": "预约适用限制",
+      "zh-TW": "預約適用限制"
+    }
+  },
+  {
+    "source": "사전예약·현장예약은 특정 상품 구매나 재고 확보를 보장하지 않습니다.",
+    "before": null,
+    "after": {
+      "en": "Neither advance nor on-site booking guarantees a particular product or reserved stock.",
+      "ja": "事前予約・現地予約とも、特定商品の購入や在庫の確保を保証するものではありません。",
+      "zh-CN": "提前预约及现场预约均不保证可购买特定商品或预留库存。",
+      "zh-TW": "提前預約與現場預約均不保證可購買特定商品或預留庫存。"
+    }
+  },
+  {
+    "source": "부산 신상품 안내",
+    "before": null,
+    "after": {
+      "en": "New products announced for Busan",
+      "ja": "釜山の新商品案内",
+      "zh-CN": "釜山新品介绍",
+      "zh-TW": "釜山新品介紹"
+    }
+  },
+  {
+    "source": "기숙사 보스턴 숄더백",
+    "before": null,
+    "after": {
+      "en": "Hogwarts house Boston shoulder bag",
+      "ja": "寮デザインのボストンショルダーバッグ",
+      "zh-CN": "学院款波士顿单肩包",
+      "zh-TW": "學院款波士頓肩背包"
+    }
+  },
+  {
+    "source": "기숙사별 색상·문장 디자인 예시",
+    "before": null,
+    "after": {
+      "en": "Examples of house colors and crest designs",
+      "ja": "各寮の色・紋章デザイン例",
+      "zh-CN": "各学院配色及徽章设计示例",
+      "zh-TW": "各學院配色與徽章設計示例"
+    }
+  },
+  {
+    "source": "불사조 기사단 시리즈 엽서 세트",
+    "before": null,
+    "after": {
+      "en": "Order of the Phoenix postcard set",
+      "ja": "「不死鳥の騎士団」ポストカードセット",
+      "zh-CN": "《凤凰社》明信片套装",
+      "zh-TW": "《鳳凰會的密令》明信片組"
+    }
+  },
+  {
+    "source": "불사조 기사단 영화 장면을 담은 엽서 세트",
+    "before": null,
+    "after": {
+      "en": "Postcard set featuring scenes from Order of the Phoenix",
+      "ja": "映画「不死鳥の騎士団」の場面を収めたポストカードセット",
+      "zh-CN": "收录《凤凰社》电影场景的明信片套装",
+      "zh-TW": "收錄《鳳凰會的密令》電影場景的明信片組"
+    }
+  },
+  {
+    "source": "불사조 기사단 시리즈 스티커 세트",
+    "before": null,
+    "after": {
+      "en": "Order of the Phoenix sticker set",
+      "ja": "「不死鳥の騎士団」ステッカーセット",
+      "zh-CN": "《凤凰社》贴纸套装",
+      "zh-TW": "《鳳凰會的密令》貼紙組"
+    }
+  },
+  {
+    "source": "불사조 기사단 모티프 스티커 세트",
+    "before": null,
+    "after": {
+      "en": "Sticker set inspired by Order of the Phoenix",
+      "ja": "「不死鳥の騎士団」モチーフのステッカーセット",
+      "zh-CN": "《凤凰社》主题贴纸套装",
+      "zh-TW": "《鳳凰會的密令》主題貼紙組"
+    }
+  },
+  {
+    "source": "불사조 기사단 시리즈 브로치",
+    "before": null,
+    "after": {
+      "en": "Order of the Phoenix brooch",
+      "ja": "「不死鳥の騎士団」ブローチ",
+      "zh-CN": "《凤凰社》胸针",
+      "zh-TW": "《鳳凰會的密令》胸針"
+    }
+  },
+  {
+    "source": "영화 모티프 참 장식 브로치",
+    "before": null,
+    "after": {
+      "en": "Brooch with film-inspired charms",
+      "ja": "映画モチーフのチャーム付きブローチ",
+      "zh-CN": "电影主题吊饰胸针",
+      "zh-TW": "電影主題吊飾胸針"
+    }
+  },
+  {
+    "source": "트렁크모양 지갑",
+    "before": null,
+    "after": {
+      "en": "Trunk-shaped wallet",
+      "ja": "トランク型ウォレット",
+      "zh-CN": "旅行箱造型钱包",
+      "zh-TW": "旅行箱造型錢包"
+    }
+  },
+  {
+    "source": "트렁크 형태의 지갑",
+    "before": null,
+    "after": {
+      "en": "Wallet shaped like a trunk",
+      "ja": "トランクの形の財布",
+      "zh-CN": "旅行箱形状的钱包",
+      "zh-TW": "旅行箱形狀的錢包"
+    }
+  },
+  {
+    "source": "손그림 기숙사 파우치",
+    "before": null,
+    "after": {
+      "en": "Hand-drawn house pouch",
+      "ja": "手描き風の寮デザインポーチ",
+      "zh-CN": "手绘学院收纳包",
+      "zh-TW": "手繪學院收納包"
+    }
+  },
+  {
+    "source": "공식 이미지에 기숙사 4개 디자인 표시",
+    "before": null,
+    "after": {
+      "en": "The official image shows designs for all 4 houses.",
+      "ja": "公式画像には4つの寮のデザインが掲載されています。",
+      "zh-CN": "官方图片展示4个学院的设计。",
+      "zh-TW": "官方圖片展示4個學院的設計。"
+    }
+  },
+  {
+    "source": "손그림 기숙사 토트백",
+    "before": null,
+    "after": {
+      "en": "Hand-drawn house tote bag",
+      "ja": "手描き風の寮デザイントートバッグ",
+      "zh-CN": "手绘学院托特包",
+      "zh-TW": "手繪學院托特包"
+    }
+  },
+  {
+    "source": "다이컷파우치",
+    "before": null,
+    "after": {
+      "en": "Die-cut pouch",
+      "ja": "ダイカットポーチ",
+      "zh-CN": "异形收纳包",
+      "zh-TW": "造型收納包"
+    }
+  },
+  {
+    "source": "캐릭터·장소 모양 디자인 예시",
+    "before": null,
+    "after": {
+      "en": "Examples of character- and location-shaped designs",
+      "ja": "キャラクター・場所をかたどったデザイン例",
+      "zh-CN": "角色及地点造型设计示例",
+      "zh-TW": "角色與地點造型設計示例"
+    }
+  },
+  {
+    "source": "카라비너",
+    "before": null,
+    "after": {
+      "en": "Carabiner",
+      "ja": "カラビナ",
+      "zh-CN": "登山扣",
+      "zh-TW": "登山扣"
+    }
+  },
+  {
+    "source": "스니치·열차·편지 디자인 예시",
+    "before": null,
+    "after": {
+      "en": "Examples of Snitch, train and letter designs",
+      "ja": "スニッチ・列車・手紙のデザイン例",
+      "zh-CN": "金色飞贼、列车及信件设计示例",
+      "zh-TW": "金探子、列車與信件設計示例"
+    }
+  },
+  {
+    "source": "크룩생스에코백",
+    "before": null,
+    "after": {
+      "en": "Crookshanks reusable bag",
+      "ja": "クルックシャンクスのエコバッグ",
+      "zh-CN": "克鲁克山环保袋",
+      "zh-TW": "歪腿環保袋"
+    }
+  },
+  {
+    "source": "접어 휴대하는 에코백",
+    "before": null,
+    "after": {
+      "en": "Foldable reusable bag",
+      "ja": "折りたたんで持ち運べるエコバッグ",
+      "zh-CN": "可折叠携带的环保袋",
+      "zh-TW": "可摺疊攜帶的環保袋"
+    }
+  },
+  {
+    "source": "보바통 리본 키체인",
+    "before": null,
+    "after": {
+      "en": "Beauxbatons ribbon keychain",
+      "ja": "ボーバトンのリボンキーチェーン",
+      "zh-CN": "布斯巴顿蝴蝶结钥匙扣",
+      "zh-TW": "波巴洞蝴蝶結鑰匙圈"
+    }
+  },
+  {
+    "source": "리본·보바통 문장 장식 키체인",
+    "before": null,
+    "after": {
+      "en": "Keychain with ribbon and Beauxbatons crest",
+      "ja": "リボン・ボーバトンの紋章付きキーチェーン",
+      "zh-CN": "蝴蝶结与布斯巴顿徽章装饰钥匙扣",
+      "zh-TW": "蝴蝶結與波巴洞徽章裝飾鑰匙圈"
+    }
+  },
+  {
+    "source": "보바통 리본 스크런치",
+    "before": null,
+    "after": {
+      "en": "Beauxbatons ribbon scrunchie",
+      "ja": "ボーバトンのリボンシュシュ",
+      "zh-CN": "布斯巴顿蝴蝶结发圈",
+      "zh-TW": "波巴洞蝴蝶結髮圈"
+    }
+  },
+  {
+    "source": "리본 장식 스크런치",
+    "before": null,
+    "after": {
+      "en": "Ribbon scrunchie",
+      "ja": "リボン付きシュシュ",
+      "zh-CN": "蝴蝶结发圈",
+      "zh-TW": "蝴蝶結髮圈"
+    }
+  },
+  {
+    "source": "헤드위그 편지머그",
+    "before": null,
+    "after": {
+      "en": "Hedwig letter mug",
+      "ja": "ヘドウィグのレターマグ",
+      "zh-CN": "海德薇信件马克杯",
+      "zh-TW": "嘿美信件馬克杯"
+    }
+  },
+  {
+    "source": "편지 봉인·헤드위그 장식 머그",
+    "before": null,
+    "after": {
+      "en": "Mug with letter seal and Hedwig details",
+      "ja": "手紙の封印・ヘドウィグの装飾付きマグ",
+      "zh-CN": "信件封印与海德薇装饰马克杯",
+      "zh-TW": "信件封印與嘿美裝飾馬克杯"
+    }
+  },
+  {
+    "source": "추가 공개: 아즈카반의 죄수·불의 잔",
+    "before": null,
+    "after": {
+      "en": "Additional collections: Prisoner of Azkaban and Goblet of Fire",
+      "ja": "追加公開：「アズカバンの囚人」「炎のゴブレット」",
+      "zh-CN": "追加公开：《阿兹卡班的囚徒》与《火焰杯》",
+      "zh-TW": "追加公開：《阿茲卡班的逃犯》與《火盃的考驗》"
+    }
+  },
+  {
+    "source": "아즈카반의 죄수 브로치",
+    "before": null,
+    "after": {
+      "en": "Prisoner of Azkaban brooch",
+      "ja": "「アズカバンの囚人」ブローチ",
+      "zh-CN": "《阿兹卡班的囚徒》胸针",
+      "zh-TW": "《阿茲卡班的逃犯》胸針"
+    }
+  },
+  {
+    "source": "아즈카반 모티프 참 장식 브로치",
+    "before": null,
+    "after": {
+      "en": "Brooch with Prisoner of Azkaban-inspired charms",
+      "ja": "「アズカバンの囚人」モチーフのチャーム付きブローチ",
+      "zh-CN": "《阿兹卡班的囚徒》主题吊饰胸针",
+      "zh-TW": "《阿茲卡班的逃犯》主題吊飾胸針"
+    }
+  },
+  {
+    "source": "아즈카반의 죄수 엽서 세트",
+    "before": null,
+    "after": {
+      "en": "Prisoner of Azkaban postcard set",
+      "ja": "「アズカバンの囚人」ポストカードセット",
+      "zh-CN": "《阿兹卡班的囚徒》明信片套装",
+      "zh-TW": "《阿茲卡班的逃犯》明信片組"
+    }
+  },
+  {
+    "source": "영화 장면을 담은 엽서 세트",
+    "before": null,
+    "after": {
+      "en": "Postcard set featuring film scenes",
+      "ja": "映画の場面を収めたポストカードセット",
+      "zh-CN": "收录电影场景的明信片套装",
+      "zh-TW": "收錄電影場景的明信片組"
+    }
+  },
+  {
+    "source": "아즈카반의 죄수 스티커 세트",
+    "before": null,
+    "after": {
+      "en": "Prisoner of Azkaban sticker set",
+      "ja": "「アズカバンの囚人」ステッカーセット",
+      "zh-CN": "《阿兹卡班的囚徒》贴纸套装",
+      "zh-TW": "《阿茲卡班的逃犯》貼紙組"
+    }
+  },
+  {
+    "source": "공식 공통 이미지: 두 작품 스티커 세트 예시",
+    "before": null,
+    "after": {
+      "en": "Official shared image: example sticker sets for both films",
+      "ja": "公式共通画像：2作品のステッカーセット例",
+      "zh-CN": "官方共用图片：两部作品的贴纸套装示例",
+      "zh-TW": "官方共用圖片：兩部作品的貼紙組示例"
+    }
+  },
+  {
+    "source": "불의 잔 브로치",
+    "before": null,
+    "after": {
+      "en": "Goblet of Fire brooch",
+      "ja": "「炎のゴブレット」ブローチ",
+      "zh-CN": "《火焰杯》胸针",
+      "zh-TW": "《火盃的考驗》胸針"
+    }
+  },
+  {
+    "source": "불의 잔 모티프 참 장식 브로치",
+    "before": null,
+    "after": {
+      "en": "Brooch with Goblet of Fire-inspired charms",
+      "ja": "「炎のゴブレット」モチーフのチャーム付きブローチ",
+      "zh-CN": "《火焰杯》主题吊饰胸针",
+      "zh-TW": "《火盃的考驗》主題吊飾胸針"
+    }
+  },
+  {
+    "source": "불의 잔 엽서 세트",
+    "before": null,
+    "after": {
+      "en": "Goblet of Fire postcard set",
+      "ja": "「炎のゴブレット」ポストカードセット",
+      "zh-CN": "《火焰杯》明信片套装",
+      "zh-TW": "《火盃的考驗》明信片組"
+    }
+  },
+  {
+    "source": "불의 잔 스티커 세트",
+    "before": null,
+    "after": {
+      "en": "Goblet of Fire sticker set",
+      "ja": "「炎のゴブレット」ステッカーセット",
+      "zh-CN": "《火焰杯》贴纸套装",
+      "zh-TW": "《火盃的考驗》貼紙組"
+    }
+  },
+  {
+    "source": "상품 공통 확인 사항",
+    "before": null,
+    "after": {
+      "en": "Common product information",
+      "ja": "商品の共通確認事項",
+      "zh-CN": "商品共同确认事项",
+      "zh-TW": "商品共同確認事項"
+    }
+  },
+  {
+    "source": "입고·판매 기준",
+    "before": null,
+    "after": {
+      "en": "Arrival and sales information",
+      "ja": "入荷・販売について",
+      "zh-CN": "到货与销售说明",
+      "zh-TW": "到貨與販售說明"
+    }
+  },
+  {
+    "source": "기존 13개 항목은 10월 28일 공지의 11월 초 입고 예정 상품입니다. 추가 6종은 11월 20일 공식 부산 공지에서 소개되었습니다. 현재 판매·재고를 보장하지 않습니다.",
+    "before": null,
+    "after": {
+      "en": "The original 13 listings were announced on October 28 for arrival in early November. The 6 additional products were introduced in the official Busan announcement on November 20. Current availability and stock are not guaranteed.",
+      "ja": "既存の13項目は10月28日告知の11月初旬入荷予定商品です。追加6種は11月20日の釜山公式告知で紹介されました。現在の販売・在庫を保証するものではありません。",
+      "zh-CN": "原有13项为10月28日公告、预计11月初到货的商品。新增6款由11月20日釜山官方公告介绍。不保证目前在售或有库存。",
+      "zh-TW": "原有13項為10月28日公告、預計11月初到貨的商品。新增6款由11月20日釜山官方公告介紹。不保證目前在售或有庫存。"
+    }
+  },
+  {
+    "source": "가격·판매 단위",
+    "before": null,
+    "after": {
+      "en": "Prices and sales units",
+      "ja": "価格・販売単位",
+      "zh-CN": "价格与销售单位",
+      "zh-TW": "價格與販售單位"
+    }
+  },
+  {
+    "source": "부산점 가격·판매 단위·세트 수량은 직접 확인하지 못했습니다. 온라인몰 가격을 현장 판매가로 옮기지 않았습니다.",
+    "before": null,
+    "after": {
+      "en": "Busan store prices, sales units and quantities per set could not be directly verified. Online prices have not been used as on-site prices.",
+      "ja": "釜山店の価格・販売単位・セット内容数は直接確認できていません。オンライン価格を現地販売価格として転記していません。",
+      "zh-CN": "未能直接确认釜山店价格、销售单位及每套数量。未将网店价格作为现场售价。",
+      "zh-TW": "未能直接確認釜山店價格、販售單位及每組數量。未將網店價格作為現場售價。"
+    }
+  },
+  {
+    "source": "구매 제한·교환·수령",
+    "before": null,
+    "after": {
+      "en": "Purchase limits, exchanges and collection",
+      "ja": "購入制限・交換・受取",
+      "zh-CN": "限购、换货与领取",
+      "zh-TW": "限購、換貨與領取"
+    }
+  },
+  {
+    "source": "품목별 구매 한도·수령 방법·추가 비용·취소/교환/환불 조건은 미확인입니다.",
+    "before": null,
+    "after": {
+      "en": "Per-item purchase limits, collection methods, extra charges and cancellation, exchange and refund conditions are unconfirmed.",
+      "ja": "商品ごとの購入上限・受取方法・追加料金・キャンセル／交換／返金条件は未確認です。",
+      "zh-CN": "各商品限购数量、领取方式、额外费用及取消／换货／退款条件未确认。",
+      "zh-TW": "各商品限購數量、領取方式、額外費用及取消／換貨／退款條件未確認。"
+    }
+  },
+  {
+    "source": "10,000원 이상 구매",
+    "before": null,
+    "after": {
+      "en": "Spend KRW 10,000 or more",
+      "ja": "10,000ウォン以上購入",
+      "zh-CN": "消费满10,000韩元",
+      "zh-TW": "消費滿10,000韓元"
+    }
+  },
+  {
+    "source": "해리포터 25주년 금박 스티커",
+    "before": null,
+    "after": {
+      "en": "Harry Potter 25th-anniversary gold-foil sticker",
+      "ja": "ハリー・ポッター25周年金箔ステッカー",
+      "zh-CN": "哈利·波特25周年金箔贴纸",
+      "zh-TW": "哈利波特25週年金箔貼紙"
+    }
+  },
+  {
+    "source": "50,000원 이상 구매",
+    "before": null,
+    "after": {
+      "en": "Spend KRW 50,000 or more",
+      "ja": "50,000ウォン以上購入",
+      "zh-CN": "消费满50,000韩元",
+      "zh-TW": "消費滿50,000韓元"
+    }
+  },
+  {
+    "source": "매장 방문 + 팝콘디플레이에서 해리포터 마호도코로 관심 IP 등록",
+    "before": null,
+    "after": {
+      "en": "Visit the store and register Harry Potter Mahou Dokoro as an IP of interest on Popcorn D Play.",
+      "ja": "来店し、Popcorn D Playでハリー・ポッター マホウドコロを関心IPに登録",
+      "zh-CN": "到店并在Popcorn D Play将Harry Potter Mahou Dokoro登记为感兴趣的IP。",
+      "zh-TW": "到店並在Popcorn D Play將Harry Potter Mahou Dokoro登記為感興趣的IP。"
+    }
+  },
+  {
+    "source": "해리포터 25주년 점착메모지",
+    "before": null,
+    "after": {
+      "en": "Harry Potter 25th-anniversary sticky notes",
+      "ja": "ハリー・ポッター25周年付箋",
+      "zh-CN": "哈利·波特25周年便利贴",
+      "zh-TW": "哈利波特25週年便利貼"
+    }
+  },
+  {
+    "source": "롯데백화점 부산본점 팝업 현장 증정입니다. 한정 수량으로 소진 시 조기 종료될 수 있습니다.",
+    "before": null,
+    "after": {
+      "en": "Gifts are distributed at the Lotte Department Store Busan Main Branch pop-up. Quantities are limited and the offer may end early when stock runs out.",
+      "ja": "ロッテ百貨店釜山本店ポップアップでの現地配布です。数量限定のため、なくなり次第早期終了する場合があります。",
+      "zh-CN": "在乐天百货釜山总店快闪现场赠送。数量有限，送完可能提前结束。",
+      "zh-TW": "在樂天百貨釜山總店快閃現場贈送。數量有限，送完可能提前結束。"
+    }
+  },
+  {
+    "source": "중복 적용",
+    "before": null,
+    "after": {
+      "en": "Combining benefits",
+      "ja": "特典の併用",
+      "zh-CN": "优惠叠加",
+      "zh-TW": "優惠併用"
+    }
+  },
+  {
+    "source": "구매금액별 사은품은 중복 증정되지 않습니다. 관심 IP 등록 점착메모지와의 중복 적용은 미확인입니다.",
+    "before": null,
+    "after": {
+      "en": "Purchase-tier gifts cannot be combined. Whether they can be combined with the sticky notes for IP registration is unconfirmed.",
+      "ja": "購入金額別の特典は重複配布されません。関心IP登録特典の付箋との併用は未確認です。",
+      "zh-CN": "不同消费档位赠品不可叠加。能否与登记感兴趣IP赠送的便利贴叠加未确认。",
+      "zh-TW": "不同消費門檻贈品不可併用。能否與登記感興趣IP贈送的便利貼併用未確認。"
+    }
+  },
+  {
+    "source": "1인 한도·영수증 합산/분할·금액 산정·교환/반품 시 사은품 처리·현 잔량은 미확인입니다.",
+    "before": null,
+    "after": {
+      "en": "Per-person limits, receipt combining or splitting, eligible spend calculation, gift handling after exchanges or returns, and current remaining stock are unconfirmed.",
+      "ja": "1人あたりの上限・レシート合算／分割・金額計算・交換／返品時の特典の扱い・現在の残数は未確認です。",
+      "zh-CN": "每人上限、小票合并／拆分、金额计算、换退货时赠品处理及当前余量均未确认。",
+      "zh-TW": "每人上限、收據合併／拆分、金額計算、換退貨時贈品處理及目前餘量均未確認。"
+    }
+  },
+  {
+    "source": "당일 현장예약을 운영합니다. 외국인 참여·한국/해외 번호·본인인증·대체 예약 조건은 미확인입니다.",
+    "before": null,
+    "after": {
+      "en": "Same-day on-site booking is available. Foreign visitor eligibility, Korean or overseas phone number requirements, identity verification and alternative booking options are unconfirmed.",
+      "ja": "当日の現地予約を実施。外国人の参加・韓国／海外電話番号・本人認証・代替予約の条件は未確認です。",
+      "zh-CN": "实行当天现场预约。外国访客参与、韩国／海外号码、身份验证及替代预约条件未确认。",
+      "zh-TW": "實行當天現場預約。外國訪客參與、韓國／海外號碼、身分驗證及替代預約條件未確認。"
+    }
+  },
+  {
+    "source": "해외 발급 카드·현금·Alipay·WeChat Pay 등 이 팝업의 결제 지원은 미확인입니다.",
+    "before": null,
+    "after": {
+      "en": "Support for overseas-issued cards, cash, Alipay, WeChat Pay and other payment methods at this pop-up is unconfirmed.",
+      "ja": "このポップアップでの海外発行カード・現金・Alipay・WeChat Payなどの決済対応は未確認です。",
+      "zh-CN": "此快闪店是否支持境外发行银行卡、现金、Alipay、WeChat Pay等付款方式未确认。",
+      "zh-TW": "此快閃店是否支援境外發行銀行卡、現金、Alipay、WeChat Pay等付款方式未確認。"
+    }
+  },
+  {
+    "source": "부산본점 1층에 Tax Refund 창구가 있습니다. 팝업 상품의 환급 대상·최소 금액·구매 조건은 미확인입니다.",
+    "before": null,
+    "after": {
+      "en": "There is a Tax Refund counter on the 1st floor of the Busan Main Branch. Tax refund eligibility, minimum spend and purchase conditions for pop-up products are unconfirmed.",
+      "ja": "釜山本店1階にTax Refund窓口があります。ポップアップ商品の還付対象・最低金額・購入条件は未確認です。",
+      "zh-CN": "釜山总店1楼设有Tax Refund柜台。快闪商品的退税资格、最低金额及购买条件未确认。",
+      "zh-TW": "釜山總店1樓設有Tax Refund櫃台。快閃商品的退稅資格、最低金額及購買條件未確認。"
+    }
+  },
+  {
+    "source": "환급 창구 문의 070-5070-0420. 행사 직통번호가 아닙니다.",
+    "before": null,
+    "after": {
+      "en": "Tax refund counter: 070-5070-0420. This is not the event’s direct phone number.",
+      "ja": "還付窓口への問い合わせ：070-5070-0420。イベントの直通番号ではありません。",
+      "zh-CN": "退税柜台咨询：070-5070-0420。并非活动直线电话。",
+      "zh-TW": "退稅櫃台諮詢：070-5070-0420。並非活動專線電話。"
+    }
+  },
+  {
+    "source": "현장 입장·관심 IP 등록·환급에 필요한 여권/증빙은 미확인입니다.",
+    "before": null,
+    "after": {
+      "en": "Passport and document requirements for on-site admission, IP registration and tax refunds are unconfirmed.",
+      "ja": "現地入場・関心IP登録・還付に必要なパスポート／証明書類は未確認です。",
+      "zh-CN": "现场入场、登记感兴趣IP及退税所需的护照／证明文件未确认。",
+      "zh-TW": "現場入場、登記感興趣IP及退稅所需的護照／證明文件未確認。"
+    }
+  },
+  {
+    "source": "팝업 현장 응대 언어는 미확인입니다.",
+    "before": null,
+    "after": {
+      "en": "Languages supported by on-site pop-up staff are unconfirmed.",
+      "ja": "ポップアップ現地での対応言語は未確認です。",
+      "zh-CN": "快闪现场工作人员可使用的语言未确认。",
+      "zh-TW": "快閃現場工作人員可使用的語言未確認。"
+    }
+  },
+  {
+    "source": "공식 IP 페이지가 연결하는 운영사 계정입니다. 부산 팝업 전담 계정·DM 응대 가능 여부는 미확인입니다.",
+    "before": null,
+    "after": {
+      "en": "This is the operator’s account linked from the official IP page. Whether it is dedicated to the Busan pop-up or accepts DMs is unconfirmed.",
+      "ja": "公式IPページからリンクされている運営会社のアカウントです。釜山ポップアップ専用アカウントかどうか、DM対応の可否は未確認です。",
+      "zh-CN": "此为官方IP页面链接的运营方账号。是否为釜山快闪专用账号、是否接受私信咨询未确认。",
+      "zh-TW": "此為官方IP頁面連結的營運方帳號。是否為釜山快閃專用帳號、是否接受私訊諮詢未確認。"
+    }
+  },
+  {
+    "source": "롯데백화점 대표번호입니다. 행사 담당 직통은 미확인입니다.",
+    "before": null,
+    "after": {
+      "en": "This is Lotte Department Store’s general phone number. A direct event contact number is unconfirmed.",
+      "ja": "ロッテ百貨店の代表番号です。イベント担当の直通番号は未確認です。",
+      "zh-CN": "此为乐天百货总机号码。活动负责人直线电话未确认。",
+      "zh-TW": "此為樂天百貨總機號碼。活動負責人專線電話未確認。"
+    }
+  },
+  {
+    "source": "기숙사 마스킹테이프",
+    "before": null,
+    "after": {
+      "en": "Hogwarts house masking tape",
+      "ja": "寮デザインのマスキングテープ",
+      "zh-CN": "学院款和纸胶带",
+      "zh-TW": "學院款紙膠帶"
+    }
+  },
+  {
+    "source": "25주년 점착메모지",
+    "before": null,
+    "after": {
+      "en": "25th-anniversary sticky notes",
+      "ja": "25周年付箋",
+      "zh-CN": "25周年便利贴",
+      "zh-TW": "25週年便利貼"
+    }
+  },
+  {
+    "source": "이벤트 저장",
+    "before": null,
+    "after": {
+      "en": "Save event",
+      "ja": "イベントを保存",
+      "zh-CN": "收藏活动",
+      "zh-TW": "收藏活動"
+    }
+  }
+]

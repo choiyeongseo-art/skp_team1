@@ -6,8 +6,8 @@
     "node": "24.x"
   },
   "scripts": {
-    "start": "node server.js",
-    "dev": "node server.js",
+    "start": "npm run preview",
+    "dev": "npm run preview",
     "build": "node scripts/build.cjs",
     "test": "node --test tests/current/*.test.cjs",
     "verify:handoff": "node scripts/verify-handoff.cjs",

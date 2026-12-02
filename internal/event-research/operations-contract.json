@@ -1,0 +1,68 @@
+{
+  "version": 2,
+  "section": "programDetails",
+  "display": {
+    "title": "운영 상세",
+    "expanded": true,
+    "numbered": true,
+    "show_annotations": false,
+    "unknown_fields": "omit_from_display_keep_in_ledger",
+    "block_order": [
+      "event",
+      "program",
+      "previsit"
+    ]
+  },
+  "types": {
+    "event": "행사 내용",
+    "program": "프로그램·체험",
+    "previsit": "방문 전 확인"
+  },
+  "states": [
+    "scheduled",
+    "current",
+    "ended",
+    "unknown"
+  ],
+  "fields": {
+    "content": "내용",
+    "entry_booking": "입장·예약",
+    "participation": "이용·참여 조건",
+    "changes_precautions": "변경·주의사항"
+  },
+  "facts_statuses": [
+    "confirmed",
+    "reported",
+    "unknown",
+    "not_applicable"
+  ],
+  "mapping": {
+    "event": "content.description 및 카테고리 확장",
+    "program": "content.sessions 및 프로그램별 세부 내용",
+    "previsit": "alerts.restrictions / alerts.requirements"
+  },
+  "excluded_display_fields": [
+    "기간",
+    "진행 일시",
+    "운영 장소",
+    "운영시간",
+    "이용 요금",
+    "예약",
+    "주소",
+    "찾아가기",
+    "지도"
+  ],
+  "fields_by_type": {
+    "event": [
+      "content"
+    ],
+    "program": [
+      "content"
+    ],
+    "previsit": [
+      "entry_booking",
+      "participation",
+      "changes_precautions"
+    ]
+  }
+}

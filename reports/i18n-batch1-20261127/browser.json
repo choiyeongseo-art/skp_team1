@@ -1,0 +1,405 @@
+{
+  "results": [
+    {
+      "language": "ko",
+      "venueId": "sanx-popup-2026",
+      "title": "리락쿠마 스미코구라시 PLUS by San-X 부산 미니스토어",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 이벤트 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "harrypotter-popup-2026",
+      "title": "해리포터 마호도코로 부산본점 팝업스토어",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 이벤트 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "haeundae-light-2026-venue",
+      "title": "제13회 해운대 빛축제",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "moif-centum-nov-2026-venue",
+      "title": "모이프 팝업스토어",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "millak-luce-festa-2026-venue",
+      "title": "제3회 밀락루체페스타 · 동백개화전",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "rinimochi-gwangbok-202611-venue",
+      "title": "리니모찌 상하이 수제 생과일 모찌 Pop-Up",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n롯데 광복점 공식 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "attack-on-titan-busan-202611-venue",
+      "title": "진격의 거인展 FINAL 부산",
+      "missing": [],
+      "overflow": 0,
+      "actions": "공식 예약 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "seomyeon-light-2026-venue",
+      "title": "2026 서면 빛 축제",
+      "missing": [],
+      "overflow": 0,
+      "actions": "공식 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "shinsegae-centum-holiday-2026-venue",
+      "title": "신세계 센텀시티 홀리데이 마켓",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 안내 ↗"
+    },
+    {
+      "language": "ko",
+      "venueId": "arina-animatecafe-busan-202611-venue",
+      "title": "타네무라 아리나 30주년 × 애니메이트 카페 부산점",
+      "missing": [],
+      "overflow": 0,
+      "actions": "길찾기 ↗\n공식 안내 ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "sanx-popup-2026",
+      "title": "Rilakkuma Sumikko Gurashi PLUS by San-X Busan Mini Store",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial event information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "harrypotter-popup-2026",
+      "title": "Harry Potter Mahou Dokoro Busan Main Store Pop-up",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial event information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "haeundae-light-2026-venue",
+      "title": "13th Haeundae Light Festival",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "moif-centum-nov-2026-venue",
+      "title": "moif Pop-up Store",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "millak-luce-festa-2026-venue",
+      "title": "3rd Millak Luce Festa · Camellia Light Exhibition",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "rinimochi-gwangbok-202611-venue",
+      "title": "Rinimochi Shanghai Handmade Fresh Fruit Mochi Pop-up",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial Lotte Gwangbok page ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "attack-on-titan-busan-202611-venue",
+      "title": "Attack on Titan Exhibition FINAL Busan",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Official booking ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "seomyeon-light-2026-venue",
+      "title": "Seomyeon Light Festival 2026",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Official information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "shinsegae-centum-holiday-2026-venue",
+      "title": "Shinsegae Centum City Holiday Market",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial information ↗"
+    },
+    {
+      "language": "en",
+      "venueId": "arina-animatecafe-busan-202611-venue",
+      "title": "Arina Tanemura 30th Anniversary × Animate Cafe Busan",
+      "missing": [],
+      "overflow": 0,
+      "actions": "Directions ↗\nOfficial information ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "sanx-popup-2026",
+      "title": "リラックマ すみっコぐらし PLUS by San-X 釜山ミニストア",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式イベントガイド ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "harrypotter-popup-2026",
+      "title": "ハリー・ポッター マホウドコロ 釜山本店ポップアップ",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式イベントガイド ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "haeundae-light-2026-venue",
+      "title": "第13回海雲台光の祭り",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "moif-centum-nov-2026-venue",
+      "title": "moif ポップアップストア",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "millak-luce-festa-2026-venue",
+      "title": "第3回ミルラク・ルーチェフェスタ・椿の光展",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "rinimochi-gwangbok-202611-venue",
+      "title": "リニモチ 上海手作り生フルーツもちポップアップ",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\nロッテ百貨店光復店公式 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "attack-on-titan-busan-202611-venue",
+      "title": "進撃の巨人展FINAL 釜山",
+      "missing": [],
+      "overflow": 0,
+      "actions": "公式予約 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "seomyeon-light-2026-venue",
+      "title": "2026 西面光祭り",
+      "missing": [],
+      "overflow": 0,
+      "actions": "公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "shinsegae-centum-holiday-2026-venue",
+      "title": "新世界センタムシティ ホリデーマーケット",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式案内 ↗"
+    },
+    {
+      "language": "ja",
+      "venueId": "arina-animatecafe-busan-202611-venue",
+      "title": "種村有菜30周年 × アニメイトカフェ釜山店",
+      "missing": [],
+      "overflow": 0,
+      "actions": "ルート検索 ↗\n公式案内 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "sanx-popup-2026",
+      "title": "轻松小熊 角落小伙伴 PLUS by San-X 釜山迷你店",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方活动信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "harrypotter-popup-2026",
+      "title": "哈利·波特 Mahou Dokoro 釜山总店快闪店",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方活动信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "haeundae-light-2026-venue",
+      "title": "第13届海云台灯光节",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "moif-centum-nov-2026-venue",
+      "title": "moif 快闪店",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "millak-luce-festa-2026-venue",
+      "title": "第三届民乐灯光庆典 · 山茶花灯光展",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "rinimochi-gwangbok-202611-venue",
+      "title": "Rinimochi上海手工鲜果麻薯快闪店",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n乐天光复店官方页面 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "attack-on-titan-busan-202611-venue",
+      "title": "进击的巨人展FINAL 釜山",
+      "missing": [],
+      "overflow": 0,
+      "actions": "官方预约 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "seomyeon-light-2026-venue",
+      "title": "2026西面灯光节",
+      "missing": [],
+      "overflow": 0,
+      "actions": "官方信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "shinsegae-centum-holiday-2026-venue",
+      "title": "新世界Centum City假日市集",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方信息 ↗"
+    },
+    {
+      "language": "zh",
+      "venueId": "arina-animatecafe-busan-202611-venue",
+      "title": "种村有菜30周年×Animate Cafe釜山店",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路线导航 ↗\n官方信息 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "sanx-popup-2026",
+      "title": "拉拉熊 角落小夥伴 PLUS by San-X 釜山迷你店",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方活動訊息 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "harrypotter-popup-2026",
+      "title": "哈利波特 Mahou Dokoro 釜山總店快閃店",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方活動訊息 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "haeundae-light-2026-venue",
+      "title": "第13屆海雲臺燈光節",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "moif-centum-nov-2026-venue",
+      "title": "moif 快閃店",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "millak-luce-festa-2026-venue",
+      "title": "第三屆民樂燈光慶典 · 山茶花燈光展",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "rinimochi-gwangbok-202611-venue",
+      "title": "Rinimochi上海手工鮮果麻糬快閃店",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n樂天光復店官方頁面 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "attack-on-titan-busan-202611-venue",
+      "title": "進擊的巨人展FINAL 釜山",
+      "missing": [],
+      "overflow": 0,
+      "actions": "官方預約 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "seomyeon-light-2026-venue",
+      "title": "2026西面燈光節",
+      "missing": [],
+      "overflow": 0,
+      "actions": "官方資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "shinsegae-centum-holiday-2026-venue",
+      "title": "新世界Centum City假日市集",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方資訊 ↗"
+    },
+    {
+      "language": "zh-TW",
+      "venueId": "arina-animatecafe-busan-202611-venue",
+      "title": "種村有菜30週年×Animate Cafe釜山店",
+      "missing": [],
+      "overflow": 0,
+      "actions": "路線導航 ↗\n官方資訊 ↗"
+    }
+  ],
+  "errors": []
+}

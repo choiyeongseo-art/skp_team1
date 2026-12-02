@@ -1,0 +1,44 @@
+[
+  {
+    "prefix": "yt",
+    "tag": "ytqa_1795406652174",
+    "afterInternalNavigation": 1,
+    "afterNewEntry": 2,
+    "statuses": [
+      204,
+      204,
+      204,
+      204,
+      204,
+      204
+    ]
+  },
+  {
+    "prefix": "ig",
+    "tag": "igqa_1795406659357",
+    "afterInternalNavigation": 1,
+    "afterNewEntry": 2,
+    "statuses": [
+      204,
+      204,
+      204,
+      204,
+      204,
+      204
+    ]
+  },
+  {
+    "prefix": "rn",
+    "tag": "rnqa_1795406663686",
+    "afterInternalNavigation": 1,
+    "afterNewEntry": 2,
+    "statuses": [
+      204,
+      204,
+      204,
+      204,
+      204,
+      204
+    ]
+  }
+]

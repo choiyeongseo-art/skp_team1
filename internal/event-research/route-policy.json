@@ -1,0 +1,261 @@
+{
+  "version": 2,
+  "groups": {
+    "identity": {
+      "primary": [
+        "official_event",
+        "official_venue_event"
+      ],
+      "alternative": [
+        "official_organizer",
+        "official_social"
+      ],
+      "check": "행사명·연도·지점이 같은 공지인지 확인"
+    },
+    "images": {
+      "primary": [
+        "official_event",
+        "official_product",
+        "official_social"
+      ],
+      "alternative": [
+        "official_organizer",
+        "official_venue_event"
+      ],
+      "check": "대표/상품 이미지의 원문 위치·출처·이용 조건 확인"
+    },
+    "period": {
+      "primary": [
+        "official_event",
+        "official_booking",
+        "official_venue_event"
+      ],
+      "alternative": [
+        "official_organizer",
+        "official_social"
+      ],
+      "check": "방문/예약/판매 기간 및 해당 개최 연도 구분"
+    },
+    "booking": {
+      "primary": [
+        "official_booking",
+        "official_event"
+      ],
+      "alternative": [
+        "official_faq",
+        "official_organizer",
+        "official_social"
+      ],
+      "check": "예약 상세·입장/현장 대기·본인인증·취소 조건과 행사 적용 확인"
+    },
+    "hours": {
+      "primary": [
+        "official_event",
+        "official_venue_event"
+      ],
+      "alternative": [
+        "official_booking",
+        "official_social",
+        "official_venue"
+      ],
+      "check": "행사 운영/장소 영업·마지막 입장·휴게·특별 운영 구분"
+    },
+    "location": {
+      "primary": [
+        "official_venue_event",
+        "official_event",
+        "official_venue"
+      ],
+      "alternative": [
+        "official_organizer",
+        "official_map"
+      ],
+      "check": "지점·건물·층·주소·입구/건물 좌표 구분"
+    },
+    "program": {
+      "primary": [
+        "official_event",
+        "official_booking",
+        "official_social"
+      ],
+      "alternative": [
+        "official_organizer",
+        "official_venue_event"
+      ],
+      "check": "프로그램별 내용·회차·참여/수령 조건·종료 여부 확인"
+    },
+    "product": {
+      "primary": [
+        "official_event",
+        "official_product",
+        "official_menu"
+      ],
+      "alternative": [
+        "official_social",
+        "official_venue_event"
+      ],
+      "check": "동일 상품/옵션·판매 채널·가격 단위·재고·구매 제한 각주 확인"
+    },
+    "benefit": {
+      "primary": [
+        "official_event",
+        "official_booking",
+        "official_product"
+      ],
+      "alternative": [
+        "official_social",
+        "official_faq",
+        "official_venue_event"
+      ],
+      "check": "구매 조건→혜택·제외·기간·수량·소진·중복 적용 각주 확인"
+    },
+    "international": {
+      "primary": [
+        "official_event",
+        "official_booking",
+        "official_venue_payment"
+      ],
+      "alternative": [
+        "official_faq",
+        "official_venue",
+        "official_organizer"
+      ],
+      "check": "외국인 참여·결제·환급·여권·언어의 해당 행사 적용 범위 확인"
+    },
+    "contact": {
+      "primary": [
+        "official_event_contact",
+        "official_brand_contact",
+        "official_venue_contact",
+        "official_social"
+      ],
+      "alternative": [
+        "official_event",
+        "official_organizer",
+        "official_venue"
+      ],
+      "check": "공식 Contact/About·행사/지점 문의·SNS 확인, 대표/전용 번호 구분"
+    },
+    "policy": {
+      "primary": [
+        "official_event",
+        "official_booking",
+        "official_terms"
+      ],
+      "alternative": [
+        "official_faq",
+        "official_organizer",
+        "official_social"
+      ],
+      "check": "행사 전용·브랜드 일반·온라인 약관 구분 및 적용 예외 확인"
+    }
+  },
+  "fields": {
+    "intro.name": "identity",
+    "intro.summary": "identity",
+    "intro.event_type": "identity",
+    "intro.audience": "identity",
+    "trust.official_url": "identity",
+    "trust.limitations": "identity",
+    "intro.image": "images",
+    "visit.period": "period",
+    "admission.booking_period": "period",
+    "visit.booking": "booking",
+    "visit.foreign_booking": "booking",
+    "alerts.requirements": "booking",
+    "admission.booking_url": "booking",
+    "admission.walk_in": "booking",
+    "admission.alternative_booking": "booking",
+    "visit.admission": "booking",
+    "admission.prices": "booking",
+    "visit.hours_summary": "hours",
+    "admission.opening_hours": "hours",
+    "admission.exceptions": "hours",
+    "visit.venue_summary": "location",
+    "location.name": "location",
+    "location.address_ko": "location",
+    "location.indoor": "location",
+    "location.coordinates": "location",
+    "location.transit": "location",
+    "location.accessibility": "location",
+    "content.description": "program",
+    "content.sessions": "program",
+    "products.items": "product",
+    "products.offers": "product",
+    "benefits.offers": "benefit",
+    "international.eligibility": "international",
+    "international.payments": "international",
+    "international.tax_refund": "international",
+    "international.passport": "international",
+    "international.language_support": "international",
+    "trust.contact": "contact",
+    "trust.official_sns": "contact",
+    "trust.public_contact": "contact",
+    "alerts.restrictions": "policy",
+    "trust.notices": "policy",
+    "category_details.program": "program",
+    "category_details.weather_policy": "policy",
+    "category_details.ticket_scope": "booking",
+    "category_details.entry_queue": "booking",
+    "category_details.limited_goods": "product",
+    "category_details.special_program": "program",
+    "category_details.sizes": "product",
+    "category_details.fitting": "product",
+    "category_details.returns": "policy",
+    "category_details.excluded_items": "benefit",
+    "category_details.variants": "product",
+    "category_details.testers": "program",
+    "category_details.service_booking": "booking",
+    "category_details.menu_unit": "product",
+    "category_details.service_mode": "product",
+    "category_details.last_order": "hours",
+    "category_details.allergens": "product",
+    "category_details.dietary": "product",
+    "category_details.storage": "product",
+    "category_details.pickup": "booking",
+    "category_details.check_in_out": "hours",
+    "category_details.occupancy": "product",
+    "category_details.package_scope": "product",
+    "category_details.blackout": "period",
+    "category_details.tax_service": "product",
+    "category_details.cancellation": "policy"
+  },
+  "member_overrides": {
+    "image_url": "images",
+    "stock_status": "product",
+    "purchase_limit": "product",
+    "cancellation": "policy",
+    "booking_period": "booking",
+    "usage_period": "period"
+  },
+  "review_checks": [
+    "source_matches_claim",
+    "event_venue_period",
+    "channel_entity",
+    "footnotes_and_panels",
+    "missing_children",
+    "mapping_and_translation"
+  ],
+  "date_roles": {
+    "visit.period": "visit",
+    "admission.booking_period": "booking_application",
+    "products.offers.booking_period": "booking_application",
+    "products.offers.usage_period": "usage",
+    "benefits.offers.period": "benefit"
+  },
+  "international_search_plan": {
+    "queries": {
+      "international.eligibility": "OO행사 해외방문객 참여 예약 안내",
+      "international.payments": "OO행사 해외방문객 결제 수단 안내",
+      "international.tax_refund": "OO행사 해외방문객 택스 리펀 안내",
+      "international.passport": "OO행사 해외방문객 여권 증빙 안내",
+      "international.language_support": "OO행사 해외방문객 언어 지원 안내"
+    },
+    "max_queries_per_field": 1,
+    "no_result": "unknown/null; stop",
+    "no_repeated_synonym_search": true,
+    "reuse_existing_direct_evidence": true,
+    "reopen_only_on_new_evidence_or_user_request": true,
+    "implementation": "GPT execution instructions; no automatic search"
+  }
+}

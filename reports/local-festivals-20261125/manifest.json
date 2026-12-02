@@ -1,0 +1,819 @@
+{
+  "events": [
+    {
+      "id": "gwangbok-sanbok-light-2026",
+      "brand": "광복로·산복하늘 빛축제",
+      "title": "2026 광복로 겨울빛 트리축제 & 산복하늘 빛의 거리 · 운영계획",
+      "image": null,
+      "category": "로컬",
+      "start": "2026-12-04",
+      "end": "2027-01-31",
+      "scheduleStatus": "reported",
+      "scheduleSource": "https://eminwon.bsjunggu.go.kr/emwp/jsp/ofr/FileDown.jsp?user_file_nm=%EA%B3%BC%EC%97%85%EC%A7%80%EC%8B%9C%EC%84%9C_2026%20%EA%B4%91%EB%B3%B5%EB%A1%9C%20%EA%B2%A8%EC%9A%B8%EB%B9%9B%20%ED%8A%B8%EB%A6%AC%EC%B6%95%EC%A0%9C_%EC%83%88%EB%A1%9C%EA%B3%B5%EA%B3%A0.hwpx&sys_file_nm=%EA%B3%BC%EC%97%85%EC%A7%80%EC%8B%9C%EC%84%9C_2026%20%EA%B4%91%EB%B3%B5%EB%A1%9C%20%EA%B2%A8%EC%9A%B8%EB%B9%9B%20%ED%8A%B8%EB%A6%AC%EC%B6%95%EC%A0%9C_%EC%83%88%EB%A1%9C%EA%B3%B5%EA%B3%A0_ofr_ofr_A3DNr5U7OABSnABP_20260825171900380_2.hwpx&file_path=/ntishome/file/upload/ofr/ofr/20260825",
+      "scheduleBasis": "official-plan"
+    },
+    {
+      "id": "seomyeon-light-2026",
+      "brand": "서면 빛축제",
+      "title": "2026 서면 빛 축제",
+      "image": "seomyeon-light-2026-official.jpg",
+      "category": "로컬",
+      "start": "2026-10-29",
+      "end": "2027-02-14",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://www.busan.go.kr/eng/bsevents/1762644",
+      "imageSource": "https://www.busanjin.go.kr/upload_data/popup/info/179271433951392.jpg"
+    },
+    {
+      "id": "oncheoncheon-light-4-2026",
+      "brand": "온천천 빛축제",
+      "title": "제4회 온천천 빛축제 · 운영계획",
+      "image": null,
+      "category": "로컬",
+      "start": "2026-12-18",
+      "end": "2027-01-31",
+      "scheduleStatus": "reported",
+      "scheduleSource": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01609455&bidPbancOrd=000&fileSeq=2&fileType=&prcmBsneSeCd=03",
+      "scheduleBasis": "official-plan"
+    },
+    {
+      "id": "haeundae-santa-run-20261206",
+      "brand": "해운대 산타런",
+      "title": "런 웨스틴: 해운대 산타런",
+      "image": null,
+      "category": "로컬",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://www.shinsegaegroupnewsroom.com/the-westin-josun-busan-winter-bubble-chocolat-package/"
+    },
+    {
+      "id": "bimf-christmas-2026",
+      "brand": "부산국제매직페스티벌 크리스마스",
+      "title": "2026 부산국제매직페스티벌 크리스마스특집 매직갈라쇼",
+      "image": null,
+      "category": "로컬",
+      "start": "2026-12-12",
+      "end": "2026-12-26",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://www.hibimf.org/105",
+      "openDates": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-25",
+        "2026-12-26"
+      ]
+    }
+  ],
+  "details": {
+    "광복로·산복하늘 빛축제": {
+      "title": "2026 광복로 겨울빛 트리축제 & 산복하늘 빛의 거리 · 운영계획",
+      "category": "로컬",
+      "start": "2026-12-04",
+      "end": "2027-01-31",
+      "image": null,
+      "description": "광복로와 중구 산복도로에 겨울 빛 조형물을 설치하는 연계 사업입니다.",
+      "type": "축제",
+      "source": "https://eminwon.bsjunggu.go.kr/emwp/jsp/ofr/FileDown.jsp?user_file_nm=%EA%B3%BC%EC%97%85%EC%A7%80%EC%8B%9C%EC%84%9C_2026%20%EA%B4%91%EB%B3%B5%EB%A1%9C%20%EA%B2%A8%EC%9A%B8%EB%B9%9B%20%ED%8A%B8%EB%A6%AC%EC%B6%95%EC%A0%9C_%EC%83%88%EB%A1%9C%EA%B3%B5%EA%B3%A0.hwpx&sys_file_nm=%EA%B3%BC%EC%97%85%EC%A7%80%EC%8B%9C%EC%84%9C_2026%20%EA%B4%91%EB%B3%B5%EB%A1%9C%20%EA%B2%A8%EC%9A%B8%EB%B9%9B%20%ED%8A%B8%EB%A6%AC%EC%B6%95%EC%A0%9C_%EC%83%88%EB%A1%9C%EA%B3%B5%EA%B3%A0_ofr_ofr_A3DNr5U7OABSnABP_20260825171900380_2.hwpx&file_path=/ntishome/file/upload/ofr/ofr/20260825",
+      "action": "공식 안내",
+      "checked": "2026-11-25",
+      "sections": [
+        {
+          "title": "빛 조형물·포토존",
+          "flowSection": "content",
+          "items": [
+            "광복로 메인트리와 미디어 연출, 산복도로 빛 장식이 계획되어 있습니다."
+          ],
+          "note": "공식 과업지시서의 운영계획입니다. 최종 운영 공지와 실제 점등 여부는 방문 전 확인하세요."
+        }
+      ],
+      "previsitChecklist": [],
+      "notice": "공식 과업지시서의 운영계획입니다. 최종 운영 공지와 실제 점등 여부는 방문 전 확인하세요.",
+      "periodLabel": "점등 예정 기간",
+      "phone": "051-600-4084",
+      "phoneLabel": "중구청 문화관광과 · 행사 전용번호 아님",
+      "openingHours": [
+        {
+          "label": "점등시간 · 운영계획",
+          "time": "17:30–22:30"
+        }
+      ]
+    },
+    "서면 빛축제": {
+      "title": "2026 서면 빛 축제",
+      "category": "로컬",
+      "start": "2026-10-29",
+      "end": "2027-02-14",
+      "image": "seomyeon-light-2026-official.jpg",
+      "description": "서면1번가에서 빛 조형물과 포토존을 만나는 겨울 축제입니다.",
+      "type": "축제",
+      "source": "https://www.busan.go.kr/eng/bsevents/1762644",
+      "action": "공식 안내",
+      "checked": "2026-11-25",
+      "sections": [
+        {
+          "title": "빛 조형물·포토존",
+          "flowSection": "content",
+          "items": [
+            "서면1번가 일원에 빛 조형물과 포토존, 참여 프로그램이 안내되어 있습니다."
+          ]
+        }
+      ],
+      "previsitChecklist": [],
+      "phone": "051-605-4524",
+      "phoneLabel": "부산진구청 축제 문의",
+      "openingHours": [
+        {
+          "label": "점등시간",
+          "time": "18:00–00:00"
+        }
+      ],
+      "hoursNote": "종료 시각 00:00은 다음 날 자정입니다."
+    },
+    "온천천 빛축제": {
+      "title": "제4회 온천천 빛축제 · 운영계획",
+      "category": "로컬",
+      "start": "2026-12-18",
+      "end": "2027-01-31",
+      "image": null,
+      "description": "동래역부터 세병교까지 온천천 좌안을 꾸미는 겨울 빛축제 계획입니다.",
+      "type": "축제",
+      "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01609455&bidPbancOrd=000&fileSeq=2&fileType=&prcmBsneSeCd=03",
+      "action": "공식 안내",
+      "checked": "2026-11-25",
+      "sections": [
+        {
+          "title": "빛 조형물·포토존",
+          "flowSection": "content",
+          "items": [
+            "바다를 꿈꾸는 온천천을 주제로 빛 전시와 시민참여 프로그램을 계획하고 있습니다."
+          ],
+          "note": "공식 과업지시서의 운영계획입니다. 최종 운영 공지와 실제 점등 여부는 방문 전 확인하세요."
+        },
+        {
+          "title": "참여 프로그램 · 운영계획",
+          "flowSection": "content",
+          "items": [
+            "인공눈 프로그램은 12월 18~31일 18:00~20:00 운영계획입니다. 축제 전체 기간과 다릅니다."
+          ]
+        }
+      ],
+      "previsitChecklist": [],
+      "periodLabel": "점등 예정 기간",
+      "notice": "공식 과업지시서의 운영계획입니다. 최종 운영 공지와 실제 점등 여부는 방문 전 확인하세요.",
+      "openingHours": [
+        {
+          "label": "점등시간 · 운영계획",
+          "time": "17:00–23:00"
+        }
+      ]
+    },
+    "해운대 산타런": {
+      "title": "런 웨스틴: 해운대 산타런",
+      "category": "로컬",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "image": null,
+      "description": "해운대 명소를 약 4km 달리는 사전 신청형 크리스마스 러닝 이벤트입니다.",
+      "type": "러닝",
+      "source": "https://www.shinsegaegroupnewsroom.com/the-westin-josun-busan-winter-bubble-chocolat-package/",
+      "action": "공식 안내",
+      "checked": "2026-11-25",
+      "sections": [
+        {
+          "title": "러닝과 애프터 이벤트",
+          "flowSection": "content",
+          "items": [
+            "호텔을 출발해 동백공원·누리마루 APEC·해운대 광장·미포항을 지나 돌아오는 약 4km 코스입니다.",
+            "러닝 후 호텔 2층 야외가든에서 쿨다운 스트레칭과 DJ 공연을 진행합니다."
+          ]
+        },
+        {
+          "title": "참가 기념품",
+          "flowSection": "benefits",
+          "items": [
+            "참가자에게 산타 모자 또는 루돌프 머리띠와 기념 슬로건 1장을 제공합니다."
+          ]
+        }
+      ],
+      "previsitChecklist": [],
+      "entry": "총 20명 사전 신청. 공식 인스타그램 프로필의 신청 링크를 이용하며 조기 마감될 수 있습니다.",
+      "phone": "051-749-7000",
+      "phoneLabel": "호텔 대표전화 · 산타런 직통 아님"
+    },
+    "부산국제매직페스티벌 크리스마스": {
+      "title": "2026 부산국제매직페스티벌 크리스마스특집 매직갈라쇼",
+      "category": "로컬",
+      "start": "2026-12-12",
+      "end": "2026-12-26",
+      "image": null,
+      "description": "12월 두 주말에 서로 다른 공연장에서 열리는 크리스마스 마술 공연입니다.",
+      "type": "축제",
+      "source": "https://www.hibimf.org/105",
+      "action": "공식 안내",
+      "checked": "2026-11-25",
+      "sections": [
+        {
+          "title": "공연 구성",
+          "flowSection": "content",
+          "items": [
+            "매직프레젠트는 80분, 버라이어티 판타지아는 70분 공연이며 모두 인터미션이 없습니다."
+          ],
+          "note": "회차별 공연장과 좌석 가격이 다릅니다. 공식 프로그램 안내의 각 공연 예매 링크에서 잔여석·연령·취소 조건을 확인하세요."
+        }
+      ],
+      "previsitChecklist": [],
+      "openDates": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "periods": [
+        {
+          "start": "2026-12-12",
+          "end": "2026-12-13"
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-26"
+        }
+      ],
+      "fee": "매직프레젠트 1층 50,000원·2층 30,000원 / 버라이어티 판타지아 전석 30,000원",
+      "phone": "051-626-7002",
+      "phoneLabel": "조직위원회",
+      "notice": "회차별 공연장과 좌석 가격이 다릅니다. 공식 프로그램 안내의 각 공연 예매 링크에서 잔여석·연령·취소 조건을 확인하세요.",
+      "dateDisplay": "2026.12.12–12.13 / 2026.12.25–12.26"
+    }
+  },
+  "venues": [
+    {
+      "id": "gwangbok-sanbok-light-2026-gwangbok",
+      "eventId": "gwangbok-sanbok-light-2026",
+      "brand": "광복로·산복하늘 빛축제",
+      "name": "광복로·광복중앙로 일원",
+      "address": "부산광역시 중구 광복로·광복중앙로 일원",
+      "region": "남포동",
+      "district": "중구",
+      "lat": null,
+      "lng": null,
+      "planSelectable": false,
+      "coordinateVerification": "unknown",
+      "locationStatus": "address-only",
+      "eventParticipation": "official-plan",
+      "source": "https://eminwon.bsjunggu.go.kr/emwp/jsp/ofr/FileDown.jsp?user_file_nm=%EA%B3%BC%EC%97%85%EC%A7%80%EC%8B%9C%EC%84%9C_2026%20%EA%B4%91%EB%B3%B5%EB%A1%9C%20%EA%B2%A8%EC%9A%B8%EB%B9%9B%20%ED%8A%B8%EB%A6%AC%EC%B6%95%EC%A0%9C_%EC%83%88%EB%A1%9C%EA%B3%B5%EA%B3%A0.hwpx&sys_file_nm=%EA%B3%BC%EC%97%85%EC%A7%80%EC%8B%9C%EC%84%9C_2026%20%EA%B4%91%EB%B3%B5%EB%A1%9C%20%EA%B2%A8%EC%9A%B8%EB%B9%9B%20%ED%8A%B8%EB%A6%AC%EC%B6%95%EC%A0%9C_%EC%83%88%EB%A1%9C%EA%B3%B5%EA%B3%A0_ofr_ofr_A3DNr5U7OABSnABP_20260825171900380_2.hwpx&file_path=/ntishome/file/upload/ofr/ofr/20260825"
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-sanbok",
+      "eventId": "gwangbok-sanbok-light-2026",
+      "brand": "광복로·산복하늘 빛축제",
+      "name": "산복도로 일원 · 보수·대청·영주동",
+      "address": "부산광역시 중구 보수동·대청동·영주동 산복도로 일원",
+      "region": "남포동",
+      "district": "중구",
+      "lat": null,
+      "lng": null,
+      "planSelectable": false,
+      "coordinateVerification": "unknown",
+      "locationStatus": "address-only",
+      "eventParticipation": "official-plan",
+      "source": "https://eminwon.bsjunggu.go.kr/emwp/jsp/ofr/FileDown.jsp?user_file_nm=%EA%B3%BC%EC%97%85%EC%A7%80%EC%8B%9C%EC%84%9C_2026%20%EA%B4%91%EB%B3%B5%EB%A1%9C%20%EA%B2%A8%EC%9A%B8%EB%B9%9B%20%ED%8A%B8%EB%A6%AC%EC%B6%95%EC%A0%9C_%EC%83%88%EB%A1%9C%EA%B3%B5%EA%B3%A0.hwpx&sys_file_nm=%EA%B3%BC%EC%97%85%EC%A7%80%EC%8B%9C%EC%84%9C_2026%20%EA%B4%91%EB%B3%B5%EB%A1%9C%20%EA%B2%A8%EC%9A%B8%EB%B9%9B%20%ED%8A%B8%EB%A6%AC%EC%B6%95%EC%A0%9C_%EC%83%88%EB%A1%9C%EA%B3%B5%EA%B3%A0_ofr_ofr_A3DNr5U7OABSnABP_20260825171900380_2.hwpx&file_path=/ntishome/file/upload/ofr/ofr/20260825"
+    },
+    {
+      "id": "seomyeon-light-2026-venue",
+      "eventId": "seomyeon-light-2026",
+      "brand": "서면 빛축제",
+      "name": "서면1번가 · 중앙대로691번길·서면로 일원",
+      "address": "부산광역시 부산진구 중앙대로691번길·서면로 일원",
+      "region": "서면",
+      "district": "부산진구",
+      "lat": null,
+      "lng": null,
+      "planSelectable": false,
+      "coordinateVerification": "unknown",
+      "locationStatus": "address-only",
+      "eventParticipation": "confirmed-notice",
+      "source": "https://www.busan.go.kr/eng/bsevents/1762644"
+    },
+    {
+      "id": "oncheoncheon-light-4-2026-venue",
+      "eventId": "oncheoncheon-light-4-2026",
+      "brand": "온천천 빛축제",
+      "name": "온천천 좌안 · 동래역 4번 출구 하부~세병교",
+      "address": "부산광역시 동래구 온천천 좌안 · 동래역~세병교 일원",
+      "region": "동래",
+      "district": "동래구",
+      "lat": null,
+      "lng": null,
+      "planSelectable": false,
+      "coordinateVerification": "unknown",
+      "locationStatus": "address-only",
+      "eventParticipation": "official-plan",
+      "source": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01609455&bidPbancOrd=000&fileSeq=2&fileType=&prcmBsneSeCd=03"
+    },
+    {
+      "id": "haeundae-santa-run-20261206-venue",
+      "eventId": "haeundae-santa-run-20261206",
+      "brand": "해운대 산타런",
+      "name": "웨스틴 조선 부산 · 해운대 러닝 코스",
+      "address": "부산광역시 해운대구 동백로 67",
+      "region": "해운대",
+      "district": "해운대구",
+      "lat": null,
+      "lng": null,
+      "planSelectable": false,
+      "coordinateVerification": "unknown",
+      "locationStatus": "address-only",
+      "eventParticipation": "confirmed-notice",
+      "source": "https://www.shinsegaegroupnewsroom.com/the-westin-josun-busan-winter-bubble-chocolat-package/",
+      "addressStatus": "confirmed",
+      "addressChecked": "2026-11-25",
+      "addressNote": "호텔 건물 주소 · 실제 러닝 집결 입구 미확인",
+      "addressSource": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=99275"
+    },
+    {
+      "id": "bimf-christmas-2026-cinema",
+      "eventId": "bimf-christmas-2026",
+      "brand": "부산국제매직페스티벌 크리스마스",
+      "name": "영화의전당 하늘연극장",
+      "address": "부산광역시 해운대구 수영강변대로 120",
+      "region": "해운대",
+      "district": "해운대구",
+      "lat": null,
+      "lng": null,
+      "planSelectable": false,
+      "coordinateVerification": "unknown",
+      "locationStatus": "address-only",
+      "eventParticipation": "confirmed-notice",
+      "source": "https://www.hibimf.org/107",
+      "eventOverrides": {
+        "title": "매직프레젠트",
+        "start": "2026-12-12",
+        "end": "2026-12-13",
+        "periods": [
+          {
+            "start": "2026-12-12",
+            "end": "2026-12-13"
+          }
+        ],
+        "fee": "1층 50,000원 / 2층 30,000원",
+        "openingHours": [
+          {
+            "label": "2026.12.12",
+            "time": "16:00 / 19:30"
+          },
+          {
+            "label": "2026.12.13",
+            "time": "11:00 / 15:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bimf-christmas-2026-citizen",
+      "eventId": "bimf-christmas-2026",
+      "brand": "부산국제매직페스티벌 크리스마스",
+      "name": "부산시민회관 소극장",
+      "address": "부산광역시 동구 자성로133번길 16",
+      "region": "기타",
+      "district": "동구",
+      "lat": null,
+      "lng": null,
+      "planSelectable": false,
+      "coordinateVerification": "unknown",
+      "locationStatus": "address-only",
+      "eventParticipation": "confirmed-notice",
+      "source": "https://www.hibimf.org/107",
+      "eventOverrides": {
+        "title": "버라이어티 판타지아",
+        "start": "2026-12-25",
+        "end": "2026-12-26",
+        "periods": [
+          {
+            "start": "2026-12-25",
+            "end": "2026-12-26"
+          }
+        ],
+        "fee": "전석 30,000원",
+        "openingHours": [
+          {
+            "label": "2026.12.25–12.26",
+            "time": "11:00 / 14:00"
+          }
+        ]
+      }
+    }
+  ],
+  "translations": {
+    "광복로·산복하늘 빛축제": {
+      "en": "Gwangbok-ro & Sanbok Sky Lights",
+      "ja": "光復路・山腹スカイライト祭り",
+      "zh-CN": "光复路·山腹天空灯光节",
+      "zh-TW": "光復路・山腹天空燈光節"
+    },
+    "2026 광복로 겨울빛 트리축제 & 산복하늘 빛의 거리 · 운영계획": {
+      "en": "2026 Gwangbok-ro Winter Tree Festival & Sanbok Sky Lights · Planned",
+      "ja": "2026 光復路冬のツリー祭り＆山腹スカイライト通り・計画段階",
+      "zh-CN": "2026光复路冬日树灯节与山腹天空灯光街·计划",
+      "zh-TW": "2026光復路冬日樹燈節與山腹天空燈光街・計畫"
+    },
+    "서면 빛축제": {
+      "en": "Seomyeon Light Festival",
+      "ja": "西面光祭り",
+      "zh-CN": "西面灯光节",
+      "zh-TW": "西面燈光節"
+    },
+    "2026 서면 빛 축제": {
+      "en": "Seomyeon Light Festival 2026",
+      "ja": "2026 西面光祭り",
+      "zh-CN": "2026西面灯光节",
+      "zh-TW": "2026西面燈光節"
+    },
+    "온천천 빛축제": {
+      "en": "Oncheoncheon Light Festival",
+      "ja": "温泉川光祭り",
+      "zh-CN": "温泉川灯光节",
+      "zh-TW": "溫泉川燈光節"
+    },
+    "제4회 온천천 빛축제 · 운영계획": {
+      "en": "4th Oncheoncheon Light Festival · Planned",
+      "ja": "第4回温泉川光祭り・計画段階",
+      "zh-CN": "第4届温泉川灯光节·计划",
+      "zh-TW": "第4屆溫泉川燈光節・計畫"
+    },
+    "해운대 산타런": {
+      "en": "Haeundae Santa Run",
+      "ja": "海雲台サンタラン",
+      "zh-CN": "海云台圣诞老人跑",
+      "zh-TW": "海雲臺聖誕老人路跑"
+    },
+    "런 웨스틴: 해운대 산타런": {
+      "en": "Run Westin: Haeundae Santa Run",
+      "ja": "Run Westin：海雲台サンタラン",
+      "zh-CN": "Run Westin：海云台圣诞老人跑",
+      "zh-TW": "Run Westin：海雲臺聖誕老人路跑"
+    },
+    "부산국제매직페스티벌 크리스마스": {
+      "en": "BIMF Christmas Magic Shows",
+      "ja": "釜山国際マジックフェスティバル・クリスマス",
+      "zh-CN": "釜山国际魔术节圣诞演出",
+      "zh-TW": "釜山國際魔術節聖誕演出"
+    },
+    "2026 부산국제매직페스티벌 크리스마스특집 매직갈라쇼": {
+      "en": "2026 BIMF Christmas Magic Gala",
+      "ja": "2026 釜山国際マジックフェスティバル・クリスマスガラ",
+      "zh-CN": "2026釜山国际魔术节圣诞魔术晚会",
+      "zh-TW": "2026釜山國際魔術節聖誕魔術晚會"
+    },
+    "공식 과업지시서의 운영계획입니다. 최종 운영 공지와 실제 점등 여부는 방문 전 확인하세요.": {
+      "en": "This schedule comes from official planning documents. Check the final announcement and lighting status before visiting.",
+      "ja": "公式業務仕様書の運営計画です。来場前に最終案内と点灯状況をご確認ください。",
+      "zh-CN": "本安排来自官方项目计划。出行前请确认最终公告及实际亮灯情况。",
+      "zh-TW": "本安排來自官方專案計畫。出行前請確認最終公告及實際亮燈情況。"
+    },
+    "광복로와 중구 산복도로에 겨울 빛 조형물을 설치하는 연계 사업입니다.": {
+      "en": "A linked winter lighting project along Gwangbok-ro and Jung-gu hillside roads.",
+      "ja": "光復路と中区の山腹道路を彩る冬のライトアップ連携事業です。",
+      "zh-CN": "光复路与中区山腹道路联动的冬季灯饰项目。",
+      "zh-TW": "光復路與中區山腹道路聯動的冬季燈飾計畫。"
+    },
+    "서면1번가에서 빛 조형물과 포토존을 만나는 겨울 축제입니다.": {
+      "en": "A winter festival of light installations and photo spots around Seomyeon 1st Street.",
+      "ja": "西面1番街で光のオブジェとフォトスポットを楽しむ冬の祭りです。",
+      "zh-CN": "在西面一号街欣赏灯光装置与拍照区的冬季庆典。",
+      "zh-TW": "在西面一號街欣賞燈光裝置與拍照區的冬季慶典。"
+    },
+    "동래역부터 세병교까지 온천천 좌안을 꾸미는 겨울 빛축제 계획입니다.": {
+      "en": "A planned winter light festival on the left bank of Oncheoncheon, from Dongnae Station to Sebyeonggyo Bridge.",
+      "ja": "東莱駅から洗兵橋まで温泉川左岸を彩る冬の光祭りの計画です。",
+      "zh-CN": "计划在东莱站至洗兵桥的温泉川左岸举办冬季灯光节。",
+      "zh-TW": "計畫在東萊站至洗兵橋的溫泉川左岸舉辦冬季燈光節。"
+    },
+    "해운대 명소를 약 4km 달리는 사전 신청형 크리스마스 러닝 이벤트입니다.": {
+      "en": "A Christmas run of approximately 4 km around Haeundae, with advance registration.",
+      "ja": "海雲台の名所を約4km走る事前申込制のクリスマスランです。",
+      "zh-CN": "需提前报名的圣诞跑步活动，途经海云台景点，约4公里。",
+      "zh-TW": "需提前報名的聖誕路跑活動，途經海雲臺景點，約4公里。"
+    },
+    "12월 두 주말에 서로 다른 공연장에서 열리는 크리스마스 마술 공연입니다.": {
+      "en": "Christmas magic shows at two different venues over two December weekends.",
+      "ja": "12月の2つの週末に異なる会場で開催されるクリスマスマジック公演です。",
+      "zh-CN": "12月两个周末在不同剧场举办的圣诞魔术演出。",
+      "zh-TW": "12月兩個週末在不同劇場舉辦的聖誕魔術演出。"
+    },
+    "광복로·광복중앙로 일원": {
+      "en": "Gwangbok-ro & Gwangbokjungang-ro area",
+      "ja": "光復路・光復中央路一帯",
+      "zh-CN": "光复路与光复中央路一带",
+      "zh-TW": "光復路與光復中央路一帶"
+    },
+    "산복도로 일원 · 보수·대청·영주동": {
+      "en": "Hillside roads in Bosu-dong, Daecheong-dong & Yeongju-dong",
+      "ja": "山腹道路一帯・宝水洞／大庁洞／瀛州洞",
+      "zh-CN": "宝水洞、大厅洞、瀛州洞山腹道路一带",
+      "zh-TW": "寶水洞、大廳洞、瀛州洞山腹道路一帶"
+    },
+    "서면1번가 · 중앙대로691번길·서면로 일원": {
+      "en": "Seomyeon 1st Street · Jungang-daero 691beon-gil & Seomyeon-ro",
+      "ja": "西面1番街・中央大路691番キル／西面路一帯",
+      "zh-CN": "西面一号街·中央大路691号街与西面路一带",
+      "zh-TW": "西面一號街・中央大路691號街與西面路一帶"
+    },
+    "온천천 좌안 · 동래역 4번 출구 하부~세병교": {
+      "en": "Oncheoncheon left bank · below Dongnae Station Exit 4 to Sebyeonggyo Bridge",
+      "ja": "温泉川左岸・東莱駅4番出口下部～洗兵橋",
+      "zh-CN": "温泉川左岸·东莱站4号出口下方至洗兵桥",
+      "zh-TW": "溫泉川左岸・東萊站4號出口下方至洗兵橋"
+    },
+    "웨스틴 조선 부산 · 해운대 러닝 코스": {
+      "en": "The Westin Josun Busan · Haeundae running route",
+      "ja": "ウェスティン朝鮮釜山・海雲台ランニングコース",
+      "zh-CN": "釜山威斯汀朝鲜酒店·海云台跑步路线",
+      "zh-TW": "釜山威斯汀朝鮮飯店・海雲臺跑步路線"
+    },
+    "영화의전당 하늘연극장": {
+      "en": "Busan Cinema Center Haneulyeon Theater",
+      "ja": "映画の殿堂ハヌルヨン劇場",
+      "zh-CN": "电影殿堂天空剧场",
+      "zh-TW": "電影殿堂天空劇場"
+    },
+    "부산시민회관 소극장": {
+      "en": "Busan Citizens Hall Small Theater",
+      "ja": "釜山市民会館小劇場",
+      "zh-CN": "釜山市民会馆小剧场",
+      "zh-TW": "釜山市民會館小劇場"
+    },
+    "점등시간": {
+      "en": "Lighting hours",
+      "ja": "点灯時間",
+      "zh-CN": "亮灯时间",
+      "zh-TW": "亮燈時間"
+    },
+    "점등시간 · 운영계획": {
+      "en": "Lighting hours · planned",
+      "ja": "点灯時間・計画",
+      "zh-CN": "亮灯时间·计划",
+      "zh-TW": "亮燈時間・計畫"
+    },
+    "종료 시각 00:00은 다음 날 자정입니다.": {
+      "en": "00:00 means midnight at the end of the day.",
+      "ja": "終了時刻00:00は翌日の午前0時です。",
+      "zh-CN": "结束时间00:00为次日零点。",
+      "zh-TW": "結束時間00:00為次日零點。"
+    },
+    "빛 조형물·포토존": {
+      "en": "Light installations & photo spots",
+      "ja": "光のオブジェ・フォトスポット",
+      "zh-CN": "灯光装置与拍照区",
+      "zh-TW": "燈光裝置與拍照區"
+    },
+    "광복로 메인트리와 미디어 연출, 산복도로 빛 장식이 계획되어 있습니다.": {
+      "en": "Plans include a main tree and media displays on Gwangbok-ro, with hillside light decorations.",
+      "ja": "光復路のメインツリーとメディア演出、山腹道路の光装飾が計画されています。",
+      "zh-CN": "计划设置光复路主树、媒体展示与山腹道路灯饰。",
+      "zh-TW": "計畫設置光復路主樹、媒體展示與山腹道路燈飾。"
+    },
+    "서면1번가 일원에 빛 조형물과 포토존, 참여 프로그램이 안내되어 있습니다.": {
+      "en": "The official announcement lists light installations, photo spots and participatory programs around Seomyeon 1st Street.",
+      "ja": "西面1番街一帯で光のオブジェ、フォトスポット、参加型プログラムが案内されています。",
+      "zh-CN": "官方介绍包括西面一号街的灯光装置、拍照区及参与活动。",
+      "zh-TW": "官方介紹包括西面一號街的燈光裝置、拍照區及參與活動。"
+    },
+    "바다를 꿈꾸는 온천천을 주제로 빛 전시와 시민참여 프로그램을 계획하고 있습니다.": {
+      "en": "Light displays and participatory activities are planned under the theme Oncheoncheon Dreams of the Sea.",
+      "ja": "「海を夢見る温泉川」をテーマに光の展示と市民参加プログラムが計画されています。",
+      "zh-CN": "以“梦想大海的温泉川”为主题，计划举办灯光展示与市民参与活动。",
+      "zh-TW": "以「夢想大海的溫泉川」為主題，計畫舉辦燈光展示與市民參與活動。"
+    },
+    "인공눈 프로그램은 12월 18~31일 18:00~20:00 운영계획입니다. 축제 전체 기간과 다릅니다.": {
+      "en": "Artificial snow is planned for December 18–31, 18:00–20:00, a shorter period than the full festival.",
+      "ja": "人工雪プログラムは12月18～31日18:00～20:00の計画で、祭り全期間とは異なります。",
+      "zh-CN": "人工降雪计划为12月18日至31日18:00–20:00，与整场节庆期间不同。",
+      "zh-TW": "人工降雪計畫為12月18日至31日18:00–20:00，與整場節慶期間不同。"
+    },
+    "참여 프로그램 · 운영계획": {
+      "en": "Participatory programs · planned",
+      "ja": "参加プログラム・計画",
+      "zh-CN": "参与活动·计划",
+      "zh-TW": "參與活動・計畫"
+    },
+    "호텔을 출발해 동백공원·누리마루 APEC·해운대 광장·미포항을 지나 돌아오는 약 4km 코스입니다.": {
+      "en": "The approximately 4 km route starts and ends at the hotel, passing Dongbaek Park, Nurimaru APEC House, Haeundae Square and Mipo Port.",
+      "ja": "ホテルを発着し、冬柏公園、ヌリマルAPECハウス、海雲台広場、尾浦港を巡る約4kmのコースです。",
+      "zh-CN": "约4公里路线从酒店出发，经冬柏公园、世峰楼APEC会议场、海云台广场和尾浦港返回酒店。",
+      "zh-TW": "約4公里路線從飯店出發，經冬柏公園、世峰樓APEC會議場、海雲臺廣場和尾浦港返回飯店。"
+    },
+    "러닝 후 호텔 2층 야외가든에서 쿨다운 스트레칭과 DJ 공연을 진행합니다.": {
+      "en": "After the run, cooldown stretching and a DJ performance take place in the hotel’s second-floor outdoor garden.",
+      "ja": "ラン後はホテル2階の屋外ガーデンでクールダウンストレッチとDJ公演を行います。",
+      "zh-CN": "跑步结束后，在酒店二层户外花园进行拉伸放松和DJ演出。",
+      "zh-TW": "路跑結束後，在飯店二樓戶外花園進行伸展放鬆與DJ演出。"
+    },
+    "러닝과 애프터 이벤트": {
+      "en": "Run & after-run activities",
+      "ja": "ランとアフターイベント",
+      "zh-CN": "跑步及跑后活动",
+      "zh-TW": "路跑及跑後活動"
+    },
+    "총 20명 사전 신청. 공식 인스타그램 프로필의 신청 링크를 이용하며 조기 마감될 수 있습니다.": {
+      "en": "Advance registration for 20 participants via the official Instagram profile link; registration may close early.",
+      "ja": "定員20名の事前申込制。公式Instagramプロフィールの申込リンクから受付し、早期終了の場合があります。",
+      "zh-CN": "限20人提前报名，通过官方Instagram个人主页链接申请，可能提前截止。",
+      "zh-TW": "限20人提前報名，透過官方Instagram個人檔案連結申請，可能提前截止。"
+    },
+    "호텔 투숙객·메리어트 본보이 회원 등을 포함해 누구나 신청 가능하다고 안내합니다.": {
+      "en": "The announcement welcomes applicants including hotel guests and Marriott Bonvoy members.",
+      "ja": "ホテル宿泊客やMarriott Bonvoy会員など、どなたでも申込可能と案内されています。",
+      "zh-CN": "公告称酒店住客、万豪旅享家会员等均可申请。",
+      "zh-TW": "公告稱飯店住客、萬豪旅享家會員等均可申請。"
+    },
+    "참가자에게 산타 모자 또는 루돌프 머리띠와 기념 슬로건 1장을 제공합니다.": {
+      "en": "Participants receive a Santa hat or reindeer headband and one commemorative slogan banner.",
+      "ja": "参加者にサンタ帽またはトナカイのカチューシャと記念スローガン1枚を進呈します。",
+      "zh-CN": "参加者可获圣诞帽或驯鹿发箍，以及纪念横幅1张。",
+      "zh-TW": "參加者可獲聖誕帽或馴鹿髮箍，以及紀念橫幅1張。"
+    },
+    "참가 기념품": {
+      "en": "Participant gifts",
+      "ja": "参加記念品",
+      "zh-CN": "参与纪念品",
+      "zh-TW": "參與紀念品"
+    },
+    "매직프레젠트": {
+      "en": "Magic Present",
+      "ja": "マジックプレゼント",
+      "zh-CN": "魔术礼物",
+      "zh-TW": "魔術禮物"
+    },
+    "버라이어티 판타지아": {
+      "en": "Variety Fantasia",
+      "ja": "バラエティ・ファンタジア",
+      "zh-CN": "奇幻综艺",
+      "zh-TW": "奇幻綜藝"
+    },
+    "회차별 공연장과 좌석 가격이 다릅니다. 공식 프로그램 안내의 각 공연 예매 링크에서 잔여석·연령·취소 조건을 확인하세요.": {
+      "en": "Venues and seat prices differ by show. Check availability, age limits and cancellation terms through each show’s booking link on the official program page.",
+      "ja": "公演により会場と座席料金が異なります。公式プログラムの各公演予約リンクで残席・年齢制限・取消条件をご確認ください。",
+      "zh-CN": "各场演出的剧场及座位价格不同，请通过官方节目页面的对应购票链接确认余票、年龄限制及取消条款。",
+      "zh-TW": "各場演出的劇場及座位價格不同，請透過官方節目頁面的對應購票連結確認餘票、年齡限制及取消條款。"
+    },
+    "매직프레젠트는 80분, 버라이어티 판타지아는 70분 공연이며 모두 인터미션이 없습니다.": {
+      "en": "Magic Present lasts 80 minutes and Variety Fantasia lasts 70 minutes; neither has an intermission.",
+      "ja": "マジックプレゼントは80分、バラエティ・ファンタジアは70分で、いずれも休憩はありません。",
+      "zh-CN": "《魔术礼物》时长80分钟，《奇幻综艺》时长70分钟，均无中场休息。",
+      "zh-TW": "《魔術禮物》時長80分鐘，《奇幻綜藝》時長70分鐘，均無中場休息。"
+    },
+    "공연 구성": {
+      "en": "Show program",
+      "ja": "公演構成",
+      "zh-CN": "演出内容",
+      "zh-TW": "演出內容"
+    },
+    "매직프레젠트 1층 50,000원·2층 30,000원 / 버라이어티 판타지아 전석 30,000원": {
+      "en": "Magic Present: 1st floor KRW 50,000, 2nd floor KRW 30,000 / Variety Fantasia: all seats KRW 30,000",
+      "ja": "マジックプレゼント：1階50,000ウォン・2階30,000ウォン / バラエティ・ファンタジア：全席30,000ウォン",
+      "zh-CN": "魔术礼物：一层50,000韩元、二层30,000韩元 / 奇幻综艺：全席30,000韩元",
+      "zh-TW": "魔術禮物：一樓50,000韓元、二樓30,000韓元 / 奇幻綜藝：全席30,000韓元"
+    },
+    "1층 50,000원 / 2층 30,000원": {
+      "en": "1st floor KRW 50,000 / 2nd floor KRW 30,000",
+      "ja": "1階50,000ウォン / 2階30,000ウォン",
+      "zh-CN": "一层50,000韩元 / 二层30,000韩元",
+      "zh-TW": "一樓50,000韓元 / 二樓30,000韓元"
+    },
+    "전석 30,000원": {
+      "en": "All seats KRW 30,000",
+      "ja": "全席30,000ウォン",
+      "zh-CN": "全席30,000韩元",
+      "zh-TW": "全席30,000韓元"
+    },
+    "조직위원회": {
+      "en": "Organizing committee",
+      "ja": "組織委員会",
+      "zh-CN": "组委会",
+      "zh-TW": "組委會"
+    },
+    "부산진구청 축제 문의": {
+      "en": "Busanjin-gu festival inquiries",
+      "ja": "釜山鎮区役所・祭り問い合わせ",
+      "zh-CN": "釜山镇区厅庆典咨询",
+      "zh-TW": "釜山鎮區廳慶典諮詢"
+    },
+    "중구청 문화관광과 · 행사 전용번호 아님": {
+      "en": "Jung-gu Culture & Tourism Division · general department line",
+      "ja": "中区役所文化観光課・イベント専用番号ではありません",
+      "zh-CN": "中区厅文化观光科·非活动专线",
+      "zh-TW": "中區廳文化觀光科・非活動專線"
+    },
+    "점등 예정 기간": {
+      "en": "Planned lighting period",
+      "ja": "点灯予定期間",
+      "zh-CN": "计划亮灯期间",
+      "zh-TW": "計畫亮燈期間"
+    },
+    "호텔 대표전화 · 산타런 직통 아님": {
+      "en": "Hotel main line · not a Santa Run direct line",
+      "ja": "ホテル代表・サンタラン専用ではありません",
+      "zh-CN": "酒店总机·非圣诞跑活动专线",
+      "zh-TW": "飯店總機・非聖誕路跑活動專線"
+    },
+    "점등시간 · 운영계획 17:30–22:30": {
+      "en": "Lighting hours · planned 17:30–22:30",
+      "ja": "点灯時間・計画 17:30–22:30",
+      "zh-CN": "亮灯时间·计划 17:30–22:30",
+      "zh-TW": "亮燈時間・計畫 17:30–22:30"
+    },
+    "점등시간 18:00–00:00": {
+      "en": "Lighting hours 18:00–00:00",
+      "ja": "点灯時間 18:00–00:00",
+      "zh-CN": "亮灯时间 18:00–00:00",
+      "zh-TW": "亮燈時間 18:00–00:00"
+    },
+    "점등시간 · 운영계획 17:00–23:00": {
+      "en": "Lighting hours · planned 17:00–23:00",
+      "ja": "点灯時間・計画 17:00–23:00",
+      "zh-CN": "亮灯时间·计划 17:00–23:00",
+      "zh-TW": "亮燈時間・計畫 17:00–23:00"
+    },
+    "2026.12.12 16:00 / 19:30 / 2026.12.13 11:00 / 15:00": {
+      "en": "2026.12.12 16:00 / 19:30 / 2026.12.13 11:00 / 15:00",
+      "ja": "2026.12.12 16:00 / 19:30 / 2026.12.13 11:00 / 15:00",
+      "zh-CN": "2026.12.12 16:00 / 19:30 / 2026.12.13 11:00 / 15:00",
+      "zh-TW": "2026.12.12 16:00 / 19:30 / 2026.12.13 11:00 / 15:00"
+    },
+    "2026.12.25–12.26 11:00 / 14:00": {
+      "en": "2026.12.25–12.26 11:00 / 14:00",
+      "ja": "2026.12.25–12.26 11:00 / 14:00",
+      "zh-CN": "2026.12.25–12.26 11:00 / 14:00",
+      "zh-TW": "2026.12.25–12.26 11:00 / 14:00"
+    },
+    "부산광역시 중구 광복로·광복중앙로 일원": {
+      "en": "Gwangbok-ro & Gwangbokjungang-ro, Jung-gu, Busan",
+      "ja": "釜山広域市中区・光復路／光復中央路一帯",
+      "zh-CN": "釜山广域市中区光复路与光复中央路一带",
+      "zh-TW": "釜山廣域市中區光復路與光復中央路一帶"
+    },
+    "부산광역시 중구 보수동·대청동·영주동 산복도로 일원": {
+      "en": "Hillside roads in Bosu-dong, Daecheong-dong and Yeongju-dong, Jung-gu, Busan",
+      "ja": "釜山広域市中区・宝水洞／大庁洞／瀛州洞の山腹道路一帯",
+      "zh-CN": "釜山广域市中区宝水洞、大厅洞、瀛州洞山腹道路一带",
+      "zh-TW": "釜山廣域市中區寶水洞、大廳洞、瀛州洞山腹道路一帶"
+    },
+    "부산광역시 부산진구 중앙대로691번길·서면로 일원": {
+      "en": "Jungang-daero 691beon-gil & Seomyeon-ro, Busanjin-gu, Busan",
+      "ja": "釜山広域市釜山鎮区・中央大路691番キル／西面路一帯",
+      "zh-CN": "釜山广域市釜山镇区中央大路691号街与西面路一带",
+      "zh-TW": "釜山廣域市釜山鎮區中央大路691號街與西面路一帶"
+    },
+    "부산광역시 동래구 온천천 좌안": {
+      "en": "Oncheoncheon left bank, Dongnae-gu, Busan",
+      "ja": "釜山広域市東莱区・温泉川左岸",
+      "zh-CN": "釜山广域市东莱区温泉川左岸",
+      "zh-TW": "釜山廣域市東萊區溫泉川左岸"
+    },
+    "부산광역시 동래구 온천천 좌안 · 동래역~세병교 일원": {
+      "en": "Oncheoncheon left bank, Dongnae Station–Sebyeonggyo Bridge, Dongnae-gu, Busan",
+      "ja": "釜山広域市東莱区・温泉川左岸、東莱駅～洗兵橋一帯",
+      "zh-CN": "釜山广域市东莱区温泉川左岸，东莱站至洗兵桥一带",
+      "zh-TW": "釜山廣域市東萊區溫泉川左岸，東萊站至洗兵橋一帶"
+    },
+    "부산광역시 동구 자성로133번길 16": {
+      "en": "16 Jaseong-ro 133beon-gil, Dong-gu, Busan",
+      "ja": "釜山広域市東区・自城路133番キル16",
+      "zh-CN": "釜山广域市东区子城路133号街16",
+      "zh-TW": "釜山廣域市東區子城路133號街16"
+    },
+    "총 20명 사전 신청.": {
+      "en": "Advance registration for 20 participants.",
+      "ja": "定員20名の事前申込制。",
+      "zh-CN": "限20人提前报名。",
+      "zh-TW": "限20人提前報名。"
+    },
+    "공식 인스타그램 프로필의 신청 링크를 이용하며 조기 마감될 수 있습니다.": {
+      "en": "Register via the official Instagram profile link; registration may close early.",
+      "ja": "公式Instagramプロフィールの申込リンクから受付し、早期終了の場合があります。",
+      "zh-CN": "通过官方Instagram个人主页链接申请，可能提前截止。",
+      "zh-TW": "透過官方Instagram個人檔案連結申請，可能提前截止。"
+    },
+    "1층 50,000원": {
+      "en": "1st floor KRW 50,000",
+      "ja": "1階50,000ウォン",
+      "zh-CN": "一层50,000韩元",
+      "zh-TW": "一樓50,000韓元"
+    },
+    "2층 30,000원": {
+      "en": "2nd floor KRW 30,000",
+      "ja": "2階30,000ウォン",
+      "zh-CN": "二层30,000韩元",
+      "zh-TW": "二樓30,000韓元"
+    }
+  },
+  "documents": [
+    "02_광복로_겨울빛_트리축제_20261125_리서치.md",
+    "03_서면_빛축제_20261125_리서치.md",
+    "05_온천천_빛축제_20261125_리서치.md",
+    "06_산복하늘_빛의거리_20261125_리서치.md",
+    "10_해운대_산타런_20261125_리서치.md",
+    "12_BIMF_크리스마스_매직갈라쇼_20261125_리서치.md"
+  ]
+}

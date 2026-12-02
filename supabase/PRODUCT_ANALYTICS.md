@@ -1,4 +1,4 @@
-# BUSANDROP 서비스 지표 DB
+# busandrop 서비스 지표 DB
 
 구현일: 2026-11-09. 프로젝트: `yinxfrdkxohyttmkuaxa`.
 
@@ -9,11 +9,11 @@
 | 객체 | 역할 |
 |---|---|
 | analytics_sessions | 브라우저 방문 세션, 유입 사이트 호스트·캠페인 태그, 기기 종류·언어 |
-| analytics_events | 화면·로그인·게스트 진입·행사·좋아요·플랜·길찾기·방문 표시·오류 행동 |
-| drop_plan_drafts | 초안 ID, 단계, 행사장·관광지·맛집 수, 시작·활동·완료 시각, 완성 플랜 ID |
+| analytics_events | 화면·로그인·게스트 진입·이벤트·좋아요·플랜·길찾기·방문 표시·오류 행동 |
+| drop_plan_drafts | 초안 ID, 단계, 이벤트장·관광지·맛집 수, 시작·활동·완료 시각, 완성 플랜 ID |
 | analytics_daily_actions | 한국 시간 일별 행동 횟수·브라우저 방문자·로그인 계정·세션 수 |
 | analytics_daily_funnel | 세션 시작일 기준 로그인 화면→홈 도달 및 게스트 진입·플랜 시작/저장 세션 |
-| analytics_event_conversion | 같은 세션·같은 행사에서 매장 찾기 후 좋아요 저장 성공으로 이어진 수(전체 기간) |
+| analytics_event_conversion | 같은 세션·같은 이벤트에서 매장 찾기 후 좋아요 저장 성공으로 이어진 수(전체 기간) |
 | analytics_plan_status | 작성 중 / 24시간 비활성 / 저장 완료, 완료 소요 시간 |
 | analytics_current_likes | 수집 이후 관측한 브라우저별 현재 좋아요 수와 기존 계정 테이블의 현재 좋아요 수를 별도 제공 |
 | analytics_login_methods | Google·Apple·이메일별 시도/성공/실패/세션 복원, 게스트 둘러보기 진입 |
@@ -33,14 +33,14 @@
 | login_failed | 인증 시도 실패. 오류 원문·이메일은 제외하고 정해진 코드만 기록 |
 | session_restored | 기존 유효 세션을 복원. 새 로그인 성공률에 섞지 않음 |
 | logout_succeeded | 인증 상태가 로그인에서 로그아웃으로 바뀜 |
-| event_detail_viewed | 유효한 행사 상세가 실제 열림 |
-| event_store_find_clicked | 홈 배너 등 행사에서 매장 찾기 버튼 클릭 |
+| event_detail_viewed | 유효한 이벤트 상세가 실제 열림 |
+| event_store_find_clicked | 홈 배너 등 이벤트에서 매장 찾기 버튼 클릭 |
 | event_store_selected | 매장 목록/지도에서 특정 지점 상세를 선택 |
 | event_like_clicked | 좋아요/취소 버튼 클릭 시점. 원하는 상태와 화면/상세 출처 기록 |
 | event_like_added / event_like_removed | 서버 저장/취소 성공. 계정 저장은 대기열 전송 성공 후 기록 |
 | plan_creation_started | 새 플랜 버튼 또는 작성 단계에서 실제 편집 시작. 기존 플랜 편집은 별도 flag |
 | plan_draft_updated | 작성 상태 변경을 0.7초 묶음으로 요약 전송 |
-| plan_step_completed | 행사 선택/행사장별 관광지/맛집 단계에서 다음 또는 건너뛰기 성공 |
+| plan_step_completed | 이벤트 선택/이벤트장별 관광지/맛집 단계에서 다음 또는 건너뛰기 성공 |
 | plan_saved | 완성한 플랜이 브라우저 기능 저장소에 저장됨. 게스트와 로그인 이용자 모두 집계 |
 | plan_cloud_synced | 로그인 계정의 플랜이 Supabase 계정 테이블에 저장 성공 |
 | plan_opened | 마이에서 저장한 플랜 열기 |
@@ -48,7 +48,7 @@
 | directions_clicked | 외부 지도 길찾기 링크 클릭. 실제 이동이나 도착을 의미하지 않음 |
 | stop_marked_visited / stop_visit_unmarked | 기능 저장소의 방문 완료 표시/취소 성공. 실제 현장 방문 검증 아님 |
 | language_changed | 언어 설정 확정 |
-| operation_failed | 행사 좋아요/계정 동기화 등 주요 요청 실패 |
+| operation_failed | 이벤트 좋아요/계정 동기화 등 주요 요청 실패 |
 
 ## 집계 기준
 
@@ -78,7 +78,7 @@ from public.analytics_daily_funnel order by day desc;
 -- Google / Apple / 이메일 / 먼저 둘러보기 구분
 select * from public.analytics_login_methods order by day desc,method;
 
--- 행사별 매장 찾기 → 좋아요 저장 성공
+-- 이벤트별 매장 찾기 → 좋아요 저장 성공
 select *,round(100.0*find_then_like_sessions/nullif(store_find_sessions,0),1) as find_to_like_pct
 from public.analytics_event_conversion order by store_find_sessions desc;
 
@@ -91,7 +91,7 @@ select count(*) as started_drafts,count(*) filter(where completed_at is not null
  round(100.0*count(*) filter(where completed_at is not null)/nullif(count(*),0),1) as completion_pct
 from public.analytics_plan_status where not editing_existing;
 
--- 행사별 현재 좋아요 (두 열은 합산하지 않음)
+-- 이벤트별 현재 좋아요 (두 열은 합산하지 않음)
 select * from public.analytics_current_likes order by current_account_likes desc,observed_browser_likes desc;
 
 -- D1·D7 재방문

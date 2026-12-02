@@ -1,0 +1,7 @@
+const test=require('node:test'),assert=require('node:assert/strict'),vm=require('node:vm'),fs=require('node:fs');
+const source=fs.readFileSync(__dirname+'/../../busan-drop/integration/shopping-pass.js','utf8');
+test('archive preserves creation draft ID and saved plan ID on editing',()=>{
+ const entries=[],events=[],c={plan:{analyticsDraftId:'creation-draft'},state:{visitStart:'2026-11-20',visitEnd:'2026-11-23'},selection:()=>({}),chosenPlaces:()=>[],fullItinerary:()=>[],newPlanTitle:()=> 'Test',persistPass(){},window:{crypto:{randomUUID:()=> 'new-plan'},BUSAN_MY_LIBRARY:{get:()=>({plans:entries}),savePlan:entry=>{const i=entries.findIndex(p=>p.id===entry.id);if(i<0)entries.push(entry);else entries[i]=entry;}},BUSAN_ANALYTICS:{completeDraft:(id,data)=>events.push({id,...data})}}};vm.createContext(c);vm.runInContext(source.slice(source.indexOf(' function archivePlan('),source.indexOf(' // Saved snapshots')),c);
+ const route=[{campaign:{id:'event'},event:{title:'Event'},item:{name:'Store'}}];const first=c.archivePlan(route);assert.equal(first.analyticsDraftId,'creation-draft');assert.equal(events[0].id,'creation-draft');assert.equal(events[0].plan_id,first.id);assert.equal(events[0].editing_existing,false);
+ c.plan.analyticsDraftId='edit-draft';const edited=c.archivePlan(route);assert.equal(edited.id,first.id);assert.equal(entries.length,1);assert.equal(events[1].editing_existing,true);
+});

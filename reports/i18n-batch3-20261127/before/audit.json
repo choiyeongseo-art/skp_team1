@@ -1,0 +1,3355 @@
+{
+  "events": [
+    {
+      "id": "haeundae-polar-bear-40-2027",
+      "brand": "해운대 북극곰축제",
+      "title": "제40회 해운대 북극곰축제",
+      "category": "로컬",
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "image": "polar-bear-40-2027.png",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://bear.busan.com/html/about/intro.php"
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026",
+      "brand": "광복로·산복하늘 빛축제",
+      "title": "2026 광복로 겨울빛 트리축제 & 산복하늘 빛의 거리 · 운영계획",
+      "image": null,
+      "category": "로컬",
+      "start": "2026-12-04",
+      "end": "2027-01-31",
+      "scheduleStatus": "reported",
+      "scheduleSource": "https://eminwon.bsjunggu.go.kr/emwp/jsp/ofr/FileDown.jsp?user_file_nm=%EA%B3%BC%EC%97%85%EC%A7%80%EC%8B%9C%EC%84%9C_2026%20%EA%B4%91%EB%B3%B5%EB%A1%9C%20%EA%B2%A8%EC%9A%B8%EB%B9%9B%20%ED%8A%B8%EB%A6%AC%EC%B6%95%EC%A0%9C_%EC%83%88%EB%A1%9C%EA%B3%B5%EA%B3%A0.hwpx&sys_file_nm=%EA%B3%BC%EC%97%85%EC%A7%80%EC%8B%9C%EC%84%9C_2026%20%EA%B4%91%EB%B3%B5%EB%A1%9C%20%EA%B2%A8%EC%9A%B8%EB%B9%9B%20%ED%8A%B8%EB%A6%AC%EC%B6%95%EC%A0%9C_%EC%83%88%EB%A1%9C%EA%B3%B5%EA%B3%A0_ofr_ofr_A3DNr5U7OABSnABP_20260825171900380_2.hwpx&file_path=/ntishome/file/upload/ofr/ofr/20260825",
+      "scheduleBasis": "official-plan"
+    },
+    {
+      "id": "oncheoncheon-light-4-2026",
+      "brand": "온천천 빛축제",
+      "title": "제4회 온천천 빛축제 · 운영계획",
+      "image": null,
+      "category": "로컬",
+      "start": "2026-12-18",
+      "end": "2027-01-31",
+      "scheduleStatus": "reported",
+      "scheduleSource": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01609455&bidPbancOrd=000&fileSeq=2&fileType=&prcmBsneSeCd=03",
+      "scheduleBasis": "official-plan"
+    },
+    {
+      "id": "haeundae-santa-run-20261206",
+      "brand": "해운대 산타런",
+      "title": "런 웨스틴: 해운대 산타런",
+      "image": null,
+      "category": "로컬",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://www.shinsegaegroupnewsroom.com/the-westin-josun-busan-winter-bubble-chocolat-package/"
+    },
+    {
+      "id": "bimf-christmas-2026",
+      "brand": "부산국제매직페스티벌 크리스마스",
+      "title": "2026 부산국제매직페스티벌 크리스마스특집 매직갈라쇼",
+      "image": null,
+      "category": "로컬",
+      "start": "2026-12-12",
+      "end": "2026-12-26",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://www.hibimf.org/105",
+      "openDates": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-25",
+        "2026-12-26"
+      ]
+    },
+    {
+      "id": "patiscrew-busan-202611",
+      "brand": "파티스크루",
+      "title": "PATISCREW in Busan · 파티스크루 인 부산",
+      "category": "팝업",
+      "start": "2026-11-02",
+      "end": "2026-12-31",
+      "image": null,
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://www.busan.go.kr/nbtnewsBU/1761762"
+    },
+    {
+      "id": "ugg-wonyoung-busan-202610",
+      "brand": "UGG 부산 팝업",
+      "title": "UGG WITH WONYOUNG 팝업",
+      "category": "팝업",
+      "start": "2026-10-28",
+      "end": "2026-12-31",
+      "image": "popup14-ugg.jpg",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339"
+    },
+    {
+      "id": "vintagemuseum-centum-202609",
+      "brand": "빈티지뮤지엄",
+      "title": "빈티지뮤지엄 센텀시티 Pop-Up",
+      "category": "팝업",
+      "start": "2026-09-27",
+      "end": "2026-12-31",
+      "image": "popup14-vintage.jpg",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000561621"
+    },
+    {
+      "id": "apricite-centum-202611",
+      "brand": "아프리시테",
+      "title": "아프리시테 센텀시티 팝업 · 공식 확인 필요",
+      "category": "팝업",
+      "start": "2026-11-13",
+      "end": "2026-12-08",
+      "image": null,
+      "scheduleStatus": "reported",
+      "scheduleSource": "https://www.newspim.com/news/view/20261116000298"
+    },
+    {
+      "id": "paulmuseum-busan-202611",
+      "brand": "폴뮤지엄",
+      "title": "폴뮤지엄 POP-UP STORE",
+      "category": "팝업",
+      "start": "2026-11-20",
+      "end": "2026-12-10",
+      "image": "popup14-paul.jpg",
+      "scheduleStatus": "confirmed",
+      "scheduleSource": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000572964"
+    }
+  ],
+  "venues": [
+    {
+      "eventId": "haeundae-polar-bear-40-2027",
+      "venueId": "haeundae-polar-bear-40-2027-venue",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-detail-banner\"><img src=\"assets/banners/home-20261105/polar-bear-40-2027.png\" alt=\"해운대 북극곰축제 이벤트 일러스트\" width=\"1000\" height=\"1000\"></div><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">제40회 해운대 북극곰축제</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2027.01.16 — 2027.01.17</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">해운대해수욕장 · 집결지 확인 전</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 해운대구 해운대해변로 264\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>해운대해수욕장 · 집결지 확인 전</dd></div><div><dt>주소</dt><dd>부산광역시 해운대구 해운대해변로 264</dd></div><div><dt>찾아가기</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><article class=\"event-program-card\"><h4>제40회 프로그램 안내</h4><p>공식 사이트 검색 안내는 1월 16일 전야·마켓, 17일 본이벤트와 08:00–10:00 1km 동행수영을 제시합니다.</p></article></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td>공식 안내에는 외국인이 참가대상에 포함되며 종목별 예약·결제·자격은 확인 전입니다.</td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td>공개 문의 번호 · <a href=\"tel:051-914-1325\">051-914-1325</a></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-official\" href=\"https://bear.busan.com/html/about/intro.php\" target=\"_blank\" rel=\"noopener noreferrer\">공식 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "gwangbok-sanbok-light-2026",
+      "venueId": "gwangbok-sanbok-light-2026-gwangbok",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">2026 광복로 겨울빛 트리축제 &amp; 산복하늘 빛의 거리 · 운영계획</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">점등 예정 기간</span><span class=\"event-summary-value\">2026.12.04 — 2027.01.31</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">광복로·광복중앙로 일원</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 중구 광복로·광복중앙로 일원\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>광복로·광복중앙로 일원</dd></div><div><dt>주소</dt><dd>부산광역시 중구 광복로·광복중앙로 일원</dd></div><div><dt>찾아가기</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>점등시간 · 운영계획  17:30–22:30</dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><article class=\"event-program-card\"><h4>빛 조형물·포토존</h4><p>광복로 메인트리와 미디어 연출, 산복도로 빛 장식이 계획되어 있습니다.</p><p class=\"event-section-note\">공식 과업지시서의 운영계획입니다.\n최종 운영 공지와 실제 점등 여부는 방문 전 확인하세요.</p></article></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td>중구청 문화관광과 · 행사 전용번호 아님 · <a href=\"tel:051-600-4084\">051-600-4084</a></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-official\" href=\"https://eminwon.bsjunggu.go.kr/emwp/jsp/ofr/FileDown.jsp?user_file_nm=%EA%B3%BC%EC%97%85%EC%A7%80%EC%8B%9C%EC%84%9C_2026%20%EA%B4%91%EB%B3%B5%EB%A1%9C%20%EA%B2%A8%EC%9A%B8%EB%B9%9B%20%ED%8A%B8%EB%A6%AC%EC%B6%95%EC%A0%9C_%EC%83%88%EB%A1%9C%EA%B3%B5%EA%B3%A0.hwpx&amp;sys_file_nm=%EA%B3%BC%EC%97%85%EC%A7%80%EC%8B%9C%EC%84%9C_2026%20%EA%B4%91%EB%B3%B5%EB%A1%9C%20%EA%B2%A8%EC%9A%B8%EB%B9%9B%20%ED%8A%B8%EB%A6%AC%EC%B6%95%EC%A0%9C_%EC%83%88%EB%A1%9C%EA%B3%B5%EA%B3%A0_ofr_ofr_A3DNr5U7OABSnABP_20260825171900380_2.hwpx&amp;file_path=/ntishome/file/upload/ofr/ofr/20260825\" target=\"_blank\" rel=\"noopener noreferrer\">공식 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "gwangbok-sanbok-light-2026",
+      "venueId": "gwangbok-sanbok-light-2026-sanbok",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">2026 광복로 겨울빛 트리축제 &amp; 산복하늘 빛의 거리 · 운영계획</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">점등 예정 기간</span><span class=\"event-summary-value\">2026.12.04 — 2027.01.31</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">산복도로 일원 · 보수·대청·영주동</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 중구 보수동·대청동·영주동 산복도로 일원\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>산복도로 일원 · 보수·대청·영주동</dd></div><div><dt>주소</dt><dd>부산광역시 중구 보수동·대청동·영주동 산복도로 일원</dd></div><div><dt>찾아가기</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>점등시간 · 운영계획  17:30–22:30</dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><article class=\"event-program-card\"><h4>빛 조형물·포토존</h4><p>광복로 메인트리와 미디어 연출, 산복도로 빛 장식이 계획되어 있습니다.</p><p class=\"event-section-note\">공식 과업지시서의 운영계획입니다.\n최종 운영 공지와 실제 점등 여부는 방문 전 확인하세요.</p></article></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td>중구청 문화관광과 · 행사 전용번호 아님 · <a href=\"tel:051-600-4084\">051-600-4084</a></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-official\" href=\"https://eminwon.bsjunggu.go.kr/emwp/jsp/ofr/FileDown.jsp?user_file_nm=%EA%B3%BC%EC%97%85%EC%A7%80%EC%8B%9C%EC%84%9C_2026%20%EA%B4%91%EB%B3%B5%EB%A1%9C%20%EA%B2%A8%EC%9A%B8%EB%B9%9B%20%ED%8A%B8%EB%A6%AC%EC%B6%95%EC%A0%9C_%EC%83%88%EB%A1%9C%EA%B3%B5%EA%B3%A0.hwpx&amp;sys_file_nm=%EA%B3%BC%EC%97%85%EC%A7%80%EC%8B%9C%EC%84%9C_2026%20%EA%B4%91%EB%B3%B5%EB%A1%9C%20%EA%B2%A8%EC%9A%B8%EB%B9%9B%20%ED%8A%B8%EB%A6%AC%EC%B6%95%EC%A0%9C_%EC%83%88%EB%A1%9C%EA%B3%B5%EA%B3%A0_ofr_ofr_A3DNr5U7OABSnABP_20260825171900380_2.hwpx&amp;file_path=/ntishome/file/upload/ofr/ofr/20260825\" target=\"_blank\" rel=\"noopener noreferrer\">공식 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "oncheoncheon-light-4-2026",
+      "venueId": "oncheoncheon-light-4-2026-venue",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">제4회 온천천 빛축제 · 운영계획</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">점등 예정 기간</span><span class=\"event-summary-value\">2026.12.18 — 2027.01.31</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">온천천 좌안 · 동래역 4번 출구 하부~세병교</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 동래구 온천천 좌안 · 동래역~세병교 일원\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>온천천 좌안 · 동래역 4번 출구 하부~세병교 · 동래역~세병교 일원</dd></div><div><dt>주소</dt><dd>부산광역시 동래구 온천천 좌안</dd></div><div><dt>찾아가기</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>점등시간 · 운영계획  17:00–23:00</dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><article class=\"event-program-card\"><h4>빛 조형물·포토존</h4><p>바다를 꿈꾸는 온천천을 주제로 빛 전시와 시민참여 프로그램을 계획하고 있습니다.</p><p class=\"event-section-note\">공식 과업지시서의 운영계획입니다.\n최종 운영 공지와 실제 점등 여부는 방문 전 확인하세요.</p></article></div><div class=\"event-program-list\"><article class=\"event-program-card\"><h4>참여 프로그램 · 운영계획</h4><p>인공눈 프로그램은 12월 18~31일 18:00~20:00 운영계획입니다.\n축제 전체 기간과 다릅니다.</p></article></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-official\" href=\"https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01609455&amp;bidPbancOrd=000&amp;fileSeq=2&amp;fileType=&amp;prcmBsneSeCd=03\" target=\"_blank\" rel=\"noopener noreferrer\">공식 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "haeundae-santa-run-20261206",
+      "venueId": "haeundae-santa-run-20261206-venue",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">런 웨스틴: 해운대 산타런</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.12.06 — 2026.12.06</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">웨스틴 조선 부산 · 해운대 러닝 코스</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value\">총 20명 사전 신청.</span><span class=\"event-summary-value\">공식 인스타그램 프로필의 신청 링크를 이용하며 조기 마감될 수 있습니다.</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 해운대구 동백로 67\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>웨스틴 조선 부산 · 해운대 러닝 코스</dd></div><div><dt>주소</dt><dd>부산광역시 해운대구 동백로 67</dd></div><div><dt>찾아가기</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"웨스틴 조선 부산 · 해운대 러닝 코스 위치 지도\"></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><article class=\"event-program-card\"><h4>러닝과 애프터 이벤트</h4><p>호텔을 출발해 동백공원·누리마루 APEC·해운대 광장·미포항을 지나 돌아오는 약 4km 코스입니다.</p><p>러닝 후 호텔 2층 야외가든에서 쿨다운 스트레칭과 DJ 공연을 진행합니다.</p></article></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"benefits\"><h3>혜택·적용 조건</h3><div class=\"event-table-wrap event-benefit-comparison\"><table><thead><tr><th scope=\"col\">구매·참여 조건</th><th scope=\"col\">제공 혜택</th></tr></thead><tbody><tr><td>참가 기념품</td><td>참가자에게 산타 모자 또는 루돌프 머리띠와 기념 슬로건 1장을 제공합니다.</td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td>호텔 대표전화 · 산타런 직통 아님 · <a href=\"tel:051-749-7000\">051-749-7000</a></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.15661,129.15375\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://www.shinsegaegroupnewsroom.com/the-westin-josun-busan-winter-bubble-chocolat-package/\" target=\"_blank\" rel=\"noopener noreferrer\">공식 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "bimf-christmas-2026",
+      "venueId": "bimf-christmas-2026-cinema",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">매직프레젠트</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.12.12 — 2026.12.13</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">영화의전당 하늘연극장</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value\">1층 50,000원</span><span class=\"event-summary-value\">2층 30,000원</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 해운대구 수영강변대로 120\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>영화의전당 하늘연극장</dd></div><div><dt>주소</dt><dd>부산광역시 해운대구 수영강변대로 120</dd></div><div><dt>찾아가기</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"영화의전당 하늘연극장 위치 지도\"></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>2026.12.12  16:00 / 19:30\n2026.12.13  11:00 / 15:00</dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><article class=\"event-program-card\"><h4>공연 구성</h4><p>매직프레젠트는 80분, 버라이어티 판타지아는 70분 공연이며 모두 인터미션이 없습니다.</p><p class=\"event-section-note\">회차별 공연장과 좌석 가격이 다릅니다.\n공식 프로그램 안내의 각 공연 예매 링크에서 잔여석·연령·취소 조건을 확인하세요.</p></article></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td>조직위원회 · <a href=\"tel:051-626-7002\">051-626-7002</a></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.171111,129.126944\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://www.hibimf.org/105\" target=\"_blank\" rel=\"noopener noreferrer\">공식 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "bimf-christmas-2026",
+      "venueId": "bimf-christmas-2026-citizen",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">버라이어티 판타지아</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.12.25 — 2026.12.26</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">부산시민회관 소극장</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value\">전석 30,000원</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 동구 자성로133번길 16\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>부산시민회관 소극장</dd></div><div><dt>주소</dt><dd>부산광역시 동구 자성로133번길 16</dd></div><div><dt>찾아가기</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"부산시민회관 소극장 위치 지도\"></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>2026.12.25–12.26  11:00 / 14:00</dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><article class=\"event-program-card\"><h4>공연 구성</h4><p>매직프레젠트는 80분, 버라이어티 판타지아는 70분 공연이며 모두 인터미션이 없습니다.</p><p class=\"event-section-note\">회차별 공연장과 좌석 가격이 다릅니다.\n공식 프로그램 안내의 각 공연 예매 링크에서 잔여석·연령·취소 조건을 확인하세요.</p></article></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td>조직위원회 · <a href=\"tel:051-626-7002\">051-626-7002</a></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.1387624107975,129.065168546966\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://www.hibimf.org/105\" target=\"_blank\" rel=\"noopener noreferrer\">공식 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "patiscrew-busan-202611",
+      "venueId": "patiscrew-busan-202611-venue",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">PATISCREW in Busan · 파티스크루 인 부산</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.11.02 — 2026.12.31</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">부산 브랜드숍 Big Shop 1층</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 중구 광복로 87-1\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>부산 브랜드숍 Big Shop 1층</dd></div><div><dt>주소</dt><dd>부산광역시 중구 광복로 87-1</dd></div><div><dt>찾아가기</dt><dd>지도는 건물 대표 위치입니다.\n실제 팝업 부스나 입구 위치와 다를 수 있습니다.</dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"부산 브랜드숍 Big Shop 1층 위치 지도\"></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>매장 일반 운영시간  10:30–21:00<p class=\"event-section-note\">시설 일반 운영시간입니다.\n행사별 시간·휴점·특별영업 예외는 방문 전 확인하세요.</p></dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><article class=\"event-program-card\"><h4>팝업 내용</h4><p>캐릭터 굿즈 전시·판매, 머그컵 꾸미기, 네컷사진, 미니 시네마를 운영합니다.\n크리스마스 체험의 세부 일정·가격은 별도 확인이 필요합니다.</p></article></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td>부산 브랜드숍 매장 문의 · <a href=\"tel:051-254-1210\">051-254-1210</a></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.09869,129.03448\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://www.busan.go.kr/nbtnewsBU/1761762\" target=\"_blank\" rel=\"noopener noreferrer\">공식 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "ugg-wonyoung-busan-202610",
+      "venueId": "ugg-wonyoung-busan-202610-venue",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-detail-banner\"><img src=\"assets/banners/home-20261105/popup14-ugg.jpg\" alt=\"UGG 부산 팝업 이벤트 일러스트\" width=\"1000\" height=\"1000\"></div><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">UGG WITH WONYOUNG 팝업</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.10.28 — 2026.12.31</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">롯데백화점 부산본점 B1 더웨이브 행사장</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 부산진구 가야대로 772\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>롯데백화점 부산본점 B1 더웨이브 행사장</dd></div><div><dt>주소</dt><dd>부산광역시 부산진구 가야대로 772</dd></div><div><dt>찾아가기</dt><dd>지도는 건물 대표 위치입니다.\n실제 팝업 부스나 입구 위치와 다를 수 있습니다.</dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"롯데백화점 부산본점 B1 더웨이브 행사장 위치 지도\"></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>정상영업 · 시설 일반 안내  10:30–20:00\n연장영업 · 시설 일반 안내  10:30–20:30<p class=\"event-section-note\">시설 일반 운영시간입니다.\n행사별 시간·휴점·특별영업 예외는 방문 전 확인하세요.</p></dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><article class=\"event-program-card\"><h4>팝업 내용</h4><p>장원영과 함께하는 Born to Feel 캠페인의 UGG 팝업입니다.</p></article></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"products\"><h3>상품·메뉴·패키지 가격</h3><h4>상품·메뉴 가격</h4><div class=\"event-product-list\"><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>클래식 숏 크레센트 Classic Short Crescent</h4><strong class=\"event-product-price\">159,000원</strong><ul class=\"event-detail-list\"><li>조건: 정가 318,000원 · 행사 수량 50족 한정 · 현재 잔여 미확인</li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>엘리아 슬립온 Elea Slip-On</h4><strong class=\"event-product-price\">114,000원</strong><ul class=\"event-detail-list\"><li>조건: 정가 228,000원 · 행사 수량 50족 한정 · 현재 잔여 미확인</li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>클래식 미니 헤리티지</h4><strong class=\"event-product-price\">358,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>클래식 울트라 미니 플러프드</h4><strong class=\"event-product-price\">328,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>클래식 미니 디퍼 레그워머</h4><strong class=\"event-product-price\">368,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>아프레 시티 톨</h4><strong class=\"event-product-price\">558,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>디스케트 헤리티지</h4><strong class=\"event-product-price\">278,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>디스케트 슬링백 샬레</h4><strong class=\"event-product-price\">278,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>골든스타 에블리나 클로그</h4><strong class=\"event-product-price\">298,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>코케트 스티치</h4><strong class=\"event-product-price\">258,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>클래식 미니 가드 GTX</h4><strong class=\"event-product-price\">448,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>타스만 가드 GTX</h4><strong class=\"event-product-price\">398,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>타스만 아웃포스트</h4><strong class=\"event-product-price\">298,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>클래식 미니 아웃포스트</h4><strong class=\"event-product-price\">398,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>벅트부츠 · 맨즈 캠페인</h4><strong class=\"event-product-price\">458,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>클래식 미니 엔랩</h4><strong class=\"event-product-price\">368,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>엔랩 클로그</h4><strong class=\"event-product-price\">318,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>벅트 부츠 · 클래식 컬렉션</h4><strong class=\"event-product-price\">598,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>벅트 클로그</h4><strong class=\"event-product-price\">398,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>클래식 숏 II</h4><strong class=\"event-product-price\">298,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>클래식 미니 II</h4><strong class=\"event-product-price\">278,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>클래식 울트라 미니 II</h4><strong class=\"event-product-price\">258,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>클래식 울트라 미니 플랫폼</h4><strong class=\"event-product-price\">278,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>타스만 II (여성/남성)</h4><strong class=\"event-product-price\">198,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article></div><article class=\"event-flow-article\"><h4>공통·개별 상품 조건</h4><div><h4>상품·메뉴 가격</h4><p class=\"event-section-note\">공개 안내에 표시된 가격입니다.\n옵션별 가격·재고·행사 조건은 매장에서 확인하세요.</p></div></article></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td>UGG 3층 본매장 문의 · 팝업은 B1 · <a href=\"tel:051-810-4256\">051-810-4256</a></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.1568527,129.05661580000003\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000569339\" target=\"_blank\" rel=\"noopener noreferrer\">공식 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "vintagemuseum-centum-202609",
+      "venueId": "vintagemuseum-centum-202609-venue",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-detail-banner\"><img src=\"assets/banners/home-20261105/popup14-vintage.jpg\" alt=\"빈티지뮤지엄 이벤트 일러스트\" width=\"1000\" height=\"1000\"></div><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">빈티지뮤지엄 센텀시티 Pop-Up</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.09.27 — 2026.12.31</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">롯데백화점 센텀시티점 B2 본매장</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 해운대구 센텀남대로 59\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>롯데백화점 센텀시티점 B2 본매장</dd></div><div><dt>주소</dt><dd>부산광역시 해운대구 센텀남대로 59</dd></div><div><dt>찾아가기</dt><dd>지도는 건물 대표 위치입니다.\n실제 팝업 부스나 입구 위치와 다를 수 있습니다.</dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"롯데백화점 센텀시티점 B2 본매장 위치 지도\"></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>정상영업 · 시설 일반 안내  10:30–20:00\n연장영업 · 시설 일반 안내  10:30–20:30<p class=\"event-section-note\">시설 일반 운영시간입니다.\n행사별 시간·휴점·특별영업 예외는 방문 전 확인하세요.</p></dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><div class=\"event-program-card\"><p>캐릭터 인형과 생활 잡화를 선보이는 팝업입니다.</p></div></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"products\"><h3>상품·메뉴·패키지 가격</h3><h4>상품·메뉴 가격</h4><div class=\"event-product-list\"><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>몬치치 동전지갑</h4><strong class=\"event-product-price\">22,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>몬치치 키링</h4><strong class=\"event-product-price\">15,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>키티 식기류</h4><strong class=\"event-product-price\">8,000~18,000원</strong><ul class=\"event-detail-list\"><li>조건: 식기 종류별 가격 상이</li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>키티 인형</h4><strong class=\"event-product-price\">25,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>산리오 헤어핀</h4><strong class=\"event-product-price\">3,500원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>호빵맨 인형</h4><strong class=\"event-product-price\">15,000원</strong><ul class=\"event-detail-list\"><li>조건: </li></ul></div></article></div><article class=\"event-flow-article\"><h4>공통·개별 상품 조건</h4><div><h4>상품·메뉴 가격</h4><p class=\"event-section-note\">공개 안내에 표시된 가격입니다.\n옵션별 가격·재고·행사 조건은 매장에서 확인하세요.</p></div></article></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td>롯데백화점 대표전화 · 팝업 직통 미확인 · <a href=\"tel:1577-0001\">1577-0001</a></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.169696,129.131417\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000561621\" target=\"_blank\" rel=\"noopener noreferrer\">공식 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "apricite-centum-202611",
+      "venueId": "apricite-centum-202611-venue",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">아프리시테 센텀시티 팝업 · 공식 확인 필요</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.11.13 — 2026.12.08</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">롯데백화점 센텀시티점 1층 · 보도 기준</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 해운대구 센텀남대로 59\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>롯데백화점 센텀시티점 1층 · 보도 기준</dd></div><div><dt>주소</dt><dd>부산광역시 해운대구 센텀남대로 59</dd></div><div><dt>찾아가기</dt><dd>지도는 건물 대표 위치입니다.\n실제 팝업 부스나 입구 위치와 다를 수 있습니다.</dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"롯데백화점 센텀시티점 1층 · 보도 기준 위치 지도\"></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><article class=\"event-program-card\"><h4>이용 조건</h4><p>기간·상품·혜택은 보도된 내용입니다.\n방문 전 공식 안내에서 운영 여부와 적용 조건을 확인하세요.</p></article></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"benefits\"><h3>혜택·적용 조건</h3><div class=\"event-table-wrap event-benefit-comparison\"><table><thead><tr><th scope=\"col\">구매·참여 조건</th><th scope=\"col\">제공 혜택</th></tr></thead><tbody><tr><td>구매·이용 특전</td><td>보도상 최대 15% 구매 혜택과 구매 고객 키링 증정이 안내되어 있습니다.\n대상 품목·중복·잔여 수량은 미확인입니다.</td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td>브랜드 공개 업무전화 · 부산 팝업 직통 미확인 · <a href=\"tel:010-8142-5840\">010-8142-5840</a></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.169696,129.131417\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://www.newspim.com/news/view/20261116000298\" target=\"_blank\" rel=\"noopener noreferrer\">안내 출처 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    },
+    {
+      "eventId": "paulmuseum-busan-202611",
+      "venueId": "paulmuseum-busan-202611-venue",
+      "html": "<div class=\"event-detail-overlay\"><section class=\"event-detail-dialog event-flow-v3\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"eventDetailTitle\" tabindex=\"-1\"><button class=\"event-detail-close\" data-event-detail-close aria-label=\"닫기\">×</button><div class=\"event-detail-scroll\"><div class=\"event-detail-content\"><header data-flow-section=\"intro\"><div class=\"event-detail-banner\"><img src=\"assets/banners/home-20261105/popup14-paul.jpg\" alt=\"폴뮤지엄 이벤트 일러스트\" width=\"1000\" height=\"1000\"></div><div class=\"event-flow-heading\"><h2 id=\"eventDetailTitle\">폴뮤지엄 POP-UP STORE</h2></div></header><section class=\"event-info-section event-flow-section\" data-flow-section=\"visit\"><h3>방문 요약</h3><dl class=\"event-flow-summary\"><div><dt>기간</dt><dd><span class=\"event-summary-value\">2026.11.20 — 2026.12.10</span></dd></div><div><dt>장소</dt><dd><span class=\"event-summary-value\">롯데백화점 부산본점 3층 특설행사장</span></dd></div><div><dt>예약</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div><dt>입장료</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div><div class=\"event-summary-closed\"><dt>휴점일</dt><dd><span class=\"event-summary-value event-summary-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"location\"><div class=\"event-flow-section-heading\"><h3>장소</h3><button class=\"event-address-copy\" data-event-copy-address=\"부산광역시 부산진구 가야대로 772\">주소 복사 ⧉</button></div><dl class=\"event-place-kv\"><div><dt>행사 위치</dt><dd>롯데백화점 부산본점 3층 특설행사장</dd></div><div><dt>주소</dt><dd>부산광역시 부산진구 가야대로 772</dd></div><div><dt>찾아가기</dt><dd>지도는 건물 대표 위치입니다.\n실제 팝업 부스나 입구 위치와 다를 수 있습니다.</dd></div></dl><div id=\"eventVenueMap\" class=\"event-venue-map\" role=\"region\" aria-label=\"롯데백화점 부산본점 3층 특설행사장 위치 지도\"></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"admission\"><h3>운영 시간</h3><dl class=\"event-review-kv\"><div><dt>운영시간</dt><dd>정상영업 · 시설 일반 안내  10:30–20:00\n연장영업 · 시설 일반 안내  10:30–20:30<p class=\"event-section-note\">시설 일반 운영시간입니다.\n행사별 시간·휴점·특별영업 예외는 방문 전 확인하세요.</p></dd></div><div><dt>마지막 입장</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>휴게시간</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div><div><dt>특별 운영</dt><dd><span class=\"event-review-unknown\">미확인</span></dd></div></dl></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"content\"><h3>이벤트 내용·프로그램</h3><div class=\"event-program-list\"><div class=\"event-program-card\"><p>밍크 베스트와 재킷을 선보이는 모피 브랜드 팝업입니다.</p></div></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"products\"><h3>상품·메뉴·패키지 가격</h3><h4>상품·메뉴 가격</h4><div class=\"event-product-list\"><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>밍크베스트-코르티</h4><strong class=\"event-product-price\">699,000원</strong><ul class=\"event-detail-list\"><li>조건: 정가 1,690,000원</li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>밍크베스트-베나</h4><strong class=\"event-product-price\">299,000원</strong><ul class=\"event-detail-list\"><li>조건: 정가 1,000,000원</li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>밍크베스트-아펠리</h4><strong class=\"event-product-price\">659,000원</strong><ul class=\"event-detail-list\"><li>조건: 정가 1,650,000원</li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>밍크재킷-아르헨</h4><strong class=\"event-product-price\">1,990,000원</strong><ul class=\"event-detail-list\"><li>조건: 정가 6,690,000원</li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>밍크재킷-미뉴엣</h4><strong class=\"event-product-price\">1,497,000원</strong><ul class=\"event-detail-list\"><li>조건: 정가 4,990,000원</li></ul></div></article><article class=\"event-product-row\"><div class=\"event-product-image\"><span>개별 이미지 미확인</span></div><div class=\"event-product-info\"><h4>밍크재킷</h4><strong class=\"event-product-price\">1,980,000원</strong><ul class=\"event-detail-list\"><li>조건: 정가 6,600,000원</li></ul></div></article></div><article class=\"event-flow-article\"><h4>공통·개별 상품 조건</h4><div><h4>상품·메뉴 가격</h4><p class=\"event-section-note\">공개 안내에 표시된 가격입니다.\n옵션별 가격·재고·행사 조건은 매장에서 확인하세요.</p></div></article></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"international\"><h3>해외 방문객 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">항목</th><th scope=\"col\">이용 안내</th></tr></thead><tbody><tr><th scope=\"row\">참여·예약</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">결제 수단</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">택스 리펀</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">여권·증빙</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">언어 지원</th><td><span class=\"event-review-unknown\">미확인</span></td></tr></tbody></table></div></section><section class=\"event-info-section event-flow-section\" data-flow-section=\"trust\"><h3>기타 안내</h3><div class=\"event-table-wrap event-field-table\"><table><thead><tr><th scope=\"col\">문의 항목</th><th scope=\"col\">연락처·안내</th></tr></thead><tbody><tr><th scope=\"row\">공식 SNS 계정</th><td><span class=\"event-review-unknown\">미확인</span></td></tr><tr><th scope=\"row\">문의 전화</th><td>공식 공지의 파이너스뮤지엄 매장 문의 · <a href=\"tel:051-810-3052\">051-810-3052</a></td></tr></tbody></table></div></section></div></div><footer class=\"event-detail-actions\"><a class=\"event-directions\" href=\"https://www.google.com/maps/dir/?api=1&destination=35.1568527,129.05661580000003\" target=\"_blank\" rel=\"noopener noreferrer\">길찾기 ↗</a><a class=\"event-official\" href=\"https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000572964\" target=\"_blank\" rel=\"noopener noreferrer\">공식 안내 ↗</a></footer><span class=\"event-detail-feedback\" role=\"status\"></span></section></div>"
+    }
+  ],
+  "rows": [
+    {
+      "source": "제40회 해운대 북극곰축제",
+      "events": [
+        "haeundae-polar-bear-40-2027"
+      ],
+      "translations": {
+        "ko": "제40회 해운대 북극곰축제",
+        "en": "40th Haeundae Polar Bear Festival",
+        "ja": "第40回海雲台北極グマ祭り",
+        "zh": "第40届海云台北极熊节",
+        "zh-TW": "第40屆海雲臺北極熊節"
+      }
+    },
+    {
+      "source": "해운대 북극곰축제",
+      "events": [
+        "haeundae-polar-bear-40-2027"
+      ],
+      "translations": {
+        "ko": "해운대 북극곰축제",
+        "en": "Haeundae Polar Bear Festival",
+        "ja": "海雲台北極グマ祭り",
+        "zh": "海云台北极熊节",
+        "zh-TW": "海雲臺北極熊節"
+      }
+    },
+    {
+      "source": "해운대해수욕장 · 집결지 확인 전",
+      "events": [
+        "haeundae-polar-bear-40-2027"
+      ],
+      "translations": {
+        "ko": "해운대해수욕장 · 집결지 확인 전",
+        "en": "Haeundae Beach · Assembly point unconfirmed",
+        "ja": "海雲台海水浴場・集合場所は未確認",
+        "zh": "海云台海水浴场 · 集合点待确认",
+        "zh-TW": "海雲臺海水浴場 · 集合點待確認"
+      }
+    },
+    {
+      "source": "부산광역시 해운대구 해운대해변로 264",
+      "events": [
+        "haeundae-polar-bear-40-2027"
+      ],
+      "translations": {
+        "ko": "부산광역시 해운대구 해운대해변로 264",
+        "en": "264 Haeundaehaebyeon-ro, Haeundae-gu, Busan",
+        "ja": "釜山広域市 海雲台区 海雲台海辺路264",
+        "zh": "釜山广域市海云台区海云台海滨路264号",
+        "zh-TW": "釜山廣域市海雲臺區海雲臺海濱路264號"
+      }
+    },
+    {
+      "source": "방문 요약",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "방문 요약",
+        "en": "Visit at a glance",
+        "ja": "訪問の概要",
+        "zh": "到访概览",
+        "zh-TW": "造訪概覽"
+      }
+    },
+    {
+      "source": "기간",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "기간",
+        "en": "Dates",
+        "ja": "開催期間",
+        "zh": "活动日期",
+        "zh-TW": "活動日期"
+      }
+    },
+    {
+      "source": "장소",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "장소",
+        "en": "Location",
+        "ja": "場所",
+        "zh": "地点",
+        "zh-TW": "地點"
+      }
+    },
+    {
+      "source": "예약",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "예약",
+        "en": "Reservation",
+        "ja": "予約",
+        "zh": "预约",
+        "zh-TW": "預約"
+      }
+    },
+    {
+      "source": "미확인",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "미확인",
+        "en": "Unconfirmed",
+        "ja": "未確認",
+        "zh": "未确认",
+        "zh-TW": "未確認"
+      }
+    },
+    {
+      "source": "입장료",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "입장료",
+        "en": "Entry fee",
+        "ja": "入場料",
+        "zh": "入场费",
+        "zh-TW": "入場費"
+      }
+    },
+    {
+      "source": "휴점일",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "휴점일",
+        "en": "Closed days",
+        "ja": "休日",
+        "zh": "休息日",
+        "zh-TW": "休息日"
+      }
+    },
+    {
+      "source": "주소 복사 ⧉",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "주소 복사 ⧉",
+        "en": "Copy address ⧉",
+        "ja": "住所をコピー ⧉",
+        "zh": "复制地址 ⧉",
+        "zh-TW": "複製地址 ⧉"
+      }
+    },
+    {
+      "source": "행사 위치",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "행사 위치",
+        "en": "Event location",
+        "ja": "開催場所",
+        "zh": "活动地点",
+        "zh-TW": "活動地點"
+      }
+    },
+    {
+      "source": "주소",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "주소",
+        "en": "Address",
+        "ja": "住所",
+        "zh": "地址",
+        "zh-TW": "地址"
+      }
+    },
+    {
+      "source": "찾아가기",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "찾아가기",
+        "en": "Getting here",
+        "ja": "アクセス",
+        "zh": "交通指南",
+        "zh-TW": "交通指南"
+      }
+    },
+    {
+      "source": "운영 시간",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "운영 시간",
+        "en": "Operating hours",
+        "ja": "営業時間",
+        "zh": "营业时间",
+        "zh-TW": "營業時間"
+      }
+    },
+    {
+      "source": "운영시간",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "운영시간",
+        "en": "Hours",
+        "ja": "営業時間",
+        "zh": "开放时间",
+        "zh-TW": "開放時間"
+      }
+    },
+    {
+      "source": "마지막 입장",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "마지막 입장",
+        "en": "Last entry",
+        "ja": "最終入場",
+        "zh": "最后入场",
+        "zh-TW": "最後入場"
+      }
+    },
+    {
+      "source": "휴게시간",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "휴게시간",
+        "en": "Break time",
+        "ja": "休憩時間",
+        "zh": "休息时段",
+        "zh-TW": "休息時段"
+      }
+    },
+    {
+      "source": "특별 운영",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "특별 운영",
+        "en": "Special hours",
+        "ja": "特別営業",
+        "zh": "特别营业安排",
+        "zh-TW": "特別營業安排"
+      }
+    },
+    {
+      "source": "이벤트 내용·프로그램",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "이벤트 내용·프로그램",
+        "en": "Event experience & program",
+        "ja": "イベント内容・プログラム",
+        "zh": "活动内容与节目",
+        "zh-TW": "活動內容與節目"
+      }
+    },
+    {
+      "source": "제40회 프로그램 안내",
+      "events": [
+        "haeundae-polar-bear-40-2027"
+      ],
+      "translations": {
+        "ko": "제40회 프로그램 안내",
+        "en": "40th edition program listing",
+        "ja": "第40回プログラム案内",
+        "zh": "第40届项目说明",
+        "zh-TW": "第40屆項目說明"
+      }
+    },
+    {
+      "source": "공식 사이트 검색 안내는 1월 16일 전야·마켓, 17일 본이벤트와 08:00–10:00 1km 동행수영을 제시합니다.",
+      "events": [
+        "haeundae-polar-bear-40-2027"
+      ],
+      "translations": {
+        "ko": "공식 사이트 검색 안내는 1월 16일 전야·마켓, 17일 본이벤트와 08:00–10:00 1km 동행수영을 제시합니다.",
+        "en": "The official-site search listing gives an eve event and market on January 16, the main event on January 17, and a 1 km swim from 08:00 to 10:00.",
+        "ja": "公式サイトの検索情報では1月16日に前夜イベントとマーケット、17日に本行事と08:00〜10:00の1km水泳が案内されています。",
+        "zh": "官网搜索信息列有1月16日前夜活动和市集，17日主活动及08:00至10:00的1公里海泳。",
+        "zh-TW": "官網搜尋資訊列有1月16日前夜活動及市集，17日主活動及08:00至10:00的1公里海泳。"
+      }
+    },
+    {
+      "source": "해외 방문객 안내",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "해외 방문객 안내",
+        "en": "International visitor information",
+        "ja": "海外からのお客様へ",
+        "zh": "外国游客指南",
+        "zh-TW": "外國旅客指南"
+      }
+    },
+    {
+      "source": "항목",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "항목",
+        "en": "Item",
+        "ja": "項目",
+        "zh": "项目",
+        "zh-TW": "項目"
+      }
+    },
+    {
+      "source": "이용 안내",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "이용 안내",
+        "en": "Visitor information",
+        "ja": "ご利用案内",
+        "zh": "使用说明",
+        "zh-TW": "使用說明"
+      }
+    },
+    {
+      "source": "참여·예약",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "참여·예약",
+        "en": "Participation and reservations",
+        "ja": "参加・予約",
+        "zh": "参与及预约",
+        "zh-TW": "參與及預約"
+      }
+    },
+    {
+      "source": "공식 안내에는 외국인이 참가대상에 포함되며 종목별 예약·결제·자격은 확인 전입니다.",
+      "events": [
+        "haeundae-polar-bear-40-2027"
+      ],
+      "translations": {
+        "ko": "공식 안내에는 외국인이 참가대상에 포함되며 종목별 예약·결제·자격은 확인 전입니다.",
+        "en": "The official listing includes international visitors. Event-specific registration, payment and eligibility remain unconfirmed.",
+        "ja": "公式案内では外国人も対象に含まれます。種目別の予約、決済、資格は未確認です。",
+        "zh": "官方说明将外国人列为参加对象，各项目报名、支付和资格待确认。",
+        "zh-TW": "官方說明將外國人列為參加對象，各項目報名、付款及資格待確認。"
+      }
+    },
+    {
+      "source": "결제 수단",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "결제 수단",
+        "en": "Payment methods",
+        "ja": "支払方法",
+        "zh": "支付方式",
+        "zh-TW": "付款方式"
+      }
+    },
+    {
+      "source": "택스 리펀",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "택스 리펀",
+        "en": "Tax refund",
+        "ja": "免税・税金還付",
+        "zh": "退税",
+        "zh-TW": "退稅"
+      }
+    },
+    {
+      "source": "여권·증빙",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "여권·증빙",
+        "en": "Passport and documents",
+        "ja": "パスポート・証明書類",
+        "zh": "护照及证明材料",
+        "zh-TW": "護照及證明文件"
+      }
+    },
+    {
+      "source": "언어 지원",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "언어 지원",
+        "en": "Language support",
+        "ja": "対応言語",
+        "zh": "语言支持",
+        "zh-TW": "語言支援"
+      }
+    },
+    {
+      "source": "기타 안내",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "기타 안내",
+        "en": "Additional information",
+        "ja": "その他のご案内",
+        "zh": "其他信息",
+        "zh-TW": "其他資訊"
+      }
+    },
+    {
+      "source": "문의 항목",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "문의 항목",
+        "en": "Inquiry type",
+        "ja": "問い合わせ項目",
+        "zh": "咨询项目",
+        "zh-TW": "諮詢項目"
+      }
+    },
+    {
+      "source": "연락처·안내",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "연락처·안내",
+        "en": "Contact details and guidance",
+        "ja": "連絡先・ご案内",
+        "zh": "联系方式及说明",
+        "zh-TW": "聯絡方式及說明"
+      }
+    },
+    {
+      "source": "공식 SNS 계정",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "공식 SNS 계정",
+        "en": "Official social media accounts",
+        "ja": "公式SNSアカウント",
+        "zh": "官方社交账号",
+        "zh-TW": "官方社群帳號"
+      }
+    },
+    {
+      "source": "문의 전화",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "문의 전화",
+        "en": "Inquiry phone number",
+        "ja": "問い合わせ電話番号",
+        "zh": "咨询电话",
+        "zh-TW": "諮詢電話"
+      }
+    },
+    {
+      "source": "공개 문의 번호 ·",
+      "events": [
+        "haeundae-polar-bear-40-2027"
+      ],
+      "translations": {
+        "ko": "공개 문의 번호 ·",
+        "en": "Public inquiry number ·",
+        "ja": "公開問い合わせ番号 ·",
+        "zh": "公开咨询电话 ·",
+        "zh-TW": "公開諮詢電話 ·"
+      }
+    },
+    {
+      "source": "공식 안내 ↗",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "공식 안내 ↗",
+        "en": "Official information ↗",
+        "ja": "公式案内 ↗",
+        "zh": "官方信息 ↗",
+        "zh-TW": "官方資訊 ↗"
+      }
+    },
+    {
+      "source": "닫기",
+      "events": [
+        "haeundae-polar-bear-40-2027",
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026",
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "닫기",
+        "en": "Close",
+        "ja": "閉じる",
+        "zh": "关闭",
+        "zh-TW": "關閉"
+      }
+    },
+    {
+      "source": "해운대 북극곰축제 이벤트 일러스트",
+      "events": [
+        "haeundae-polar-bear-40-2027"
+      ],
+      "translations": {
+        "ko": "해운대 북극곰축제 이벤트 일러스트",
+        "en": "Haeundae Polar Bear Festival Event illustration",
+        "ja": "海雲台北極グマ祭り イベントのイラスト",
+        "zh": "海云台北极熊节 活动插图",
+        "zh-TW": "海雲臺北極熊節 活動插圖"
+      }
+    },
+    {
+      "source": "2026 광복로 겨울빛 트리축제 & 산복하늘 빛의 거리 · 운영계획",
+      "events": [
+        "gwangbok-sanbok-light-2026"
+      ],
+      "translations": {
+        "ko": "2026 광복로 겨울빛 트리축제 & 산복하늘 빛의 거리 · 운영계획",
+        "en": "2026 Gwangbok-ro Winter Tree Festival & Sanbok Sky Lights · Planned",
+        "ja": "2026 光復路冬のツリー祭り＆山腹スカイライト通り・計画段階",
+        "zh": "2026光复路冬日树灯节与山腹天空灯光街·计划",
+        "zh-TW": "2026光復路冬日樹燈節與山腹天空燈光街・計畫"
+      }
+    },
+    {
+      "source": "광복로·산복하늘 빛축제",
+      "events": [
+        "gwangbok-sanbok-light-2026"
+      ],
+      "translations": {
+        "ko": "광복로·산복하늘 빛축제",
+        "en": "Gwangbok-ro & Sanbok Sky Lights",
+        "ja": "光復路・山腹スカイライト祭り",
+        "zh": "光复路·山腹天空灯光节",
+        "zh-TW": "光復路・山腹天空燈光節"
+      }
+    },
+    {
+      "source": "광복로·광복중앙로 일원",
+      "events": [
+        "gwangbok-sanbok-light-2026"
+      ],
+      "translations": {
+        "ko": "광복로·광복중앙로 일원",
+        "en": "Gwangbok-ro & Gwangbokjungang-ro area",
+        "ja": "光復路・光復中央路一帯",
+        "zh": "光复路与光复中央路一带",
+        "zh-TW": "光復路與光復中央路一帶"
+      }
+    },
+    {
+      "source": "부산광역시 중구 광복로·광복중앙로 일원",
+      "events": [
+        "gwangbok-sanbok-light-2026"
+      ],
+      "translations": {
+        "ko": "부산광역시 중구 광복로·광복중앙로 일원",
+        "en": "Gwangbok-ro & Gwangbokjungang-ro, Jung-gu, Busan",
+        "ja": "釜山広域市中区・光復路／光復中央路一帯",
+        "zh": "釜山广域市中区光复路与光复中央路一带",
+        "zh-TW": "釜山廣域市中區光復路與光復中央路一帶"
+      }
+    },
+    {
+      "source": "점등 예정 기간",
+      "events": [
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026"
+      ],
+      "translations": {
+        "ko": "점등 예정 기간",
+        "en": "Planned lighting period",
+        "ja": "点灯予定期間",
+        "zh": "计划亮灯期间",
+        "zh-TW": "計畫亮燈期間"
+      }
+    },
+    {
+      "source": "점등시간 · 운영계획 17:30–22:30",
+      "events": [
+        "gwangbok-sanbok-light-2026"
+      ],
+      "translations": {
+        "ko": "점등시간 · 운영계획 17:30–22:30",
+        "en": "Lighting hours · planned 17:30–22:30",
+        "ja": "点灯時間・計画 17:30–22:30",
+        "zh": "亮灯时间·计划 17:30–22:30",
+        "zh-TW": "亮燈時間・計畫 17:30–22:30"
+      }
+    },
+    {
+      "source": "빛 조형물·포토존",
+      "events": [
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026"
+      ],
+      "translations": {
+        "ko": "빛 조형물·포토존",
+        "en": "Light installations & photo spots",
+        "ja": "光のオブジェ・フォトスポット",
+        "zh": "灯光装置与拍照区",
+        "zh-TW": "燈光裝置與拍照區"
+      }
+    },
+    {
+      "source": "광복로 메인트리와 미디어 연출, 산복도로 빛 장식이 계획되어 있습니다.",
+      "events": [
+        "gwangbok-sanbok-light-2026"
+      ],
+      "translations": {
+        "ko": "광복로 메인트리와 미디어 연출, 산복도로 빛 장식이 계획되어 있습니다.",
+        "en": "Plans include a main tree and media displays on Gwangbok-ro, with hillside light decorations.",
+        "ja": "光復路のメインツリーとメディア演出、山腹道路の光装飾が計画されています。",
+        "zh": "计划设置光复路主树、媒体展示与山腹道路灯饰。",
+        "zh-TW": "計畫設置光復路主樹、媒體展示與山腹道路燈飾。"
+      }
+    },
+    {
+      "source": "공식 과업지시서의 운영계획입니다. 최종 운영 공지와 실제 점등 여부는 방문 전 확인하세요.",
+      "events": [
+        "gwangbok-sanbok-light-2026",
+        "oncheoncheon-light-4-2026"
+      ],
+      "translations": {
+        "ko": "공식 과업지시서의 운영계획입니다. 최종 운영 공지와 실제 점등 여부는 방문 전 확인하세요.",
+        "en": "This schedule comes from official planning documents. Check the final announcement and lighting status before visiting.",
+        "ja": "公式業務仕様書の運営計画です。来場前に最終案内と点灯状況をご確認ください。",
+        "zh": "本安排来自官方项目计划。出行前请确认最终公告及实际亮灯情况。",
+        "zh-TW": "本安排來自官方專案計畫。出行前請確認最終公告及實際亮燈情況。"
+      }
+    },
+    {
+      "source": "중구청 문화관광과 · 행사 전용번호 아님 ·",
+      "events": [
+        "gwangbok-sanbok-light-2026"
+      ],
+      "translations": {
+        "ko": "중구청 문화관광과 · 행사 전용번호 아님 ·",
+        "en": "Jung-gu Culture & Tourism Division · general department line ·",
+        "ja": "中区役所 文化観光課 / イベント直通では ありません ·",
+        "zh": "中区厅文化观光科·非活动专线 ·",
+        "zh-TW": "中區廳文化觀光科・非活動專線 ·"
+      }
+    },
+    {
+      "source": "산복도로 일원 · 보수·대청·영주동",
+      "events": [
+        "gwangbok-sanbok-light-2026"
+      ],
+      "translations": {
+        "ko": "산복도로 일원 · 보수·대청·영주동",
+        "en": "Hillside roads in Bosu-dong, Daecheong-dong & Yeongju-dong",
+        "ja": "山腹道路一帯・宝水洞／大庁洞／瀛州洞",
+        "zh": "宝水洞、大厅洞、瀛州洞山腹道路一带",
+        "zh-TW": "寶水洞、大廳洞、瀛州洞山腹道路一帶"
+      }
+    },
+    {
+      "source": "부산광역시 중구 보수동·대청동·영주동 산복도로 일원",
+      "events": [
+        "gwangbok-sanbok-light-2026"
+      ],
+      "translations": {
+        "ko": "부산광역시 중구 보수동·대청동·영주동 산복도로 일원",
+        "en": "Hillside roads in Bosu-dong, Daecheong-dong and Yeongju-dong, Jung-gu, Busan",
+        "ja": "釜山広域市中区・宝水洞／大庁洞／瀛州洞の山腹道路一帯",
+        "zh": "釜山广域市中区宝水洞、大厅洞、瀛州洞山腹道路一带",
+        "zh-TW": "釜山廣域市中區寶水洞、大廳洞、瀛州洞山腹道路一帶"
+      }
+    },
+    {
+      "source": "제4회 온천천 빛축제 · 운영계획",
+      "events": [
+        "oncheoncheon-light-4-2026"
+      ],
+      "translations": {
+        "ko": "제4회 온천천 빛축제 · 운영계획",
+        "en": "4th Oncheoncheon Light Festival · Planned",
+        "ja": "第4回温泉川光祭り・計画段階",
+        "zh": "第4届温泉川灯光节·计划",
+        "zh-TW": "第4屆溫泉川燈光節・計畫"
+      }
+    },
+    {
+      "source": "온천천 빛축제",
+      "events": [
+        "oncheoncheon-light-4-2026"
+      ],
+      "translations": {
+        "ko": "온천천 빛축제",
+        "en": "Oncheoncheon Light Festival",
+        "ja": "温泉川光祭り",
+        "zh": "温泉川灯光节",
+        "zh-TW": "溫泉川燈光節"
+      }
+    },
+    {
+      "source": "온천천 좌안 · 동래역 4번 출구 하부~세병교",
+      "events": [
+        "oncheoncheon-light-4-2026"
+      ],
+      "translations": {
+        "ko": "온천천 좌안 · 동래역 4번 출구 하부~세병교",
+        "en": "Oncheoncheon left bank · below Dongnae Station Exit 4 to Sebyeonggyo Bridge",
+        "ja": "温泉川左岸・東莱駅4番出口下部～洗兵橋",
+        "zh": "温泉川左岸·东莱站4号出口下方至洗兵桥",
+        "zh-TW": "溫泉川左岸・東萊站4號出口下方至洗兵橋"
+      }
+    },
+    {
+      "source": "부산광역시 동래구 온천천 좌안 · 동래역~세병교 일원",
+      "events": [
+        "oncheoncheon-light-4-2026"
+      ],
+      "translations": {
+        "ko": "부산광역시 동래구 온천천 좌안 · 동래역~세병교 일원",
+        "en": "Oncheoncheon left bank, Dongnae Station–Sebyeonggyo Bridge, Dongnae-gu, Busan",
+        "ja": "釜山広域市東莱区・温泉川左岸、東莱駅～洗兵橋一帯",
+        "zh": "釜山广域市东莱区温泉川左岸，东莱站至洗兵桥一带",
+        "zh-TW": "釜山廣域市東萊區溫泉川左岸，東萊站至洗兵橋一帶"
+      }
+    },
+    {
+      "source": "온천천 좌안 · 동래역 4번 출구 하부~세병교 · 동래역~세병교 일원",
+      "events": [
+        "oncheoncheon-light-4-2026"
+      ],
+      "translations": {
+        "ko": "온천천 좌안 · 동래역 4번 출구 하부~세병교 · 동래역~세병교 일원",
+        "en": "Oncheoncheon left bank · below Dongnae Station Exit 4 to Sebyeonggyo Bridge · Dongnae역~세병교 일원",
+        "ja": "温泉川左岸・東莱駅4番出口下部～洗兵橋 · 東萊역~세병교 일원",
+        "zh": "温泉川左岸·东莱站4号出口下方至洗兵桥 · 东莱역~세병교 일원",
+        "zh-TW": "溫泉川左岸・東萊站4號出口下方至洗兵橋 · 東萊역~세병교 일원"
+      }
+    },
+    {
+      "source": "부산광역시 동래구 온천천 좌안",
+      "events": [
+        "oncheoncheon-light-4-2026"
+      ],
+      "translations": {
+        "ko": "부산광역시 동래구 온천천 좌안",
+        "en": "Oncheoncheon left bank, Dongnae-gu, Busan",
+        "ja": "釜山広域市東莱区・温泉川左岸",
+        "zh": "釜山广域市东莱区温泉川左岸",
+        "zh-TW": "釜山廣域市東萊區溫泉川左岸"
+      }
+    },
+    {
+      "source": "점등시간 · 운영계획 17:00–23:00",
+      "events": [
+        "oncheoncheon-light-4-2026"
+      ],
+      "translations": {
+        "ko": "점등시간 · 운영계획 17:00–23:00",
+        "en": "Lighting hours · planned 17:00–23:00",
+        "ja": "点灯時間・計画 17:00–23:00",
+        "zh": "亮灯时间·计划 17:00–23:00",
+        "zh-TW": "亮燈時間・計畫 17:00–23:00"
+      }
+    },
+    {
+      "source": "바다를 꿈꾸는 온천천을 주제로 빛 전시와 시민참여 프로그램을 계획하고 있습니다.",
+      "events": [
+        "oncheoncheon-light-4-2026"
+      ],
+      "translations": {
+        "ko": "바다를 꿈꾸는 온천천을 주제로 빛 전시와 시민참여 프로그램을 계획하고 있습니다.",
+        "en": "Light displays and participatory activities are planned under the theme Oncheoncheon Dreams of the Sea.",
+        "ja": "「海を夢見る温泉川」をテーマに光の展示と市民参加プログラムが計画されています。",
+        "zh": "以“梦想大海的温泉川”为主题，计划举办灯光展示与市民参与活动。",
+        "zh-TW": "以「夢想大海的溫泉川」為主題，計畫舉辦燈光展示與市民參與活動。"
+      }
+    },
+    {
+      "source": "참여 프로그램 · 운영계획",
+      "events": [
+        "oncheoncheon-light-4-2026"
+      ],
+      "translations": {
+        "ko": "참여 프로그램 · 운영계획",
+        "en": "Participatory programs · planned",
+        "ja": "参加プログラム・計画",
+        "zh": "参与活动·计划",
+        "zh-TW": "參與活動・計畫"
+      }
+    },
+    {
+      "source": "인공눈 프로그램은 12월 18~31일 18:00~20:00 운영계획입니다. 축제 전체 기간과 다릅니다.",
+      "events": [
+        "oncheoncheon-light-4-2026"
+      ],
+      "translations": {
+        "ko": "인공눈 프로그램은 12월 18~31일 18:00~20:00 운영계획입니다. 축제 전체 기간과 다릅니다.",
+        "en": "Artificial snow is planned for December 18–31, 18:00–20:00, a shorter period than the full festival.",
+        "ja": "人工雪プログラムは12月18～31日18:00～20:00の計画で、祭り全期間とは異なります。",
+        "zh": "人工降雪计划为12月18日至31日18:00–20:00，与整场节庆期间不同。",
+        "zh-TW": "人工降雪計畫為12月18日至31日18:00–20:00，與整場節慶期間不同。"
+      }
+    },
+    {
+      "source": "런 웨스틴: 해운대 산타런",
+      "events": [
+        "haeundae-santa-run-20261206"
+      ],
+      "translations": {
+        "ko": "런 웨스틴: 해운대 산타런",
+        "en": "Run Westin: Haeundae Santa Run",
+        "ja": "Run Westin：海雲台サンタラン",
+        "zh": "Run Westin：海云台圣诞老人跑",
+        "zh-TW": "Run Westin：海雲臺聖誕老人路跑"
+      }
+    },
+    {
+      "source": "해운대 산타런",
+      "events": [
+        "haeundae-santa-run-20261206"
+      ],
+      "translations": {
+        "ko": "해운대 산타런",
+        "en": "Haeundae Santa Run",
+        "ja": "海雲台サンタラン",
+        "zh": "海云台圣诞老人跑",
+        "zh-TW": "海雲臺聖誕老人路跑"
+      }
+    },
+    {
+      "source": "웨스틴 조선 부산 · 해운대 러닝 코스",
+      "events": [
+        "haeundae-santa-run-20261206"
+      ],
+      "translations": {
+        "ko": "웨스틴 조선 부산 · 해운대 러닝 코스",
+        "en": "The Westin Josun Busan · Haeundae running route",
+        "ja": "ウェスティン朝鮮釜山・海雲台ランニングコース",
+        "zh": "釜山威斯汀朝鲜酒店·海云台跑步路线",
+        "zh-TW": "釜山威斯汀朝鮮飯店・海雲臺跑步路線"
+      }
+    },
+    {
+      "source": "부산광역시 해운대구 동백로 67",
+      "events": [
+        "haeundae-santa-run-20261206"
+      ],
+      "translations": {
+        "ko": "부산광역시 해운대구 동백로 67",
+        "en": "67 Dongbaek-ro, Haeundae-gu, Busan",
+        "ja": "釜山広域市海雲台区東白路67",
+        "zh": "釜山广域市海云台区冬柏路 67",
+        "zh-TW": "釜山廣域市海雲台區冬柏路 67"
+      }
+    },
+    {
+      "source": "총 20명 사전 신청.",
+      "events": [
+        "haeundae-santa-run-20261206"
+      ],
+      "translations": {
+        "ko": "총 20명 사전 신청.",
+        "en": "Advance registration for 20 participants.",
+        "ja": "定員20名の事前申込制。",
+        "zh": "限20人提前报名。",
+        "zh-TW": "限20人提前報名。"
+      }
+    },
+    {
+      "source": "공식 인스타그램 프로필의 신청 링크를 이용하며 조기 마감될 수 있습니다.",
+      "events": [
+        "haeundae-santa-run-20261206"
+      ],
+      "translations": {
+        "ko": "공식 인스타그램 프로필의 신청 링크를 이용하며 조기 마감될 수 있습니다.",
+        "en": "Register via the official Instagram profile link; registration may close early.",
+        "ja": "公式Instagramプロフィールの申込リンクから受付し、早期終了の場合があります。",
+        "zh": "通过官方Instagram个人主页链接申请，可能提前截止。",
+        "zh-TW": "透過官方Instagram個人檔案連結申請，可能提前截止。"
+      }
+    },
+    {
+      "source": "러닝과 애프터 이벤트",
+      "events": [
+        "haeundae-santa-run-20261206"
+      ],
+      "translations": {
+        "ko": "러닝과 애프터 이벤트",
+        "en": "Run & after-run activities",
+        "ja": "ランとアフターイベント",
+        "zh": "跑步及跑后活动",
+        "zh-TW": "路跑及跑後活動"
+      }
+    },
+    {
+      "source": "호텔을 출발해 동백공원·누리마루 APEC·해운대 광장·미포항을 지나 돌아오는 약 4km 코스입니다.",
+      "events": [
+        "haeundae-santa-run-20261206"
+      ],
+      "translations": {
+        "ko": "호텔을 출발해 동백공원·누리마루 APEC·해운대 광장·미포항을 지나 돌아오는 약 4km 코스입니다.",
+        "en": "The approximately 4 km route starts and ends at the hotel, passing Dongbaek Park, Nurimaru APEC House, Haeundae Square and Mipo Port.",
+        "ja": "ホテルを発着し、冬柏公園、ヌリマルAPECハウス、海雲台広場、尾浦港を巡る約4kmのコースです。",
+        "zh": "约4公里路线从酒店出发，经冬柏公园、世峰楼APEC会议场、海云台广场和尾浦港返回酒店。",
+        "zh-TW": "約4公里路線從飯店出發，經冬柏公園、世峰樓APEC會議場、海雲臺廣場和尾浦港返回飯店。"
+      }
+    },
+    {
+      "source": "러닝 후 호텔 2층 야외가든에서 쿨다운 스트레칭과 DJ 공연을 진행합니다.",
+      "events": [
+        "haeundae-santa-run-20261206"
+      ],
+      "translations": {
+        "ko": "러닝 후 호텔 2층 야외가든에서 쿨다운 스트레칭과 DJ 공연을 진행합니다.",
+        "en": "After the run, cooldown stretching and a DJ performance take place in the hotel’s second-floor outdoor garden.",
+        "ja": "ラン後はホテル2階の屋外ガーデンでクールダウンストレッチとDJ公演を行います。",
+        "zh": "跑步结束后，在酒店二层户外花园进行拉伸放松和DJ演出。",
+        "zh-TW": "路跑結束後，在飯店二樓戶外花園進行伸展放鬆與DJ演出。"
+      }
+    },
+    {
+      "source": "혜택·적용 조건",
+      "events": [
+        "haeundae-santa-run-20261206",
+        "apricite-centum-202611"
+      ],
+      "translations": {
+        "ko": "혜택·적용 조건",
+        "en": "Benefits & conditions",
+        "ja": "特典・適用条件",
+        "zh": "优惠与适用条件",
+        "zh-TW": "優惠與適用條件"
+      }
+    },
+    {
+      "source": "구매·참여 조건",
+      "events": [
+        "haeundae-santa-run-20261206",
+        "apricite-centum-202611"
+      ],
+      "translations": {
+        "ko": "구매·참여 조건",
+        "en": "Purchase and participation requirements",
+        "ja": "購入・参加条件",
+        "zh": "购买及参与条件",
+        "zh-TW": "購買及參與條件"
+      }
+    },
+    {
+      "source": "제공 혜택",
+      "events": [
+        "haeundae-santa-run-20261206",
+        "apricite-centum-202611"
+      ],
+      "translations": {
+        "ko": "제공 혜택",
+        "en": "Benefit provided",
+        "ja": "提供特典",
+        "zh": "提供优惠",
+        "zh-TW": "提供優惠"
+      }
+    },
+    {
+      "source": "참가 기념품",
+      "events": [
+        "haeundae-santa-run-20261206"
+      ],
+      "translations": {
+        "ko": "참가 기념품",
+        "en": "Participant gifts",
+        "ja": "参加記念品",
+        "zh": "参与纪念品",
+        "zh-TW": "參與紀念品"
+      }
+    },
+    {
+      "source": "참가자에게 산타 모자 또는 루돌프 머리띠와 기념 슬로건 1장을 제공합니다.",
+      "events": [
+        "haeundae-santa-run-20261206"
+      ],
+      "translations": {
+        "ko": "참가자에게 산타 모자 또는 루돌프 머리띠와 기념 슬로건 1장을 제공합니다.",
+        "en": "Participants receive a Santa hat or reindeer headband and one commemorative slogan banner.",
+        "ja": "参加者にサンタ帽またはトナカイのカチューシャと記念スローガン1枚を進呈します。",
+        "zh": "参加者可获圣诞帽或驯鹿发箍，以及纪念横幅1张。",
+        "zh-TW": "參加者可獲聖誕帽或馴鹿髮箍，以及紀念橫幅1張。"
+      }
+    },
+    {
+      "source": "호텔 대표전화 · 산타런 직통 아님 ·",
+      "events": [
+        "haeundae-santa-run-20261206"
+      ],
+      "translations": {
+        "ko": "호텔 대표전화 · 산타런 직통 아님 ·",
+        "en": "Hotel main line · not a Santa Run direct line ·",
+        "ja": "ホテル代表 / イベント直通では ありません ·",
+        "zh": "酒店总机·非圣诞跑活动专线 ·",
+        "zh-TW": "飯店總機・非聖誕路跑活動專線 ·"
+      }
+    },
+    {
+      "source": "길찾기 ↗",
+      "events": [
+        "haeundae-santa-run-20261206",
+        "bimf-christmas-2026",
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "길찾기 ↗",
+        "en": "Directions ↗",
+        "ja": "ルート検索 ↗",
+        "zh": "路线导航 ↗",
+        "zh-TW": "路線導航 ↗"
+      }
+    },
+    {
+      "source": "웨스틴 조선 부산 · 해운대 러닝 코스 위치 지도",
+      "events": [
+        "haeundae-santa-run-20261206"
+      ],
+      "translations": {
+        "ko": "웨스틴 조선 부산 · 해운대 러닝 코스 위치 지도",
+        "en": "The Westin Josun Busan · Haeundae running route Location Map",
+        "ja": "ウェスティン朝鮮釜山・海雲台ランニングコース 場所 地図",
+        "zh": "釜山威斯汀朝鲜酒店·海云台跑步路线 位置 地图",
+        "zh-TW": "釜山威斯汀朝鮮飯店・海雲臺跑步路線 位置 地圖"
+      }
+    },
+    {
+      "source": "2026 부산국제매직페스티벌 크리스마스특집 매직갈라쇼",
+      "events": [
+        "bimf-christmas-2026"
+      ],
+      "translations": {
+        "ko": "2026 부산국제매직페스티벌 크리스마스특집 매직갈라쇼",
+        "en": "2026 BIMF Christmas Magic Gala",
+        "ja": "2026 釜山国際マジックフェスティバル・クリスマスガラ",
+        "zh": "2026釜山国际魔术节圣诞魔术晚会",
+        "zh-TW": "2026釜山國際魔術節聖誕魔術晚會"
+      }
+    },
+    {
+      "source": "부산국제매직페스티벌 크리스마스",
+      "events": [
+        "bimf-christmas-2026"
+      ],
+      "translations": {
+        "ko": "부산국제매직페스티벌 크리스마스",
+        "en": "BIMF Christmas Magic Shows",
+        "ja": "釜山国際マジックフェスティバル・クリスマス",
+        "zh": "釜山国际魔术节圣诞演出",
+        "zh-TW": "釜山國際魔術節聖誕演出"
+      }
+    },
+    {
+      "source": "영화의전당 하늘연극장",
+      "events": [
+        "bimf-christmas-2026"
+      ],
+      "translations": {
+        "ko": "영화의전당 하늘연극장",
+        "en": "Busan Cinema Center Haneulyeon Theater",
+        "ja": "映画の殿堂ハヌルヨン劇場",
+        "zh": "电影殿堂天空剧场",
+        "zh-TW": "電影殿堂天空劇場"
+      }
+    },
+    {
+      "source": "부산광역시 해운대구 수영강변대로 120",
+      "events": [
+        "bimf-christmas-2026"
+      ],
+      "translations": {
+        "ko": "부산광역시 해운대구 수영강변대로 120",
+        "en": "120 Suyeonggangbyeon-daero, Haeundae-gu, Busan",
+        "ja": "釜山広域市 海雲台区 水営江辺大路120",
+        "zh": "釜山广域市海云台区水营江边大路120号",
+        "zh-TW": "釜山廣域市海雲臺區水營江邊大路120號"
+      }
+    },
+    {
+      "source": "매직프레젠트",
+      "events": [
+        "bimf-christmas-2026"
+      ],
+      "translations": {
+        "ko": "매직프레젠트",
+        "en": "Magic Present",
+        "ja": "マジックプレゼント",
+        "zh": "魔术礼物",
+        "zh-TW": "魔術禮物"
+      }
+    },
+    {
+      "source": "1층 50,000원",
+      "events": [
+        "bimf-christmas-2026"
+      ],
+      "translations": {
+        "ko": "1층 50,000원",
+        "en": "1st floor KRW 50,000",
+        "ja": "1階50,000ウォン",
+        "zh": "一层50,000韩元",
+        "zh-TW": "一樓50,000韓元"
+      }
+    },
+    {
+      "source": "2층 30,000원",
+      "events": [
+        "bimf-christmas-2026"
+      ],
+      "translations": {
+        "ko": "2층 30,000원",
+        "en": "2nd floor KRW 30,000",
+        "ja": "2階30,000ウォン",
+        "zh": "二层30,000韩元",
+        "zh-TW": "二樓30,000韓元"
+      }
+    },
+    {
+      "source": "공연 구성",
+      "events": [
+        "bimf-christmas-2026"
+      ],
+      "translations": {
+        "ko": "공연 구성",
+        "en": "Show program",
+        "ja": "公演構成",
+        "zh": "演出内容",
+        "zh-TW": "演出內容"
+      }
+    },
+    {
+      "source": "매직프레젠트는 80분, 버라이어티 판타지아는 70분 공연이며 모두 인터미션이 없습니다.",
+      "events": [
+        "bimf-christmas-2026"
+      ],
+      "translations": {
+        "ko": "매직프레젠트는 80분, 버라이어티 판타지아는 70분 공연이며 모두 인터미션이 없습니다.",
+        "en": "Magic Present lasts 80 minutes and Variety Fantasia lasts 70 minutes; neither has an intermission.",
+        "ja": "マジックプレゼントは80分、バラエティ・ファンタジアは70分で、いずれも休憩はありません。",
+        "zh": "《魔术礼物》时长80分钟，《奇幻综艺》时长70分钟，均无中场休息。",
+        "zh-TW": "《魔術禮物》時長80分鐘，《奇幻綜藝》時長70分鐘，均無中場休息。"
+      }
+    },
+    {
+      "source": "회차별 공연장과 좌석 가격이 다릅니다. 공식 프로그램 안내의 각 공연 예매 링크에서 잔여석·연령·취소 조건을 확인하세요.",
+      "events": [
+        "bimf-christmas-2026"
+      ],
+      "translations": {
+        "ko": "회차별 공연장과 좌석 가격이 다릅니다. 공식 프로그램 안내의 각 공연 예매 링크에서 잔여석·연령·취소 조건을 확인하세요.",
+        "en": "Venues and seat prices differ by show. Check availability, age limits and cancellation terms through each show’s booking link on the official program page.",
+        "ja": "公演により会場と座席料金が異なります。公式プログラムの各公演予約リンクで残席・年齢制限・取消条件をご確認ください。",
+        "zh": "各场演出的剧场及座位价格不同，请通过官方节目页面的对应购票链接确认余票、年龄限制及取消条款。",
+        "zh-TW": "各場演出的劇場及座位價格不同，請透過官方節目頁面的對應購票連結確認餘票、年齡限制及取消條款。"
+      }
+    },
+    {
+      "source": "조직위원회 ·",
+      "events": [
+        "bimf-christmas-2026"
+      ],
+      "translations": {
+        "ko": "조직위원회 ·",
+        "en": "Organizing committee ·",
+        "ja": "組織委員会 ·",
+        "zh": "组委会 ·",
+        "zh-TW": "組委會 ·"
+      }
+    },
+    {
+      "source": "영화의전당 하늘연극장 위치 지도",
+      "events": [
+        "bimf-christmas-2026"
+      ],
+      "translations": {
+        "ko": "영화의전당 하늘연극장 위치 지도",
+        "en": "Busan Cinema Center Haneulyeon Theater Location Map",
+        "ja": "映画の殿堂ハヌルヨン劇場 場所 地図",
+        "zh": "电影殿堂天空剧场 位置 地图",
+        "zh-TW": "電影殿堂天空劇場 位置 地圖"
+      }
+    },
+    {
+      "source": "부산시민회관 소극장",
+      "events": [
+        "bimf-christmas-2026"
+      ],
+      "translations": {
+        "ko": "부산시민회관 소극장",
+        "en": "Busan Citizens Hall Small Theater",
+        "ja": "釜山市民会館小劇場",
+        "zh": "釜山市民会馆小剧场",
+        "zh-TW": "釜山市民會館小劇場"
+      }
+    },
+    {
+      "source": "부산광역시 동구 자성로133번길 16",
+      "events": [
+        "bimf-christmas-2026"
+      ],
+      "translations": {
+        "ko": "부산광역시 동구 자성로133번길 16",
+        "en": "16 Jaseong-ro 133beon-gil, Dong-gu, Busan",
+        "ja": "釜山広域市東区・自城路133番キル16",
+        "zh": "釜山广域市东区子城路133号街16",
+        "zh-TW": "釜山廣域市東區子城路133號街16"
+      }
+    },
+    {
+      "source": "버라이어티 판타지아",
+      "events": [
+        "bimf-christmas-2026"
+      ],
+      "translations": {
+        "ko": "버라이어티 판타지아",
+        "en": "Variety Fantasia",
+        "ja": "バラエティ・ファンタジア",
+        "zh": "奇幻综艺",
+        "zh-TW": "奇幻綜藝"
+      }
+    },
+    {
+      "source": "전석 30,000원",
+      "events": [
+        "bimf-christmas-2026"
+      ],
+      "translations": {
+        "ko": "전석 30,000원",
+        "en": "All seats KRW 30,000",
+        "ja": "全席30,000ウォン",
+        "zh": "全席30,000韩元",
+        "zh-TW": "全席30,000韓元"
+      }
+    },
+    {
+      "source": "부산시민회관 소극장 위치 지도",
+      "events": [
+        "bimf-christmas-2026"
+      ],
+      "translations": {
+        "ko": "부산시민회관 소극장 위치 지도",
+        "en": "Busan Citizens Hall Small Theater Location Map",
+        "ja": "釜山市民会館小劇場 場所 地図",
+        "zh": "釜山市民会馆小剧场 位置 地图",
+        "zh-TW": "釜山市民會館小劇場 位置 地圖"
+      }
+    },
+    {
+      "source": "PATISCREW in Busan · 파티스크루 인 부산",
+      "events": [
+        "patiscrew-busan-202611"
+      ],
+      "translations": {
+        "ko": "PATISCREW in Busan · 파티스크루 인 부산",
+        "en": "PATISCREW in Busan",
+        "ja": "PATISCREW in Busan",
+        "zh": "PATISCREW in Busan",
+        "zh-TW": "PATISCREW in Busan"
+      }
+    },
+    {
+      "source": "파티스크루",
+      "events": [
+        "patiscrew-busan-202611"
+      ],
+      "translations": {
+        "ko": "파티스크루",
+        "en": "PATISCREW",
+        "ja": "PATISCREW",
+        "zh": "PATISCREW",
+        "zh-TW": "PATISCREW"
+      }
+    },
+    {
+      "source": "부산 브랜드숍 Big Shop 1층",
+      "events": [
+        "patiscrew-busan-202611"
+      ],
+      "translations": {
+        "ko": "부산 브랜드숍 Big Shop 1층",
+        "en": "Busan Brand Shop Big Shop · 1F",
+        "ja": "釜山ブランドショップ Big Shop 1階",
+        "zh": "釜山品牌店Big Shop·1层",
+        "zh-TW": "釜山品牌店Big Shop・1樓"
+      }
+    },
+    {
+      "source": "부산광역시 중구 광복로 87-1",
+      "events": [
+        "patiscrew-busan-202611"
+      ],
+      "translations": {
+        "ko": "부산광역시 중구 광복로 87-1",
+        "en": "87-1 Gwangbok-ro, Jung-gu, Busan",
+        "ja": "釜山広域市中区 光復路87-1",
+        "zh": "釜山广域市中区光复路87-1",
+        "zh-TW": "釜山廣域市中區光復路87-1"
+      }
+    },
+    {
+      "source": "지도는 건물 대표 위치입니다. 실제 팝업 부스나 입구 위치와 다를 수 있습니다.",
+      "events": [
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "지도는 건물 대표 위치입니다. 실제 팝업 부스나 입구 위치와 다를 수 있습니다.",
+        "en": "The map marks the building, not the precise pop-up booth or entrance.",
+        "ja": "地図は建物の代表位置です。ブースや入口の位置とは異なる場合があります。",
+        "zh": "地图标示建筑物位置，可能与快闪展位或入口不同。",
+        "zh-TW": "地圖標示建築物位置，可能與快閃展位或入口不同。"
+      }
+    },
+    {
+      "source": "매장 일반 운영시간 10:30–21:00",
+      "events": [
+        "patiscrew-busan-202611"
+      ],
+      "translations": {
+        "ko": "매장 일반 운영시간 10:30–21:00",
+        "en": "General shop hours 10:30–21:00",
+        "ja": "店舗の一般営業時間 10:30–21:00",
+        "zh": "店铺一般营业时间 10:30–21:00",
+        "zh-TW": "店舖一般營業時間 10:30–21:00"
+      }
+    },
+    {
+      "source": "시설 일반 운영시간입니다. 행사별 시간·휴점·특별영업 예외는 방문 전 확인하세요.",
+      "events": [
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "시설 일반 운영시간입니다. 행사별 시간·휴점·특별영업 예외는 방문 전 확인하세요.",
+        "en": "These are general facility hours. Check event hours, closures and special schedules before visiting.",
+        "ja": "施設の一般営業時間です。イベントの時間、休業、特別営業は来場前にご確認ください。",
+        "zh": "以上为场馆一般营业时间，请提前确认活动时间、休店及特别营业安排。",
+        "zh-TW": "以上為場館一般營業時間，請提前確認活動時間、休店及特別營業安排。"
+      }
+    },
+    {
+      "source": "팝업 내용",
+      "events": [
+        "patiscrew-busan-202611",
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "팝업 내용",
+        "en": "About this pop-up",
+        "ja": "ポップアップ内容",
+        "zh": "快闪内容",
+        "zh-TW": "快閃內容"
+      }
+    },
+    {
+      "source": "캐릭터 굿즈 전시·판매, 머그컵 꾸미기, 네컷사진, 미니 시네마를 운영합니다. 크리스마스 체험의 세부 일정·가격은 별도 확인이 필요합니다.",
+      "events": [
+        "patiscrew-busan-202611"
+      ],
+      "translations": {
+        "ko": "캐릭터 굿즈 전시·판매, 머그컵 꾸미기, 네컷사진, 미니 시네마를 운영합니다. 크리스마스 체험의 세부 일정·가격은 별도 확인이 필요합니다.",
+        "en": "Character merchandise, mug decorating, photo booths and a mini cinema are offered. Christmas activities have separate schedules and prices to confirm.",
+        "ja": "グッズ販売、マグカップ制作、フォトブース、ミニシネマを実施します。クリスマス体験の詳細日程と料金は別途ご確認ください。",
+        "zh": "设有周边销售、马克杯手作、拍照亭及迷你影院，圣诞体验的具体日期与价格需另行确认。",
+        "zh-TW": "設有周邊銷售、馬克杯手作、拍照亭及迷你影院，聖誕體驗的具體日期與價格需另行確認。"
+      }
+    },
+    {
+      "source": "부산 브랜드숍 매장 문의 ·",
+      "events": [
+        "patiscrew-busan-202611"
+      ],
+      "translations": {
+        "ko": "부산 브랜드숍 매장 문의 ·",
+        "en": "Busan Brand Shop inquiries ·",
+        "ja": "釜山ブランドショップ 問い合わせ ·",
+        "zh": "釜山品牌店咨询 ·",
+        "zh-TW": "釜山品牌店諮詢 ·"
+      }
+    },
+    {
+      "source": "부산 브랜드숍 Big Shop 1층 위치 지도",
+      "events": [
+        "patiscrew-busan-202611"
+      ],
+      "translations": {
+        "ko": "부산 브랜드숍 Big Shop 1층 위치 지도",
+        "en": "Busan Brand Shop Big Shop · 1F Location Map",
+        "ja": "釜山ブランドショップ Big Shop 1階 場所 地図",
+        "zh": "釜山品牌店Big Shop·1层 位置 地图",
+        "zh-TW": "釜山品牌店Big Shop・1樓 位置 地圖"
+      }
+    },
+    {
+      "source": "UGG WITH WONYOUNG 팝업",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "UGG WITH WONYOUNG 팝업",
+        "en": "UGG WITH WONYOUNG Pop-up",
+        "ja": "UGG WITH WONYOUNG ポップアップ",
+        "zh": "UGG WITH WONYOUNG 快闪",
+        "zh-TW": "UGG WITH WONYOUNG 快閃"
+      }
+    },
+    {
+      "source": "UGG 부산 팝업",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "UGG 부산 팝업",
+        "en": "UGG Busan Pop-up",
+        "ja": "UGG釜山ポップアップ",
+        "zh": "UGG釜山快闪",
+        "zh-TW": "UGG釜山快閃"
+      }
+    },
+    {
+      "source": "롯데백화점 부산본점 B1 더웨이브 행사장",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "롯데백화점 부산본점 B1 더웨이브 행사장",
+        "en": "Lotte Busan Main Store · B1 The Wave",
+        "ja": "ロッテ百貨店釜山本店 B1 ザ・ウェーブ",
+        "zh": "乐天百货釜山总店·B1 The Wave",
+        "zh-TW": "樂天百貨釜山總店・B1 The Wave"
+      }
+    },
+    {
+      "source": "부산광역시 부산진구 가야대로 772",
+      "events": [
+        "ugg-wonyoung-busan-202610",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "부산광역시 부산진구 가야대로 772",
+        "en": "772 Gaya-daero, Busanjin-gu, Busan",
+        "ja": "釜山広域市釜山鎮区 伽倻大路772",
+        "zh": "釜山广域市釜山镇区伽倻大路772",
+        "zh-TW": "釜山廣域市釜山鎮區伽倻大路772"
+      }
+    },
+    {
+      "source": "정상영업 · 시설 일반 안내 10:30–20:00 연장영업 · 시설 일반 안내 10:30–20:30",
+      "events": [
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "정상영업 · 시설 일반 안내 10:30–20:00 연장영업 · 시설 일반 안내 10:30–20:30",
+        "en": "Regular opening · facility guidance 10:30–20:00 Extended opening · facility guidance 10:30–20:30",
+        "ja": "通常営業・施設の一般案内 10:30–20:00 延長営業・施設の一般案内 10:30–20:30",
+        "zh": "正常营业·场馆一般说明 10:30–20:00 延长营业·场馆一般说明 10:30–20:30",
+        "zh-TW": "正常營業・場館一般說明 10:30–20:00 延長營業・場館一般說明 10:30–20:30"
+      }
+    },
+    {
+      "source": "장원영과 함께하는 Born to Feel 캠페인의 UGG 팝업입니다.",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "장원영과 함께하는 Born to Feel 캠페인의 UGG 팝업입니다.",
+        "en": "An UGG pop-up for the Born to Feel campaign with Wonyoung.",
+        "ja": "ウォニョンと展開するBorn to FeelキャンペーンのUGGポップアップです。",
+        "zh": "携手Wonyoung呈现Born to Feel活动的UGG快闪店。",
+        "zh-TW": "攜手Wonyoung呈現Born to Feel活動的UGG快閃店。"
+      }
+    },
+    {
+      "source": "상품·메뉴·패키지 가격",
+      "events": [
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "상품·메뉴·패키지 가격",
+        "en": "Products, menus & package prices",
+        "ja": "商品・メニュー・パッケージ料金",
+        "zh": "商品、菜单与套餐价格",
+        "zh-TW": "商品、菜單與套裝價格"
+      }
+    },
+    {
+      "source": "상품·메뉴 가격",
+      "events": [
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "상품·메뉴 가격",
+        "en": "Product & menu prices",
+        "ja": "商品・メニュー料金",
+        "zh": "商品及菜单价格",
+        "zh-TW": "商品及菜單價格"
+      }
+    },
+    {
+      "source": "개별 이미지 미확인",
+      "events": [
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "개별 이미지 미확인",
+        "en": "Individual product image unconfirmed",
+        "ja": "個別の商品画像は未確認",
+        "zh": "单品图片未确认",
+        "zh-TW": "單品圖片未確認"
+      }
+    },
+    {
+      "source": "클래식 숏 크레센트 Classic Short Crescent",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "클래식 숏 크레센트 Classic Short Crescent",
+        "en": "UGG Classic Short Crescent",
+        "ja": "UGG Classic Short Crescent",
+        "zh": "UGG Classic Short Crescent",
+        "zh-TW": "UGG Classic Short Crescent"
+      }
+    },
+    {
+      "source": "159,000원",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "159,000원",
+        "en": "KRW 159,000",
+        "ja": "159,000ウォン",
+        "zh": "159,000韩元",
+        "zh-TW": "159,000韓元"
+      }
+    },
+    {
+      "source": "조건: 정가 318,000원 · 행사 수량 50족 한정 · 현재 잔여 미확인",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "조건: 정가 318,000원 · 행사 수량 50족 한정 · 현재 잔여 미확인",
+        "en": "Conditions: Original KRW 318,000; 50 pairs advertised; remaining stock unverified",
+        "ja": "条件: 通常価格318,000ウォン / 50足限定案内 / 残数未確認",
+        "zh": "条件: 原价318,000韩元；活动限50双；当前库存未确认",
+        "zh-TW": "條件: 原價318,000韓元；活動限50雙；目前庫存未確認"
+      }
+    },
+    {
+      "source": "엘리아 슬립온 Elea Slip-On",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "엘리아 슬립온 Elea Slip-On",
+        "en": "UGG Elea Slip-On",
+        "ja": "UGG Elea Slip-On",
+        "zh": "UGG Elea Slip-On",
+        "zh-TW": "UGG Elea Slip-On"
+      }
+    },
+    {
+      "source": "114,000원",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "114,000원",
+        "en": "KRW 114,000",
+        "ja": "114,000ウォン",
+        "zh": "114,000韩元",
+        "zh-TW": "114,000韓元"
+      }
+    },
+    {
+      "source": "조건: 정가 228,000원 · 행사 수량 50족 한정 · 현재 잔여 미확인",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "조건: 정가 228,000원 · 행사 수량 50족 한정 · 현재 잔여 미확인",
+        "en": "Conditions: Original KRW 228,000; 50 pairs advertised; remaining stock unverified",
+        "ja": "条件: 通常価格228,000ウォン / 50足限定案内 / 残数未確認",
+        "zh": "条件: 原价228,000韩元；活动限50双；当前库存未确认",
+        "zh-TW": "條件: 原價228,000韓元；活動限50雙；目前庫存未確認"
+      }
+    },
+    {
+      "source": "클래식 미니 헤리티지",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "클래식 미니 헤리티지",
+        "en": "UGG Classic Mini Heritage",
+        "ja": "UGG Classic Mini Heritage",
+        "zh": "UGG Classic Mini Heritage",
+        "zh-TW": "UGG Classic Mini Heritage"
+      }
+    },
+    {
+      "source": "358,000원",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "358,000원",
+        "en": "KRW 358,000",
+        "ja": "358,000ウォン",
+        "zh": "358,000韩元",
+        "zh-TW": "358,000韓元"
+      }
+    },
+    {
+      "source": "조건:",
+      "events": [
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609"
+      ],
+      "translations": {
+        "ko": "조건:",
+        "en": "Conditions:",
+        "ja": "条件:",
+        "zh": "条件:",
+        "zh-TW": "條件:"
+      }
+    },
+    {
+      "source": "클래식 울트라 미니 플러프드",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "클래식 울트라 미니 플러프드",
+        "en": "UGG Classic Ultra Mini Fluffed",
+        "ja": "UGG Classic Ultra Mini Fluffed",
+        "zh": "UGG Classic Ultra Mini Fluffed",
+        "zh-TW": "UGG Classic Ultra Mini Fluffed"
+      }
+    },
+    {
+      "source": "328,000원",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "328,000원",
+        "en": "KRW 328,000",
+        "ja": "328,000ウォン",
+        "zh": "328,000韩元",
+        "zh-TW": "328,000韓元"
+      }
+    },
+    {
+      "source": "클래식 미니 디퍼 레그워머",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "클래식 미니 디퍼 레그워머",
+        "en": "UGG Classic Mini Dipper Leg Warmer",
+        "ja": "UGG Classic Mini Dipper Leg Warmer",
+        "zh": "UGG Classic Mini Dipper Leg Warmer",
+        "zh-TW": "UGG Classic Mini Dipper Leg Warmer"
+      }
+    },
+    {
+      "source": "368,000원",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "368,000원",
+        "en": "KRW 368,000",
+        "ja": "368,000ウォン",
+        "zh": "368,000韩元",
+        "zh-TW": "368,000韓元"
+      }
+    },
+    {
+      "source": "아프레 시티 톨",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "아프레 시티 톨",
+        "en": "UGG Après City Tall",
+        "ja": "UGG Après City Tall",
+        "zh": "UGG Après City Tall",
+        "zh-TW": "UGG Après City Tall"
+      }
+    },
+    {
+      "source": "558,000원",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "558,000원",
+        "en": "KRW 558,000",
+        "ja": "558,000ウォン",
+        "zh": "558,000韩元",
+        "zh-TW": "558,000韓元"
+      }
+    },
+    {
+      "source": "디스케트 헤리티지",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "디스케트 헤리티지",
+        "en": "UGG Disquette Heritage",
+        "ja": "UGG Disquette Heritage",
+        "zh": "UGG Disquette Heritage",
+        "zh-TW": "UGG Disquette Heritage"
+      }
+    },
+    {
+      "source": "278,000원",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "278,000원",
+        "en": "KRW 278,000",
+        "ja": "278,000ウォン",
+        "zh": "278,000韩元",
+        "zh-TW": "278,000韓元"
+      }
+    },
+    {
+      "source": "디스케트 슬링백 샬레",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "디스케트 슬링백 샬레",
+        "en": "UGG Disquette Slingback Chalet",
+        "ja": "UGG Disquette Slingback Chalet",
+        "zh": "UGG Disquette Slingback Chalet",
+        "zh-TW": "UGG Disquette Slingback Chalet"
+      }
+    },
+    {
+      "source": "골든스타 에블리나 클로그",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "골든스타 에블리나 클로그",
+        "en": "UGG Goldenstar Evelina Clog",
+        "ja": "UGG Goldenstar Evelina Clog",
+        "zh": "UGG Goldenstar Evelina Clog",
+        "zh-TW": "UGG Goldenstar Evelina Clog"
+      }
+    },
+    {
+      "source": "298,000원",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "298,000원",
+        "en": "KRW 298,000",
+        "ja": "298,000ウォン",
+        "zh": "298,000韩元",
+        "zh-TW": "298,000韓元"
+      }
+    },
+    {
+      "source": "코케트 스티치",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "코케트 스티치",
+        "en": "UGG Coquette Stitch",
+        "ja": "UGG Coquette Stitch",
+        "zh": "UGG Coquette Stitch",
+        "zh-TW": "UGG Coquette Stitch"
+      }
+    },
+    {
+      "source": "258,000원",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "258,000원",
+        "en": "KRW 258,000",
+        "ja": "258,000ウォン",
+        "zh": "258,000韩元",
+        "zh-TW": "258,000韓元"
+      }
+    },
+    {
+      "source": "클래식 미니 가드 GTX",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "클래식 미니 가드 GTX",
+        "en": "UGG Classic Mini Guard GTX",
+        "ja": "UGG Classic Mini Guard GTX",
+        "zh": "UGG Classic Mini Guard GTX",
+        "zh-TW": "UGG Classic Mini Guard GTX"
+      }
+    },
+    {
+      "source": "448,000원",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "448,000원",
+        "en": "KRW 448,000",
+        "ja": "448,000ウォン",
+        "zh": "448,000韩元",
+        "zh-TW": "448,000韓元"
+      }
+    },
+    {
+      "source": "타스만 가드 GTX",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "타스만 가드 GTX",
+        "en": "UGG Tasman Guard GTX",
+        "ja": "UGG Tasman Guard GTX",
+        "zh": "UGG Tasman Guard GTX",
+        "zh-TW": "UGG Tasman Guard GTX"
+      }
+    },
+    {
+      "source": "398,000원",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "398,000원",
+        "en": "KRW 398,000",
+        "ja": "398,000ウォン",
+        "zh": "398,000韩元",
+        "zh-TW": "398,000韓元"
+      }
+    },
+    {
+      "source": "타스만 아웃포스트",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "타스만 아웃포스트",
+        "en": "UGG Tasman Outpost",
+        "ja": "UGG Tasman Outpost",
+        "zh": "UGG Tasman Outpost",
+        "zh-TW": "UGG Tasman Outpost"
+      }
+    },
+    {
+      "source": "클래식 미니 아웃포스트",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "클래식 미니 아웃포스트",
+        "en": "UGG Classic Mini Outpost",
+        "ja": "UGG Classic Mini Outpost",
+        "zh": "UGG Classic Mini Outpost",
+        "zh-TW": "UGG Classic Mini Outpost"
+      }
+    },
+    {
+      "source": "벅트부츠 · 맨즈 캠페인",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "벅트부츠 · 맨즈 캠페인",
+        "en": "UGG Bucked Boots (Men’s Campaign)",
+        "ja": "UGG Bucked Boots (Men’s Campaign)",
+        "zh": "UGG Bucked Boots (Men’s Campaign)",
+        "zh-TW": "UGG Bucked Boots (Men’s Campaign)"
+      }
+    },
+    {
+      "source": "458,000원",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "458,000원",
+        "en": "KRW 458,000",
+        "ja": "458,000ウォン",
+        "zh": "458,000韩元",
+        "zh-TW": "458,000韓元"
+      }
+    },
+    {
+      "source": "클래식 미니 엔랩",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "클래식 미니 엔랩",
+        "en": "UGG Classic Mini Enwrap",
+        "ja": "UGG Classic Mini Enwrap",
+        "zh": "UGG Classic Mini Enwrap",
+        "zh-TW": "UGG Classic Mini Enwrap"
+      }
+    },
+    {
+      "source": "엔랩 클로그",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "엔랩 클로그",
+        "en": "UGG Enwrap Clog",
+        "ja": "UGG Enwrap Clog",
+        "zh": "UGG Enwrap Clog",
+        "zh-TW": "UGG Enwrap Clog"
+      }
+    },
+    {
+      "source": "318,000원",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "318,000원",
+        "en": "KRW 318,000",
+        "ja": "318,000ウォン",
+        "zh": "318,000韩元",
+        "zh-TW": "318,000韓元"
+      }
+    },
+    {
+      "source": "벅트 부츠 · 클래식 컬렉션",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "벅트 부츠 · 클래식 컬렉션",
+        "en": "UGG Bucked Boots (Classic Collection)",
+        "ja": "UGG Bucked Boots (Classic Collection)",
+        "zh": "UGG Bucked Boots (Classic Collection)",
+        "zh-TW": "UGG Bucked Boots (Classic Collection)"
+      }
+    },
+    {
+      "source": "598,000원",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "598,000원",
+        "en": "KRW 598,000",
+        "ja": "598,000ウォン",
+        "zh": "598,000韩元",
+        "zh-TW": "598,000韓元"
+      }
+    },
+    {
+      "source": "벅트 클로그",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "벅트 클로그",
+        "en": "UGG Bucked Clog",
+        "ja": "UGG Bucked Clog",
+        "zh": "UGG Bucked Clog",
+        "zh-TW": "UGG Bucked Clog"
+      }
+    },
+    {
+      "source": "클래식 숏 II",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "클래식 숏 II",
+        "en": "UGG Classic Short II",
+        "ja": "UGG Classic Short II",
+        "zh": "UGG Classic Short II",
+        "zh-TW": "UGG Classic Short II"
+      }
+    },
+    {
+      "source": "클래식 미니 II",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "클래식 미니 II",
+        "en": "UGG Classic Mini II",
+        "ja": "UGG Classic Mini II",
+        "zh": "UGG Classic Mini II",
+        "zh-TW": "UGG Classic Mini II"
+      }
+    },
+    {
+      "source": "클래식 울트라 미니 II",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "클래식 울트라 미니 II",
+        "en": "UGG Classic Ultra Mini II",
+        "ja": "UGG Classic Ultra Mini II",
+        "zh": "UGG Classic Ultra Mini II",
+        "zh-TW": "UGG Classic Ultra Mini II"
+      }
+    },
+    {
+      "source": "클래식 울트라 미니 플랫폼",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "클래식 울트라 미니 플랫폼",
+        "en": "UGG Classic Ultra Mini Platform",
+        "ja": "UGG Classic Ultra Mini Platform",
+        "zh": "UGG Classic Ultra Mini Platform",
+        "zh-TW": "UGG Classic Ultra Mini Platform"
+      }
+    },
+    {
+      "source": "타스만 II (여성/남성)",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "타스만 II (여성/남성)",
+        "en": "UGG Tasman II (Women / Men)",
+        "ja": "UGG Tasman II (Women / Men)",
+        "zh": "UGG Tasman II (Women / Men)",
+        "zh-TW": "UGG Tasman II (Women / Men)"
+      }
+    },
+    {
+      "source": "198,000원",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "198,000원",
+        "en": "KRW 198,000",
+        "ja": "198,000ウォン",
+        "zh": "198,000韩元",
+        "zh-TW": "198,000韓元"
+      }
+    },
+    {
+      "source": "공통·개별 상품 조건",
+      "events": [
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "공통·개별 상품 조건",
+        "en": "Shared and product-specific terms",
+        "ja": "共通・商品別の条件",
+        "zh": "共同及各商品条件",
+        "zh-TW": "共同及各商品條件"
+      }
+    },
+    {
+      "source": "공개 안내에 표시된 가격입니다. 옵션별 가격·재고·행사 조건은 매장에서 확인하세요.",
+      "events": [
+        "ugg-wonyoung-busan-202610",
+        "vintagemuseum-centum-202609",
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "공개 안내에 표시된 가격입니다. 옵션별 가격·재고·행사 조건은 매장에서 확인하세요.",
+        "en": "These are advertised prices. Check option prices, stock and promotion terms with the store.",
+        "ja": "公開案内の表示価格です。オプション別価格・在庫・条件は店舗にご確認ください。",
+        "zh": "以上为公开标示价格，具体选项价格、库存和优惠条件请向门店确认。",
+        "zh-TW": "以上為公開標示價格，具體選項價格、庫存和優惠條件請向門市確認。"
+      }
+    },
+    {
+      "source": "UGG 3층 본매장 문의 · 팝업은 B1 ·",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "UGG 3층 본매장 문의 · 팝업은 B1 ·",
+        "en": "UGG 3F shop inquiries · pop-up on B1 ·",
+        "ja": "UGG 3階店舗 問い合わせ / ポップアップはB1 ·",
+        "zh": "UGG 3层门店咨询·快闪位于B1 ·",
+        "zh-TW": "UGG 3樓門市諮詢・快閃位於B1 ·"
+      }
+    },
+    {
+      "source": "UGG 부산 팝업 이벤트 일러스트",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "UGG 부산 팝업 이벤트 일러스트",
+        "en": "UGG Busan Pop-up Event illustration",
+        "ja": "UGG釜山ポップアップ イベントのイラスト",
+        "zh": "UGG釜山快闪 活动插图",
+        "zh-TW": "UGG釜山快閃 活動插圖"
+      }
+    },
+    {
+      "source": "롯데백화점 부산본점 B1 더웨이브 행사장 위치 지도",
+      "events": [
+        "ugg-wonyoung-busan-202610"
+      ],
+      "translations": {
+        "ko": "롯데백화점 부산본점 B1 더웨이브 행사장 위치 지도",
+        "en": "Lotte Busan Main Store · B1 The Wave Location Map",
+        "ja": "ロッテ百貨店釜山本店 B1 ザ・ウェーブ 場所 地図",
+        "zh": "乐天百货釜山总店·B1 The Wave 位置 地图",
+        "zh-TW": "樂天百貨釜山總店・B1 The Wave 位置 地圖"
+      }
+    },
+    {
+      "source": "빈티지뮤지엄 센텀시티 Pop-Up",
+      "events": [
+        "vintagemuseum-centum-202609"
+      ],
+      "translations": {
+        "ko": "빈티지뮤지엄 센텀시티 Pop-Up",
+        "en": "Vintage Museum Centum City Pop-Up",
+        "ja": "Vintage Museum センタムシティ Pop-Up",
+        "zh": "Vintage Museum Centum City快闪",
+        "zh-TW": "Vintage Museum Centum City快閃"
+      }
+    },
+    {
+      "source": "빈티지뮤지엄",
+      "events": [
+        "vintagemuseum-centum-202609"
+      ],
+      "translations": {
+        "ko": "빈티지뮤지엄",
+        "en": "Vintage Museum",
+        "ja": "Vintage Museum",
+        "zh": "Vintage Museum",
+        "zh-TW": "Vintage Museum"
+      }
+    },
+    {
+      "source": "롯데백화점 센텀시티점 B2 본매장",
+      "events": [
+        "vintagemuseum-centum-202609"
+      ],
+      "translations": {
+        "ko": "롯데백화점 센텀시티점 B2 본매장",
+        "en": "Lotte Centum City Store · B2 shop",
+        "ja": "ロッテ百貨店センタムシティ店 B2店舗",
+        "zh": "乐天百货Centum City店·B2门店",
+        "zh-TW": "樂天百貨Centum City店・B2門市"
+      }
+    },
+    {
+      "source": "부산광역시 해운대구 센텀남대로 59",
+      "events": [
+        "vintagemuseum-centum-202609",
+        "apricite-centum-202611"
+      ],
+      "translations": {
+        "ko": "부산광역시 해운대구 센텀남대로 59",
+        "en": "59 Centumnam-daero, Haeundae-gu, Busan",
+        "ja": "釜山広域市海雲台区センタム南大路59",
+        "zh": "釜山广域市海云台区Centumnam大路59",
+        "zh-TW": "釜山廣域市海雲臺區Centumnam大路59"
+      }
+    },
+    {
+      "source": "캐릭터 인형과 생활 잡화를 선보이는 팝업입니다.",
+      "events": [
+        "vintagemuseum-centum-202609"
+      ],
+      "translations": {
+        "ko": "캐릭터 인형과 생활 잡화를 선보이는 팝업입니다.",
+        "en": "A pop-up featuring character plush toys and lifestyle accessories.",
+        "ja": "キャラクターのぬいぐるみと生活雑貨を扱うポップアップです。",
+        "zh": "展示角色玩偶及生活杂货的快闪店。",
+        "zh-TW": "展示角色玩偶及生活雜貨的快閃店。"
+      }
+    },
+    {
+      "source": "몬치치 동전지갑",
+      "events": [
+        "vintagemuseum-centum-202609"
+      ],
+      "translations": {
+        "ko": "몬치치 동전지갑",
+        "en": "Monchhichi coin purse",
+        "ja": "モンチッチ コインケース",
+        "zh": "Monchhichi零钱包",
+        "zh-TW": "Monchhichi零錢包"
+      }
+    },
+    {
+      "source": "22,000원",
+      "events": [
+        "vintagemuseum-centum-202609"
+      ],
+      "translations": {
+        "ko": "22,000원",
+        "en": "KRW 22,000",
+        "ja": "22,000ウォン",
+        "zh": "22,000韩元",
+        "zh-TW": "22,000韓元"
+      }
+    },
+    {
+      "source": "몬치치 키링",
+      "events": [
+        "vintagemuseum-centum-202609"
+      ],
+      "translations": {
+        "ko": "몬치치 키링",
+        "en": "Monchhichi keyring",
+        "ja": "モンチッチ キーリング",
+        "zh": "Monchhichi钥匙扣",
+        "zh-TW": "Monchhichi鑰匙圈"
+      }
+    },
+    {
+      "source": "15,000원",
+      "events": [
+        "vintagemuseum-centum-202609"
+      ],
+      "translations": {
+        "ko": "15,000원",
+        "en": "KRW 15,000",
+        "ja": "15,000ウォン",
+        "zh": "15,000韩元",
+        "zh-TW": "15,000韓元"
+      }
+    },
+    {
+      "source": "키티 식기류",
+      "events": [
+        "vintagemuseum-centum-202609"
+      ],
+      "translations": {
+        "ko": "키티 식기류",
+        "en": "Hello Kitty tableware",
+        "ja": "ハローキティ 食器",
+        "zh": "Hello Kitty餐具",
+        "zh-TW": "Hello Kitty餐具"
+      }
+    },
+    {
+      "source": "8,000~18,000원",
+      "events": [
+        "vintagemuseum-centum-202609"
+      ],
+      "translations": {
+        "ko": "8,000~18,000원",
+        "en": "KRW 8,000–18,000",
+        "ja": "8,000～18,000ウォン",
+        "zh": "8,000–18,000韩元",
+        "zh-TW": "8,000–18,000韓元"
+      }
+    },
+    {
+      "source": "조건: 식기 종류별 가격 상이",
+      "events": [
+        "vintagemuseum-centum-202609"
+      ],
+      "translations": {
+        "ko": "조건: 식기 종류별 가격 상이",
+        "en": "Conditions: Price varies by tableware item",
+        "ja": "条件: 食器の種類で価格が異なります",
+        "zh": "条件: 不同餐具价格不同",
+        "zh-TW": "條件: 不同餐具價格不同"
+      }
+    },
+    {
+      "source": "키티 인형",
+      "events": [
+        "vintagemuseum-centum-202609"
+      ],
+      "translations": {
+        "ko": "키티 인형",
+        "en": "Hello Kitty plush toy",
+        "ja": "ハローキティ ぬいぐるみ",
+        "zh": "Hello Kitty玩偶",
+        "zh-TW": "Hello Kitty玩偶"
+      }
+    },
+    {
+      "source": "25,000원",
+      "events": [
+        "vintagemuseum-centum-202609"
+      ],
+      "translations": {
+        "ko": "25,000원",
+        "en": "KRW 25,000",
+        "ja": "25,000ウォン",
+        "zh": "25,000韩元",
+        "zh-TW": "25,000韓元"
+      }
+    },
+    {
+      "source": "산리오 헤어핀",
+      "events": [
+        "vintagemuseum-centum-202609"
+      ],
+      "translations": {
+        "ko": "산리오 헤어핀",
+        "en": "Sanrio hairpin",
+        "ja": "サンリオ ヘアピン",
+        "zh": "Sanrio发夹",
+        "zh-TW": "Sanrio髮夾"
+      }
+    },
+    {
+      "source": "3,500원",
+      "events": [
+        "vintagemuseum-centum-202609"
+      ],
+      "translations": {
+        "ko": "3,500원",
+        "en": "KRW 3,500",
+        "ja": "3,500ウォン",
+        "zh": "3,500韩元",
+        "zh-TW": "3,500韓元"
+      }
+    },
+    {
+      "source": "호빵맨 인형",
+      "events": [
+        "vintagemuseum-centum-202609"
+      ],
+      "translations": {
+        "ko": "호빵맨 인형",
+        "en": "Anpanman plush toy",
+        "ja": "アンパンマン ぬいぐるみ",
+        "zh": "面包超人玩偶",
+        "zh-TW": "麵包超人玩偶"
+      }
+    },
+    {
+      "source": "롯데백화점 대표전화 · 팝업 직통 미확인 ·",
+      "events": [
+        "vintagemuseum-centum-202609"
+      ],
+      "translations": {
+        "ko": "롯데백화점 대표전화 · 팝업 직통 미확인 ·",
+        "en": "Lotte main line · pop-up direct line unverified ·",
+        "ja": "ロッテ百貨店 代表 / 専用窓口は未確認 ·",
+        "zh": "乐天百货总机·快闪专线未确认 ·",
+        "zh-TW": "樂天百貨總機・快閃專線未確認 ·"
+      }
+    },
+    {
+      "source": "빈티지뮤지엄 이벤트 일러스트",
+      "events": [
+        "vintagemuseum-centum-202609"
+      ],
+      "translations": {
+        "ko": "빈티지뮤지엄 이벤트 일러스트",
+        "en": "Vintage Museum Event illustration",
+        "ja": "Vintage Museum イベントのイラスト",
+        "zh": "Vintage Museum 活动插图",
+        "zh-TW": "Vintage Museum 活動插圖"
+      }
+    },
+    {
+      "source": "롯데백화점 센텀시티점 B2 본매장 위치 지도",
+      "events": [
+        "vintagemuseum-centum-202609"
+      ],
+      "translations": {
+        "ko": "롯데백화점 센텀시티점 B2 본매장 위치 지도",
+        "en": "Lotte Centum City Store · B2 shop Location Map",
+        "ja": "ロッテ百貨店センタムシティ店 B2店舗 場所 地図",
+        "zh": "乐天百货Centum City店·B2门店 位置 地图",
+        "zh-TW": "樂天百貨Centum City店・B2門市 位置 地圖"
+      }
+    },
+    {
+      "source": "아프리시테 센텀시티 팝업 · 공식 확인 필요",
+      "events": [
+        "apricite-centum-202611"
+      ],
+      "translations": {
+        "ko": "아프리시테 센텀시티 팝업 · 공식 확인 필요",
+        "en": "APRICITÉ Centum City Pop-up · Official confirmation pending",
+        "ja": "APRICITÉ センタムシティ ポップアップ・公式確認待ち",
+        "zh": "APRICITÉ Centum City快闪·待官方确认",
+        "zh-TW": "APRICITÉ Centum City快閃・待官方確認"
+      }
+    },
+    {
+      "source": "아프리시테",
+      "events": [
+        "apricite-centum-202611"
+      ],
+      "translations": {
+        "ko": "아프리시테",
+        "en": "APRICITÉ",
+        "ja": "APRICITÉ",
+        "zh": "APRICITÉ",
+        "zh-TW": "APRICITÉ"
+      }
+    },
+    {
+      "source": "롯데백화점 센텀시티점 1층 · 보도 기준",
+      "events": [
+        "apricite-centum-202611"
+      ],
+      "translations": {
+        "ko": "롯데백화점 센텀시티점 1층 · 보도 기준",
+        "en": "Lotte Centum City Store 1F · reported",
+        "ja": "ロッテ百貨店センタムシティ店 1階（報道）",
+        "zh": "乐天百货Centum City店1层·报道",
+        "zh-TW": "樂天百貨Centum City店1樓・報導"
+      }
+    },
+    {
+      "source": "이용 조건",
+      "events": [
+        "apricite-centum-202611"
+      ],
+      "translations": {
+        "ko": "이용 조건",
+        "en": "Visitor conditions",
+        "ja": "利用条件",
+        "zh": "使用条件",
+        "zh-TW": "使用條件"
+      }
+    },
+    {
+      "source": "기간·상품·혜택은 보도된 내용입니다. 방문 전 공식 안내에서 운영 여부와 적용 조건을 확인하세요.",
+      "events": [
+        "apricite-centum-202611"
+      ],
+      "translations": {
+        "ko": "기간·상품·혜택은 보도된 내용입니다. 방문 전 공식 안내에서 운영 여부와 적용 조건을 확인하세요.",
+        "en": "Dates, products and benefits are based on published reports. Confirm current operation and terms with the organizer before visiting.",
+        "ja": "期間・商品・特典は報道に基づきます。来場前に公式案内で営業状況と条件をご確認ください。",
+        "zh": "日期、商品及优惠依据媒体报道，出行前请向主办方确认运营情况和适用条件。",
+        "zh-TW": "日期、商品及優惠依據媒體報導，出行前請向主辦方確認營運情況和適用條件。"
+      }
+    },
+    {
+      "source": "구매·이용 특전",
+      "events": [
+        "apricite-centum-202611"
+      ],
+      "translations": {
+        "ko": "구매·이용 특전",
+        "en": "Purchase & menu benefits",
+        "ja": "購入・利用特典",
+        "zh": "购物及点单特典",
+        "zh-TW": "購物及點餐特典"
+      }
+    },
+    {
+      "source": "보도상 최대 15% 구매 혜택과 구매 고객 키링 증정이 안내되어 있습니다. 대상 품목·중복·잔여 수량은 미확인입니다.",
+      "events": [
+        "apricite-centum-202611"
+      ],
+      "translations": {
+        "ko": "보도상 최대 15% 구매 혜택과 구매 고객 키링 증정이 안내되어 있습니다. 대상 품목·중복·잔여 수량은 미확인입니다.",
+        "en": "Reports advertise up to 15% off and a keyring for buyers. Eligible items, stacking and remaining stock are unverified.",
+        "ja": "報道では最大15%の購入特典と購入者へのキーリングを案内しています。対象品・併用・残数は未確認です。",
+        "zh": "报道称最高可享15%优惠并赠购物钥匙扣，适用品项、叠加及剩余数量未确认。",
+        "zh-TW": "報導稱最高可享15%優惠並贈購物鑰匙圈，適用品項、疊加及剩餘數量未確認。"
+      }
+    },
+    {
+      "source": "브랜드 공개 업무전화 · 부산 팝업 직통 미확인 ·",
+      "events": [
+        "apricite-centum-202611"
+      ],
+      "translations": {
+        "ko": "브랜드 공개 업무전화 · 부산 팝업 직통 미확인 ·",
+        "en": "Brand business line · Busan pop-up direct line unverified ·",
+        "ja": "ブランド 業務窓口 / 釜山専用は未確認 ·",
+        "zh": "品牌公开业务电话·釜山活动专线未确认 ·",
+        "zh-TW": "品牌公開業務電話・釜山活動專線未確認 ·"
+      }
+    },
+    {
+      "source": "안내 출처 ↗",
+      "events": [
+        "apricite-centum-202611"
+      ],
+      "translations": {
+        "ko": "안내 출처 ↗",
+        "en": "Information source ↗",
+        "ja": "案内の出典 ↗",
+        "zh": "信息来源 ↗",
+        "zh-TW": "資訊來源 ↗"
+      }
+    },
+    {
+      "source": "롯데백화점 센텀시티점 1층 · 보도 기준 위치 지도",
+      "events": [
+        "apricite-centum-202611"
+      ],
+      "translations": {
+        "ko": "롯데백화점 센텀시티점 1층 · 보도 기준 위치 지도",
+        "en": "Lotte Centum City Store 1F · reported Location Map",
+        "ja": "ロッテ百貨店センタムシティ店 1階（報道） 場所 地図",
+        "zh": "乐天百货Centum City店1层·报道 位置 地图",
+        "zh-TW": "樂天百貨Centum City店1樓・報導 位置 地圖"
+      }
+    },
+    {
+      "source": "폴뮤지엄 POP-UP STORE",
+      "events": [
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "폴뮤지엄 POP-UP STORE",
+        "en": "Paul Museum POP-UP STORE",
+        "ja": "Paul Museum POP-UP STORE",
+        "zh": "Paul Museum快闪店",
+        "zh-TW": "Paul Museum快閃店"
+      }
+    },
+    {
+      "source": "폴뮤지엄",
+      "events": [
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "폴뮤지엄",
+        "en": "Paul Museum",
+        "ja": "Paul Museum",
+        "zh": "Paul Museum",
+        "zh-TW": "Paul Museum"
+      }
+    },
+    {
+      "source": "롯데백화점 부산본점 3층 특설행사장",
+      "events": [
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "롯데백화점 부산본점 3층 특설행사장",
+        "en": "Lotte Busan Main Store · 3F special event area",
+        "ja": "ロッテ百貨店釜山本店 3階特設会場",
+        "zh": "乐天百货釜山总店·3层特设活动区",
+        "zh-TW": "樂天百貨釜山總店・3樓特設活動區"
+      }
+    },
+    {
+      "source": "밍크 베스트와 재킷을 선보이는 모피 브랜드 팝업입니다.",
+      "events": [
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "밍크 베스트와 재킷을 선보이는 모피 브랜드 팝업입니다.",
+        "en": "A fur brand pop-up featuring mink vests and jackets.",
+        "ja": "ミンクのベストやジャケットを扱うファーブランドのポップアップです。",
+        "zh": "展示水貂背心及外套的皮草品牌快闪店。",
+        "zh-TW": "展示水貂背心及外套的皮草品牌快閃店。"
+      }
+    },
+    {
+      "source": "밍크베스트-코르티",
+      "events": [
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "밍크베스트-코르티",
+        "en": "Mink Vest Corti",
+        "ja": "Mink Vest Corti",
+        "zh": "Mink Vest Corti",
+        "zh-TW": "Mink Vest Corti"
+      }
+    },
+    {
+      "source": "699,000원",
+      "events": [
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "699,000원",
+        "en": "KRW 699,000",
+        "ja": "699,000ウォン",
+        "zh": "699,000韩元",
+        "zh-TW": "699,000韓元"
+      }
+    },
+    {
+      "source": "조건: 정가 1,690,000원",
+      "events": [
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "조건: 정가 1,690,000원",
+        "en": "Conditions: Original KRW 1,690,000",
+        "ja": "条件: 通常価格1,690,000ウォン",
+        "zh": "条件: 原价1,690,000韩元",
+        "zh-TW": "條件: 原價1,690,000韓元"
+      }
+    },
+    {
+      "source": "밍크베스트-베나",
+      "events": [
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "밍크베스트-베나",
+        "en": "Mink Vest Bena",
+        "ja": "Mink Vest Bena",
+        "zh": "Mink Vest Bena",
+        "zh-TW": "Mink Vest Bena"
+      }
+    },
+    {
+      "source": "299,000원",
+      "events": [
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "299,000원",
+        "en": "KRW 299,000",
+        "ja": "299,000ウォン",
+        "zh": "299,000韩元",
+        "zh-TW": "299,000韓元"
+      }
+    },
+    {
+      "source": "조건: 정가 1,000,000원",
+      "events": [
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "조건: 정가 1,000,000원",
+        "en": "Conditions: Original KRW 1,000,000",
+        "ja": "条件: 通常価格1,000,000ウォン",
+        "zh": "条件: 原价1,000,000韩元",
+        "zh-TW": "條件: 原價1,000,000韓元"
+      }
+    },
+    {
+      "source": "밍크베스트-아펠리",
+      "events": [
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "밍크베스트-아펠리",
+        "en": "Mink Vest Apelli",
+        "ja": "Mink Vest Apelli",
+        "zh": "Mink Vest Apelli",
+        "zh-TW": "Mink Vest Apelli"
+      }
+    },
+    {
+      "source": "659,000원",
+      "events": [
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "659,000원",
+        "en": "KRW 659,000",
+        "ja": "659,000ウォン",
+        "zh": "659,000韩元",
+        "zh-TW": "659,000韓元"
+      }
+    },
+    {
+      "source": "조건: 정가 1,650,000원",
+      "events": [
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "조건: 정가 1,650,000원",
+        "en": "Conditions: Original KRW 1,650,000",
+        "ja": "条件: 通常価格1,650,000ウォン",
+        "zh": "条件: 原价1,650,000韩元",
+        "zh-TW": "條件: 原價1,650,000韓元"
+      }
+    },
+    {
+      "source": "밍크재킷-아르헨",
+      "events": [
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "밍크재킷-아르헨",
+        "en": "Mink Jacket Argen",
+        "ja": "Mink Jacket Argen",
+        "zh": "Mink Jacket Argen",
+        "zh-TW": "Mink Jacket Argen"
+      }
+    },
+    {
+      "source": "1,990,000원",
+      "events": [
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "1,990,000원",
+        "en": "KRW 1,990,000",
+        "ja": "1,990,000ウォン",
+        "zh": "1,990,000韩元",
+        "zh-TW": "1,990,000韓元"
+      }
+    },
+    {
+      "source": "조건: 정가 6,690,000원",
+      "events": [
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "조건: 정가 6,690,000원",
+        "en": "Conditions: Original KRW 6,690,000",
+        "ja": "条件: 通常価格6,690,000ウォン",
+        "zh": "条件: 原价6,690,000韩元",
+        "zh-TW": "條件: 原價6,690,000韓元"
+      }
+    },
+    {
+      "source": "밍크재킷-미뉴엣",
+      "events": [
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "밍크재킷-미뉴엣",
+        "en": "Mink Jacket Minuet",
+        "ja": "Mink Jacket Minuet",
+        "zh": "Mink Jacket Minuet",
+        "zh-TW": "Mink Jacket Minuet"
+      }
+    },
+    {
+      "source": "1,497,000원",
+      "events": [
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "1,497,000원",
+        "en": "KRW 1,497,000",
+        "ja": "1,497,000ウォン",
+        "zh": "1,497,000韩元",
+        "zh-TW": "1,497,000韓元"
+      }
+    },
+    {
+      "source": "조건: 정가 4,990,000원",
+      "events": [
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "조건: 정가 4,990,000원",
+        "en": "Conditions: Original KRW 4,990,000",
+        "ja": "条件: 通常価格4,990,000ウォン",
+        "zh": "条件: 原价4,990,000韩元",
+        "zh-TW": "條件: 原價4,990,000韓元"
+      }
+    },
+    {
+      "source": "밍크재킷",
+      "events": [
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "밍크재킷",
+        "en": "Mink Jacket",
+        "ja": "Mink Jacket",
+        "zh": "Mink Jacket",
+        "zh-TW": "Mink Jacket"
+      }
+    },
+    {
+      "source": "1,980,000원",
+      "events": [
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "1,980,000원",
+        "en": "KRW 1,980,000",
+        "ja": "1,980,000ウォン",
+        "zh": "1,980,000韩元",
+        "zh-TW": "1,980,000韓元"
+      }
+    },
+    {
+      "source": "조건: 정가 6,600,000원",
+      "events": [
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "조건: 정가 6,600,000원",
+        "en": "Conditions: Original KRW 6,600,000",
+        "ja": "条件: 通常価格6,600,000ウォン",
+        "zh": "条件: 原价6,600,000韩元",
+        "zh-TW": "條件: 原價6,600,000韓元"
+      }
+    },
+    {
+      "source": "공식 공지의 파이너스뮤지엄 매장 문의 ·",
+      "events": [
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "공식 공지의 파이너스뮤지엄 매장 문의 ·",
+        "en": "Finers Museum shop inquiries listed in the official notice ·",
+        "ja": "公式案内の Finers Museum 店舗問い合わせ ·",
+        "zh": "官方公告所列Finers Museum门店咨询 ·",
+        "zh-TW": "官方公告所列Finers Museum門市諮詢 ·"
+      }
+    },
+    {
+      "source": "폴뮤지엄 이벤트 일러스트",
+      "events": [
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "폴뮤지엄 이벤트 일러스트",
+        "en": "Paul Museum Event illustration",
+        "ja": "Paul Museum イベントのイラスト",
+        "zh": "Paul Museum 活动插图",
+        "zh-TW": "Paul Museum 活動插圖"
+      }
+    },
+    {
+      "source": "롯데백화점 부산본점 3층 특설행사장 위치 지도",
+      "events": [
+        "paulmuseum-busan-202611"
+      ],
+      "translations": {
+        "ko": "롯데백화점 부산본점 3층 특설행사장 위치 지도",
+        "en": "Lotte Busan Main Store · 3F special event area Location Map",
+        "ja": "ロッテ百貨店釜山本店 3階特設会場 場所 地図",
+        "zh": "乐天百货釜山总店·3层特设活动区 位置 地图",
+        "zh-TW": "樂天百貨釜山總店・3樓特設活動區 位置 地圖"
+      }
+    }
+  ]
+}

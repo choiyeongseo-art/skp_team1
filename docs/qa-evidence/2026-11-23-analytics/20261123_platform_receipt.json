@@ -1,0 +1,26 @@
+[
+  {
+    "ua": "Mozilla iPhone CriOS/140 Mobile",
+    "expected": "web",
+    "received": "web",
+    "status": 200
+  },
+  {
+    "ua": "Mozilla Android Chrome/140",
+    "expected": "web",
+    "received": "web",
+    "status": 200
+  },
+  {
+    "ua": "Mozilla iPhone AppleWebKit BusanDropApp/1.0",
+    "expected": "ios",
+    "received": "ios",
+    "status": 200
+  },
+  {
+    "ua": "Mozilla Android 14 BusanDropApp/1.0",
+    "expected": "android",
+    "received": "android",
+    "status": 200
+  }
+]

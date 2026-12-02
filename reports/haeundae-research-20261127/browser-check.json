@@ -1,0 +1,143 @@
+[
+  {
+    "width": 320,
+    "sections": [
+      "intro",
+      "visit",
+      "alerts",
+      "location",
+      "admission",
+      "content",
+      "international",
+      "trust"
+    ],
+    "programs": 6,
+    "captions": 4,
+    "images": [
+      {
+        "src": "assets/banners/home-20261105/haeundae-light-official-20261127.jpg",
+        "width": 665,
+        "height": 950
+      },
+      {
+        "src": "assets/events/haeundae-light-20261127/cruise.jpg",
+        "width": 3543,
+        "height": 2480
+      },
+      {
+        "src": "assets/events/haeundae-light-20261127/ship.png",
+        "width": 1513,
+        "height": 1040
+      },
+      {
+        "src": "assets/events/haeundae-light-20261127/tree.jpg",
+        "width": 3543,
+        "height": 2480
+      },
+      {
+        "src": "assets/events/haeundae-light-20261127/wish.png",
+        "width": 1499,
+        "height": 1049
+      }
+    ],
+    "scrollWidth": 318,
+    "clientWidth": 318,
+    "overflow": [],
+    "bodyHeight": 6871,
+    "pageErrors": []
+  },
+  {
+    "width": 390,
+    "sections": [
+      "intro",
+      "visit",
+      "alerts",
+      "location",
+      "admission",
+      "content",
+      "international",
+      "trust"
+    ],
+    "programs": 6,
+    "captions": 4,
+    "images": [
+      {
+        "src": "assets/banners/home-20261105/haeundae-light-official-20261127.jpg",
+        "width": 665,
+        "height": 950
+      },
+      {
+        "src": "assets/events/haeundae-light-20261127/cruise.jpg",
+        "width": 3543,
+        "height": 2480
+      },
+      {
+        "src": "assets/events/haeundae-light-20261127/ship.png",
+        "width": 1513,
+        "height": 1040
+      },
+      {
+        "src": "assets/events/haeundae-light-20261127/tree.jpg",
+        "width": 3543,
+        "height": 2480
+      },
+      {
+        "src": "assets/events/haeundae-light-20261127/wish.png",
+        "width": 1499,
+        "height": 1049
+      }
+    ],
+    "scrollWidth": 388,
+    "clientWidth": 388,
+    "overflow": [],
+    "bodyHeight": 6519,
+    "pageErrors": []
+  },
+  {
+    "width": 1200,
+    "sections": [
+      "intro",
+      "visit",
+      "alerts",
+      "location",
+      "admission",
+      "content",
+      "international",
+      "trust"
+    ],
+    "programs": 6,
+    "captions": 4,
+    "images": [
+      {
+        "src": "assets/banners/home-20261105/haeundae-light-official-20261127.jpg",
+        "width": 665,
+        "height": 950
+      },
+      {
+        "src": "assets/events/haeundae-light-20261127/cruise.jpg",
+        "width": 3543,
+        "height": 2480
+      },
+      {
+        "src": "assets/events/haeundae-light-20261127/ship.png",
+        "width": 1513,
+        "height": 1040
+      },
+      {
+        "src": "assets/events/haeundae-light-20261127/tree.jpg",
+        "width": 3543,
+        "height": 2480
+      },
+      {
+        "src": "assets/events/haeundae-light-20261127/wish.png",
+        "width": 1499,
+        "height": 1049
+      }
+    ],
+    "scrollWidth": 428,
+    "clientWidth": 428,
+    "overflow": [],
+    "bodyHeight": 6262,
+    "pageErrors": []
+  }
+]

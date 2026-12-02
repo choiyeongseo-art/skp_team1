@@ -1,5 +1,5 @@
 const express=require('express'),path=require('node:path');
-const app=express(),publicApp=path.join(__dirname,process.env.BUSANDROP_PREVIEW==='1'?'public/busandrop':'busan-drop');
+const app=express(),publicApp=path.join(__dirname,process.env.BUSANDROP_STUDIO==='1'?'busan-drop':'public/busandrop');
 app.use(express.json({limit:'16kb'}));
 app.post('/api/busandrop/apple-account-delete',require('./lib/apple-account-delete.cjs').createAppleDeleteHandler());
 app.get('/api/busandrop/auth-config',require('./lib/auth-config.cjs').createAuthConfigHandler({keyFile:path.join(__dirname,'.env.local')}));
@@ -17,5 +17,5 @@ app.get('/busandrop/*',(req,res)=>{if(req.path.endsWith('/'))return res.redirect
 // Compatibility for designers' previous bookmarked standalone URL.
 app.get(['/busan-drop','/busan-drop/'],(req,res)=>res.redirect('/busandrop/login'));
 app.use((err,req,res,next)=>{console.error(err.message);res.status(500).json({error:'로컬 저장소를 확인해주세요.'});});
-if(require.main===module){const port=Number(process.env.PORT||4187),host=process.env.HOST||'127.0.0.1';app.listen(port,host,()=>console.log(`BUSAN DROP: http://${host}:${port}/busandrop/home`));}
+if(require.main===module){const port=Number(process.env.PORT||4001),host=process.env.HOST||'127.0.0.1';app.listen(port,host,()=>console.log(`BUSAN DROP: http://${host}:${port}/busandrop/home`));}
 module.exports=app;

@@ -1,0 +1,63 @@
+✔ San-X full review renders all ten sections, required unknown rows and explicit checkpoint items (49.570833ms)
+✔ product and gift conditions survive review rendering instead of deduping repeated rules away (8.695875ms)
+✔ past-only photo dates and old booking restrictions retain their scope (7.003292ms)
+✔ generic review mode safely escapes field data and rejects executable links (6.86475ms)
+✔ all registered event venues use the shared location, hours and information layout (34.185375ms)
+✔ sentences start on separate lines without corrupting dates, prices, links or abbreviations (5.948625ms)
+✔ checkpoint prose and review field notes render sentence breaks (7.185375ms)
+✔ location presents three visitor tasks while retaining research evidence privately (6.269209ms)
+✔ operating hours show only four fields and distinguish store hours from popup hours (6.665375ms)
+✔ program section removes repeated visit information and collapses past programs (6.320666ms)
+✔ product rows retain unique facts on the right and shared terms appear once at the end (6.042292ms)
+✔ benefits compare three rewards in one table with shared conditions only once (6.497709ms)
+✔ international guidance groups related unknowns without implying supported payment or tax eligibility (6.970958ms)
+✔ international and contact sections use header tables and contacts contain SNS and the published department store number (9.015125ms)
+✖ legacy section facts, prices and branch exceptions survive the reference layout migration (71.2855ms)
+✔ sale prices remain distinct from comparison prices and product conditions are consolidated by scope (5.72725ms)
+✔ official product regions match nine goods entries and three rewards without claiming current stock (5.973083ms)
+✔ malformed source-image regions fall back to an image and cannot inject SVG attributes (6.694667ms)
+✔ Harry Potter research keeps local products, new November items and current entry conditions separate (6.335ms)
+✔ Haeundae Light uses current official dates, opening show slots and design images without inventing fees or rewards (5.766292ms)
+✔ AOT Busan preserves ticket scope, age requirements, explicit no-closure and current rewards (5.833625ms)
+✔ no-closure wording is explicit and dates still override it (5.965417ms)
+✔ visit summary orders entry before fee and preserves all unique dates while previewing the nearest closure (32.607708ms)
+✔ today is included and labelled closed today (2.904959ms)
+✔ selected visit date controls the nearest closure and retains the selected-day warning (3.225792ms)
+✔ branch overrides and year boundaries use their own closure dates (1.612458ms)
+✔ unknown or empty closures do not imply a closed day or show an empty dropdown (2.070958ms)
+✔ closure disclosure labels have translations in all four other UI languages (22.499625ms)
+✔ admission shows confirmed free entry or amounts while retaining eligibility and ticket conditions (8.742083ms)
+✔ unknown admission does not become free and product or hotel prices are not entrance fees (3.6185ms)
+✔ all five required research fields render even when the event has no confirmed summary values (1.591625ms)
+✔ a past-only closure remains visible and is clearly labelled without inventing future dates (1.168083ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 31
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 412.567333
+
+✖ failing tests:
+
+test at tests/current/event-full-review.test.cjs:147:1
+✖ legacy section facts, prices and branch exceptions survive the reference layout migration (71.2855ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(checked>=1000)
+  
+      at TestContext.<anonymous> (/Users/manok2ne/Desktop/PROJECT/BUSANDROP/개발/busandrop/tests/current/event-full-review.test.cjs:155:9)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1201:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
+      at Test.postRun (node:internal/test_runner/test:1330:19)
+      at Test.run (node:internal/test_runner/test:1258:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

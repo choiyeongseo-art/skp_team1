@@ -76,3 +76,39 @@
 #phone :is(.home-category-button,.store-category-filters>button):focus-visible .category-bd-motion-face{animation:bd-category-hover .65s cubic-bezier(.22,.61,.36,1) both}
 @keyframes bd-category-hover{0%,100%{transform:translateY(0) rotate(0)}35%{transform:translateY(-5px) rotate(-6deg)}65%{transform:translateY(1px) rotate(3deg)}}
 @media(prefers-reduced-motion:reduce){#phone .category-bd-motion-face,#phone :is(.home-category-button,.store-category-filters>button):is(:hover,:focus-visible) .category-bd-motion-face{animation:none;transform:none}}
+
+/* Keep the small artwork on a stable pixel grid in the home header. */
+#phone.home .home-category-grid .category-bd-motion { perspective: none; }
+#phone.home .home-category-grid .category-bd-motion-face { animation: none; transform: none; }
+#phone.home .home-category-grid .category-bd-motion-face > img { transform: none; }
+
+/* Keep the first content section within reach below the two rows of categories. */
+#phone.home .home-feature-band { padding-bottom: 28px; margin-bottom: 16px; }
+#phone.home .home-feature-band::after { bottom: 2px; }
+
+/* Compact only the eight category buttons below the home banner. */
+#phone.home .home-feature-band .home-category-button{min-height:71px;padding:4px 2px;gap:1px}
+#phone.home .home-feature-band .home-category-button .category-glass-icon{width:40px;height:40px;flex-shrink:0}
+
+/* The category strip is exactly 50px, without legacy band padding. */
+#phone.home .home-feature-band{padding-bottom:0;margin-bottom:0}
+
+#phone.home .home-feature-band{border-radius:0}
+
+#phone.home .home-discovery{padding-top:24px}
+#phone.home .home-event-section:last-child{min-height:0}
+
+#phone .store-detail-tabs{display:flex;gap:6px;margin-bottom:16px;border-bottom:1px solid #e2e5e9}
+#phone .store-detail-tabs>button{flex:1;padding:12px 0;border:0;border-bottom:3px solid transparent;background:none;color:#697078;font-size:14px;font-weight:500}
+#phone .store-detail-tabs>button[aria-selected="true"]{border-bottom-color:#FFD628;color:#191919;font-weight:700}
+#phone .store-refine .store-detail-options{grid-template-columns:repeat(2,minmax(0,1fr))}
+#phone .store-refine .store-detail-options>button{grid-column:auto}
+#phone .store-fee-note{margin:12px 0 0;color:#697078;font-size:12px;line-height:1.5}
+#phone .store-refine-value{flex-wrap:wrap;justify-content:flex-end;text-align:right}
+
+#phone .store-refine .store-detail-options>button:first-child{grid-column:1 / -1}
+
+#phone .store-refine summary strong{font-size:12px;font-weight:650;line-height:1.4;color:#626870}
+
+#phone .mapboxgl-marker .category-bd-motion-face{animation:bd-category-drop 3s cubic-bezier(.22,.61,.36,1) infinite}
+@media(prefers-reduced-motion:reduce){#phone .mapboxgl-marker .category-bd-motion-face{animation:none}}

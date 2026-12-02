@@ -1,0 +1,3 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <instrumentation android:name="com.busandrop.app.SmokeInstrumentation" android:targetPackage="com.busandrop.app" />
+</manifest>

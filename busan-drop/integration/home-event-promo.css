@@ -1,0 +1,8 @@
+#phone .home-event-promo-overlay{position:absolute;inset:0;z-index:95;display:flex;align-items:center;justify-content:center;padding:24px;background:rgba(0,0,0,.6)}
+#phone .home-event-promo{position:relative;width:100%;max-width:340px;max-height:calc(100% - 20px);overflow:auto;background:#fff;color:#141414;border-radius:18px;box-shadow:0 18px 60px #0005}
+#phone .home-event-promo-close{position:absolute;right:10px;top:10px;z-index:2;width:36px;height:36px;border-radius:50%;background:#141414dd;color:#fff;font-size:28px;line-height:1}
+#phone .home-event-promo-poster{display:block;width:100%;padding:0;background:#f5f5f5}
+#phone .home-event-promo-poster img{display:block;width:100%;max-height:48dvh;object-fit:contain}
+#phone .home-event-promo-body{padding:18px}
+#phone .home-event-promo h2{font-size:18px;line-height:1.5;margin:0 0 16px;overflow-wrap:anywhere}
+#phone .home-event-promo-open{width:100%;padding:14px;border-radius:10px;background:#FFD628;color:#141414;font-weight:750}

@@ -143,11 +143,11 @@ CREATE TABLE public.busan_content_display_sections (
  default_expanded boolean NOT NULL DEFAULT true, preview_count integer CHECK(preview_count>0)
 );
 INSERT INTO public.busan_content_display_sections(section_key,sort_order,title_i18n,preview_count) VALUES
- ('intro',10,'{"ko":"행사 소개","en":"About","ja":"イベント紹介","zh-CN":"活动介绍","zh-TW":"活動介紹"}',NULL),
+ ('intro',10,'{"ko":"이벤트 소개","en":"About","ja":"イベント紹介","zh-CN":"活动介绍","zh-TW":"活動介紹"}',NULL),
  ('visit_summary',20,'{"ko":"방문 요약","en":"Visit at a glance","ja":"訪問の概要","zh-CN":"到访概览","zh-TW":"到訪概覽"}',NULL),
  ('critical_notices',30,'{"ko":"방문 전 꼭 확인","en":"Before you visit","ja":"訪問前に必ず確認","zh-CN":"到访前须知","zh-TW":"到訪前須知"}',NULL),
  ('admission_booking',40,'{"ko":"날짜·입장·예약","en":"Dates, admission & booking","ja":"日程・入場・予約","zh-CN":"日期、入场与预约","zh-TW":"日期、入場與預約"}',NULL),
- ('experience',50,'{"ko":"행사 내용","en":"What to expect","ja":"イベント内容","zh-CN":"活动内容","zh-TW":"活動內容"}',NULL),
+ ('experience',50,'{"ko":"이벤트 내용","en":"What to expect","ja":"イベント内容","zh-CN":"活动内容","zh-TW":"活動內容"}',NULL),
  ('products',60,'{"ko":"주요 제품·가격","en":"Products & prices","ja":"主な商品・価格","zh-CN":"主要商品与价格","zh-TW":"主要商品與價格"}',3),
  ('benefits',70,'{"ko":"혜택·조건","en":"Offers & conditions","ja":"特典・条件","zh-CN":"优惠与条件","zh-TW":"優惠與條件"}',NULL),
  ('foreign_visitors',80,'{"ko":"해외 방문객 안내","en":"International visitors","ja":"海外からの訪問者向け案内","zh-CN":"海外游客须知","zh-TW":"海外旅客須知"}',NULL),
@@ -230,7 +230,7 @@ CREATE INDEX ON public.busan_content_product_variants(product_id);
 CREATE INDEX ON public.busan_content_benefits(event_venue_id);
 CREATE INDEX ON public.busan_content_evidence(event_venue_id);
 CREATE INDEX ON public.busan_content_events(publication_status,category);
-COMMENT ON TABLE public.busan_content_event_venues IS '행사-지점별 방문 조건. unknown은 불가나 가능으로 해석하지 않음. 시간대 Asia/Seoul.';
+COMMENT ON TABLE public.busan_content_event_venues IS '이벤트-지점별 방문 조건. unknown은 불가나 가능으로 해석하지 않음. 시간대 Asia/Seoul.';
 COMMENT ON TABLE public.busan_content_product_variants IS '제품 판매가격. 입장료와 분리. reported는 참고가이며 재고 보장이 아님.';
 COMMENT ON TABLE public.busan_content_evidence IS '내부 검증 이력. 공개 조회 불가. 사용자 정보는 저장하지 않음.';
 COMMIT;

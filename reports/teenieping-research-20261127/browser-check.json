@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-11-27",
+  "scope": "local-preview",
+  "url": "http://127.0.0.1:5002/busandrop/stores",
+  "catalogCount": 44,
+  "posterLoaded": true,
+  "detailImagesLoaded": true,
+  "svgProducts": 6,
+  "pointLabels": 0,
+  "programBackgrounds": [
+    "rgb(255, 255, 255)"
+  ],
+  "dialog": {
+    "clientWidth": 428,
+    "scrollWidth": 428
+  },
+  "verified": [
+    "기간·지하2층",
+    "Check Point 숫자만",
+    "상품6개 가격 및 이미지 영역",
+    "프로그램3개 흰색 배경",
+    "공식문의/길찾기",
+    "해외5필드 미확인"
+  ],
+  "notVerified": [
+    "운영배포",
+    "5개 언어 번역",
+    "현장 재고·실결제",
+    "확인되지 않은 예약·입장 조건"
+  ],
+  "followup": "최종 문구 정리·사은품 이미지 3개 실제 표시 확인 완료",
+  "giftImageRegions": 3,
+  "tests": {
+    "passed": 24,
+    "failed": 0
+  }
+}

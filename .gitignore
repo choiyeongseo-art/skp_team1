@@ -24,3 +24,12 @@ node_modules/
 
 # Share only the empty configuration template.
 !.env.example
+
+# Native build artifacts and local IDE state
+/ios/build*/
+/ios/DerivedData/
+**/xcuserdata/
+/android/.gradle/
+/android/build/
+/android/app/build/
+/android/local.properties

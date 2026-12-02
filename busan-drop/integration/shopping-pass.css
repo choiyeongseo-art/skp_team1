@@ -1,4 +1,4 @@
-#phone.pass .viewport { bottom:calc(var(--nav-height) + var(--safe-bottom) + 80px); padding-bottom:12px; }
+#phone.dropplan.viewport { bottom:calc(var(--nav-height) + var(--safe-bottom) + 80px); padding-bottom:12px; }
 .shopping-pass { padding:6px 18px 24px; color:#f3f4f5; font-size:15px; line-height:1.6; }
 .pass-title { margin:10px 0 24px; }
 .pass-title>span { color:#9ea4ad; font-size:12.5px; letter-spacing:1.8px; }
@@ -22,7 +22,7 @@
 .pass-trip-dates span { display:block; font-size:12.5px; color:#a9b0b8; margin-top:4px; }
 .pass-tastes { display:flex; gap:6px; flex-wrap:wrap; margin:16px 0; }
 .pass-tastes>span { border:1px solid #FFD62845; background:#FFD62812; color:#FFD628; border-radius:7px; padding:4px 8px; font-size:12.5px; }
-.pass-fields { display:grid; grid-template-columns:1.1fr 1fr; gap:8px; margin-top:18px; }
+.pass-fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin-top:18px; }
 .pass-fields label { min-width:0; color:#b8bfc8; font-size:12.5px; font-weight:600; }
 .pass-fields input,.pass-fields select,.pass-choice>select { display:block; color-scheme:dark; width:100%; min-width:0; box-sizing:border-box; min-height:48px; border:1px solid #ffffff30; background:#17191c; color:#f1f3f6; border-radius:10px; padding:10px 8px; font:inherit; font-size:14px; margin-top:7px; }
 .pass-fields input:focus-visible,.pass-fields select:focus-visible,.pass-choice>select:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
@@ -371,8 +371,8 @@ html:not([lang=ko]) #phone .pass-footer-summary .pass-footer-progress li>b{font-
 .pass-login-link{background:transparent;border:0;color:#29271c;font-size:12px;font-weight:750;padding:8px 0;min-height:36px;text-decoration:underline;text-underline-offset:3px}.pass-notice>small{display:block;border-top:1px solid #FFD628;padding-top:9px;margin-top:2px;font-size:10px;color:#79735f;line-height:1.65}.pass-notice h3 [aria-hidden]{display:inline-block;margin-left:3px;font-size:16px;vertical-align:middle}
 
 /* Reserve the measured dock height, with a final-card gap inside the scroller. */
-#phone.pass .viewport{bottom:calc(var(--nav-height) + var(--safe-bottom) + var(--pass-dock-height,148px));padding-bottom:0;scroll-padding-bottom:24px}
-#phone.pass .shopping-pass{padding-bottom:24px}
+#phone.dropplan.viewport{bottom:calc(var(--nav-height) + var(--safe-bottom) + var(--pass-dock-height,148px));padding-bottom:0;scroll-padding-bottom:24px}
+#phone.dropplan.shopping-pass{padding-bottom:24px}
 #phone .pass-step-footer.pass-action-dock{display:grid;gap:12px;padding:14px 18px 12px;background:#fff;border-top:1px solid #e0e4e8;border-radius:16px 16px 0 0;box-shadow:0 -6px 20px #17202b08}
 #phone .pass-dock-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:24px}
 #phone .pass-dock-heading>strong{font-size:13px;line-height:1.5;font-weight:750;color:#4b535d;min-width:0}
@@ -432,17 +432,16 @@ html:not([lang=ko]) #phone .pass-footer-summary .pass-footer-progress li>b{font-
 #phone .pass-required-branch{display:grid;gap:8px;margin:12px 0;font-size:12px;font-weight:650}
 #phone .pass-required-branch select{width:100%;min-width:0;min-height:44px;padding:10px;border:1px solid #dce0e4;border-radius:10px;background:#fff;color:#191919;font-size:12px}
 
-/* Match store-finder event rows while retaining itinerary selection. */
-#phone .pass-choice.pass-store-card{position:relative;padding:20px 0;margin:0;border:0;border-bottom:1px solid #e2e5e9;border-radius:0;box-shadow:none;background:transparent}
-#phone .pass-store-card-main{display:grid;grid-template-columns:104px minmax(0,1fr);gap:13px;align-items:start}
-#phone .pass-store-card .store-event-copy>small{padding-right:32px}
-#phone .pass-store-card-title{display:block;cursor:pointer;width:100%;min-width:0}
-#phone .pass-store-card-title strong{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:6px 0 8px;padding-right:32px;font-size:16px;font-weight:800;line-height:1.5;letter-spacing:-.3px}
-#phone .pass-store-card-title input{position:absolute;right:0;top:23px;width:21px;height:21px;margin:0;accent-color:#FFD628;cursor:pointer}
-#phone .pass-store-card-title input:focus-visible{outline:2px solid #b18c00;outline-offset:3px}
-#phone .pass-store-card .pass-event-preview{margin-top:4px;padding:8px 0;min-height:36px;font-size:12px;line-height:1.5;text-align:left}
-#phone .pass-store-card .pass-required-branch{margin:12px 0 0}
-@media(max-width:359px){#phone .pass-store-card-main{grid-template-columns:88px minmax(0,1fr);gap:12px}}
+/* Reuse the store-finder event row; the save-heart position becomes itinerary selection. */
+#phone .pass-event-choice-card{position:relative;border-color:#e2e5e9}
+#phone .pass-event-choice-card.unavailable{opacity:.65}
+#phone .pass-event-choice-open{padding-right:0;color:#171717}
+#phone .pass-event-choice-card .store-event-copy>small{padding-right:44px}
+#phone .pass-event-choice-card .store-event-copy>strong{padding-right:40px}
+#phone .pass-event-choice-check{position:absolute;z-index:2;top:18px;right:0;display:grid;place-items:center;width:36px;height:36px;cursor:pointer}
+#phone .pass-event-choice-check input{width:21px;height:21px;margin:0;accent-color:#FFD628;cursor:pointer}
+#phone .pass-event-choice-check input:focus-visible{outline:2px solid #b18c00;outline-offset:3px}
+#phone .pass-event-choice-card .pass-required-branch{margin:0 0 18px;padding-top:12px;border-top:1px solid #e2e5e9}
 
 #phone .pass-place-card .place-card-image{width:100%}
 
@@ -552,3 +551,140 @@ html:not([lang=ko]) #phone .pass-footer-summary .pass-footer-progress li>b{font-
 #phone .pass-milestone-details li.is-current{color:#191919}
 #phone .pass-milestone-details li>b{font-size:10px;line-height:1.6;background:#fff9d6;border-radius:5px;padding:4px 6px;color:#715b00;flex:none}
 #phone .pass-milestone summary:focus-visible{outline:2px solid #715b00;outline-offset:3px;border-radius:3px}
+
+#phone .pass-settings{min-height:0;padding:18px 16px}
+#phone .pass-settings .pass-fields{margin-top:16px}
+#phone .pass-milestone-details li>b{background:#FFD628;color:#191919}
+
+#phone .venue-context.venue-image-card{width:min(360px,calc(100vw - 30px));max-width:none;height:auto;min-height:0;aspect-ratio:1 / 1;left:50%;transform:translateX(-50%)}
+
+#phone .pass-choice.pass-tour-compact{display:block;padding:16px 0;margin:0;border:0;border-bottom:1px solid #e2e5e9;border-radius:0;background:#fff;min-height:0}
+#phone .pass-tour-compact .pass-store-card-main{display:grid;grid-template-columns:104px minmax(0,1fr);gap:13px;align-items:start}
+#phone .pass-tour-compact .place-card-image{width:104px;height:auto;aspect-ratio:3 / 4;padding:0;border:0;border-radius:12px;overflow:hidden}
+#phone .pass-tour-compact .place-card-image>img{width:100%;height:100%;object-fit:cover}
+#phone .pass-tour-compact .store-event-copy{min-width:0}
+#phone .pass-tour-compact .pass-store-card-title{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin:5px 0 8px}
+#phone .pass-tour-compact .pass-store-card-title strong{font-size:16px;line-height:1.5}
+#phone .pass-tour-compact .pass-store-card-title input{flex:none;margin-top:4px}
+
+#phone .pass-nearby>.pass-section-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#phone .pass-nearby>.pass-section-head h3{min-width:0;margin:0;font-size:12px;white-space:nowrap}
+#phone .pass-nearby>.pass-section-head h3>span{font-size:18px}
+#phone .pass-nearby>.pass-section-head .pass-tour-view{flex:none;margin:0}
+#phone .pass-nearby>.pass-section-head .pass-tour-view button{min-width:40px;padding:8px;font-size:12px}
+
+#phone .pass-choice.pass-tour-compact{position:relative}
+#phone .pass-tour-compact .store-event-copy{padding-right:40px}
+
+#phone #passTourMap,#phone #shoppingPassMap,#phone #libraryRouteMap,#phone .venue-mini-map{height:360px;min-height:360px;max-height:360px;aspect-ratio:auto}
+
+#phone .saved-plan-picker{display:flex;flex-direction:column;max-height:80dvh;padding:20px;background:#fff;border-radius:20px;color:#191919}
+#phone .saved-plan-picker header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#phone .saved-plan-picker h3{font-size:20px;margin:0}
+#phone .saved-plan-picker header button{background:#f3f4f5;border-radius:50%;width:36px;height:36px;font-size:24px}
+#phone .saved-plan-picker>p{font-size:13px;line-height:1.7;color:#626870;margin:12px 0}
+#phone .saved-plan-picker-list{overflow:auto;min-height:0}
+#phone .saved-plan-picker-row{display:flex;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid #e2e5e9}
+#phone .saved-plan-picker-row img{width:60px;height:80px;object-fit:cover;border-radius:8px;flex:none}
+#phone .saved-plan-picker-row>span{flex:1;min-width:0}
+#phone .saved-plan-picker-row strong{font-size:14px;line-height:1.5;display:block}
+#phone .saved-plan-picker-row small{font-size:11px;color:#626870;display:block;margin-top:6px}
+#phone .saved-plan-picker-row input{width:21px;height:21px;accent-color:#FFD628;flex:none}
+#phone .saved-plan-picker footer{padding-top:16px}
+#phone [data-saved-picker-start]{width:100%;padding:14px;background:#FFD628;color:#191919;border-radius:10px;font-weight:750}
+#phone [data-saved-picker-start]:disabled{background:#eceef0;color:#9299a2}
+
+#phone .pass-map-place-media{height:auto;aspect-ratio:3 / 4}
+#phone .venue-visit-list .venue-stop-image{height:auto;aspect-ratio:3 / 4}
+
+#phone .pass-tour-compact .place-card-image{height:auto;aspect-ratio:1 / 1}
+#phone .pass-map-place-media{height:auto;aspect-ratio:1 / 1}
+#phone .venue-visit-list [data-stop-kind="event"]>.venue-stop-image{height:auto;aspect-ratio:3 / 4}
+#phone .venue-visit-list :is([data-stop-kind="food"],[data-stop-kind="sights"])>.venue-stop-image{height:auto;aspect-ratio:1 / 1}
+
+#phone .pass-map-place-card[data-stop-kind="event"] .pass-map-place-media{aspect-ratio:3 / 4}
+
+#phone .pass-completion-overlay{align-items:center;padding:20px;background:#0008}
+#phone .pass-completion-dialog{width:100%;max-width:370px;max-height:calc(100% - 32px);overflow:auto;box-sizing:border-box;background:#fff;border-radius:20px;padding:22px;color:#191919;box-shadow:0 16px 48px #0003}
+#phone .pass-completion-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#phone .pass-completion-heading>span{font-size:10px;font-weight:850;letter-spacing:1px;background:#FFD628;padding:6px 8px;border-radius:6px}
+#phone .pass-completion-heading>button{border:0;background:none;padding:10px 0;font-size:15px;color:#626870}
+#phone .pass-completion-dialog>h3{font-size:24px;line-height:1.4;letter-spacing:-.6px;margin:18px 0 8px;font-weight:800}
+#phone .pass-completion-dialog>p{font-size:13px;line-height:1.7;color:#626870;margin:0 0 20px}
+#phone .pass-completion-event{display:flex;align-items:start;gap:14px;width:100%;padding:14px;border:1px solid #e0e3e7;border-radius:14px;background:#f7f8f9;text-align:left;color:#191919}
+#phone .pass-completion-event>img{width:90px;aspect-ratio:3/4;object-fit:cover;border-radius:9px;flex:none}
+#phone .pass-completion-event>span{min-width:0;display:flex;flex-direction:column;gap:8px}
+#phone .pass-completion-event small{font-size:11px;color:#626870}
+#phone .pass-completion-event strong{font-size:15px;line-height:1.5;font-weight:800;overflow-wrap:anywhere}
+#phone .pass-completion-event>span>span{font-size:11px;line-height:1.6;color:#806500}
+#phone .pass-completion-progress{height:4px;border-radius:4px;background:#eceef0;overflow:hidden;margin-top:22px}
+#phone .pass-completion-progress>span{display:block;height:100%;background:#FFD628;transform-origin:left;animation:pass-completion-countdown 3s linear forwards}
+#phone .pass-completion-dialog>.pass-completion-note{text-align:center;font-size:11px;margin:10px 0 0}
+@keyframes pass-completion-countdown{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){#phone .pass-completion-progress>span{animation:none}}
+
+/* Give the recommendation poster the full card width. */
+#phone .pass-completion-overlay{padding:12px}
+#phone .pass-completion-dialog{max-width:390px;max-height:calc(100% - 24px);padding:18px;overscroll-behavior:contain}
+#phone .pass-completion-dialog>h3{margin:12px 0 6px;font-size:22px}
+#phone .pass-completion-dialog>p{margin-bottom:14px}
+#phone .pass-completion-event{display:flex;flex-direction:column;gap:14px;padding:0;border:0;border-radius:0;background:transparent}
+#phone .pass-completion-event>img{display:block;width:100%;height:auto;aspect-ratio:3 / 4;object-fit:cover;border-radius:12px}
+#phone .pass-completion-event>span{width:100%;gap:6px}
+#phone .pass-completion-event small{font-size:12px}
+#phone .pass-completion-event strong{font-size:17px;line-height:1.5}
+#phone .pass-completion-event>span>span{font-size:12px}
+#phone .pass-completion-progress{margin-top:16px}
+#phone .pass-completion-dialog>.pass-completion-note{margin:9px 0 0}
+
+#phone .pass-area-events{margin:0 0 24px;padding:16px;border:1px solid #e0e3e7;border-radius:16px;background:#fff}
+#phone .pass-area-heading{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px}
+#phone .pass-area-heading>strong{font-size:16px;font-weight:800}
+#phone .pass-area-heading>span{font-size:11px;color:#715b00}
+#phone .pass-area-events>p{margin:8px 0 14px;font-size:12px;line-height:1.6;color:#626870}
+#phone .pass-area-event-list{display:grid;gap:12px}
+#phone .pass-area-event{display:flex;align-items:center;gap:12px;width:100%;padding:0;border:0;background:transparent;color:#191919;text-align:left}
+#phone .pass-area-event>img{width:60px;height:80px;object-fit:cover;border-radius:8px;flex:none}
+#phone .pass-area-event>span{display:flex;flex-direction:column;gap:5px;min-width:0}
+#phone .pass-area-event strong{font-size:14px;font-weight:750;line-height:1.5}
+#phone .pass-area-event small{font-size:11px;color:#626870;line-height:1.5}
+
+#phone .pass-area-heading+.pass-area-event-list{margin-top:16px}
+
+/* Optional steps: equal back/next actions and a full-width skip. */
+#phone .pass-action-dock:has([data-pass-skip]) .pass-dock-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#phone .pass-action-dock:has([data-pass-skip]) .pass-dock-actions>button{width:100%;min-width:0;padding:12px 10px;min-height:48px}
+#phone .pass-action-dock:has([data-pass-skip]) .pass-dock-next{justify-content:center;gap:8px}
+#phone .pass-action-dock:has([data-pass-skip]) .pass-dock-next svg{display:none}
+#phone .pass-action-dock .pass-dock-help{display:block;margin-top:8px;padding:0}
+#phone .pass-action-dock .pass-dock-skip{display:flex;align-items:center;justify-content:center;width:100%;min-height:44px;padding:10px;border:1px solid #e0e3e7;border-radius:11px;background:#fff;color:#626870;font-size:13px;font-weight:700;box-sizing:border-box}
+#phone .pass-action-dock .pass-dock-skip>span{display:none}
+
+#phone .pass-action-dock:has([data-pass-skip]) .pass-dock-actions{gap:8px;margin:0}
+#phone .pass-action-dock:has([data-pass-skip]) .pass-dock-actions>button{height:46px;min-height:46px;margin:0;border-radius:11px;font-size:13px;line-height:1.5}
+#phone .pass-action-dock:has([data-pass-skip]) .pass-dock-back{background:#191919;color:#fff;border:1px solid #191919}
+#phone .pass-action-dock:has([data-pass-skip]) .pass-dock-next{background:#FFD628;color:#191919;border:1px solid #FFD628}
+#phone .pass-action-dock:has([data-pass-skip]) .pass-dock-help{margin:8px 0 0;padding:0}
+#phone .pass-action-dock .pass-dock-skip{height:46px;min-height:46px;margin:0;border:1px solid #e0e3e7;border-radius:11px;background:#fff;color:#191919;font-size:13px;line-height:1.5;font-weight:750}
+
+#phone .pass-action-dock:has([data-review-save]) .pass-dock-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0}
+#phone .pass-action-dock:has([data-review-save]) .pass-dock-actions>button{width:100%;min-width:0;height:46px;min-height:46px;padding:12px 10px;margin:0;border-radius:11px;font-size:13px;line-height:1.5;justify-content:center}
+#phone .pass-action-dock:has([data-review-save]) .pass-dock-back{background:#191919;color:#fff;border:1px solid #191919}
+#phone .pass-action-dock [data-review-save]{background:#FFD628;color:#191919;border:1px solid #FFD628}
+#phone .pass-action-dock [data-review-save]>svg{display:none}
+#phone .pass-action-dock:has([data-review-save]) .pass-login-prompt{width:100%;margin:8px 0 0;padding:0}
+#phone .pass-action-dock:has([data-review-save]) .pass-login-link{display:flex;align-items:center;justify-content:center;width:100%;height:46px;min-height:46px;box-sizing:border-box;margin:0;padding:10px;border:1px solid #e0e3e7;border-radius:11px;background:#fff;color:#191919;font-size:13px;font-weight:750;line-height:1.5}
+#phone .pass-action-dock:has([data-review-save]) .pass-login-link>svg,#phone .pass-action-dock:has([data-review-save]) .pass-login-link>span[aria-hidden]{display:none}
+
+#phone .pass-step-footer.pass-action-dock{gap:8px}
+#phone .pass-action-dock:has([data-pass-skip]) .pass-dock-help,#phone .pass-action-dock:has([data-review-save]) .pass-login-prompt{margin:0;padding:0}
+#phone .pass-action-dock:has([data-review-save]) .pass-login-link{gap:10px;text-decoration:none}
+#phone .pass-action-dock:has([data-review-save]) .pass-login-link>svg{display:block;width:20px;height:20px;flex:none}
+
+/* Safari date controls must shrink inside their two-column grid tracks. */
+#phone .pass-settings .pass-fields{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:10px;align-items:start;width:100%;min-width:0}
+#phone .pass-settings .pass-fields>label{display:block;width:100%;min-width:0;max-width:100%;overflow:hidden}
+#phone .pass-settings .pass-fields input[type="date"]{-webkit-appearance:none;appearance:none;display:block;width:100%;min-width:0;max-width:100%;height:48px;min-height:48px;box-sizing:border-box;padding:10px 7px;font-size:16px;text-align:left;overflow:hidden}
+#phone .pass-settings input[type="date"]::-webkit-date-and-time-value{min-width:0;text-align:left;margin:0}
+#phone .pass-settings input[type="date"]::-webkit-datetime-edit{min-width:0;padding:0}
+#phone .pass-settings input[type="date"]::-webkit-datetime-edit-fields-wrapper{min-width:0;padding:0}

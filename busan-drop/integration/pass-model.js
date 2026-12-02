@@ -1,16 +1,17 @@
 (function(root){
  function status(event,day,item){
+  if(item&&(item.planSelectable===false))return {kind:'off',label:'방문 위치 미확정',blocked:true};
   if(event?.scheduleKind==='booking'&&event.offers?.length){
    const available=event.offers.filter(o=>day>=o.stayStart&&day<=o.stayEnd&&!o.excludedStayDates?.includes(day));
    if(!available.length)return {kind:'off',label:'상품 이용 기간 밖 또는 특가 제외일',blocked:true};
    return {kind:'check',label:available.every(o=>o.category==='로컬')?'객실 특가 제외 · 다이닝 예약 확인':'투숙·이용 사전 예약 확인',blocked:false};
   }
-  if(!event?.start||!event?.end)return {kind:'check',label:'행사 일정 확인 필요',blocked:false};
-  if(day<event.start)return {kind:'off',label:'행사 시작 전',blocked:true};
-  if(day>event.end)return {kind:'off',label:'행사 종료',blocked:true};
+  if(!event?.start||!event?.end)return {kind:'check',label:'이벤트 일정 확인 필요',blocked:false};
+  if(day<event.start)return {kind:'off',label:'이벤트 시작 전',blocked:true};
+  if(day>event.end)return {kind:'off',label:'이벤트 종료',blocked:true};
   if(event.closed?.includes(day))return {kind:'off',label:'선택한 날 휴점',blocked:true};
-  if((item?.eventParticipation||item?.profile?.eventParticipation)==='unconfirmed')return {kind:'check',label:'지점 행사 참여 확인 필요',blocked:false};
-  return {kind:'open',label:'행사 기간 내 방문',blocked:false};
+  if((item?.eventParticipation||item?.profile?.eventParticipation)==='unconfirmed')return {kind:'check',label:'지점 이벤트 참여 확인 필요',blocked:false};
+  return {kind:'open',label:'이벤트 기간 내 방문',blocked:false};
  }
  function build({saved=[],catalog=[],locations=[],events={},day,selection={}}){
   const candidates=saved.map(entry=>{
@@ -22,7 +23,7 @@
    return {entry,campaign,branches,item,event,status:status(event,day,item),selected:!selection.excluded?.includes(campaign.id)};
   }).filter(Boolean);
   const order=selection.order||[];
-  const route=candidates.filter(c=>c.selected&&c.item&&!c.status.blocked).sort((a,b)=>{const ai=order.indexOf(a.campaign.id),bi=order.indexOf(b.campaign.id);return (ai<0?999:ai)-(bi<0?999:bi);});
+  const route=candidates.filter(c=>c.selected&&c.item&&Number.isFinite(c.item.lat)&&Number.isFinite(c.item.lng)&&!c.status.blocked).sort((a,b)=>{const ai=order.indexOf(a.campaign.id),bi=order.indexOf(b.campaign.id);return (ai<0?999:ai)-(bi<0?999:bi);});
   return {candidates,route};
  }
  function firstVisit(event,start,end,item){

@@ -171,3 +171,7 @@
 #phone .pass-map-place-media .nearby-place-icon {
   object-fit: contain;
 }
+
+/* Nearby place artwork also needs the shared surface in detail maps. */
+#phone .bd-event-location-pin:has(.nearby-place-icon){background:#fff;border:1px solid #191919;color:#191919}
+#phone .bd-event-location-pin .nearby-place-icon{display:block;width:28px;height:28px;max-width:none;max-height:none;object-fit:contain}

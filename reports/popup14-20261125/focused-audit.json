@@ -1,0 +1,120 @@
+{
+  "catalog": 65,
+  "details": 65,
+  "venues": 80,
+  "checked": [
+    {
+      "id": "shinsegae-centum-holiday-2026-venue",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ]
+    },
+    {
+      "id": "patiscrew-busan-202611-venue",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ]
+    },
+    {
+      "id": "ugg-wonyoung-busan-202610-venue",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "products",
+        "trust"
+      ]
+    },
+    {
+      "id": "subu-centum-2026-venue",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "products",
+        "trust"
+      ]
+    },
+    {
+      "id": "vintagemuseum-centum-202609-venue",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "trust"
+      ]
+    },
+    {
+      "id": "apricite-centum-202611-venue",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "benefits",
+        "trust"
+      ]
+    },
+    {
+      "id": "iruma-club-devil-busan-202611-venue",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "content",
+        "benefits",
+        "trust"
+      ]
+    },
+    {
+      "id": "anpanman-winter-busan-202612-venue",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "content",
+        "trust"
+      ]
+    },
+    {
+      "id": "paulmuseum-busan-202611-venue",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "products",
+        "trust"
+      ]
+    },
+    {
+      "id": "arina-animatecafe-busan-202611-venue",
+      "sections": [
+        "intro",
+        "visit",
+        "alerts",
+        "location",
+        "admission",
+        "products",
+        "benefits",
+        "trust"
+      ]
+    }
+  ],
+  "missing": {}
+}

@@ -1,0 +1,1927 @@
+{
+  "schema_version": 3,
+  "id": "teenieping-connect-busan-202611",
+  "venue_id": "teenieping-connect-busan-202611-venue",
+  "category": "popup",
+  "secondary_categories": [],
+  "publication_status": "draft",
+  "sections": {
+    "intro": {
+      "name": {
+        "status": "confirmed",
+        "value": {
+          "ko": "쥬얼스타 캐치! 티니핑 팝업스토어"
+        },
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ]
+      },
+      "summary": {
+        "status": "confirmed",
+        "value": {
+          "ko": "쥬얼스타 캐치! 티니핑 굿즈, 포토존, 캐릭터 포토타임과 게임존을 만나는 부산 팝업입니다."
+        },
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ]
+      },
+      "image": {
+        "status": "confirmed",
+        "value": {
+          "url": "https://imgprism.ehyundai.com/evntCrdInf/imgPath/202611/19/18d8fdbb-9507-4a81-98b1-98f6a4a9c54a.jpg",
+          "credit": "커넥트현대 부산 / SAMG",
+          "source_url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+          "license": "공식 홍보 이미지. 별도 재사용 허락은 미확인."
+        },
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ]
+      },
+      "event_type": {
+        "status": "confirmed",
+        "value": "popup",
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ]
+      },
+      "audience": {
+        "status": "unknown",
+        "value": null,
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          },
+          {
+            "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ],
+        "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. "
+      }
+    },
+    "visit": {
+      "period": {
+        "status": "confirmed",
+        "value": {
+          "start": "2026-11-26",
+          "end": "2026-12-13"
+        },
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ]
+      },
+      "venue_summary": {
+        "status": "confirmed",
+        "value": {
+          "ko": "커넥트현대 부산 지하 2층 행사장"
+        },
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ]
+      },
+      "hours_summary": {
+        "status": "unknown",
+        "value": null,
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          },
+          {
+            "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ],
+        "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. "
+      },
+      "admission": {
+        "status": "unknown",
+        "value": null,
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          },
+          {
+            "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ],
+        "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. "
+      },
+      "booking": {
+        "status": "unknown",
+        "value": null,
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          },
+          {
+            "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ],
+        "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. "
+      },
+      "foreign_booking": {
+        "status": "unknown",
+        "value": null,
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          },
+          {
+            "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ],
+        "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. "
+      }
+    },
+    "alerts": {
+      "restrictions": {
+        "status": "confirmed",
+        "value": [
+          {
+            "status": "confirmed",
+            "value": {
+              "message": {
+                "ko": "3만 원 이상 구매 고객이 대상이며, 회차별 선착순 60팀입니다. 시작 10분 전까지 현장에서 대기해 주세요."
+              },
+              "severity": "important",
+              "start": "2026-11-26",
+              "end": "2026-12-13"
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "message": {
+                "ko": "상품은 순차적으로 공개·판매될 예정입니다. 공지에 나온 상품 모두가 방문일에 판매되거나 재고가 있다고 보장되지는 않습니다."
+              },
+              "severity": "important",
+              "start": "2026-11-26",
+              "end": "2026-12-13"
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ]
+      },
+      "requirements": {
+        "status": "confirmed",
+        "value": {
+          "ko": "게임 설치·튜토리얼 포함 1스테이지 클리어 후 현장 스태프에게 직접 인증. 온라인 참여·수령 불가."
+        },
+        "sources": [
+          {
+            "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ]
+      }
+    },
+    "location": {
+      "name": {
+        "status": "confirmed",
+        "value": {
+          "ko": "커넥트현대 부산"
+        },
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ]
+      },
+      "address_ko": {
+        "status": "confirmed",
+        "value": "부산광역시 동구 범일로 125",
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/DP/WC/WC000000_V.do?branchCd=B00124000",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ]
+      },
+      "indoor": {
+        "status": "confirmed",
+        "value": {
+          "ko": "지하 2층 행사장 / 포토타임: 7층 에스컬레이터 옆"
+        },
+        "sources": [
+          {
+            "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ]
+      },
+      "coordinates": {
+        "status": "unknown",
+        "value": null,
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/DP/WC/WC000000_V.do?branchCd=B00124000",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ],
+        "note": "기존 건물 좌표 35.141309, 129.058589를 화면에 보존했습니다. 이번 조사에서 입구 정확도는 새로 확인하지 않았습니다."
+      },
+      "transit": {
+        "status": "confirmed",
+        "value": {
+          "ko": "범일역 7번 출구에서 지하 2층 매장으로 연결됩니다."
+        },
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/DP/WC/WC000000_V.do?branchCd=B00124000",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ]
+      },
+      "accessibility": {
+        "status": "confirmed",
+        "value": {
+          "ko": "시설 공통 안내: 7층 유아 휴게실·9층 유모차 대여. 행사 부스의 휠체어·유모차 접근 가능 여부는 미확인입니다."
+        },
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/DP/IF/IF000002_V.do?branchCd=B00124000",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ]
+      }
+    },
+    "admission": {
+      "opening_hours": {
+        "status": "unknown",
+        "value": null,
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/DP/DP000000_V.do?branchCd=B00124000",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          },
+          {
+            "url": "https://dayforyou.com/getDetail?scheduleSeq=41624",
+            "kind": "secondary",
+            "checked_at": "2026-11-27"
+          }
+        ],
+        "note": "팝업 자체 시간 미기재. 공식 점포 월~목 10:30–20:30·금~일 10:30–21:00와 2차 행사 목록 평일 10:30–20:00·금~일/공휴일 10:30–20:30가 상이합니다."
+      },
+      "exceptions": {
+        "status": "unknown",
+        "value": null,
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          },
+          {
+            "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ],
+        "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. "
+      },
+      "prices": {
+        "status": "unknown",
+        "value": null,
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          },
+          {
+            "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ],
+        "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. "
+      },
+      "booking_period": {
+        "status": "unknown",
+        "value": null,
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          },
+          {
+            "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ],
+        "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. "
+      },
+      "booking_url": {
+        "status": "unknown",
+        "value": null,
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          },
+          {
+            "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ],
+        "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. "
+      },
+      "walk_in": {
+        "status": "unknown",
+        "value": null,
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          },
+          {
+            "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ],
+        "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. "
+      },
+      "alternative_booking": {
+        "status": "unknown",
+        "value": null,
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          },
+          {
+            "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ],
+        "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. "
+      }
+    },
+    "content": {
+      "description": {
+        "status": "confirmed",
+        "value": {
+          "ko": "쥬얼스타 캐치! 티니핑 굿즈, 포토존, 캐릭터 포토타임과 게임존을 만나는 부산 팝업입니다."
+        },
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ]
+      },
+      "sessions": {
+        "status": "confirmed",
+        "value": [
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-11-28-12",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-11-28",
+              "starts_at": "12:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-11-28-13",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-11-28",
+              "starts_at": "13:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-11-28-14",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-11-28",
+              "starts_at": "14:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-11-28-15",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-11-28",
+              "starts_at": "15:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-11-28-16",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-11-28",
+              "starts_at": "16:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-11-28-17",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-11-28",
+              "starts_at": "17:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-11-28-18",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-11-28",
+              "starts_at": "18:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-11-29-12",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-11-29",
+              "starts_at": "12:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-11-29-13",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-11-29",
+              "starts_at": "13:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-11-29-14",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-11-29",
+              "starts_at": "14:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-11-29-15",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-11-29",
+              "starts_at": "15:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-11-29-16",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-11-29",
+              "starts_at": "16:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-11-29-17",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-11-29",
+              "starts_at": "17:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-11-29-18",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-11-29",
+              "starts_at": "18:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-05-12",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-05",
+              "starts_at": "12:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-05-13",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-05",
+              "starts_at": "13:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-05-14",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-05",
+              "starts_at": "14:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-05-15",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-05",
+              "starts_at": "15:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-05-16",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-05",
+              "starts_at": "16:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-05-17",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-05",
+              "starts_at": "17:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-05-18",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-05",
+              "starts_at": "18:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-06-12",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-06",
+              "starts_at": "12:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-06-13",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-06",
+              "starts_at": "13:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-06-14",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-06",
+              "starts_at": "14:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-06-15",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-06",
+              "starts_at": "15:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-06-16",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-06",
+              "starts_at": "16:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-06-17",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-06",
+              "starts_at": "17:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-06-18",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-06",
+              "starts_at": "18:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-12-12",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-12",
+              "starts_at": "12:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-12-13",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-12",
+              "starts_at": "13:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-12-14",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-12",
+              "starts_at": "14:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-12-15",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-12",
+              "starts_at": "15:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-12-16",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-12",
+              "starts_at": "16:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-12-17",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-12",
+              "starts_at": "17:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-12-18",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-12",
+              "starts_at": "18:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-13-12",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-13",
+              "starts_at": "12:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-13-13",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-13",
+              "starts_at": "13:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-13-14",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-13",
+              "starts_at": "14:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-13-15",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-13",
+              "starts_at": "15:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-13-16",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-13",
+              "starts_at": "16:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-13-17",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-13",
+              "starts_at": "17:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "photo-2026-12-13-18",
+              "name": {
+                "ko": "티니핑 포토타임"
+              },
+              "date": "2026-12-13",
+              "starts_at": "18:00",
+              "ends_at": null,
+              "state": "scheduled",
+              "conditions": {
+                "ko": "7층 에스컬레이터 옆. 3만 원 이상 구매 고객, 회차별 선착순 60팀, 시작 10분 전 현장 대기."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ]
+      }
+    },
+    "products": {
+      "items": {
+        "status": "confirmed",
+        "value": [
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "teenieping-product-1",
+              "name": {
+                "ko": "티니핑7 로열핑 피규어"
+              },
+              "image_url": null,
+              "option": {
+                "ko": "하츄핑·체리핑·라임핑·레몬핑"
+              },
+              "price": 18900,
+              "original_price": null,
+              "currency": "KRW",
+              "unit": "공식 표시 상품가",
+              "purchase_limit": null,
+              "stock_status": null,
+              "conditions": {
+                "ko": "상품별 출시 일정 상이, 순차 공개·판매 예정. 현재 재고·구매 제한·반품 조건 미확인."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "teenieping-product-2",
+              "name": {
+                "ko": "티니핑7 쥬얼스타 기차"
+              },
+              "image_url": null,
+              "option": null,
+              "price": 59900,
+              "original_price": null,
+              "currency": "KRW",
+              "unit": "공식 표시 상품가",
+              "purchase_limit": null,
+              "stock_status": null,
+              "conditions": {
+                "ko": "상품별 출시 일정 상이, 순차 공개·판매 예정. 현재 재고·구매 제한·반품 조건 미확인."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "teenieping-product-3",
+              "name": {
+                "ko": "티니핑7 하트샤인 로드"
+              },
+              "image_url": null,
+              "option": null,
+              "price": 37900,
+              "original_price": null,
+              "currency": "KRW",
+              "unit": "공식 표시 상품가",
+              "purchase_limit": null,
+              "stock_status": null,
+              "conditions": {
+                "ko": "상품별 출시 일정 상이, 순차 공개·판매 예정. 현재 재고·구매 제한·반품 조건 미확인."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "teenieping-product-4",
+              "name": {
+                "ko": "티니핑7 쥬얼스타폰"
+              },
+              "image_url": null,
+              "option": null,
+              "price": 99900,
+              "original_price": null,
+              "currency": "KRW",
+              "unit": "공식 표시 상품가",
+              "purchase_limit": null,
+              "stock_status": null,
+              "conditions": {
+                "ko": "상품별 출시 일정 상이, 순차 공개·판매 예정. 현재 재고·구매 제한·반품 조건 미확인."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "teenieping-product-5",
+              "name": {
+                "ko": "티니핑7 쥬얼스타 호텔"
+              },
+              "image_url": null,
+              "option": null,
+              "price": 119900,
+              "original_price": null,
+              "currency": "KRW",
+              "unit": "공식 표시 상품가",
+              "purchase_limit": null,
+              "stock_status": null,
+              "conditions": {
+                "ko": "상품별 출시 일정 상이, 순차 공개·판매 예정. 현재 재고·구매 제한·반품 조건 미확인."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "id": "teenieping-product-6",
+              "name": {
+                "ko": "티니핑7 타포린백"
+              },
+              "image_url": null,
+              "option": null,
+              "price": 4500,
+              "original_price": null,
+              "currency": "KRW",
+              "unit": "공식 표시 상품가",
+              "purchase_limit": null,
+              "stock_status": null,
+              "conditions": {
+                "ko": "상품별 출시 일정 상이, 순차 공개·판매 예정. 현재 재고·구매 제한·반품 조건 미확인."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ]
+      },
+      "offers": {
+        "status": "unknown",
+        "value": null,
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          },
+          {
+            "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ],
+        "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. "
+      }
+    },
+    "benefits": {
+      "offers": {
+        "status": "confirmed",
+        "value": [
+          {
+            "status": "confirmed",
+            "value": {
+              "name": {
+                "ko": "구매 사은품 1"
+              },
+              "min_purchase": 10000,
+              "currency": "KRW",
+              "reward": {
+                "ko": "프린세스 하츄핑의 왕관젤리 2개"
+              },
+              "quantity_limit": 2,
+              "exhaustion_status": null,
+              "stacking": null,
+              "channel": "offline",
+              "period": {
+                "start": "2026-11-26",
+                "end": "2026-12-13"
+              },
+              "conditions": {
+                "ko": "1만 원 이상 구매 / 기간 중 1인 1회, 한정 수량 소진 시 조기 종료. 중복·합산 미확인."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "name": {
+                "ko": "구매 사은품 2"
+              },
+              "min_purchase": 30000,
+              "currency": "KRW",
+              "reward": {
+                "ko": "프린세스 캐치! 티니핑 딸기&소금우유크림맛 팝콘 2개"
+              },
+              "quantity_limit": 2,
+              "exhaustion_status": null,
+              "stacking": null,
+              "channel": "offline",
+              "period": {
+                "start": "2026-11-26",
+                "end": "2026-12-13"
+              },
+              "conditions": {
+                "ko": "3만 원 이상 구매 / 기간 중 1인 1회, 한정 수량 소진 시 조기 종료. 중복·합산 미확인."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "name": {
+                "ko": "SNS 인증 선물"
+              },
+              "min_purchase": null,
+              "currency": null,
+              "reward": {
+                "ko": "쥬얼스타 캐치! 티니핑 기프트"
+              },
+              "quantity_limit": null,
+              "exhaustion_status": null,
+              "stacking": null,
+              "channel": "offline",
+              "period": {
+                "start": "2026-11-26",
+                "end": "2026-12-13"
+              },
+              "conditions": {
+                "ko": "티니핑 포토존 촬영 후 SNS 인증 / 기간 중 1인 1회, 한정 수량 소진 시 조기 종료. 중복·합산 미확인."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          },
+          {
+            "status": "confirmed",
+            "value": {
+              "name": {
+                "ko": "게임 참여 혜택"
+              },
+              "min_purchase": null,
+              "currency": null,
+              "reward": {
+                "ko": "티니핑 매직 매치 VIP 패스권"
+              },
+              "quantity_limit": null,
+              "exhaustion_status": null,
+              "stacking": null,
+              "channel": "offline",
+              "period": {
+                "start": "2026-11-26",
+                "end": "2026-12-13"
+              },
+              "conditions": {
+                "ko": "매직 매치 게임존 현장 인증 완료 / 온라인 참여 및 수령 불가."
+              }
+            },
+            "sources": [
+              {
+                "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+                "kind": "official",
+                "checked_at": "2026-11-27"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ]
+      }
+    },
+    "international": {
+      "eligibility": {
+        "status": "unknown",
+        "value": null,
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          },
+          {
+            "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ],
+        "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. 시설 일반 서비스나 게임 다운로드 가능 여부를 행사 결제·외국인 참여 가능으로 확장하지 않았습니다."
+      },
+      "payments": {
+        "status": "unknown",
+        "value": null,
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          },
+          {
+            "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ],
+        "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. 시설 일반 서비스나 게임 다운로드 가능 여부를 행사 결제·외국인 참여 가능으로 확장하지 않았습니다."
+      },
+      "tax_refund": {
+        "status": "unknown",
+        "value": null,
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          },
+          {
+            "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ],
+        "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. 시설 일반 서비스나 게임 다운로드 가능 여부를 행사 결제·외국인 참여 가능으로 확장하지 않았습니다."
+      },
+      "passport": {
+        "status": "unknown",
+        "value": null,
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          },
+          {
+            "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ],
+        "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. 시설 일반 서비스나 게임 다운로드 가능 여부를 행사 결제·외국인 참여 가능으로 확장하지 않았습니다."
+      }
+    },
+    "trust": {
+      "notices": {
+        "status": "confirmed",
+        "value": {
+          "ko": "상품별 출시 일정 상이. 사은품 중복·합산, 구매 제한, 교환·반품, 현재 재고 미확인."
+        },
+        "sources": [
+          {
+            "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ]
+      },
+      "contact": {
+        "status": "confirmed",
+        "value": "현대백화점 대표전화 1588-3650 / 공식 SNS @connect_hyundai_busan / 공동 게시 @the.teenieping. 행사 직통번호 미확인.",
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/DP/DP000000_V.do?branchCd=B00124000",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ]
+      },
+      "official_url": {
+        "status": "confirmed",
+        "value": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+        "sources": [
+          {
+            "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ]
+      },
+      "limitations": {
+        "status": "confirmed",
+        "value": {
+          "ko": "부산 행사 기간·장소·프로그램·상품 6개 가격·혜택 확인. 일반 입장료·예약, 팝업 자체 운영시간, 해외 이용 조건은 보완 중. 5개 언어 번역 검수·운영 DB 저장·배포 미수행."
+        },
+        "sources": [
+          {
+            "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+            "kind": "official",
+            "checked_at": "2026-11-27"
+          }
+        ]
+      }
+    }
+  },
+  "category_details": {
+    "entry_queue": {
+      "status": "confirmed",
+      "value": {
+        "ko": "3만 원 이상 구매 고객 포토타임: 회차별 선착순 60팀, 시작 10분 전 현장 대기. 일반 입장 대기·예약·재입장은 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+          "kind": "official",
+          "checked_at": "2026-11-27"
+        }
+      ]
+    },
+    "limited_goods": {
+      "status": "confirmed",
+      "value": {
+        "ko": "상품별 출시 일정 상이·순차 공개 및 판매 예정. 구매 제한·현재 재고 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+          "kind": "official",
+          "checked_at": "2026-11-27"
+        }
+      ]
+    },
+    "special_program": {
+      "status": "confirmed",
+      "value": {
+        "ko": "포토타임은 주말·공휴일 12:00~18:00 매시 정각, 7층. 게임 현장 인증 시 VIP 패스권. 부산 싱어롱 별도 일정은 미확인."
+      },
+      "sources": [
+        {
+          "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+          "kind": "official",
+          "checked_at": "2026-11-27"
+        }
+      ]
+    }
+  }
+}

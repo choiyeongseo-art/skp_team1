@@ -46,13 +46,13 @@
 #phone .saved-event-title h3{margin:0;font-size:16px;line-height:22px}
 #phone .saved-event-card>.event-save-button{top:calc(var(--saved-art-height) + 35px);bottom:auto;right:12px;width:40px;height:40px}
 /* Plan title and rename control share a real row instead of fixed offsets. */
-#phone .my-page .my-plan-card-main{display:block;width:100%;min-width:0;margin:0;padding:18px;box-sizing:border-box}
-#phone .my-page .my-plan-name-row{display:grid;grid-template-columns:40px minmax(0,1fr);gap:4px;align-items:center;width:100%;min-width:0;margin:0 0 8px}
-#phone .my-page .my-plan-name-row>.my-plan-rename-icon{position:static;width:40px;height:44px;align-self:center}
-#phone .my-page .my-plan-title-button{display:block;min-width:0;padding:0;background:transparent;color:#191919;text-align:left}
-#phone .my-page .my-plan-title-button>strong{display:block;margin:0;font-size:21px;line-height:1.4;letter-spacing:-.04em;word-break:keep-all;overflow-wrap:anywhere}
-#phone .my-page .my-plan-card-main>.my-plan-open{display:block;width:100%;min-width:0;padding:0;margin:0;text-align:left}
-#phone .my-page .my-plan-card-main>.my-plan-open>b{margin-bottom:0}
+#phone :is(.my-page,.saved-page) .my-plan-card-main{display:block;width:100%;min-width:0;margin:0;padding:18px;box-sizing:border-box}
+#phone :is(.my-page,.saved-page) .my-plan-name-row{display:grid;grid-template-columns:40px minmax(0,1fr);gap:4px;align-items:center;width:100%;min-width:0;margin:0 0 8px}
+#phone :is(.my-page,.saved-page) .my-plan-name-row>.my-plan-rename-icon{position:static;width:40px;height:44px;align-self:center}
+#phone :is(.my-page,.saved-page) .my-plan-title-button{display:block;min-width:0;padding:0;background:transparent;color:#191919;text-align:left}
+#phone :is(.my-page,.saved-page) .my-plan-title-button>strong{display:block;margin:0;font-size:21px;line-height:1.4;letter-spacing:-.04em;word-break:keep-all;overflow-wrap:anywhere}
+#phone :is(.my-page,.saved-page) .my-plan-card-main>.my-plan-open{display:block;width:100%;min-width:0;padding:0;margin:0;text-align:left}
+#phone :is(.my-page,.saved-page) .my-plan-card-main>.my-plan-open>b{margin-bottom:0}
 @media(max-width:350px){#phone{--page-inset:20px}#phone .category-glass-icon{width:46px;height:46px}#phone .supplied-editorial .supplied-banner-copy{left:16px;right:16px}#phone .supplied-banner-actions{right:16px}}
 
 /* Separate the detail action from the visit-status message. */
@@ -70,3 +70,190 @@
 #phone .venue-visit-list>.venue-stop-card>.venue-stop-copy{grid-column:2;grid-row:1}
 #phone .venue-visit-list>.is-journey-stop .venue-stop-info{grid-column:2;grid-row:1}
 #phone .my-plan-detail .is-journey-stop .venue-place-actions{grid-row:2}
+
+#phone [data-analytics-consent-panel] {
+  position: absolute;
+  z-index: 95;
+  inset-inline: 12px;
+  bottom: calc(76px + env(safe-area-inset-bottom, 0px));
+  max-height: calc(100% - 96px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+  overflow: auto;
+  padding: 18px;
+  background: #fff;
+  color: #191919;
+  border: 1.5px solid #191919;
+  border-radius: 18px;
+  box-shadow: 4px 5px 0 #191919, 0 12px 32px #0002;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.analytics-consent-title {
+  display: block;
+  padding: 0 38px 10px 12px;
+  border-left: 5px solid #FFD628;
+  border-bottom: 2px solid #191919;
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 1.25;
+}
+.analytics-consent-intro { margin: 10px 0 12px; color: #555b63; font-size: 12px; }
+.analytics-consent-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 66px;
+  margin-bottom: 8px;
+  padding: 10px 12px;
+  border: 1px solid #dcdfe2;
+  border-radius: 10px;
+  background: #fff;
+  cursor: pointer;
+}
+.analytics-consent-option:has(input:checked) { border-color: #191919; background: #fff; }
+.analytics-consent-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: #191919;
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+}
+.analytics-consent-close:focus-visible { outline: 2px solid #191919; outline-offset: 2px; }
+.analytics-consent-option strong { font-size: 14px; font-weight: 800; }
+.analytics-consent-option small { display: block; margin-top: 3px; color: #555b63; font-size: 11px; }
+.analytics-consent-option input { width: 22px; height: 22px; flex: none; margin: 0; accent-color: #FFD628; cursor: pointer; }
+.analytics-consent-links { display: flex; flex-wrap: wrap; gap: 6px 12px; margin: 10px 0 12px; font-size: 11px; }
+.analytics-consent-links a,
+.analytics-consent-links button { text-decoration: underline; text-underline-offset: 3px; }
+.analytics-consent-links button {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.analytics-consent-actions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.analytics-consent-actions button {
+  min-height: 46px;
+  padding: 7px 4px;
+  border: 1px solid #191919;
+  border-radius: 9px;
+  background: #fff;
+  color: #191919;
+  font-size: 12px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.analytics-consent-actions button[value="allow"] { background: #191919; color: #fff; }
+.analytics-consent-actions button[value="save"] { background: #FFD628; color: #191919; }
+.analytics-consent-actions button:focus-visible,
+.analytics-consent-links button:focus-visible,
+.analytics-consent-links a:focus-visible,
+.analytics-consent-option input:focus-visible { outline: 3px solid #191919; outline-offset: 3px; }
+#phone .bd-legal-sheet {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 0;
+  overflow: hidden;
+}
+#phone .bd-legal-toolbar {
+  flex: 0 0 auto;
+  padding: calc(var(--status-height, 0px) + 12px) 20px 12px;
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+}
+#phone .bd-legal-content {
+  flex: 1 1 0;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 16px 20px max(32px, env(safe-area-inset-bottom));
+}
+#phone .service-guide-overlay .sheet {
+  max-height: calc(100% - 16px);
+  overflow: auto;
+}
+#phone .bd-legal-sheet .bd-legal-back,
+#phone .service-guide-overlay .service-guide-close,
+#phone .profile-edit-sheet .profile-edit-close,
+#phone.profile #modal [data-action="close"] {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  min-width: 80px;
+  min-height: 48px;
+  padding: 8px 14px;
+  border: 1px solid #191919;
+  border-radius: 10px;
+  background: #FFD628;
+  color: #191919;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0 0 16px;
+}
+#phone .bd-legal-toolbar .bd-legal-back { margin: 0; }
+#phone .language-screen > [data-action="back"] {
+  min-width: 48px;
+  min-height: 48px;
+  background: #FFD628;
+  color: #191919;
+  border: 1px solid #191919;
+  border-radius: 10px;
+}
+
+/* Keep one-finger page scrolling without the Mapbox touch hint. */
+#phone .mapboxgl-touch-pan-blocker { display: none; }
+
+#phone .profile-edit-overlay { padding: calc(var(--status-height, 0px) + 16px) 16px max(16px, env(safe-area-inset-bottom)); }
+#phone .profile-edit-sheet { max-height: 100%; overflow: auto; background: #fff; color: #191919; }
+#phone .profile-edit-close { min-height: 48px; width: auto; padding: 8px 16px; margin-bottom: 16px; }
+#phone .profile-edit-sheet label { display: block; margin-bottom: 8px; font-weight: 700; }
+#phone .profile-edit-sheet input { width: 100%; box-sizing: border-box; min-height: 48px; font-size: 16px; padding: 10px 12px; border: 1px solid #bfc3c8; border-radius: 8px; }
+#phone .profile-edit-sheet p { font-size: 13px; }
+#phone .my-library-heading h3 { min-width: 0; overflow-wrap: anywhere; }
+#phone .my-library-heading > button { flex-shrink: 0; }
+
+#phone.home .home-discovery{padding-bottom:15px}
+
+#phone.home #viewport{padding-bottom:0}
+
+#phone .language-screen>[data-action="back"]{align-self:flex-start;width:fit-content;min-width:0;min-height:44px;padding:10px 0;margin:0;background:transparent;border:0;border-radius:0;color:#191919;font-size:15px;text-align:left}
+#phone .language-screen .language-options{margin-bottom:16px}
+#phone .language-screen .language-enter{margin-top:0}
+
+#phone .bd-legal-sheet .bd-legal-back,#phone .service-guide-overlay .service-guide-close{width:fit-content;min-width:0;min-height:44px;padding:10px 0;border:0;border-radius:0;background:transparent;box-shadow:none;font-size:15px;color:#191919;text-align:left;justify-content:flex-start}
+
+/* Brand-aligned statistics preferences sheet. */
+#phone [data-analytics-consent-panel]{inset-inline:12px;padding:20px;border:1px solid #e0e3e7;border-radius:20px;box-shadow:0 12px 40px #00000020}
+#phone .analytics-consent-title{padding:0 44px 0 0;border:0;font-size:22px;line-height:1.4;letter-spacing:-.6px;font-weight:800}
+#phone .analytics-consent-intro{margin:10px 0 20px;font-size:12px;line-height:1.7;color:#626870}
+#phone .analytics-consent-option{padding:14px 12px;min-height:74px;border:1px solid #e0e3e7;border-radius:12px;background:#f7f8f9;gap:12px}
+#phone .analytics-consent-option:has(input:checked){border-color:#FFD628;background:#fff9d9}
+#phone .analytics-consent-option strong{font-size:14px;font-weight:750;line-height:1.5}
+#phone .analytics-consent-option small{line-height:1.6;color:#626870}
+#phone .analytics-consent-option input{width:21px;height:21px}
+#phone .analytics-consent-links{margin:16px 0 20px;color:#626870;font-size:11px;line-height:1.6}
+#phone .analytics-consent-actions{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#phone .analytics-consent-actions button{min-height:46px;border:1px solid #e0e3e7;border-radius:11px;font-size:13px;font-weight:750}
+#phone .analytics-consent-actions button[value="save"]{border-color:#FFD628;background:#FFD628;color:#191919}
+#phone .analytics-consent-actions button[value="allow"]{grid-column:1/-1;border-color:#191919;background:#191919;color:#fff}
+
+#phone .analytics-consent-actions button[value="allow"]{grid-column:auto}
+#phone .analytics-consent-actions button[value="deny"]{grid-column:1/-1;background:#fff;color:#191919}
+
+#phone.profile #modal .service-guide-overlay .service-guide-close{background:transparent;border:0;border-radius:0;box-shadow:none;padding:10px 0;min-width:0;width:fit-content;color:#191919;font-size:15px}

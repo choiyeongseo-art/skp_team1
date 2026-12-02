@@ -1,0 +1,1 @@
+(()=>{if(document.querySelector('.local-admin-launcher'))return;const link=document.createElement('a');link.href='/local-admin';link.className='local-admin-launcher';link.textContent='DB 어드민 ↗';link.setAttribute('aria-label','로컬 DB 어드민 페이지 열기');document.body.append(link);})();

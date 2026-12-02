@@ -1,0 +1,342 @@
+{
+  "session": "9a913ea2-7e9f-4900-914e-afee873cc474",
+  "draftId": "e329eda9-e011-4810-b5d0-e11992595cb0",
+  "planId": "drop-d51f8fbd-21dd-479f-8fb6-4aa09efc0dec",
+  "inactiveDraft": "9d58a7d3-584d-416a-b279-8624f3b3232d",
+  "accountResult": {
+    "cloudRowReceived": true,
+    "syncEvents": 1,
+    "viewsTabsReloadExtraSyncs": 0,
+    "savedEventDetailReceived": true,
+    "eventLikeAdded": 1,
+    "eventLikeRemoved": 1,
+    "cancelDialogExtraRemovals": 0,
+    "memberGuest": {
+      "guestAfterLogout": true,
+      "guestAfterReload": true,
+      "memberAfterRelogin": true,
+      "cloudCopies": 1
+    },
+    "testAccountCleanupStatus": 200
+  },
+  "status": {
+    "completed": 1,
+    "inactive": 1
+  },
+  "events": [
+    {
+      "event_name": "directions_clicked",
+      "draft_id": null,
+      "plan_id": null,
+      "event_id": null,
+      "store_id": null,
+      "screen": "saved",
+      "properties": {
+        "source": "plan"
+      }
+    },
+    {
+      "event_name": "event_detail_viewed",
+      "draft_id": null,
+      "plan_id": null,
+      "event_id": "caplab-samjung-202611",
+      "store_id": "caplab-samjung-202611-venue",
+      "screen": "saved",
+      "properties": {}
+    },
+    {
+      "event_name": "plan_creation_started",
+      "draft_id": "e329eda9-e011-4810-b5d0-e11992595cb0",
+      "plan_id": null,
+      "event_id": null,
+      "store_id": null,
+      "screen": "saved",
+      "properties": {
+        "step": 1,
+        "editing_existing": false
+      }
+    },
+    {
+      "event_name": "plan_creation_started",
+      "draft_id": "f02a452c-5549-4938-b9fd-22f70526f203",
+      "plan_id": null,
+      "event_id": null,
+      "store_id": null,
+      "screen": "dropplan",
+      "properties": {
+        "step": 1,
+        "editing_existing": true
+      }
+    },
+    {
+      "event_name": "plan_draft_updated",
+      "draft_id": "e329eda9-e011-4810-b5d0-e11992595cb0",
+      "plan_id": null,
+      "event_id": null,
+      "store_id": null,
+      "screen": "dropplan",
+      "properties": {
+        "step": 1,
+        "food_count": 0,
+        "event_count": 0,
+        "sight_count": 0,
+        "editing_existing": false
+      }
+    },
+    {
+      "event_name": "plan_draft_updated",
+      "draft_id": "e329eda9-e011-4810-b5d0-e11992595cb0",
+      "plan_id": null,
+      "event_id": null,
+      "store_id": null,
+      "screen": "saved",
+      "properties": {
+        "step": 5,
+        "food_count": 0,
+        "event_count": 1,
+        "sight_count": 0,
+        "editing_existing": true
+      }
+    },
+    {
+      "event_name": "plan_opened",
+      "draft_id": null,
+      "plan_id": "drop-d51f8fbd-21dd-479f-8fb6-4aa09efc0dec",
+      "event_id": null,
+      "store_id": null,
+      "screen": "saved",
+      "properties": {}
+    },
+    {
+      "event_name": "plan_saved",
+      "draft_id": "e329eda9-e011-4810-b5d0-e11992595cb0",
+      "plan_id": "drop-d51f8fbd-21dd-479f-8fb6-4aa09efc0dec",
+      "event_id": null,
+      "store_id": null,
+      "screen": "dropplan",
+      "properties": {
+        "step": 5,
+        "food_count": 0,
+        "save_scope": "browser",
+        "event_count": 1,
+        "sight_count": 0,
+        "editing_existing": false
+      }
+    },
+    {
+      "event_name": "plan_saved",
+      "draft_id": "f02a452c-5549-4938-b9fd-22f70526f203",
+      "plan_id": "drop-d51f8fbd-21dd-479f-8fb6-4aa09efc0dec",
+      "event_id": null,
+      "store_id": null,
+      "screen": "dropplan",
+      "properties": {
+        "step": 5,
+        "food_count": 0,
+        "save_scope": "browser",
+        "event_count": 1,
+        "sight_count": 0,
+        "editing_existing": true
+      }
+    },
+    {
+      "event_name": "plan_step_completed",
+      "draft_id": "e329eda9-e011-4810-b5d0-e11992595cb0",
+      "plan_id": null,
+      "event_id": null,
+      "store_id": null,
+      "screen": "dropplan",
+      "properties": {
+        "step": 1,
+        "skipped": false,
+        "venue_index": 0
+      }
+    },
+    {
+      "event_name": "plan_step_completed",
+      "draft_id": "e329eda9-e011-4810-b5d0-e11992595cb0",
+      "plan_id": null,
+      "event_id": null,
+      "store_id": null,
+      "screen": "dropplan",
+      "properties": {
+        "step": 3,
+        "skipped": true,
+        "venue_index": 0
+      }
+    },
+    {
+      "event_name": "plan_step_completed",
+      "draft_id": "e329eda9-e011-4810-b5d0-e11992595cb0",
+      "plan_id": null,
+      "event_id": null,
+      "store_id": null,
+      "screen": "dropplan",
+      "properties": {
+        "step": 4,
+        "skipped": true,
+        "venue_index": 0
+      }
+    },
+    {
+      "event_name": "plan_step_completed",
+      "draft_id": "f02a452c-5549-4938-b9fd-22f70526f203",
+      "plan_id": null,
+      "event_id": null,
+      "store_id": null,
+      "screen": "dropplan",
+      "properties": {
+        "step": 1,
+        "skipped": false,
+        "venue_index": 0
+      }
+    },
+    {
+      "event_name": "plan_step_completed",
+      "draft_id": "f02a452c-5549-4938-b9fd-22f70526f203",
+      "plan_id": null,
+      "event_id": null,
+      "store_id": null,
+      "screen": "dropplan",
+      "properties": {
+        "step": 3,
+        "skipped": true,
+        "venue_index": 0
+      }
+    },
+    {
+      "event_name": "plan_step_completed",
+      "draft_id": "f02a452c-5549-4938-b9fd-22f70526f203",
+      "plan_id": null,
+      "event_id": null,
+      "store_id": null,
+      "screen": "dropplan",
+      "properties": {
+        "step": 4,
+        "skipped": true,
+        "venue_index": 0
+      }
+    },
+    {
+      "event_name": "screen_view",
+      "draft_id": null,
+      "plan_id": null,
+      "event_id": null,
+      "store_id": null,
+      "screen": "saved",
+      "properties": {}
+    },
+    {
+      "event_name": "screen_view",
+      "draft_id": null,
+      "plan_id": null,
+      "event_id": null,
+      "store_id": null,
+      "screen": "dropplan",
+      "properties": {}
+    },
+    {
+      "event_name": "screen_view",
+      "draft_id": null,
+      "plan_id": null,
+      "event_id": null,
+      "store_id": null,
+      "screen": "saved",
+      "properties": {}
+    },
+    {
+      "event_name": "screen_view",
+      "draft_id": null,
+      "plan_id": null,
+      "event_id": null,
+      "store_id": null,
+      "screen": "dropplan",
+      "properties": {}
+    },
+    {
+      "event_name": "screen_view",
+      "draft_id": null,
+      "plan_id": null,
+      "event_id": null,
+      "store_id": null,
+      "screen": "saved",
+      "properties": {}
+    },
+    {
+      "event_name": "stop_marked_visited",
+      "draft_id": null,
+      "plan_id": "drop-d51f8fbd-21dd-479f-8fb6-4aa09efc0dec",
+      "event_id": null,
+      "store_id": null,
+      "screen": "saved",
+      "properties": {
+        "save_scope": "browser"
+      }
+    },
+    {
+      "event_name": "stop_visit_unmarked",
+      "draft_id": null,
+      "plan_id": "drop-d51f8fbd-21dd-479f-8fb6-4aa09efc0dec",
+      "event_id": null,
+      "store_id": null,
+      "screen": "saved",
+      "properties": {
+        "save_scope": "browser"
+      }
+    }
+  ],
+  "rpc": [
+    {
+      "status": 200,
+      "body": "{\"accepted\": 1}"
+    },
+    {
+      "status": 200,
+      "body": "{\"accepted\": 13}"
+    },
+    {
+      "status": 200,
+      "body": "{\"accepted\": 8}"
+    },
+    {
+      "status": 200,
+      "body": "{\"accepted\": 1}"
+    },
+    {
+      "status": 200,
+      "body": "{\"accepted\": 2}"
+    },
+    {
+      "status": 200,
+      "body": "{\"accepted\": 1}"
+    },
+    {
+      "status": 200,
+      "body": "{\"accepted\": 2}"
+    },
+    {
+      "status": 200,
+      "body": "{\"accepted\": 2}"
+    },
+    {
+      "status": 200,
+      "body": "{\"accepted\": 3}"
+    },
+    {
+      "status": 200,
+      "body": "{\"accepted\": 1}"
+    },
+    {
+      "status": 200,
+      "body": "{\"accepted\": 1}"
+    }
+  ],
+  "checks": [
+    "new draft received",
+    "saved draft linked",
+    "Saved navigation click received",
+    "visit and unvisit received",
+    "detail received",
+    "existing edit excluded"
+  ]
+}

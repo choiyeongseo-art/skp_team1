@@ -12,7 +12,7 @@ test('unknown cannot silently become free or available',()=>{
  const d=draft();d.sections.visit.admission.value='free';assert.ok(validate(d).errors.some(e=>e.includes('value는 null')));
 });
 test('secondary evidence cannot be labelled confirmed',()=>{
- const d=draft();d.sections.intro.name=fact({ko:'행사'},'secondary');assert.ok(validate(d).errors.some(e=>e.includes('공식/현장')));
+ const d=draft();d.sections.intro.name=fact({ko:'이벤트'},'secondary');assert.ok(validate(d).errors.some(e=>e.includes('공식/현장')));
  d.sections.intro.name.status='reported';assert.deepEqual(validate(d).errors,[]);
 });
 test('source dates, calendar ranges and prices are validated',()=>{
@@ -30,7 +30,7 @@ test('price unit, currency and original price protect product input',()=>{
  row.original_price=null;row.currency='KRW';row.unit='1개';assert.deepEqual(validate(d).errors,[]);
 });
 test('closed overnight is explicit and slot dates preserve validation',()=>{
- const d=draft();const row={weekday:6,opens_at:'22:00',closes_at:'01:00',closes_next_day:false,last_admission_at:null,registration_deadline_at:null,basis:'행사장'};
+ const d=draft();const row={weekday:6,opens_at:'22:00',closes_at:'01:00',closes_next_day:false,last_admission_at:null,registration_deadline_at:null,basis:'이벤트장'};
  d.sections.admission.opening_hours=fact([fact(row)]);assert.ok(validate(d).errors.some(e=>e.includes('익일')));row.closes_next_day=true;assert.deepEqual(validate(d).errors,[]);
 });
 test('intake never publishes and rejects unsupported categories, fields and absent facts',()=>{
@@ -41,7 +41,7 @@ test('secondary food profile must be filled explicitly; no automatic dietary cla
 });
 test('ready requires identity and official reference but permits explicitly unknown schedules',()=>{
  const d=draft();assert.ok(validate(d,{ready:true}).errors.length);
- for(const[s,k,v]of [['intro','name',{ko:'행사'}],['intro','summary',{ko:'소개'}],['location','name',{ko:'지점'}],['location','address_ko','부산 해운대구'],['trust','official_url','https://example.com/event']])d.sections[s][k]=fact(v);
+ for(const[s,k,v]of [['intro','name',{ko:'이벤트'}],['intro','summary',{ko:'소개'}],['location','name',{ko:'지점'}],['location','address_ko','부산 해운대구'],['trust','official_url','https://example.com/event']])d.sections[s][k]=fact(v);
  assert.deepEqual(validate(d,{ready:true}).errors,[]);assert.ok(validate(d,{ready:true}).warnings.some(w=>w.includes('일정 미확정')));
 });
 test('normalization follows the canonical ten section order',()=>{
@@ -63,7 +63,7 @@ test('CLI writes an ordered review bundle and refuses overwrite or unready input
   assert.ok(fs.existsSync(path.join(temp,'research.research.md')));
   assert.equal(run(['ingest',input,out]).status,1);assert.equal(fs.existsSync(out),false);
   const d=JSON.parse(fs.readFileSync(input));
-  for(const[s,k,v]of [['intro','name',{ko:'검증용 행사'}],['intro','summary',{ko:'테스트 예시'}],['location','name',{ko:'테스트 지점'}],['location','address_ko','부산'],['trust','official_url','https://example.com/event']])d.sections[s][k]=fact(v);
+  for(const[s,k,v]of [['intro','name',{ko:'검증용 이벤트'}],['intro','summary',{ko:'테스트 예시'}],['location','name',{ko:'테스트 지점'}],['location','address_ko','부산'],['trust','official_url','https://example.com/event']])d.sections[s][k]=fact(v);
   fs.writeFileSync(input,JSON.stringify(d));assert.equal(run(['ingest',input,out]).status,0);
   assert.deepEqual(fs.readdirSync(out).sort(),['draft.json','preview.md','validation.json']);
   assert.equal(run(['ingest',input,out]).status,1);

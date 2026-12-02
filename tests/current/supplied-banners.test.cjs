@@ -69,7 +69,7 @@ test('banner autoplay advances at three seconds and manual selection restarts th
 test('banner details show dates and venue; home category opens matching stores',()=>{
  const a=app();a.run("nav('home')");const html=a.run('campaignBanner()');
  assert.match(html,/<h2>눈 마주치면 데려오게 될걸\?<\/h2><div class="supplied-banner-meta"><span class="supplied-banner-period">2026.11.05 – 2026.11.15<\/span><span class="supplied-banner-place">신세계백화점 센텀시티/);
- assert.doesNotMatch(html,/행사 일정 안내 전|uniqlo.jpg|zara.jpg|tiffany.jpg/);assert.match(html,/부산 올리브영 전 매장/);
+ assert.doesNotMatch(html,/이벤트 일정 안내 전|uniqlo.jpg|zara.jpg|tiffany.jpg/);assert.match(html,/부산 올리브영 전 매장/);
  a.run("state.mapRegion='서면'");
  for(const fn of a.events.click)fn({target:{closest:selector=>selector==='[data-home-category]'?{dataset:{homeCategory:'팝업'}}:null}});
  assert.equal(a.run('state.homeCategory'),'전체');assert.equal(a.run('state.screen'),'stores');assert.equal(a.run('state.storeCategory'),'팝업');

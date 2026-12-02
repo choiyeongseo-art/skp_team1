@@ -1,0 +1,1204 @@
+{
+  "scope": "local stored research and current static display data; no live external factual recertification",
+  "totals": {
+    "events": 10,
+    "commonFields": 390,
+    "statuses": {
+      "confirmed": 242,
+      "unknown": 137,
+      "not_applicable": 5,
+      "reported": 6
+    },
+    "unknownNoSources": 119,
+    "imageDriftEvents": [
+      {
+        "brand": "해운대 북극곰축제",
+        "canonicalNullImage": 1,
+        "displayImage": 1
+      },
+      {
+        "brand": "크리스마스 빌리지 부산",
+        "canonicalNullImage": 9,
+        "displayImage": 9
+      },
+      {
+        "brand": "써니양모",
+        "canonicalNullImage": 6,
+        "displayImage": 6
+      },
+      {
+        "brand": "캐치! 티니핑",
+        "canonicalNullImage": 6,
+        "displayImage": 6
+      }
+    ],
+    "allSecondaryEmpty": true,
+    "languageFieldMissing": 10
+  },
+  "events": [
+    {
+      "brand": "리락쿠마·스미코구라시",
+      "dir": "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261127_리락쿠마_스미코구라시_재조사",
+      "commonFields": 39,
+      "status": {
+        "confirmed": 29,
+        "unknown": 9,
+        "not_applicable": 1
+      },
+      "unknownNoSources": 9,
+      "largestRepeatedUnknownNote": 9,
+      "secondaryCategories": [],
+      "extensionFields": [
+        "entry_queue",
+        "limited_goods",
+        "special_program"
+      ],
+      "productRows": 9,
+      "productMissingImageUrl": 0,
+      "productMissingId": 0,
+      "productMissingPrice": 4,
+      "productMissingPurchaseLimit": 4,
+      "uiProducts": 9,
+      "uiProductsWithImage": 9,
+      "structuredLanguageSupport": false,
+      "unknownFields": [
+        {
+          "path": "intro.audience",
+          "note": "관련 공식 행사/상품/입장/시설 경로를 확인했으나 이 값을 직접 확인하지 못함. 세부 조회 경로는 MD 필드별 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "visit.admission",
+          "note": "관련 공식 행사/상품/입장/시설 경로를 확인했으나 이 값을 직접 확인하지 못함. 세부 조회 경로는 MD 필드별 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "visit.foreign_booking",
+          "note": "관련 공식 행사/상품/입장/시설 경로를 확인했으나 이 값을 직접 확인하지 못함. 세부 조회 경로는 MD 필드별 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "admission.prices",
+          "note": "관련 공식 행사/상품/입장/시설 경로를 확인했으나 이 값을 직접 확인하지 못함. 세부 조회 경로는 MD 필드별 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "admission.booking_url",
+          "note": "관련 공식 행사/상품/입장/시설 경로를 확인했으나 이 값을 직접 확인하지 못함. 세부 조회 경로는 MD 필드별 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "admission.alternative_booking",
+          "note": "관련 공식 행사/상품/입장/시설 경로를 확인했으나 이 값을 직접 확인하지 못함. 세부 조회 경로는 MD 필드별 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "international.eligibility",
+          "note": "관련 공식 행사/상품/입장/시설 경로를 확인했으나 이 값을 직접 확인하지 못함. 세부 조회 경로는 MD 필드별 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "international.payments",
+          "note": "관련 공식 행사/상품/입장/시설 경로를 확인했으나 이 값을 직접 확인하지 못함. 세부 조회 경로는 MD 필드별 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "international.passport",
+          "note": "관련 공식 행사/상품/입장/시설 경로를 확인했으나 이 값을 직접 확인하지 못함. 세부 조회 경로는 MD 필드별 대장 참조.",
+          "sources": []
+        }
+      ],
+      "researchFile": "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261127_리락쿠마_스미코구라시_재조사/research.json"
+    },
+    {
+      "brand": "해리포터 마호도코로",
+      "dir": "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261127_해리포터_마호도코로_재조사",
+      "commonFields": 39,
+      "status": {
+        "confirmed": 28,
+        "unknown": 10,
+        "not_applicable": 1
+      },
+      "unknownNoSources": 10,
+      "largestRepeatedUnknownNote": 9,
+      "secondaryCategories": [],
+      "extensionFields": [
+        "entry_queue",
+        "limited_goods",
+        "special_program"
+      ],
+      "productRows": 19,
+      "productMissingImageUrl": 0,
+      "productMissingId": 0,
+      "productMissingPrice": 19,
+      "productMissingPurchaseLimit": 19,
+      "uiProducts": 19,
+      "uiProductsWithImage": 19,
+      "structuredLanguageSupport": false,
+      "unknownFields": [
+        {
+          "path": "intro.audience",
+          "note": "공식 부산 행사·상품·시설 공지 및 관련 조회 경로에서 직접 확인하지 못함. MD 조사 수행 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "visit.admission",
+          "note": "공식 부산 행사·상품·시설 공지 및 관련 조회 경로에서 직접 확인하지 못함. MD 조사 수행 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "visit.booking",
+          "note": "당일 현장예약·웨이팅 운영은 S731에서 확인. 현재 온라인 사전예약 필수/불필요를 단정하지 않음.",
+          "sources": []
+        },
+        {
+          "path": "visit.foreign_booking",
+          "note": "공식 부산 행사·상품·시설 공지 및 관련 조회 경로에서 직접 확인하지 못함. MD 조사 수행 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "admission.prices",
+          "note": "공식 부산 행사·상품·시설 공지 및 관련 조회 경로에서 직접 확인하지 못함. MD 조사 수행 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "admission.booking_url",
+          "note": "공식 부산 행사·상품·시설 공지 및 관련 조회 경로에서 직접 확인하지 못함. MD 조사 수행 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "admission.alternative_booking",
+          "note": "공식 부산 행사·상품·시설 공지 및 관련 조회 경로에서 직접 확인하지 못함. MD 조사 수행 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "international.eligibility",
+          "note": "공식 부산 행사·상품·시설 공지 및 관련 조회 경로에서 직접 확인하지 못함. MD 조사 수행 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "international.payments",
+          "note": "공식 부산 행사·상품·시설 공지 및 관련 조회 경로에서 직접 확인하지 못함. MD 조사 수행 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "international.passport",
+          "note": "공식 부산 행사·상품·시설 공지 및 관련 조회 경로에서 직접 확인하지 못함. MD 조사 수행 대장 참조.",
+          "sources": []
+        }
+      ],
+      "researchFile": "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261127_해리포터_마호도코로_재조사/research.json"
+    },
+    {
+      "brand": "해운대 빛축제",
+      "dir": "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261127_해운대_빛축제_재조사",
+      "commonFields": 39,
+      "status": {
+        "confirmed": 21,
+        "unknown": 16,
+        "not_applicable": 2
+      },
+      "unknownNoSources": 16,
+      "largestRepeatedUnknownNote": 15,
+      "secondaryCategories": [],
+      "extensionFields": [
+        "program",
+        "weather_policy",
+        "ticket_scope"
+      ],
+      "productRows": 0,
+      "productMissingImageUrl": 0,
+      "productMissingId": 0,
+      "productMissingPrice": 0,
+      "productMissingPurchaseLimit": 0,
+      "uiProducts": 0,
+      "uiProductsWithImage": 0,
+      "structuredLanguageSupport": false,
+      "unknownFields": [
+        {
+          "path": "intro.audience",
+          "note": "관련 공식 축제 소개·축제안내·교통·관광공사 자료를 확인했으나 직접 표기 미확인. 세부 조회 경로는 MD 수행 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "visit.booking",
+          "note": "관련 공식 축제 소개·축제안내·교통·관광공사 자료를 확인했으나 직접 표기 미확인. 세부 조회 경로는 MD 수행 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "visit.foreign_booking",
+          "note": "관련 공식 축제 소개·축제안내·교통·관광공사 자료를 확인했으나 직접 표기 미확인. 세부 조회 경로는 MD 수행 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "alerts.requirements",
+          "note": "관련 공식 축제 소개·축제안내·교통·관광공사 자료를 확인했으나 직접 표기 미확인. 세부 조회 경로는 MD 수행 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "location.accessibility",
+          "note": "관련 공식 축제 소개·축제안내·교통·관광공사 자료를 확인했으나 직접 표기 미확인. 세부 조회 경로는 MD 수행 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "admission.exceptions",
+          "note": "관련 공식 축제 소개·축제안내·교통·관광공사 자료를 확인했으나 직접 표기 미확인. 세부 조회 경로는 MD 수행 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "admission.booking_period",
+          "note": "관련 공식 축제 소개·축제안내·교통·관광공사 자료를 확인했으나 직접 표기 미확인. 세부 조회 경로는 MD 수행 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "admission.booking_url",
+          "note": "관련 공식 축제 소개·축제안내·교통·관광공사 자료를 확인했으나 직접 표기 미확인. 세부 조회 경로는 MD 수행 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "admission.walk_in",
+          "note": "관련 공식 축제 소개·축제안내·교통·관광공사 자료를 확인했으나 직접 표기 미확인. 세부 조회 경로는 MD 수행 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "admission.alternative_booking",
+          "note": "관련 공식 축제 소개·축제안내·교통·관광공사 자료를 확인했으나 직접 표기 미확인. 세부 조회 경로는 MD 수행 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "products.items",
+          "note": "관련 공식 축제 소개·축제안내·교통·관광공사 자료를 확인했으나 직접 표기 미확인. 세부 조회 경로는 MD 수행 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "benefits.offers",
+          "note": "2차 자료의 참여인증 치킨 추첨 후보는 공식 게시물 본문 미확인으로 본 확정 데이터에 입력하지 않음. 별도 보류 JSON 참조.",
+          "sources": []
+        },
+        {
+          "path": "international.eligibility",
+          "note": "관련 공식 축제 소개·축제안내·교통·관광공사 자료를 확인했으나 직접 표기 미확인. 세부 조회 경로는 MD 수행 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "international.payments",
+          "note": "관련 공식 축제 소개·축제안내·교통·관광공사 자료를 확인했으나 직접 표기 미확인. 세부 조회 경로는 MD 수행 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "international.tax_refund",
+          "note": "관련 공식 축제 소개·축제안내·교통·관광공사 자료를 확인했으나 직접 표기 미확인. 세부 조회 경로는 MD 수행 대장 참조.",
+          "sources": []
+        },
+        {
+          "path": "international.passport",
+          "note": "관련 공식 축제 소개·축제안내·교통·관광공사 자료를 확인했으나 직접 표기 미확인. 세부 조회 경로는 MD 수행 대장 참조.",
+          "sources": []
+        }
+      ],
+      "researchFile": "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261127_해운대_빛축제_재조사/research.json"
+    },
+    {
+      "brand": "진격의거인",
+      "dir": "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261127_진격의거인_부산_재조사",
+      "commonFields": 39,
+      "status": {
+        "confirmed": 29,
+        "unknown": 9,
+        "not_applicable": 1
+      },
+      "unknownNoSources": 9,
+      "largestRepeatedUnknownNote": 8,
+      "secondaryCategories": [],
+      "extensionFields": [
+        "program",
+        "weather_policy",
+        "ticket_scope"
+      ],
+      "productRows": 3,
+      "productMissingImageUrl": 0,
+      "productMissingId": 0,
+      "productMissingPrice": 3,
+      "productMissingPurchaseLimit": 3,
+      "uiProducts": 3,
+      "uiProductsWithImage": 3,
+      "structuredLanguageSupport": false,
+      "unknownFields": [
+        {
+          "path": "intro.audience",
+          "note": "공식 부산상세·운영사·예매처·공개연결자료를 조사했으나 직접 미확인. 조회 대장은 MD 참조.",
+          "sources": []
+        },
+        {
+          "path": "visit.foreign_booking",
+          "note": "공식 부산상세·운영사·예매처·공개연결자료를 조사했으나 직접 미확인. 조회 대장은 MD 참조.",
+          "sources": []
+        },
+        {
+          "path": "location.coordinates",
+          "note": "공식 ACCESS 구글 지도 iframe 중심값35.15151462491995,129.06055216584025는 확인했으나 건물/입구 핀 좌표와 동일하다고 확정할 수 없어 unknown/null 유지. 기존 정적 지점 좌표·경로 선택 상태 변경 없음.",
+          "sources": []
+        },
+        {
+          "path": "location.accessibility",
+          "note": "공식 부산상세·운영사·예매처·공개연결자료를 조사했으나 직접 미확인. 조회 대장은 MD 참조.",
+          "sources": []
+        },
+        {
+          "path": "admission.walk_in",
+          "note": "공식 부산상세·운영사·예매처·공개연결자료를 조사했으나 직접 미확인. 조회 대장은 MD 참조.",
+          "sources": []
+        },
+        {
+          "path": "admission.alternative_booking",
+          "note": "공식 부산상세·운영사·예매처·공개연결자료를 조사했으나 직접 미확인. 조회 대장은 MD 참조.",
+          "sources": []
+        },
+        {
+          "path": "international.eligibility",
+          "note": "공식 부산상세·운영사·예매처·공개연결자료를 조사했으나 직접 미확인. 조회 대장은 MD 참조.",
+          "sources": []
+        },
+        {
+          "path": "international.payments",
+          "note": "공식 부산상세·운영사·예매처·공개연결자료를 조사했으나 직접 미확인. 조회 대장은 MD 참조.",
+          "sources": []
+        },
+        {
+          "path": "international.tax_refund",
+          "note": "공식 부산상세·운영사·예매처·공개연결자료를 조사했으나 직접 미확인. 조회 대장은 MD 참조.",
+          "sources": []
+        }
+      ],
+      "researchFile": "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261127_진격의거인_부산_재조사/research.json"
+    },
+    {
+      "brand": "호빵맨 겨울빵학",
+      "dir": "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261127_호빵맨_겨울빵학_재조사",
+      "commonFields": 39,
+      "status": {
+        "confirmed": 11,
+        "unknown": 22,
+        "reported": 6
+      },
+      "unknownNoSources": 22,
+      "largestRepeatedUnknownNote": 20,
+      "secondaryCategories": [],
+      "extensionFields": [
+        "entry_queue",
+        "limited_goods",
+        "special_program"
+      ],
+      "productRows": 0,
+      "productMissingImageUrl": 0,
+      "productMissingId": 0,
+      "productMissingPrice": 0,
+      "productMissingPurchaseLimit": 0,
+      "uiProducts": 0,
+      "uiProductsWithImage": 0,
+      "structuredLanguageSupport": false,
+      "unknownFields": [
+        {
+          "path": "intro.audience",
+          "note": "공식 홈페이지·공식 SNS(원문 접근 제한)·삼정타워·공개 재게시/행사 소개 자료를 조사했으나 해당 값을 확인하지 못함.",
+          "sources": []
+        },
+        {
+          "path": "visit.admission",
+          "note": "공식 홈페이지·공식 SNS(원문 접근 제한)·삼정타워·공개 재게시/행사 소개 자료를 조사했으나 해당 값을 확인하지 못함.",
+          "sources": []
+        },
+        {
+          "path": "visit.booking",
+          "note": "카카오톡 사전예약 안내는 재게시 자료에서만 확인. 필수/선택 여부·실제 예약 URL 미확인.",
+          "sources": []
+        },
+        {
+          "path": "visit.foreign_booking",
+          "note": "공식 홈페이지·공식 SNS(원문 접근 제한)·삼정타워·공개 재게시/행사 소개 자료를 조사했으나 해당 값을 확인하지 못함.",
+          "sources": []
+        },
+        {
+          "path": "alerts.restrictions",
+          "note": "공식 홈페이지·공식 SNS(원문 접근 제한)·삼정타워·공개 재게시/행사 소개 자료를 조사했으나 해당 값을 확인하지 못함.",
+          "sources": []
+        },
+        {
+          "path": "alerts.requirements",
+          "note": "공식 홈페이지·공식 SNS(원문 접근 제한)·삼정타워·공개 재게시/행사 소개 자료를 조사했으나 해당 값을 확인하지 못함.",
+          "sources": []
+        },
+        {
+          "path": "location.coordinates",
+          "note": "공식 홈페이지·공식 SNS(원문 접근 제한)·삼정타워·공개 재게시/행사 소개 자료를 조사했으나 해당 값을 확인하지 못함.",
+          "sources": []
+        },
+        {
+          "path": "location.transit",
+          "note": "공식 홈페이지·공식 SNS(원문 접근 제한)·삼정타워·공개 재게시/행사 소개 자료를 조사했으나 해당 값을 확인하지 못함.",
+          "sources": []
+        },
+        {
+          "path": "location.accessibility",
+          "note": "공식 홈페이지·공식 SNS(원문 접근 제한)·삼정타워·공개 재게시/행사 소개 자료를 조사했으나 해당 값을 확인하지 못함.",
+          "sources": []
+        },
+        {
+          "path": "admission.exceptions",
+          "note": "공식 홈페이지·공식 SNS(원문 접근 제한)·삼정타워·공개 재게시/행사 소개 자료를 조사했으나 해당 값을 확인하지 못함.",
+          "sources": []
+        },
+        {
+          "path": "admission.prices",
+          "note": "공식 홈페이지·공식 SNS(원문 접근 제한)·삼정타워·공개 재게시/행사 소개 자료를 조사했으나 해당 값을 확인하지 못함.",
+          "sources": []
+        },
+        {
+          "path": "admission.booking_period",
+          "note": "공식 홈페이지·공식 SNS(원문 접근 제한)·삼정타워·공개 재게시/행사 소개 자료를 조사했으나 해당 값을 확인하지 못함.",
+          "sources": []
+        },
+        {
+          "path": "admission.booking_url",
+          "note": "공식 홈페이지·공식 SNS(원문 접근 제한)·삼정타워·공개 재게시/행사 소개 자료를 조사했으나 해당 값을 확인하지 못함.",
+          "sources": []
+        },
+        {
+          "path": "admission.walk_in",
+          "note": "공식 홈페이지·공식 SNS(원문 접근 제한)·삼정타워·공개 재게시/행사 소개 자료를 조사했으나 해당 값을 확인하지 못함.",
+          "sources": []
+        },
+        {
+          "path": "admission.alternative_booking",
+          "note": "공식 홈페이지·공식 SNS(원문 접근 제한)·삼정타워·공개 재게시/행사 소개 자료를 조사했으나 해당 값을 확인하지 못함.",
+          "sources": []
+        },
+        {
+          "path": "content.sessions",
+          "note": "광안리12/19 19시·21시 보도는 행사 주최 원문 미확인. 삼정타워 지점 회차로 입력하지 않음.",
+          "sources": []
+        },
+        {
+          "path": "products.items",
+          "note": "공식 홈페이지·공식 SNS(원문 접근 제한)·삼정타워·공개 재게시/행사 소개 자료를 조사했으나 해당 값을 확인하지 못함.",
+          "sources": []
+        },
+        {
+          "path": "products.offers",
+          "note": "공식 홈페이지·공식 SNS(원문 접근 제한)·삼정타워·공개 재게시/행사 소개 자료를 조사했으나 해당 값을 확인하지 못함.",
+          "sources": []
+        },
+        {
+          "path": "international.eligibility",
+          "note": "공식 홈페이지·공식 SNS(원문 접근 제한)·삼정타워·공개 재게시/행사 소개 자료를 조사했으나 해당 값을 확인하지 못함.",
+          "sources": []
+        },
+        {
+          "path": "international.payments",
+          "note": "공식 홈페이지·공식 SNS(원문 접근 제한)·삼정타워·공개 재게시/행사 소개 자료를 조사했으나 해당 값을 확인하지 못함.",
+          "sources": []
+        },
+        {
+          "path": "international.tax_refund",
+          "note": "공식 홈페이지·공식 SNS(원문 접근 제한)·삼정타워·공개 재게시/행사 소개 자료를 조사했으나 해당 값을 확인하지 못함.",
+          "sources": []
+        },
+        {
+          "path": "international.passport",
+          "note": "공식 홈페이지·공식 SNS(원문 접근 제한)·삼정타워·공개 재게시/행사 소개 자료를 조사했으나 해당 값을 확인하지 못함.",
+          "sources": []
+        }
+      ],
+      "researchFile": "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261127_호빵맨_겨울빵학_재조사/research.json"
+    },
+    {
+      "brand": "해운대 북극곰축제",
+      "dir": "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261127_해운대_북극곰축제_재조사",
+      "commonFields": 39,
+      "status": {
+        "confirmed": 29,
+        "unknown": 10
+      },
+      "unknownNoSources": 10,
+      "largestRepeatedUnknownNote": 8,
+      "secondaryCategories": [],
+      "extensionFields": [
+        "program",
+        "weather_policy",
+        "ticket_scope"
+      ],
+      "productRows": 1,
+      "productMissingImageUrl": 1,
+      "productMissingId": 1,
+      "productMissingPrice": 0,
+      "productMissingPurchaseLimit": 1,
+      "uiProducts": 1,
+      "uiProductsWithImage": 1,
+      "structuredLanguageSupport": false,
+      "unknownFields": [
+        {
+          "path": "visit.foreign_booking",
+          "note": "공식 개요·종목별신청·공지·예매처·행사장·프로그램·FAQ 조회했으나 해당값 미확인. 행사장/프로그램 준비중 항목은 추후공식공지 재확인.",
+          "sources": []
+        },
+        {
+          "path": "location.indoor",
+          "note": "야외 행사장 배치도·접수 위치 준비중.",
+          "sources": []
+        },
+        {
+          "path": "location.accessibility",
+          "note": "공식 개요·종목별신청·공지·예매처·행사장·프로그램·FAQ 조회했으나 해당값 미확인. 행사장/프로그램 준비중 항목은 추후공식공지 재확인.",
+          "sources": []
+        },
+        {
+          "path": "admission.exceptions",
+          "note": "공식 개요·종목별신청·공지·예매처·행사장·프로그램·FAQ 조회했으나 해당값 미확인. 행사장/프로그램 준비중 항목은 추후공식공지 재확인.",
+          "sources": []
+        },
+        {
+          "path": "admission.walk_in",
+          "note": "공식 개요·종목별신청·공지·예매처·행사장·프로그램·FAQ 조회했으나 해당값 미확인. 행사장/프로그램 준비중 항목은 추후공식공지 재확인.",
+          "sources": []
+        },
+        {
+          "path": "admission.alternative_booking",
+          "note": "온라인문의 제공, 해외연락처·알림톡 대안예약 허용 여부 미확인.",
+          "sources": []
+        },
+        {
+          "path": "products.offers",
+          "note": "공식 개요·종목별신청·공지·예매처·행사장·프로그램·FAQ 조회했으나 해당값 미확인. 행사장/프로그램 준비중 항목은 추후공식공지 재확인.",
+          "sources": []
+        },
+        {
+          "path": "international.payments",
+          "note": "공식 개요·종목별신청·공지·예매처·행사장·프로그램·FAQ 조회했으나 해당값 미확인. 행사장/프로그램 준비중 항목은 추후공식공지 재확인.",
+          "sources": []
+        },
+        {
+          "path": "international.tax_refund",
+          "note": "공식 개요·종목별신청·공지·예매처·행사장·프로그램·FAQ 조회했으나 해당값 미확인. 행사장/프로그램 준비중 항목은 추후공식공지 재확인.",
+          "sources": []
+        },
+        {
+          "path": "international.passport",
+          "note": "공식 개요·종목별신청·공지·예매처·행사장·프로그램·FAQ 조회했으나 해당값 미확인. 행사장/프로그램 준비중 항목은 추후공식공지 재확인.",
+          "sources": []
+        }
+      ],
+      "researchFile": "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261127_해운대_북극곰축제_재조사/research.json"
+    },
+    {
+      "brand": "세상은 어떻게 읽히는가",
+      "dir": "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261127_세상은어떻게읽히는가_재조사",
+      "commonFields": 39,
+      "status": {
+        "confirmed": 24,
+        "unknown": 15
+      },
+      "unknownNoSources": 15,
+      "largestRepeatedUnknownNote": 12,
+      "secondaryCategories": [],
+      "extensionFields": [
+        "program",
+        "weather_policy",
+        "ticket_scope"
+      ],
+      "productRows": 0,
+      "productMissingImageUrl": 0,
+      "productMissingId": 0,
+      "productMissingPrice": 0,
+      "productMissingPurchaseLimit": 0,
+      "uiProducts": 0,
+      "uiProductsWithImage": 0,
+      "structuredLanguageSupport": false,
+      "unknownFields": [
+        {
+          "path": "intro.audience",
+          "note": "공식전시상세·예정전시목록·관람안내·통합예약·관람예절·도슨트·공지·보도자료·12월일정조회후값미확인. 실제결제/문의미실시.",
+          "sources": []
+        },
+        {
+          "path": "visit.admission",
+          "note": "공식전시상세·예정전시목록·관람안내·통합예약·관람예절·도슨트·공지·보도자료·12월일정조회후값미확인. 실제결제/문의미실시.",
+          "sources": []
+        },
+        {
+          "path": "visit.booking",
+          "note": "미술관일반규정: 성인개인/단체예약불필요,유치원·초중고단체예약필수. 단일enum으로 전체동일조건을강제하지않음. 유료특별전예외·2027회차별도확인.",
+          "sources": []
+        },
+        {
+          "path": "visit.foreign_booking",
+          "note": "공식전시상세·예정전시목록·관람안내·통합예약·관람예절·도슨트·공지·보도자료·12월일정조회후값미확인. 실제결제/문의미실시.",
+          "sources": []
+        },
+        {
+          "path": "location.accessibility",
+          "note": "공식전시상세·예정전시목록·관람안내·통합예약·관람예절·도슨트·공지·보도자료·12월일정조회후값미확인. 실제결제/문의미실시.",
+          "sources": []
+        },
+        {
+          "path": "admission.prices",
+          "note": "공식전시상세·예정전시목록·관람안내·통합예약·관람예절·도슨트·공지·보도자료·12월일정조회후값미확인. 실제결제/문의미실시.",
+          "sources": []
+        },
+        {
+          "path": "admission.alternative_booking",
+          "note": "공식전시상세·예정전시목록·관람안내·통합예약·관람예절·도슨트·공지·보도자료·12월일정조회후값미확인. 실제결제/문의미실시.",
+          "sources": []
+        },
+        {
+          "path": "content.sessions",
+          "note": "도슨트목록·전시상세·12월PDF조회. 달력의작가토크는①공생직조연계로표시되어이전시②에연결안함. 전용해설/회차 미확인.",
+          "sources": []
+        },
+        {
+          "path": "products.items",
+          "note": "공식전시상세·예정전시목록·관람안내·통합예약·관람예절·도슨트·공지·보도자료·12월일정조회후값미확인. 실제결제/문의미실시.",
+          "sources": []
+        },
+        {
+          "path": "products.offers",
+          "note": "공식전시상세·예정전시목록·관람안내·통합예약·관람예절·도슨트·공지·보도자료·12월일정조회후값미확인. 실제결제/문의미실시.",
+          "sources": []
+        },
+        {
+          "path": "benefits.offers",
+          "note": "공식전시상세·예정전시목록·관람안내·통합예약·관람예절·도슨트·공지·보도자료·12월일정조회후값미확인. 실제결제/문의미실시.",
+          "sources": []
+        },
+        {
+          "path": "international.eligibility",
+          "note": "성인일반관람규정확인,외국인본인인증·해외전화번호·학교단체예약대안미확인.",
+          "sources": []
+        },
+        {
+          "path": "international.payments",
+          "note": "공식전시상세·예정전시목록·관람안내·통합예약·관람예절·도슨트·공지·보도자료·12월일정조회후값미확인. 실제결제/문의미실시.",
+          "sources": []
+        },
+        {
+          "path": "international.tax_refund",
+          "note": "공식전시상세·예정전시목록·관람안내·통합예약·관람예절·도슨트·공지·보도자료·12월일정조회후값미확인. 실제결제/문의미실시.",
+          "sources": []
+        },
+        {
+          "path": "international.passport",
+          "note": "공식전시상세·예정전시목록·관람안내·통합예약·관람예절·도슨트·공지·보도자료·12월일정조회후값미확인. 실제결제/문의미실시.",
+          "sources": []
+        }
+      ],
+      "researchFile": "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261127_세상은어떻게읽히는가_재조사/research.json"
+    },
+    {
+      "brand": "크리스마스 빌리지 부산",
+      "dir": "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261127_크리스마스빌리지부산_재조사",
+      "commonFields": 39,
+      "status": {
+        "confirmed": 31,
+        "unknown": 8
+      },
+      "unknownNoSources": 8,
+      "largestRepeatedUnknownNote": 6,
+      "secondaryCategories": [],
+      "extensionFields": [
+        "program",
+        "weather_policy",
+        "ticket_scope"
+      ],
+      "productRows": 9,
+      "productMissingImageUrl": 9,
+      "productMissingId": 9,
+      "productMissingPrice": 7,
+      "productMissingPurchaseLimit": 9,
+      "uiProducts": 9,
+      "uiProductsWithImage": 9,
+      "structuredLanguageSupport": false,
+      "unknownFields": [
+        {
+          "path": "visit.booking",
+          "note": "유료입장권·온라인예매연결확인.사전예약필수인지현장발권가능한지미확인.필수와예약가능을구분.",
+          "sources": []
+        },
+        {
+          "path": "location.accessibility",
+          "note": "공식홈페이지·공지·상품이미지·공식연결예약·해외예매안내조회후미확인.실결제/문의없음.차단/앱브리지와미공개값구분은MD참조.",
+          "sources": []
+        },
+        {
+          "path": "admission.booking_period",
+          "note": "공식홈페이지·공지·상품이미지·공식연결예약·해외예매안내조회후미확인.실결제/문의없음.차단/앱브리지와미공개값구분은MD참조.",
+          "sources": []
+        },
+        {
+          "path": "admission.walk_in",
+          "note": "공식홈페이지·공지·상품이미지·공식연결예약·해외예매안내조회후미확인.실결제/문의없음.차단/앱브리지와미공개값구분은MD참조.",
+          "sources": []
+        },
+        {
+          "path": "content.sessions",
+          "note": "공식지도앱연결은확인했으나실제공연회차접근못함.임의시간생성안함.",
+          "sources": []
+        },
+        {
+          "path": "products.offers",
+          "note": "공식홈페이지·공지·상품이미지·공식연결예약·해외예매안내조회후미확인.실결제/문의없음.차단/앱브리지와미공개값구분은MD참조.",
+          "sources": []
+        },
+        {
+          "path": "international.payments",
+          "note": "공식홈페이지·공지·상품이미지·공식연결예약·해외예매안내조회후미확인.실결제/문의없음.차단/앱브리지와미공개값구분은MD참조.",
+          "sources": []
+        },
+        {
+          "path": "international.tax_refund",
+          "note": "공식홈페이지·공지·상품이미지·공식연결예약·해외예매안내조회후미확인.실결제/문의없음.차단/앱브리지와미공개값구분은MD참조.",
+          "sources": []
+        }
+      ],
+      "researchFile": "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261127_크리스마스빌리지부산_재조사/research.json"
+    },
+    {
+      "brand": "써니양모",
+      "dir": "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261127_써니양모_재조사",
+      "commonFields": 39,
+      "status": {
+        "confirmed": 19,
+        "unknown": 20
+      },
+      "unknownNoSources": 20,
+      "largestRepeatedUnknownNote": 20,
+      "secondaryCategories": [],
+      "extensionFields": [
+        "sizes",
+        "fitting",
+        "returns",
+        "excluded_items"
+      ],
+      "productRows": 6,
+      "productMissingImageUrl": 6,
+      "productMissingId": 6,
+      "productMissingPrice": 0,
+      "productMissingPurchaseLimit": 6,
+      "uiProducts": 6,
+      "uiProductsWithImage": 6,
+      "structuredLanguageSupport": false,
+      "unknownFields": [
+        {
+          "path": "intro.audience",
+          "note": "점포공식행사·공식지점달력·브랜드공개검색을조회했으나미확인.브랜드홈본문403,실제전화/구매미실시.",
+          "sources": []
+        },
+        {
+          "path": "visit.admission",
+          "note": "점포공식행사·공식지점달력·브랜드공개검색을조회했으나미확인.브랜드홈본문403,실제전화/구매미실시.",
+          "sources": []
+        },
+        {
+          "path": "visit.booking",
+          "note": "점포공식행사·공식지점달력·브랜드공개검색을조회했으나미확인.브랜드홈본문403,실제전화/구매미실시.",
+          "sources": []
+        },
+        {
+          "path": "visit.foreign_booking",
+          "note": "점포공식행사·공식지점달력·브랜드공개검색을조회했으나미확인.브랜드홈본문403,실제전화/구매미실시.",
+          "sources": []
+        },
+        {
+          "path": "alerts.restrictions",
+          "note": "점포공식행사·공식지점달력·브랜드공개검색을조회했으나미확인.브랜드홈본문403,실제전화/구매미실시.",
+          "sources": []
+        },
+        {
+          "path": "alerts.requirements",
+          "note": "점포공식행사·공식지점달력·브랜드공개검색을조회했으나미확인.브랜드홈본문403,실제전화/구매미실시.",
+          "sources": []
+        },
+        {
+          "path": "location.transit",
+          "note": "점포공식행사·공식지점달력·브랜드공개검색을조회했으나미확인.브랜드홈본문403,실제전화/구매미실시.",
+          "sources": []
+        },
+        {
+          "path": "location.accessibility",
+          "note": "점포공식행사·공식지점달력·브랜드공개검색을조회했으나미확인.브랜드홈본문403,실제전화/구매미실시.",
+          "sources": []
+        },
+        {
+          "path": "admission.exceptions",
+          "note": "점포공식행사·공식지점달력·브랜드공개검색을조회했으나미확인.브랜드홈본문403,실제전화/구매미실시.",
+          "sources": []
+        },
+        {
+          "path": "admission.prices",
+          "note": "점포공식행사·공식지점달력·브랜드공개검색을조회했으나미확인.브랜드홈본문403,실제전화/구매미실시.",
+          "sources": []
+        },
+        {
+          "path": "admission.booking_period",
+          "note": "점포공식행사·공식지점달력·브랜드공개검색을조회했으나미확인.브랜드홈본문403,실제전화/구매미실시.",
+          "sources": []
+        },
+        {
+          "path": "admission.booking_url",
+          "note": "점포공식행사·공식지점달력·브랜드공개검색을조회했으나미확인.브랜드홈본문403,실제전화/구매미실시.",
+          "sources": []
+        },
+        {
+          "path": "admission.walk_in",
+          "note": "점포공식행사·공식지점달력·브랜드공개검색을조회했으나미확인.브랜드홈본문403,실제전화/구매미실시.",
+          "sources": []
+        },
+        {
+          "path": "admission.alternative_booking",
+          "note": "점포공식행사·공식지점달력·브랜드공개검색을조회했으나미확인.브랜드홈본문403,실제전화/구매미실시.",
+          "sources": []
+        },
+        {
+          "path": "content.sessions",
+          "note": "점포공식행사·공식지점달력·브랜드공개검색을조회했으나미확인.브랜드홈본문403,실제전화/구매미실시.",
+          "sources": []
+        },
+        {
+          "path": "products.offers",
+          "note": "점포공식행사·공식지점달력·브랜드공개검색을조회했으나미확인.브랜드홈본문403,실제전화/구매미실시.",
+          "sources": []
+        },
+        {
+          "path": "international.eligibility",
+          "note": "점포공식행사·공식지점달력·브랜드공개검색을조회했으나미확인.브랜드홈본문403,실제전화/구매미실시.",
+          "sources": []
+        },
+        {
+          "path": "international.payments",
+          "note": "점포공식행사·공식지점달력·브랜드공개검색을조회했으나미확인.브랜드홈본문403,실제전화/구매미실시.",
+          "sources": []
+        },
+        {
+          "path": "international.tax_refund",
+          "note": "점포공식행사·공식지점달력·브랜드공개검색을조회했으나미확인.브랜드홈본문403,실제전화/구매미실시.",
+          "sources": []
+        },
+        {
+          "path": "international.passport",
+          "note": "점포공식행사·공식지점달력·브랜드공개검색을조회했으나미확인.브랜드홈본문403,실제전화/구매미실시.",
+          "sources": []
+        }
+      ],
+      "researchFile": "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/DB/이벤트/이벤트 리서치/20261127_써니양모_재조사/research.json"
+    },
+    {
+      "brand": "캐치! 티니핑",
+      "dir": "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/개발/busandrop/reports/teenieping-research-20261127",
+      "commonFields": 39,
+      "status": {
+        "confirmed": 21,
+        "unknown": 18
+      },
+      "unknownNoSources": 0,
+      "largestRepeatedUnknownNote": 12,
+      "secondaryCategories": [],
+      "extensionFields": [
+        "entry_queue",
+        "limited_goods",
+        "special_program"
+      ],
+      "productRows": 6,
+      "productMissingImageUrl": 6,
+      "productMissingId": 0,
+      "productMissingPrice": 0,
+      "productMissingPurchaseLimit": 6,
+      "uiProducts": 6,
+      "uiProductsWithImage": 6,
+      "structuredLanguageSupport": false,
+      "unknownFields": [
+        {
+          "path": "intro.audience",
+          "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. ",
+          "sources": [
+            {
+              "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            },
+            {
+              "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            }
+          ]
+        },
+        {
+          "path": "visit.hours_summary",
+          "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. ",
+          "sources": [
+            {
+              "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            },
+            {
+              "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            }
+          ]
+        },
+        {
+          "path": "visit.admission",
+          "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. ",
+          "sources": [
+            {
+              "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            },
+            {
+              "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            }
+          ]
+        },
+        {
+          "path": "visit.booking",
+          "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. ",
+          "sources": [
+            {
+              "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            },
+            {
+              "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            }
+          ]
+        },
+        {
+          "path": "visit.foreign_booking",
+          "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. ",
+          "sources": [
+            {
+              "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            },
+            {
+              "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            }
+          ]
+        },
+        {
+          "path": "location.coordinates",
+          "note": "기존 건물 좌표 35.141309, 129.058589를 화면에 보존했습니다. 이번 조사에서 입구 정확도는 새로 확인하지 않았습니다.",
+          "sources": [
+            {
+              "url": "https://www.ehyundai.com/newPortal/DP/WC/WC000000_V.do?branchCd=B00124000",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            }
+          ]
+        },
+        {
+          "path": "admission.opening_hours",
+          "note": "팝업 자체 시간 미기재. 공식 점포 월~목 10:30–20:30·금~일 10:30–21:00와 2차 행사 목록 평일 10:30–20:00·금~일/공휴일 10:30–20:30가 상이합니다.",
+          "sources": [
+            {
+              "url": "https://www.ehyundai.com/newPortal/DP/DP000000_V.do?branchCd=B00124000",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            },
+            {
+              "url": "https://dayforyou.com/getDetail?scheduleSeq=41624",
+              "kind": "secondary",
+              "checked_at": "2026-11-27"
+            }
+          ]
+        },
+        {
+          "path": "admission.exceptions",
+          "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. ",
+          "sources": [
+            {
+              "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            },
+            {
+              "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            }
+          ]
+        },
+        {
+          "path": "admission.prices",
+          "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. ",
+          "sources": [
+            {
+              "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            },
+            {
+              "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            }
+          ]
+        },
+        {
+          "path": "admission.booking_period",
+          "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. ",
+          "sources": [
+            {
+              "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            },
+            {
+              "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            }
+          ]
+        },
+        {
+          "path": "admission.booking_url",
+          "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. ",
+          "sources": [
+            {
+              "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            },
+            {
+              "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            }
+          ]
+        },
+        {
+          "path": "admission.walk_in",
+          "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. ",
+          "sources": [
+            {
+              "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            },
+            {
+              "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            }
+          ]
+        },
+        {
+          "path": "admission.alternative_booking",
+          "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. ",
+          "sources": [
+            {
+              "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            },
+            {
+              "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            }
+          ]
+        },
+        {
+          "path": "products.offers",
+          "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. ",
+          "sources": [
+            {
+              "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            },
+            {
+              "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            }
+          ]
+        },
+        {
+          "path": "international.eligibility",
+          "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. 시설 일반 서비스나 게임 다운로드 가능 여부를 행사 결제·외국인 참여 가능으로 확장하지 않았습니다.",
+          "sources": [
+            {
+              "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            },
+            {
+              "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            }
+          ]
+        },
+        {
+          "path": "international.payments",
+          "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. 시설 일반 서비스나 게임 다운로드 가능 여부를 행사 결제·외국인 참여 가능으로 확장하지 않았습니다.",
+          "sources": [
+            {
+              "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            },
+            {
+              "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            }
+          ]
+        },
+        {
+          "path": "international.tax_refund",
+          "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. 시설 일반 서비스나 게임 다운로드 가능 여부를 행사 결제·외국인 참여 가능으로 확장하지 않았습니다.",
+          "sources": [
+            {
+              "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            },
+            {
+              "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            }
+          ]
+        },
+        {
+          "path": "international.passport",
+          "note": "공식 행사 안내·지점/브랜드 공동 게시물에서 해당 조건을 확인하지 못했습니다. 시설 일반 서비스나 게임 다운로드 가능 여부를 행사 결제·외국인 참여 가능으로 확장하지 않았습니다.",
+          "sources": [
+            {
+              "url": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00124000&category=event&evntCrdCd=E2402611516864&page=4",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            },
+            {
+              "url": "https://www.instagram.com/connect_hyundai_busan/p/DgEg0S0kl4C/",
+              "kind": "official",
+              "checked_at": "2026-11-27"
+            }
+          ]
+        }
+      ],
+      "researchFile": "/Users/manok2ne/Desktop/PROJECT/BUSANDROP/개발/busandrop/reports/teenieping-research-20261127/research.json"
+    }
+  ]
+}

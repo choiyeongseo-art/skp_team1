@@ -1,0 +1,20 @@
+BUSAN DROP is a free trip-planning app for visitors to Busan, South Korea. Distribution is intended to be global, while the listed destinations are in Busan. It does not sell goods, accept payments, or complete bookings.
+
+The native iOS app uses WKWebView to present the hosted service. An internet connection is required. Core services include Supabase authentication and account storage, Mapbox maps, and external Google Maps directions.
+
+Sign-in: On the login screen, choose "계정으로 로그인" (Account login) and enter the review credentials supplied in the dedicated fields. Google and Apple sign-in are also available. Browsing is available without sign-in.
+
+Suggested review flow:
+1. Browse Home and open an event's details.
+2. Like an event and check the Saved tab.
+3. Create a Drop Plan with events, attractions, and restaurants.
+4. Save the plan and open it in My Page.
+5. Mark a place as visited, then undo the mark. Visit marks are manual and do not verify physical arrival.
+6. Open directions to launch the external map service.
+7. Close and reopen the app to check session persistence.
+
+Optional usage analytics can be declined without losing core functionality and can be changed in My Page > Service usage statistics.
+
+Account deletion is available in My Page > Delete account. Review the notice, check the confirmation, and confirm deletion. Apple-linked accounts may require Apple reauthentication before token revocation and deletion. Deletion is permanent. Please test deletion last; a separate deletion-test account should be supplied for this purpose.
+
+The interface supports Korean, English, Japanese, Simplified Chinese, and Traditional Chinese. Event content and individual venue information may remain in the source language.

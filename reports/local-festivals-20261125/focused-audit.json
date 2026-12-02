@@ -1,0 +1,84 @@
+{
+  "catalog": 55,
+  "details": 55,
+  "venues": 70,
+  "checked": [
+    {
+      "id": "gwangbok-sanbok-light-2026-gwangbok",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ]
+    },
+    {
+      "id": "gwangbok-sanbok-light-2026-sanbok",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ]
+    },
+    {
+      "id": "seomyeon-light-2026-venue",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ]
+    },
+    {
+      "id": "oncheoncheon-light-4-2026-venue",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content"
+      ]
+    },
+    {
+      "id": "haeundae-santa-run-20261206-venue",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "content",
+        "benefits",
+        "trust"
+      ]
+    },
+    {
+      "id": "bimf-christmas-2026-cinema",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ]
+    },
+    {
+      "id": "bimf-christmas-2026-citizen",
+      "sections": [
+        "intro",
+        "visit",
+        "location",
+        "admission",
+        "content",
+        "trust"
+      ]
+    }
+  ],
+  "missing": {}
+}

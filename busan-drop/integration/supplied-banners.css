@@ -115,3 +115,82 @@
 #phone .supplied-campaign>.campaign-pagination .dots>button.on{flex-basis:24px;width:24px}
 #phone .supplied-campaign>.campaign-pagination .dots>button::after{top:12px}
 #phone .supplied-campaign>.campaign-pagination .dots>button:focus-visible{outline:2px solid #FFD628;outline-offset:-2px}
+
+#phone.home .home-feature-band .supplied-banner-viewport {
+  height: 360px;
+  aspect-ratio: auto;
+}
+#phone.home .home-feature-band .supplied-editorial .supplied-banner-copy { top: 16px; bottom: 14px; }
+#phone.home .home-feature-band .supplied-editorial .supplied-banner-copy h2 {
+  margin-top: 6px;
+  font-size: clamp(18px, 5.6vw, 23px);
+}
+
+/* Keep period and venue in normal flow directly below the title. */
+#phone.home .home-feature-band .supplied-banner-copy{top:16px;bottom:auto;left:20px;right:20px}
+#phone.home .home-feature-band .supplied-banner-copy h2{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+#phone.home .home-feature-band .supplied-banner-meta{position:static;left:auto;right:auto;bottom:auto;margin:10px 0 0;padding:0;display:grid;gap:4px;color:#fff;text-shadow:0 1px 4px #0008;font-size:11px;line-height:1.45}
+#phone.home .home-feature-band .supplied-banner-period{order:0}
+#phone.home .home-feature-band .supplied-banner-place{order:1}
+
+#phone.home .home-feature-band .supplied-banner-viewport{border-radius:18px;clip-path:inset(0 round 18px)}
+
+/* Shared 15px edges for the home wordmark, language control and poster. */
+#phone.home .home-feature-band .app-head{padding-left:15px;padding-right:15px}
+#phone.home .home-feature-band .supplied-campaign{margin-left:15px;margin-right:15px;padding:0}
+
+/* Preserve the complete poster; unused space is a deliberate neutral matte. */
+#phone.home .home-feature-band .supplied-slide{background:#191919}
+#phone.home .home-feature-band .supplied-slide>img{position:absolute;inset:0;width:100%;height:100%;max-width:100%;object-fit:contain;object-position:center;transform:none;transform-origin:center;background:#191919}
+#phone.home .home-feature-band .supplied-slide::after{background:linear-gradient(180deg,rgba(0,0,0,.72),rgba(0,0,0,.30) 27%,transparent 52%);backdrop-filter:none;filter:none}
+
+/* Original-ratio posters in a manually swiped, snap-aligned strip. */
+#phone.home .home-feature-band .supplied-natural{background:#fff;border-radius:18px}
+#phone.home .home-feature-band .supplied-natural .supplied-banner-viewport{height:auto;aspect-ratio:auto;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;clip-path:none;border-radius:18px 18px 0 0;touch-action:pan-x pan-y;background:#fff}
+#phone .supplied-natural .supplied-banner-viewport::-webkit-scrollbar{display:none}
+#phone .supplied-natural .supplied-banner-track{height:auto;align-items:flex-start;transform:none!important;transition:none;will-change:auto}
+#phone.home .home-feature-band .supplied-natural .supplied-slide{height:auto;background:#fff;scroll-snap-align:start;overflow:hidden}
+#phone .supplied-natural .supplied-slide::after{display:none}
+#phone .supplied-natural .supplied-poster-art{position:relative}
+#phone .supplied-natural .supplied-poster-art>img{display:block;width:100%;height:auto;transform:none;object-fit:contain}
+#phone.home .home-feature-band .supplied-natural .supplied-banner-copy{position:static;display:block;padding:14px 16px;background:#fff;color:#191919}
+#phone .supplied-natural .supplied-banner-copy>span{font-size:12px;color:#666}
+#phone.home .home-feature-band .supplied-natural .supplied-banner-copy h2{font-size:18px;line-height:1.4;margin:5px 0 0;color:#191919;text-shadow:none}
+#phone .supplied-natural-footer{display:flex;align-items:center;justify-content:space-between;padding:0 16px 12px;background:#fff}
+#phone .supplied-natural-page{font-size:12px;color:#666}
+#phone .supplied-natural-footer .supplied-banner-actions{position:static;pointer-events:auto}
+
+/* Brand/venue and the save control float above the original-ratio artwork. */
+#phone.home .home-feature-band .supplied-natural{position:relative}
+#phone.home .home-feature-band .supplied-natural .supplied-banner-copy{position:absolute;top:0;left:0;right:0;bottom:auto;padding:14px 16px 28px;background:linear-gradient(180deg,#000b,transparent);color:#fff;pointer-events:none}
+#phone .supplied-natural .supplied-banner-copy>span{color:#fff;font-size:16px;font-weight:800;text-shadow:0 1px 4px #0009}
+#phone.home .home-feature-band .supplied-natural .supplied-banner-copy h2{color:#fff;font-size:12px;font-weight:500;line-height:1.4;margin-top:5px;text-shadow:0 1px 4px #0009}
+#phone .supplied-natural>.supplied-banner-actions{position:absolute;left:auto;right:14px;bottom:44px;z-index:3}
+#phone .supplied-natural-footer{padding:7px 16px;min-height:30px;box-sizing:border-box}
+
+/* Stable 3:4 poster frame: no slide-dependent height or caption footer. */
+#phone.home .home-feature-band .supplied-natural .supplied-banner-viewport{height:auto;aspect-ratio:3 / 4;border-radius:18px;background:#191919}
+#phone .supplied-natural .supplied-banner-track{height:100%;align-items:stretch}
+#phone.home .home-feature-band .supplied-natural .supplied-slide{height:100%;background:#191919}
+#phone .supplied-natural .supplied-poster-art{height:100%;width:100%}
+#phone .supplied-natural .supplied-poster-art>img{width:100%;height:100%;object-fit:contain;object-position:center;background:#191919}
+#phone .supplied-natural>.supplied-banner-actions{bottom:14px}
+
+#phone .supplied-natural .supplied-poster-art>img.supplied-poster-expand-x{transform:scaleX(1.07);transform-origin:center}
+
+#phone .supplied-natural .supplied-poster-caption{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:40px 82px 24px 24px;background:linear-gradient(transparent,rgba(0,0,0,.78));color:#fff;pointer-events:none;display:grid;gap:4px;text-shadow:0 1px 3px #0008}
+#phone .supplied-poster-caption-period{font-size:15px;line-height:1.4;font-weight:400}
+#phone .supplied-poster-caption>strong{font-size:20px;line-height:1.35;font-weight:400;word-break:keep-all;overflow-wrap:anywhere;display:block;white-space:normal;text-wrap:balance;max-width:100%}
+
+#phone .supplied-poster-count{display:inline-flex;align-items:center;gap:5px;min-width:54px;min-height:32px;box-sizing:border-box;padding:7px 12px;border-radius:20px;background:#191919d9;color:#fff;font-size:12px;line-height:18px;font-variant-numeric:tabular-nums;pointer-events:none}
+#phone .supplied-poster-count>b{font-weight:800}
+#phone .supplied-poster-count>span{color:#ffffffb3}
+
+/* Full-width square stage with a blurred artwork backdrop and intact poster. */
+#phone.home .home-feature-band .supplied-natural{margin-left:0;margin-right:0;border-radius:0}
+#phone.home .home-feature-band .supplied-natural .supplied-banner-viewport{aspect-ratio:1 / 1;height:auto;border-radius:0;clip-path:none}
+#phone .supplied-natural .supplied-poster-art{position:relative;overflow:hidden;isolation:isolate}
+#phone .supplied-natural .supplied-poster-art>img.supplied-poster-backdrop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(20px) brightness(.65);transform:scale(1.15);z-index:0}
+#phone .supplied-natural .supplied-poster-art>img.supplied-poster-foreground{position:absolute;inset:0;width:100%;height:100%;padding:18px 34px;box-sizing:border-box;object-fit:contain;object-position:center;transform:none;background:transparent;filter:none;z-index:1}
+#phone .supplied-natural .supplied-detail-link{z-index:3}
+#phone .supplied-natural .supplied-poster-caption{z-index:2}

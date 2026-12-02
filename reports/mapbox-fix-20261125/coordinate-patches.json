@@ -1,0 +1,47 @@
+{
+  "oliveyoung-30": {
+    "lat": 35.1542200827309,
+    "lng": 129.127037352653,
+    "coordinateSource": "https://access.visitkorea.or.kr/ms/detail.do?cotId=38ff6c9e-af8d-42f7-8cce-50b989d22d68",
+    "coordinateVerification": "official-building-coordinate",
+    "coordinateNote": "한국관광공사 밀락더마켓 길안내 기준 · 내부 올리브영 입구 좌표 아님",
+    "coordinateChecked": "2026-11-25",
+    "locationStatus": "coordinate-available"
+  },
+  "haeundae-light-2026-venue": {
+    "lat": 35.1592056511321,
+    "lng": 129.161536547468,
+    "coordinateSource": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=b3b7a23c-c7f6-45db-930a-b139e4d8cd9f",
+    "coordinateVerification": "official-event-reference-point",
+    "coordinateNote": "한국관광공사 이벤트 안내 지도 기준 대표점 · 구남로/해수욕장 전체 구역과 개별 무대 입구는 구분",
+    "coordinateChecked": "2026-11-25",
+    "locationStatus": "coordinate-available"
+  },
+  "bimf-christmas-2026-citizen": {
+    "lat": 35.1387624107975,
+    "lng": 129.065168546966,
+    "coordinateSource": "https://access.visitkorea.or.kr/ms/detail.do?cotId=6a84955a-1919-4094-9e69-733e6153fb8f",
+    "coordinateVerification": "official-building-coordinate",
+    "coordinateNote": "한국관광공사 부산시민회관 길안내 기준 · 소극장 출입구 좌표 아님",
+    "coordinateChecked": "2026-11-25",
+    "locationStatus": "coordinate-available"
+  },
+  "haeundae-santa-run-20261206-venue": {
+    "lat": 35.15661,
+    "lng": 129.15375,
+    "coordinateSource": "https://roomcard.com/hotel/the-westin-josun-busan/25475648",
+    "coordinateVerification": "shared-building",
+    "coordinateNote": "기존 등록된 동일 주소 시설 기준 · 행사 집결지/실내 입구 좌표 아님",
+    "coordinateChecked": "2026-11-25",
+    "locationStatus": "coordinate-available"
+  },
+  "bimf-christmas-2026-cinema": {
+    "lat": 35.171111,
+    "lng": 129.126944,
+    "coordinateSource": "https://trek.zone/en/south-korea/places/394433/busan-cinema-center",
+    "coordinateVerification": "shared-building",
+    "coordinateNote": "기존 등록된 동일 주소 시설 기준 · 행사 집결지/실내 입구 좌표 아님",
+    "coordinateChecked": "2026-11-25",
+    "locationStatus": "coordinate-available"
+  }
+}

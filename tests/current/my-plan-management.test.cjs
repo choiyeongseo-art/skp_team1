@@ -1,10 +1,10 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 function setup(){const initial={plans:[{id:'a',title:'Plan A',start:'2026-11-08',end:'2026-11-12',stops:[{id:'event'}]},{id:'b',title:'Plan B',start:'2026-11-08',end:'2026-11-12',stops:[{id:'event'}]}],places:[]},storage=new Map([['busan-my-library',JSON.stringify(initial)]]),listeners=[],discarded=[],modal={innerHTML:''};
- const c={state:{screen:'profile',language:'ko'},languageOptions:[{code:'ko',native:'Korean'}],profile:()=>'',saved:()=>'',specs:{},head:()=>'',esc:String,render(){},nav(){},toast(){},localStorage:{getItem:key=>storage.get(key),setItem:(key,value)=>storage.set(key,value)},document:{querySelectorAll:()=>[],addEventListener:(name,fn,capture)=>listeners.push({name,fn,capture}),querySelector(selector){if(selector==='#modal')return modal;if(selector==='[data-library-delete-cancel]')return {focus(){}};if(selector==='.library-delete-overlay'&&modal.innerHTML)return {remove(){modal.innerHTML=''}};return null;}},window:{BUSAN_MY_LIBRARY_MODEL:require('../../busan-drop/integration/my-library-model'),BUSAN_EVENT_WINDOW:{planVisible:entry=>entry},BUSAN_SHOPPING_PASS:{discardSaved:id=>discarded.push(id)},addEventListener(){}}};vm.runInNewContext(fs.readFileSync(__dirname+'/../../busan-drop/integration/my-library.js','utf8'),c);
+ const c={state:{screen:'saved',savedLibraryTab:'plans',language:'ko'},languageOptions:[{code:'ko',native:'Korean'}],profile:()=>'',saved:()=>'',specs:{},head:()=>'',esc:String,render(){},nav(screen){c.state.screen=screen;},toast(){},localStorage:{getItem:key=>storage.get(key),setItem:(key,value)=>storage.set(key,value)},document:{querySelectorAll:()=>[],addEventListener:(name,fn,capture)=>listeners.push({name,fn,capture}),querySelector(selector){if(selector==='#modal')return modal;if(selector==='[data-library-delete-cancel]')return {focus(){}};if(selector==='.library-delete-overlay'&&modal.innerHTML)return {remove(){modal.innerHTML=''}};return null;}},window:{BUSAN_MY_LIBRARY_MODEL:require('../../busan-drop/integration/my-library-model'),BUSAN_EVENT_WINDOW:{planVisible:entry=>entry},BUSAN_SHOPPING_PASS:{discardSaved:id=>discarded.push(id)},addEventListener(){}}};vm.runInNewContext(fs.readFileSync(__dirname+'/../../busan-drop/integration/my-library.js','utf8'),c);
  function click(attribute,value=''){const el={dataset:{[attribute.replace('data-','').replace(/-([a-z])/g,(_,letter)=>letter.toUpperCase())]:value},classList:{contains:()=>false},isConnected:false};for(const item of listeners.filter(item=>item.name==='click'))item.fn({target:{closest:selector=>selector.split(',').some(part=>part.trim()==='['+attribute+']')?el:null,classList:{contains:()=>false}}});}
  function rename(value){let invalid=false;const input={value,setCustomValidity(message){invalid=!!message},reportValidity(){}},form={matches:s=>s==='[data-library-rename-form]',querySelector:()=>input};for(const item of listeners.filter(item=>item.name==='submit'))item.fn({target:form,preventDefault(){}});return invalid;}
- return {c,modal,click,rename,discarded,get:()=>JSON.parse(storage.get('busan-my-library'))};}
-test('plan cards precede bottom settings, removed account copy stays absent, and actions remain separate',()=>{const h=setup(),html=h.c.profile();assert.ok(html.indexOf('id="myLibrary"')<html.indexOf('account-settings'));assert.doesNotMatch(html,/계정 및 설정|로그인됨|게스트|여행의 취향|플랜과 방문 기록|account-identity|account-invite/);assert.match(html,/data-language-next="profile"/);assert.match(html,/data-library-about/);assert.doesNotMatch(html,/MY PAGE/);assert.match(html,/<h2>마이페이지<\/h2>/);assert.match(html,/<h3 id="mySettingsTitle">설정<\/h3>/);assert.doesNotMatch(html,/class="account-menu"/);assert.match(html,/data-library-edit="a"/);assert.match(html,/data-library-delete="a"/);assert.doesNotMatch(html,/<button[^>]*my-plan-card/);});
+ return {c,modal,click,rename,discarded,listeners,get:()=>JSON.parse(storage.get('busan-my-library'))};}
+test('Saved separates event and plan libraries while Profile contains only settings',()=>{const h=setup(),before=h.get(),profile=h.c.profile(),plans=h.c.saved();assert.match(profile,/data-profile-edit/);assert.match(profile,/data-language-next="profile"/);assert.doesNotMatch(profile,/id="myLibrary"|data-library-plan|data-library-edit|data-library-delete=/);assert.match(plans,/data-saved-library-tab="events"/);assert.match(plans,/data-saved-library-tab="plans" aria-pressed="true"/);assert.match(plans,/data-library-edit="a"/);assert.match(plans,/data-library-delete="a"/);h.click('data-saved-library-tab','events');assert.doesNotMatch(h.c.saved(),/id="myLibrary"/);assert.deepEqual(h.get(),before);h.click('data-saved-library-tab','plans');assert.match(h.c.saved(),/id="myLibrary"/);assert.deepEqual(h.get(),before);});
 test('opening and cancelling deletion leave all saved plans intact',()=>{const h=setup();h.click('data-library-delete','a');assert.match(h.modal.innerHTML,/data-library-delete-confirm="a"/);assert.equal(h.get().plans.length,2);h.click('data-library-delete-cancel');assert.equal(h.modal.innerHTML,'');assert.equal(h.get().plans.length,2);assert.equal(h.discarded.length,0);});
 
 test('My settings always exposes the appropriate account action for guests and signed-in users',()=>{
@@ -14,7 +14,7 @@ test('My settings always exposes the appropriate account action for guests and s
  assert.doesNotMatch(h.c.profile(),/data-bd-signout/);
  const before=h.get(),navigation=[];h.c.nav=screen=>navigation.push(screen);
  h.click('data-library-login');
- assert.deepEqual(navigation,['signup']);assert.equal(h.c.state.authMode,'login');assert.equal(h.c.state.joined,false);assert.deepEqual(h.get(),before);
+ assert.deepEqual(navigation,['login']);assert.equal(h.c.state.authMode,'login');assert.equal(h.c.state.joined,false);assert.deepEqual(h.get(),before);
  h.c.state.joined=true;
  assert.match(h.c.profile(),/data-bd-signout[^>]*>[\s\S]*?<strong>로그아웃<\/strong>/);
  assert.doesNotMatch(h.c.profile(),/data-library-login/);
@@ -26,15 +26,16 @@ test('only the pending plan can be deleted; confirmation clears its matching dra
 test('plan summaries separate events, sights and food including empty categories',()=>{
  const source=fs.readFileSync(__dirname+'/../../busan-drop/integration/my-library.js','utf8'),context={};vm.createContext(context);vm.runInContext(source.match(/ function planSummary\(entry\)\{[^\n]+/)[0],context);
  const entry={routeSnapshot:[{},{},{}],places:[{kind:'sights'},{kind:'sights'},{kind:'food'},{kind:'food'},{kind:'food'},{kind:'food'}]};
- assert.equal(context.planSummary(entry),'행사 3곳 · 관광지 2곳 · 맛집 4곳');assert.equal(context.planSummary({stops:[{}]}),'행사 1곳 · 관광지 0곳 · 맛집 0곳');
+ assert.equal(context.planSummary(entry),'이벤트 3곳 · 관광지 2곳 · 맛집 4곳');assert.equal(context.planSummary({stops:[{}]}),'이벤트 1곳 · 관광지 0곳 · 맛집 0곳');
  assert.equal(entry.places.length,6);
 });
 
 
-test('plan deletion is available only from My list, never from the journey detail or other screens',()=>{
+test('plan deletion is available only from Saved Plans list, never from detail, events or Profile',()=>{
  const h=setup();h.click('data-library-plan','a');h.click('data-library-delete','a');assert.equal(h.modal.innerHTML,'');assert.equal(h.get().plans.length,2);
- h.click('data-library-back');h.c.state.screen='saved';h.click('data-library-delete','a');assert.equal(h.modal.innerHTML,'');
- h.c.state.screen='profile';h.click('data-library-delete','a');assert.match(h.modal.innerHTML,/data-library-delete-confirm="a"/);
+ h.click('data-library-back');h.c.state.savedLibraryTab='events';h.click('data-library-delete','a');assert.equal(h.modal.innerHTML,'');
+ h.c.state.screen='profile';h.click('data-library-delete','a');assert.equal(h.modal.innerHTML,'');
+ h.c.state.screen='saved';h.c.state.savedLibraryTab='plans';h.click('data-library-delete','a');assert.match(h.modal.innerHTML,/data-library-delete-confirm="a"/);
  h.click('data-library-plan','a');h.click('data-library-delete-confirm','a');assert.equal(h.get().plans.length,2);
 });
 
@@ -91,8 +92,36 @@ test('operating hours separate day and seasonal schedules without splitting time
 
 test('card rename edits only the selected title without opening plan details',()=>{
  const h=setup(),before=h.get();h.click('data-library-card-rename','b');
- assert.match(h.c.profile(),/my-plan-name-form/);assert.doesNotMatch(h.c.profile(),/my-plan-detail/);
+ assert.match(h.c.saved(),/my-plan-name-form/);assert.doesNotMatch(h.c.saved(),/my-plan-detail/);
  h.rename('  Weekend Busan  ');assert.equal(h.get().plans[1].title,'Weekend Busan');
  assert.deepEqual(h.get().plans[0],before.plans[0]);assert.deepEqual(h.get().plans[1].stops,before.plans[1].stops);
  h.click('data-library-card-rename','a');h.click('data-library-card-rename-cancel');h.rename('Cancelled');assert.equal(h.get().plans[0].title,'Plan A');
+});
+
+test('My uses an escaped nickname and places profile editing above language settings',()=>{
+ const h=setup();
+ h.c.window.BUSAN_AUTH={getNickname:()=>'<여행자>'};
+ h.c.esc=value=>String(value).replaceAll('<','&lt;').replaceAll('>','&gt;');
+ const html=h.c.saved();
+ assert.match(html,/&lt;여행자&gt;<\/span> 님의 드롭 플랜/);
+ const profile=h.c.profile();
+ assert.ok(profile.indexOf('data-profile-edit')<profile.indexOf('data-language-next="profile"'));
+});
+
+test('newly saved plans open in Saved Plans and account hydration refreshes that screen without writing',()=>{const h=setup(),before=h.get();let renders=0;h.c.render=()=>renders++;h.c.state.screen='profile';h.c.window.BUSAN_MY_LIBRARY.showSaved('a');assert.equal(h.c.state.screen,'saved');assert.equal(h.c.state.savedLibraryTab,'plans');h.c.window.BUSAN_MY_LIBRARY.replace(before);assert.equal(renders,1);assert.deepEqual(h.get(),before);h.click('data-library-back');assert.equal(h.c.state.screen,'saved');assert.match(h.c.saved(),/data-library-plan="a"/);});
+
+test('Saved list, tab switches and plan viewing never start a plan; edit and new use distinct entry points',()=>{
+ const h=setup(),calls=[];h.c.window.BUSAN_SHOPPING_PASS.editSaved=entry=>calls.push(['edit',entry.id]);h.c.window.BUSAN_SHOPPING_PASS.newPlan=()=>calls.push(['new']);
+ h.c.saved();h.click('data-saved-library-tab','events');h.click('data-saved-library-tab','plans');h.click('data-library-plan','a');h.click('data-library-back');assert.deepEqual(calls,[]);
+ h.click('data-library-edit','a');assert.deepEqual(calls,[['edit','a']]);h.click('data-library-new');assert.deepEqual(calls,[['edit','a'],['new']]);
+});
+
+test('Saved visit completion and cancellation persist exact plan progress and emit distinct events only on actions',()=>{
+ const h=setup(),events=[];h.c.window.BUSAN_ANALYTICS={track:(name,data)=>events.push({name,...data,screen:h.c.state.screen})};
+ const entry={id:'visit',stops:[{id:'e'}],flow:'venue-groups',start:'2026-11-23',end:'2026-11-24',routeSnapshot:[{campaign:{id:'e'},event:{title:'E'},item:{id:'store',name:'Store'}}],places:[],selection:{}};
+ h.c.window.BUSAN_MY_LIBRARY.savePlan(entry);h.click('data-library-plan','visit');assert.equal(events.length,0);
+ const press=completed=>{const el={dataset:{journeyToggle:'event:e',journeyDate:''},getAttribute:()=>String(completed),closest:()=>null};for(const row of h.listeners.filter(x=>x.name==='click'))row.fn({target:{closest:selector=>selector==='[data-journey-toggle]'?el:null,classList:{contains:()=>false}}});};
+ press(false);let saved=h.get().plans.find(p=>p.id==='visit');assert.equal(saved.progress.done.length,1);assert.equal(events.length,1);assert.equal(events[0].name,'stop_marked_visited');assert.equal(events[0].screen,'saved');assert.equal(events[0].plan_id,'visit');assert.equal(events[0].save_scope,'browser');
+ h.c.window.BUSAN_MY_LIBRARY.replace(h.get());h.click('data-library-back');h.click('data-saved-library-tab','events');h.click('data-saved-library-tab','plans');h.click('data-library-plan','visit');assert.equal(events.length,1);assert.equal(h.get().plans.find(p=>p.id==='visit').progress.done.length,1);
+ press(true);saved=h.get().plans.find(p=>p.id==='visit');assert.equal(saved.progress.done.length,0);assert.equal(events.length,2);assert.equal(events[1].name,'stop_visit_unmarked');assert.equal(h.get().plans.find(p=>p.id==='a').progress,undefined);
 });

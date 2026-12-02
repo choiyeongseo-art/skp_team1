@@ -10,23 +10,24 @@
  const storeFor=(event,storeId)=>{const rows=(window.BUSAN_STORE_LOCATIONS||[]).filter(s=>s.brand===event.brand);return rows.find(s=>s.id===storeId)||rows[0];};
  // Derive the account contribution instead of incrementing mutable totals on refresh.
  const countText=id=>loaded&&countsLoaded?new Intl.NumberFormat().format((Number(snapshot.counts[id])||0)+(window.BUSAN_ACCOUNT_STORE?.getOwner()&&isSaved(id)?1:0)):'—';
- const saveButton=(event,storeId)=>`<button class="event-save-button ${isSaved(event.id)?'is-saved':''}" data-event-social-save="${event.id}" data-event-store="${esc(storeId||'')}" aria-label="${isSaved(event.id)?'저장 취소':'행사 저장'}" aria-pressed="${isSaved(event.id)}" ${!loaded||busy.has(event.id)?'disabled':''}>${heart}</button>`;
+ const saveButton=(event,storeId)=>`<button class="event-save-button ${isSaved(event.id)?'is-saved':''}" data-event-social-save="${event.id}" data-event-store="${esc(storeId||'')}" aria-label="${isSaved(event.id)?'저장 취소':'이벤트 저장'}" aria-pressed="${isSaved(event.id)}" ${!loaded||busy.has(event.id)?'disabled':''}>${heart}</button>`;
  window.BUSAN_EVENT_SOCIAL={
   saveControl:(brand,storeId)=>{const event=byBrand(brand);return event?saveButton(event,storeId):'';},
   refreshAccount:()=>{const account=window.BUSAN_ACCOUNT_STORE;if(account?.getOwner()){snapshot={saved:account.getEvents(),counts:snapshot.counts};loaded=!account.isLoading();failed=false;if(countsOwner!==account.getOwner())load(true);}else{snapshot={saved:[],counts:{}};loaded=false;countsLoaded=false;load(true);}if(state.screen==='saved')render();else sync();publish();},
+  getCount:id=>(Number(snapshot.counts[id])||0)+(window.BUSAN_ACCOUNT_STORE?.getOwner()&&isSaved(id)?1:0),
   getState:()=>({saved:activeSaved().map(entry=>({...entry})),loaded,failed}),
-  actions:item=>{const event=byBrand(item.brand);return event?`<div class="event-social-actions">${saveButton(event,item.id)}<button class="event-share-button" data-event-share="${event.id}" data-event-store="${esc(item.id||'')}" aria-label="행사 공유">${share}</button></div>`:'';},
-  counter:brand=>{const event=byBrand(brand);return event?`<button type="button" class="event-banner-count event-save-button ${isSaved(event.id)?'is-saved':''}" data-event-social-save="${event.id}" data-event-count="${event.id}" aria-label="${isSaved(event.id)?'저장 취소':'행사 저장'}" aria-pressed="${isSaved(event.id)}" ${!loaded||busy.has(event.id)?'disabled':''}>${heart}<span>${countText(event.id)}</span></button>`:'';}
+  actions:item=>{const event=byBrand(item.brand);return event?`<div class="event-social-actions">${saveButton(event,item.id)}<button class="event-share-button" data-event-share="${event.id}" data-event-store="${esc(item.id||'')}" aria-label="이벤트 공유">${share}</button></div>`:'';},
+  counter:brand=>{const event=byBrand(brand);return event?`<button type="button" class="event-banner-count event-save-button ${isSaved(event.id)?'is-saved':''}" data-event-social-save="${event.id}" data-event-count="${event.id}" aria-label="${isSaved(event.id)?'저장 취소':'이벤트 저장'}" aria-pressed="${isSaved(event.id)}" ${!loaded||busy.has(event.id)?'disabled':''}>${heart}<span>${countText(event.id)}</span></button>`:'';}
  };
- saved=()=>head()+`<div class="pad saved-events"><div class="saved-events-heading"><h3>찜한 행사 <span>${activeSaved().length}</span></h3><span>최근 저장순</span></div>${loaded&&activeSaved().length?'<button class="saved-to-pass" data-nav="pass" data-pass-from-saved>저장한 행사로 드롭 플랜 만들기 ↗</button>':''}${!loaded?`<p class="saved-events-empty">${failed?'저장한 행사를 불러오지 못했어요.':'저장한 행사를 불러오는 중이에요.'}</p>${failed?'<button class="event-social-retry" data-event-social-retry>다시 불러오기</button>':''}`:activeSaved().length?`<div class="saved-event-list">${activeSaved().map(entry=>{
+ saved=()=>head()+`<div class="pad saved-events"><div class="saved-events-heading"><h3>이벤트 <span>${activeSaved().length}</span></h3><span>최근 저장순</span></div>${loaded&&activeSaved().length?'<button class="saved-to-pass" data-nav="dropplan" data-pass-from-saved>저장한 이벤트로 드롭 플랜 만들기 ↗</button>':''}${!loaded?`<p class="saved-events-empty">${failed?'저장한 이벤트를 불러오지 못했어요.':'저장한 이벤트를 불러오는 중이에요.'}</p>${failed?'<button class="event-social-retry" data-event-social-retry>다시 불러오기</button>':''}`:activeSaved().length?`<div class="saved-event-list">${activeSaved().map(entry=>{
   const event=catalog.find(e=>e.id===entry.eventId);if(!event)return '';
-  return `<article class="saved-event-card"><button class="saved-event-open" data-saved-event-open="${event.id}" data-event-store="${esc(entry.storeId||'')}"><img src="assets/banners/home-20261105/${event.image}" alt="${esc(event.brand)} 행사 배너" width="1000" height="1000"><div class="saved-event-copy"><span>${esc(event.brand)}</span><div class="saved-event-title"><h3>${esc(event.title)}</h3></div></div></button>${saveButton(event,entry.storeId)}</article>`;
- }).join('')}</div>`:'<div class="saved-events-empty"><p>아직 저장한 행사가 없어요.</p><span>행사 정보의 하트를 눌러 모아보세요.</span><button data-nav="home">행사 둘러보기 ↗</button></div>'}</div>`;
- specs.saved=['저장한 행사를 다시 만나기','최근 저장한 행사부터 배너로 표시합니다.',['저장 행사|행사별 한 번 저장|다른 지점에서도 동일 행사 저장 상태 공유','정렬|최근 저장순|저장 해제 후 다시 저장하면 맨 위로 이동','저장 수|서버 집계|브라우저별 익명 사용자 기준']];
+  return `<article class="saved-event-card"><button class="saved-event-open" data-saved-event-open="${event.id}" data-event-store="${esc(entry.storeId||'')}"><img src="assets/banners/home-20261105/${event.image}" alt="${esc(event.brand)} 이벤트 배너" width="1000" height="1000"><div class="saved-event-copy"><span>${esc(event.brand)}</span><div class="saved-event-title"><h3>${esc(event.title)}</h3></div></div></button>${saveButton(event,entry.storeId)}</article>`;
+ }).join('')}</div>`:'<div class="saved-events-empty"><p>아직 저장한 이벤트가 없어요.</p><span>이벤트 정보의 하트를 눌러 모아보세요.</span><button data-nav="home">이벤트 둘러보기 ↗</button></div>'}</div>`;
+ specs.saved=['저장한 이벤트를 다시 만나기','최근 저장한 이벤트부터 배너로 표시합니다.',['저장 이벤트|이벤트별 한 번 저장|다른 지점에서도 동일 이벤트 저장 상태 공유','정렬|최근 저장순|저장 해제 후 다시 저장하면 맨 위로 이동','저장 수|서버 집계|브라우저별 익명 사용자 기준']];
  let lastPublished='';
- function publish(){const value=JSON.stringify({saved:snapshot.saved,loaded,failed});if(value!==lastPublished){lastPublished=value;window.dispatchEvent(new Event('busan-saves-updated'));}}
+ function publish(){const value=JSON.stringify({saved:snapshot.saved,counts:snapshot.counts,loaded,failed});if(value!==lastPublished){lastPublished=value;window.dispatchEvent(new Event('busan-saves-updated'));}}
  function sync(){
-  document.querySelectorAll('[data-event-social-save]').forEach(button=>{const id=button.dataset.eventSocialSave,on=isSaved(id);button.classList.toggle('is-saved',on);button.setAttribute('aria-pressed',String(on));button.setAttribute('aria-label',on?'저장 취소':'행사 저장');button.disabled=!loaded||busy.has(id);});
+  document.querySelectorAll('[data-event-social-save]').forEach(button=>{const id=button.dataset.eventSocialSave,on=isSaved(id);button.classList.toggle('is-saved',on);button.setAttribute('aria-pressed',String(on));button.setAttribute('aria-label',on?'저장 취소':'이벤트 저장');button.disabled=!loaded||busy.has(id);});
   document.querySelectorAll('[data-event-count]').forEach(node=>{node.querySelector('span').textContent=countText(node.dataset.eventCount);});
  }
  async function load(force=false){
@@ -50,7 +51,7 @@
  async function toggle(button){
   const id=button.dataset.eventSocialSave;if(!loaded||busy.has(id)||window.BUSAN_EVENT_WINDOW.isExpired(catalog.find(event=>event.id===id)))return;
   busy.add(id);sync();const saving=!isSaved(id);
-  try{if(window.BUSAN_ACCOUNT_STORE?.getOwner()){await window.BUSAN_ACCOUNT_STORE.toggleEvent(id,button.dataset.eventStore,saving);feedback(saving?'행사를 저장했어요':'저장을 취소했어요');return;}const response=await fetch(`${api}/${id}`,{method:'PUT',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({saved:saving,storeId:button.dataset.eventStore||undefined})});if(!response.ok)throw Error();const value=await response.json();if(window.BUSAN_AUTH?.getUser())return;snapshot=value;window.BUSAN_ANALYTICS?.track(saving?'event_like_added':'event_like_removed',{event_id:id,store_id:button.dataset.eventStore,save_scope:'browser'});feedback(saving?'행사를 저장했어요':'저장을 취소했어요');}
+  try{if(window.BUSAN_ACCOUNT_STORE?.getOwner()){await window.BUSAN_ACCOUNT_STORE.toggleEvent(id,button.dataset.eventStore,saving);feedback(saving?'이벤트를 저장했어요':'저장을 취소했어요');return;}const response=await fetch(`${api}/${id}`,{method:'PUT',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({saved:saving,storeId:button.dataset.eventStore||undefined})});if(!response.ok)throw Error();const value=await response.json();if(window.BUSAN_AUTH?.getUser())return;snapshot=value;window.BUSAN_ANALYTICS?.track(saving?'event_like_added':'event_like_removed',{event_id:id,store_id:button.dataset.eventStore,save_scope:'browser'});feedback(saving?'이벤트를 저장했어요':'저장을 취소했어요');}
   catch{window.BUSAN_ANALYTICS?.track('operation_failed',{operation:'event_like',event_id:id,error_code:'request_failed'});feedback('저장하지 못했어요. 다시 시도해주세요.');}
   finally{busy.delete(id);if(state.screen==='saved'&&!document.querySelector('.event-detail-dialog'))render();else sync();publish();}
  }
@@ -61,14 +62,14 @@
    if(navigator.share){await navigator.share({title:event.title,text:event.title,url:url.href});return;}
    if(navigator.clipboard?.writeText)await navigator.clipboard.writeText(url.href);
    else{const field=document.createElement('textarea');field.value=url.href;field.setAttribute('aria-label','공유 링크');field.style.cssText='position:fixed;top:0;left:0;opacity:0';document.body.append(field);field.select();const copied=document.execCommand('copy');field.remove();if(!copied)throw Error();}
-   feedback('행사 링크를 복사했어요');
+   feedback('이벤트 링크를 복사했어요');
   }catch(error){if(error.name!=='AbortError')feedback('링크를 복사하지 못했어요. 다시 시도해주세요.');}
  }
  let pendingUnsave=null;
  function closeUnsave(){document.querySelector('.event-unsave-overlay')?.remove();const button=pendingUnsave;pendingUnsave=null;if(button?.isConnected)button.focus();return button;}
  function confirmUnsave(button){
   if(pendingUnsave)return;pendingUnsave=button;const event=catalog.find(e=>e.id===button.dataset.eventSocialSave);
-  document.querySelector('#modal').insertAdjacentHTML('beforeend',`<div class="overlay event-unsave-overlay"><section class="sheet event-unsave-dialog" role="alertdialog" aria-modal="true" aria-labelledby="unsaveTitle" aria-describedby="unsaveDescription"><span class="delete-mark" aria-hidden="true">−</span><h3 id="unsaveTitle">저장을 취소할까요?</h3><p class="delete-plan-title" id="unsaveDescription">${esc(event?.title||'선택한 행사')}</p><div class="library-delete-actions event-unsave-actions"><button type="button" data-unsave-cancel>계속 저장</button><button type="button" data-unsave-confirm>저장 취소</button></div></section></div>`);
+  document.querySelector('#modal').insertAdjacentHTML('beforeend',`<div class="overlay event-unsave-overlay"><section class="sheet event-unsave-dialog" role="alertdialog" aria-modal="true" aria-labelledby="unsaveTitle" aria-describedby="unsaveDescription"><span class="delete-mark" aria-hidden="true">−</span><h3 id="unsaveTitle">저장을 취소할까요?</h3><p class="delete-plan-title" id="unsaveDescription">${esc(event?.title||'선택한 이벤트')}</p><div class="library-delete-actions event-unsave-actions"><button type="button" data-unsave-cancel>계속 저장</button><button type="button" data-unsave-confirm>저장 취소</button></div></section></div>`);
   document.querySelector('[data-unsave-cancel]')?.focus();
  }
  document.addEventListener('keydown',event=>{
@@ -82,12 +83,12 @@
   const save=event.target.closest('[data-event-social-save]');if(save){if(state.screen==='saved'&&isSaved(save.dataset.eventSocialSave)&&loaded&&!busy.has(save.dataset.eventSocialSave))confirmUnsave(save);else toggle(save);return;}
   const share=event.target.closest('[data-event-share]');if(share){shareEvent(share);return;}
   if(event.target.closest('[data-event-social-retry]')){load(true);return;}
-  const open=event.target.closest('[data-saved-event-open]');if(open){const campaign=catalog.find(e=>e.id===open.dataset.savedEventOpen),item=campaign&&storeFor(campaign,open.dataset.eventStore);if(item)window.BUSAN_OPEN_EVENT_DETAIL(item);}
+  const open=event.target.closest('[data-saved-event-open]');if(open){const campaign=catalog.find(e=>e.id===open.dataset.savedEventOpen),item=campaign&&storeFor(campaign,open.dataset.eventStore);if(item)window.BUSAN_OPEN_EVENT_DETAIL(item,campaign.id);}
  });
  window.addEventListener('busan-event-detail-closed',()=>{if(state.screen==='saved')render();});
  // Fetch on return only when stale; never poll storage while a page stays open.
  window.addEventListener('focus',()=>{if(!document.hidden)return load();});
  const query=new URLSearchParams(location.search),shared=catalog.find(e=>e.id===query.get('event'));
  render();load();
- if(shared){const item=storeFor(shared,query.get('store'));if(item)window.BUSAN_OPEN_EVENT_DETAIL(item);}
+ if(shared){const item=storeFor(shared,query.get('store'));if(item){if(document.readyState==='complete')window.BUSAN_OPEN_EVENT_DETAIL(item);else window.addEventListener('load',()=>window.BUSAN_OPEN_EVENT_DETAIL(item),{once:true});}}
 })();

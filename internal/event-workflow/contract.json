@@ -26,13 +26,13 @@
     {
       "key": "intro",
       "order": 10,
-      "title": "행사 소개",
-      "question": "어떤 행사인가?",
-      "display": "always",
+      "title": "이벤트 소개",
+      "question": "어떤 이벤트인가?",
+      "display": "when_known",
       "fields": [
         {
           "key": "name",
-          "label": "행사명",
+          "label": "이벤트명",
           "type": "i18n",
           "db": "events.name_i18n"
         },
@@ -67,7 +67,7 @@
       "order": 20,
       "title": "방문 요약",
       "question": "내 여행 날짜에 갈 수 있나?",
-      "display": "always",
+      "display": "when_known",
       "fields": [
         {
           "key": "period",
@@ -83,7 +83,7 @@
         },
         {
           "key": "hours_summary",
-          "label": "운영시간 요약·백화점/행사 기준 구분",
+          "label": "운영시간 요약·백화점/이벤트 기준 구분",
           "type": "i18n",
           "db": "event_venues.hours_note_i18n"
         },
@@ -110,9 +110,9 @@
     {
       "key": "alerts",
       "order": 30,
-      "title": "방문 전 꼭 확인",
+      "title": "Check Point!",
       "question": "헛걸음할 조건이 있나?",
-      "display": "applicable_date_only",
+      "display": "when_known",
       "fields": [
         {
           "key": "restrictions",
@@ -133,7 +133,7 @@
       "order": 35,
       "title": "장소",
       "question": "어떻게 찾아가나?",
-      "display": "map_after_text",
+      "display": "when_known",
       "fields": [
         {
           "key": "name",
@@ -178,7 +178,7 @@
       "order": 40,
       "title": "운영 시간",
       "question": "어떻게 입장하나?",
-      "display": "always",
+      "display": "when_known",
       "fields": [
         {
           "key": "opening_hours",
@@ -227,13 +227,13 @@
     {
       "key": "content",
       "order": 50,
-      "title": "행사 내용·프로그램",
+      "title": "이벤트 내용·프로그램",
       "question": "가면 무엇을 경험하나?",
-      "display": "expand_if_long",
+      "display": "when_known",
       "fields": [
         {
           "key": "description",
-          "label": "행사 내용",
+          "label": "이벤트 내용",
           "type": "i18n",
           "db": "events.description_i18n"
         },
@@ -250,7 +250,7 @@
       "order": 60,
       "title": "상품·메뉴·패키지 가격",
       "question": "무엇을 얼마에 이용하나?",
-      "display": "preview_3",
+      "display": "when_known",
       "fields": [
         {
           "key": "items",
@@ -271,7 +271,7 @@
       "order": 70,
       "title": "혜택·적용 조건",
       "question": "어떤 조건에서 혜택을 받나?",
-      "display": "show_conditions_together",
+      "display": "when_known",
       "fields": [
         {
           "key": "offers",
@@ -286,7 +286,7 @@
       "order": 80,
       "title": "해외 방문객 안내",
       "question": "입장·결제·준비가 가능한가?",
-      "display": "critical_also_in_alerts",
+      "display": "when_known",
       "fields": [
         {
           "key": "eligibility",
@@ -319,7 +319,7 @@
       "order": 90,
       "title": "기타 안내",
       "question": "무엇을 언제 확인한 정보인가?",
-      "display": "public_sources_only",
+      "display": "when_known",
       "fields": [
         {
           "key": "notices",
@@ -335,7 +335,7 @@
         },
         {
           "key": "official_url",
-          "label": "공식 행사 안내 URL",
+          "label": "공식 이벤트 안내 URL",
           "type": "url",
           "db": "event_venues.official_url"
         },
@@ -475,5 +475,46 @@
       "tax_service": "세금·봉사료",
       "cancellation": "취소·노쇼"
     }
+  },
+  "rendering": {
+    "reference": "리락쿠마·스미코구라시",
+    "scope": "all_event_venues",
+    "preserve_sections": false,
+    "unknown_label": "미확인",
+    "checkpoint_rules": {
+      "title": "Check Point!",
+      "number_limit": null,
+      "important_only": true,
+      "no_duplicate_facts": true
+    },
+    "documentation": "../../../04_데이터관리/01_데이터기준/이벤트_입력양식.md",
+    "unknown_policy": "show_required_reference_fields_preserve_partial_facts",
+    "reference_revision": "2026-11-27",
+    "location_fields": [
+      "행사 위치",
+      "주소",
+      "찾아가기"
+    ],
+    "hours_fields": [
+      "운영시간",
+      "마지막 입장",
+      "휴게시간",
+      "특별 운영"
+    ],
+    "international_fields": [
+      "참여·예약",
+      "결제 수단",
+      "택스 리펀",
+      "여권·증빙",
+      "언어 지원"
+    ],
+    "contact_fields": [
+      "공식 SNS 계정",
+      "문의 전화"
+    ],
+    "header_background": "#FFD628",
+    "text_color": "#000",
+    "directions": "fixed_footer",
+    "reference_document": "../../../04_데이터관리/01_데이터기준/이벤트_상세_공통기준_20261127.md"
   }
 }

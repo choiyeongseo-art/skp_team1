@@ -1,0 +1,44 @@
+[
+  {
+    "id": "millac",
+    "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=38ff6c9e-af8d-42f7-8cce-50b989d22d68",
+    "http": 200,
+    "lines": [
+      "\t\t\t\t\t\t<a href=\"javascript:findingAway('밀락더마켓', '35.1542200827309', '129.127037352653');\" title=\"새창\" class=\"btn_guide\">길안내</a>",
+      "\t\tlocationX = '35.1542200827309';",
+      "\t\tlocationY = '129.127037352653';",
+      "trHtml += '\t<span class=\"btn\"><a href=\"javascript:findingAway(\\'밀락더마켓\\', \\'35.1542200827309\\', \\'129.127037352653\\');\" title=\"새창\" class=\"btn_guide\">길안내</a></span>';"
+    ]
+  },
+  {
+    "id": "citizen",
+    "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=6a84955a-1919-4094-9e69-733e6153fb8f",
+    "http": 200,
+    "lines": [
+      "\t\t\t\t\t\t<a href=\"javascript:findingAway('부산시민회관', '35.1387624107975', '129.065168546966');\" title=\"새창\" class=\"btn_guide\">길안내</a>",
+      "\t\tlocationX = '35.1387624107975';",
+      "\t\tlocationY = '129.065168546966';",
+      "rHtml += '\t<span class=\"btn\"><a href=\"javascript:findingAway(\\'부산시민회관\\', \\'35.1387624107975\\', \\'129.065168546966\\');\" title=\"새창\" class=\"btn_guide\">길안내</a></span>';"
+    ]
+  },
+  {
+    "id": "paradise",
+    "url": "https://www.busanparadisehotel.co.kr/front/hotel/location",
+    "http": 404,
+    "lines": []
+  },
+  {
+    "id": "haeundae",
+    "url": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=b3b7a23c-c7f6-45db-930a-b139e4d8cd9f",
+    "http": 200,
+    "lines": [
+      "    var lat = '35.1592056511321';",
+      "    var lang = '129.161536547468';",
+      "        const nx = '129.161536547468';",
+      "        const ny = '35.1592056511321';",
+      "                x: 129.161536547468,               // 목적지 경도 (WGS84 좌표계)",
+      "                y: 35.1592056511321,               // 목적지 위도 (WGS84 좌표계)",
+      "            window.open('https://map.kakao.com/link/to/해운대 빛축제,35.1592056511321,129.161536547468', '_blank');"
+    ]
+  }
+]

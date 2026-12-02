@@ -6,5 +6,5 @@ const envText=fs.existsSync(envFile)?fs.readFileSync(envFile,'utf8'):'';
 const hasTourismKey=!!process.env.TOURISM_SUPABASE_SERVICE_ROLE_KEY||/^TOURISM_SUPABASE_SERVICE_ROLE_KEY\s*=\s*[^\s'"#]/m.test(envText);
 if(!hasTourismKey)preview.use(require('../lib/preview-read-proxy.cjs').createPreviewReadProxy());
 preview.use(require('../server.js'));
-const host=process.env.HOST||'127.0.0.1',port=Number(process.env.PORT||4188);
+const host=process.env.HOST||'127.0.0.1',port=Number(process.env.PORT||4001);
 preview.listen(port,host,()=>console.log(`BUSAN DROP production preview: http://${host}:${port}/busandrop/home`));

@@ -1,0 +1,40 @@
+✔ San-X full review renders all ten sections, required unknown rows and explicit checkpoint items (44.958708ms)
+✔ product and gift conditions survive review rendering instead of deduping repeated rules away (7.315667ms)
+✔ past-only photo dates and old booking restrictions retain their scope (6.281083ms)
+✔ generic review mode safely escapes field data and rejects executable links (5.715416ms)
+✔ all registered event venues use the shared location, hours and information layout (31.308583ms)
+✔ sentences start on separate lines without corrupting dates, prices, links or abbreviations (5.018667ms)
+✔ checkpoint prose and review field notes render sentence breaks (6.077459ms)
+✔ location presents three visitor tasks while retaining research evidence privately (5.877458ms)
+✔ operating hours show only four fields and distinguish store hours from popup hours (6.446667ms)
+✔ program section removes repeated visit information and collapses past programs (6.198708ms)
+✔ product rows retain unique facts on the right and shared terms appear once at the end (5.735625ms)
+✔ benefits compare three rewards in one table with shared conditions only once (6.040334ms)
+✔ international guidance groups related unknowns without implying supported payment or tax eligibility (5.919709ms)
+✔ international and contact sections use header tables and contacts contain SNS and the published department store number (5.660666ms)
+✔ legacy section facts, prices and branch exceptions survive the reference layout migration (63.664917ms)
+✔ sale prices remain distinct from comparison prices and product conditions are consolidated by scope (5.626959ms)
+✔ official product regions match nine goods entries and three rewards without claiming current stock (5.9955ms)
+✔ malformed source-image regions fall back to an image and cannot inject SVG attributes (5.659833ms)
+✔ Harry Potter research keeps local products, new November items and current entry conditions separate (6.626792ms)
+✔ Haeundae Light uses current official dates, opening show slots and design images without inventing fees or rewards (5.639ms)
+✔ AOT Busan preserves ticket scope, age requirements, explicit no-closure and current rewards (6.591041ms)
+✔ no-closure wording is explicit and dates still override it (6.205209ms)
+✔ visit summary orders entry before fee and preserves all unique dates while previewing the nearest closure (28.000375ms)
+✔ today is included and labelled closed today (3.019291ms)
+✔ selected visit date controls the nearest closure and retains the selected-day warning (2.537083ms)
+✔ branch overrides and year boundaries use their own closure dates (1.453833ms)
+✔ unknown or empty closures do not imply a closed day or show an empty dropdown (1.77875ms)
+✔ closure disclosure labels have translations in all four other UI languages (19.8305ms)
+✔ admission shows confirmed free entry or amounts while retaining eligibility and ticket conditions (7.799625ms)
+✔ unknown admission does not become free and product or hotel prices are not entrance fees (5.151333ms)
+✔ all five required research fields render even when the event has no confirmed summary values (1.116958ms)
+✔ a past-only closure remains visible and is clearly labelled without inventing future dates (1.123875ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 388.711875

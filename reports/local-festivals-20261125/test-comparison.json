@@ -1,0 +1,60 @@
+{
+  "baseline": {
+    "counts": {
+      "tests": 69,
+      "pass": 49,
+      "fail": 20
+    },
+    "failures": [
+      "✖ Olive Young preserves channel and store participation limits",
+      "✖ unknown brand events do not receive fabricated dates or offers and escaped addresses are safe",
+      "✖ new Busan popups keep official prices, distinct B1 venues and uncertain fan/show conditions separate",
+      "✖ San-X preserves January end and conditional gifts; Maple requires paid admission with separate costs",
+      "✖ closure warnings follow the chosen date, while previous closures remain in the full schedule",
+      "✖ popup removes verification dates and repeated summaries without losing source data",
+      "✖ multiple periods, fees and timed performances are separated without assigning unknown hours",
+      "✖ important admission notes use brand callouts and place has one copy action beside its heading",
+      "✖ place uses venue/address/transit pairs and section footnotes share the brand callout style",
+      "✖ international information lists five separate rows without inferring payment support from legacy prose",
+      "✖ callouts and additional guidance separate sentences without breaking dates, decimals or URLs",
+      "✖ nearby place details share the event dialog shell and retain category-specific researched fields",
+      "✖ nearby details preserve unknown values and reject executable image or website URLs",
+      "✖ San-X checkpoints separate five distinct conditions without duplicating other sections",
+      "✖ full audit includes expired events, all branch overrides and missing details",
+      "✖ all catalog event names have full translations and IDs/dates are preserved by the translator",
+      "✖ banner names and fan terminology retain their intended meanings in each locale",
+      "✖ every venue detail text node and accessible label translates in all five languages",
+      "✖ drop-plan milestones, cuisine filters and review guidance translate as complete text nodes",
+      "✖ rendered milestone text and accessibility labels translate at preparation, each venue and review"
+    ]
+  },
+  "final": {
+    "counts": {
+      "tests": 69,
+      "pass": 49,
+      "fail": 20
+    },
+    "failures": [
+      "✖ Olive Young preserves channel and store participation limits",
+      "✖ unknown brand events do not receive fabricated dates or offers and escaped addresses are safe",
+      "✖ new Busan popups keep official prices, distinct B1 venues and uncertain fan/show conditions separate",
+      "✖ San-X preserves January end and conditional gifts; Maple requires paid admission with separate costs",
+      "✖ closure warnings follow the chosen date, while previous closures remain in the full schedule",
+      "✖ popup removes verification dates and repeated summaries without losing source data",
+      "✖ multiple periods, fees and timed performances are separated without assigning unknown hours",
+      "✖ important admission notes use brand callouts and place has one copy action beside its heading",
+      "✖ place uses venue/address/transit pairs and section footnotes share the brand callout style",
+      "✖ international information lists five separate rows without inferring payment support from legacy prose",
+      "✖ callouts and additional guidance separate sentences without breaking dates, decimals or URLs",
+      "✖ nearby place details share the event dialog shell and retain category-specific researched fields",
+      "✖ nearby details preserve unknown values and reject executable image or website URLs",
+      "✖ San-X checkpoints separate five distinct conditions without duplicating other sections",
+      "✖ full audit includes expired events, all branch overrides and missing details",
+      "✖ all catalog event names have full translations and IDs/dates are preserved by the translator",
+      "✖ banner names and fan terminology retain their intended meanings in each locale",
+      "✖ every venue detail text node and accessible label translates in all five languages",
+      "✖ drop-plan milestones, cuisine filters and review guidance translate as complete text nodes",
+      "✖ rendered milestone text and accessibility labels translate at preparation, each venue and review"
+    ]
+  }
+}

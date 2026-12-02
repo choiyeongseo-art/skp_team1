@@ -1,0 +1,56 @@
+[
+  {
+    "id": "topten-black-friday-busan-2026-venue",
+    "name": "부산 참여 지점 확인 중",
+    "brand": "탑텐 블랙프라이데이",
+    "address": ""
+  },
+  {
+    "id": "musinsa-standard-black-friday-busan-2026-venue",
+    "name": "부산 참여 지점 확인 중",
+    "brand": "무신사 스탠다드",
+    "address": ""
+  },
+  {
+    "id": "haeundae-polar-bear-40-2027-venue",
+    "name": "해운대해수욕장 · 집결지 확인 전",
+    "brand": "해운대 북극곰축제",
+    "address": "부산광역시 해운대구 해운대해변로 264"
+  },
+  {
+    "id": "oldgood-jeonpo-202611-venue",
+    "name": "포도 전포점 야외",
+    "brand": "올드굿마켓",
+    "address": "부산광역시 부산진구 서전로46번길 64"
+  },
+  {
+    "id": "attack-on-titan-busan-202611-venue",
+    "name": "덕스 부산 · 더샵센트럴스타 B1",
+    "brand": "진격의거인",
+    "address": "부산광역시 부산진구 중앙대로666번길 50 · 더샵센트럴스타 B1"
+  },
+  {
+    "id": "gwangbok-sanbok-light-2026-gwangbok",
+    "name": "광복로·광복중앙로 일원",
+    "brand": "광복로·산복하늘 빛축제",
+    "address": "부산광역시 중구 광복로·광복중앙로 일원"
+  },
+  {
+    "id": "gwangbok-sanbok-light-2026-sanbok",
+    "name": "산복도로 일원 · 보수·대청·영주동",
+    "brand": "광복로·산복하늘 빛축제",
+    "address": "부산광역시 중구 보수동·대청동·영주동 산복도로 일원"
+  },
+  {
+    "id": "seomyeon-light-2026-venue",
+    "name": "서면1번가 · 중앙대로691번길·서면로 일원",
+    "brand": "서면 빛축제",
+    "address": "부산광역시 부산진구 중앙대로691번길·서면로 일원"
+  },
+  {
+    "id": "oncheoncheon-light-4-2026-venue",
+    "name": "온천천 좌안 · 동래역 4번 출구 하부~세병교",
+    "brand": "온천천 빛축제",
+    "address": "부산광역시 동래구 온천천 좌안 · 동래역~세병교 일원"
+  }
+]

@@ -9,7 +9,7 @@ function loadCategories(context){
 const part=(source,start,end)=>source.slice(source.indexOf(start),source.indexOf(end,source.indexOf(start)));
 test('food and sights expose independent list/map tabs',()=>{
  const c={nearbyKind:()=> 'food',nearbyView:()=> 'map',nearbyMapIcon:()=>'<svg>food</svg>',activeVenue:()=>({campaign:{brand:'Fashion'}}),window:{BUSAN_STORE_BRAND_CATEGORIES:{Fashion:['패션']},BUSAN_CATEGORY_ICON:category=>'<svg>'+category+'</svg>'}};vm.createContext(c);loadCategories(c);vm.runInContext(part(shopping,' function tourMapMarkup()',' function revealTourPreview('),c);
- assert.match(c.tourMapMarkup(),/행사장 주변 맛집 지도/);assert.match(c.tourMapMarkup(),/data-tour-view="map" aria-pressed="true"/);assert.match(c.tourMapMarkup(),/food<\/svg>/);assert.match(c.tourMapMarkup(),/패션<\/svg>/);assert.doesNotMatch(c.tourMapMarkup(),/<i class="event"/);
+ assert.match(c.tourMapMarkup(),/이벤트장 주변 맛집 지도/);assert.match(c.tourMapMarkup(),/data-tour-view="map" aria-pressed="true"/);assert.match(c.tourMapMarkup(),/food<\/svg>/);assert.match(c.tourMapMarkup(),/패션<\/svg>/);assert.doesNotMatch(c.tourMapMarkup(),/<i class="event"/);
  c.nearbyKind=()=> 'sights';c.nearbyView=()=> 'list';assert.doesNotMatch(c.tourMapMarkup(),/id="passTourMap"/);assert.match(c.tourMapMarkup(),/data-tour-view="list" aria-pressed="true"/);
 });
 test('food map applies database cuisine categories without the ten-row list limit',()=>{

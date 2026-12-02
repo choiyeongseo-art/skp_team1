@@ -1,0 +1,372 @@
+[
+  {
+    "source": "광복로 스트릿페스타",
+    "before": {
+      "en": "December Street Festa and Balcony Music Show",
+      "ja": "12月ストリートフェスタ＆バルコニーミュージックショー",
+      "zh-CN": "12月街头庆典与阳台音乐秀",
+      "zh-TW": "12月街頭慶典與陽臺音樂秀"
+    },
+    "after": {
+      "en": "Gwangbok-ro Street Festa",
+      "ja": "光復路ストリートフェスタ",
+      "zh-CN": "光复路街头庆典",
+      "zh-TW": "光復路街頭慶典"
+    }
+  },
+  {
+    "source": "부산브릿지마라톤",
+    "before": {
+      "en": "2026 Busan Bridge Marathon",
+      "ja": "2026釜山ブリッジマラソン",
+      "zh-CN": "2026釜山跨桥马拉松",
+      "zh-TW": "2026釜山跨橋馬拉松"
+    },
+    "after": {
+      "en": "Busan Bridge Marathon",
+      "ja": "釜山ブリッジマラソン",
+      "zh-CN": "釜山跨桥马拉松",
+      "zh-TW": "釜山跨橋馬拉松"
+    }
+  },
+  {
+    "source": "케이펫페어 부산",
+    "before": {
+      "en": "2026 K-PET FAIR Busan Season 2",
+      "ja": "2026 K-PET FAIR 釜山シーズン2",
+      "zh-CN": "2026 K-PET FAIR 釜山第二季",
+      "zh-TW": "2026 K-PET FAIR 釜山第二季"
+    },
+    "after": {
+      "en": "K-PET FAIR Busan",
+      "ja": "K-PET FAIR釜山",
+      "zh-CN": "K-PET FAIR釜山",
+      "zh-TW": "K-PET FAIR釜山"
+    }
+  },
+  {
+    "source": "2026 FOOD FAIR 부산 하반기",
+    "before": {
+      "en": "2026 FOOD FAIR Busan (November)",
+      "ja": "2026 FOOD FAIR 釜山・下半期",
+      "zh-CN": "2026釜山食品博览会（下半年）",
+      "zh-TW": "2026釜山食品博覽會（下半年）"
+    },
+    "after": {
+      "en": "2026 FOOD FAIR Busan · Second Half of the Year",
+      "ja": "2026 FOOD FAIR釜山・下半期",
+      "zh-CN": "2026釜山食品博览会（下半年）",
+      "zh-TW": "2026釜山食品博覽會（下半年）"
+    }
+  },
+  {
+    "source": "부산식품박람회",
+    "before": {
+      "en": "2026 FOOD FAIR Busan (November)",
+      "ja": "2026 FOOD FAIR 釜山・下半期",
+      "zh-CN": "2026釜山食品博览会（下半年）",
+      "zh-TW": "2026釜山食品博覽會（下半年）"
+    },
+    "after": {
+      "en": "Busan Food Fair",
+      "ja": "釜山食品博覧会",
+      "zh-CN": "釜山食品博览会",
+      "zh-TW": "釜山食品博覽會"
+    }
+  },
+  {
+    "source": "부산국제주류&와인박람회",
+    "before": {
+      "en": "2026 Busan International Wines & Spirits Expo",
+      "ja": "2026釜山国際酒類＆ワイン博覧会",
+      "zh-CN": "2026釜山国际酒类及葡萄酒博览会",
+      "zh-TW": "2026釜山國際酒類及葡萄酒博覽會"
+    },
+    "after": {
+      "en": "Busan International Wines & Spirits Expo",
+      "ja": "釜山国際酒類＆ワイン博覧会",
+      "zh-CN": "釜山国际酒类及葡萄酒博览会",
+      "zh-TW": "釜山國際酒類及葡萄酒博覽會"
+    }
+  },
+  {
+    "source": "12월 24~25일 시즌권: 14,900원",
+    "before": {
+      "en": "December 24–25 pass: ₩14,900",
+      "ja": "12月24〜25日パス：14,900ウォン",
+      "zh-CN": "12月24日至25日通票：14,900韩元",
+      "zh-TW": "12月24日至25日通票：14,900韓元"
+    },
+    "after": {
+      "en": "12/24–25 season pass: KRW 14,900",
+      "ja": "12月24–25日シーズンパス：14,900ウォン",
+      "zh-CN": "12月24–25日季票：14,900韩元",
+      "zh-TW": "12月24–25日季票：14,900韓元"
+    }
+  },
+  {
+    "source": "F1963 석천홀·달빛가든",
+    "before": {
+      "en": "F1963 Seokcheon Hall and Moonlight Garden",
+      "ja": "F1963 ソクチョンホール・月明かりガーデン",
+      "zh-CN": "F1963 石川厅及月光花园",
+      "zh-TW": "F1963 石川廳與月光花園"
+    },
+    "after": {
+      "en": "F1963 Seokcheon Hall and Moonlight Garden",
+      "ja": "F1963ソクチョンホール・月明かりガーデン",
+      "zh-CN": "F1963 Seokcheon Hall及月光花园",
+      "zh-TW": "F1963 Seokcheon Hall及月光花園"
+    }
+  },
+  {
+    "source": "12.11~13 10:00~18:00 · 17:30 입장 마감",
+    "before": null,
+    "after": {
+      "en": "12/11–13 10:00–18:00 · Last entry 17:30",
+      "ja": "12月11–13日 10:00–18:00・最終入場17:30",
+      "zh-CN": "12月11–13日10:00–18:00，最后入场17:30",
+      "zh-TW": "12月11–13日10:00–18:00，最後入場17:30"
+    }
+  },
+  {
+    "source": "동반인 개별 등록",
+    "before": null,
+    "after": {
+      "en": "Each accompanying visitor must register separately",
+      "ja": "同伴者も個別登録が必要",
+      "zh-CN": "同行者须分别登记",
+      "zh-TW": "同行者須分別登記"
+    }
+  },
+  {
+    "source": "동반인도 각각 등록해야 하며, 강연·세미나는 별도 예약이 필요할 수 있습니다.",
+    "before": null,
+    "after": {
+      "en": "Each accompanying visitor must register separately. Talks and seminars may require a separate reservation.",
+      "ja": "同伴者もそれぞれ登録が必要です。講演・セミナーは別途予約が必要な場合があります。",
+      "zh-CN": "同行者须分别登记。讲座及研讨会可能需要另行预约。",
+      "zh-TW": "同行者須分別登記。講座及研討會可能需要另行預約。"
+    }
+  },
+  {
+    "source": "12.03~05 10:00~18:00 · 17:30 입장 마감 12.06 10:00~17:00 · 16:30 입장 마감",
+    "before": null,
+    "after": {
+      "en": "12/3–5 10:00–18:00 · Last entry 17:30; 12/6 10:00–17:00 · Last entry 16:30",
+      "ja": "12月3–5日 10:00–18:00・最終入場17:30／12月6日 10:00–17:00・最終入場16:30",
+      "zh-CN": "12月3–5日10:00–18:00，最后入场17:30；12月6日10:00–17:00，最后入场16:30",
+      "zh-TW": "12月3–5日10:00–18:00，最後入場17:30；12月6日10:00–17:00，最後入場16:30"
+    }
+  },
+  {
+    "source": "목·금 및 12.21~23 16:00~22:00 · 12.24~25 제외 토·일 및 12.24~25 11:00~22:00",
+    "before": null,
+    "after": {
+      "en": "Thu–Fri and 12/21–23: 16:00–22:00 (except 12/24–25); Sat–Sun and 12/24–25: 11:00–22:00",
+      "ja": "木・金および12月21–23日：16:00–22:00（12月24–25日を除く）／土・日および12月24–25日：11:00–22:00",
+      "zh-CN": "周四、周五及12月21–23日16:00–22:00（12月24–25日除外）；周六、周日及12月24–25日11:00–22:00",
+      "zh-TW": "週四、週五及12月21–23日16:00–22:00（12月24–25日除外）；週六、週日及12月24–25日11:00–22:00"
+    }
+  },
+  {
+    "source": "F1963 석천홀·달빛가든 위치 지도",
+    "before": null,
+    "after": {
+      "en": "Map of F1963 Seokcheon Hall and Moonlight Garden",
+      "ja": "F1963ソクチョンホール・月明かりガーデンの地図",
+      "zh-CN": "F1963 Seokcheon Hall及月光花园地图",
+      "zh-TW": "F1963 Seokcheon Hall及月光花園地圖"
+    }
+  },
+  {
+    "source": "부산광역시 중구 광복로 차 없는 거리",
+    "before": null,
+    "after": {
+      "en": "Gwangbok-ro Car-Free Street, Jung-gu, Busan",
+      "ja": "釜山広域市中区・光復路歩行者天国",
+      "zh-CN": "釜山广域市中区光复路步行街",
+      "zh-TW": "釜山廣域市中區光復路行人徒步區"
+    }
+  },
+  {
+    "source": "2026 부산식품박람회 & 유기농·귀농귀촌 박람회",
+    "before": null,
+    "after": {
+      "en": "2026 Busan Food Fair & Organic Products and Rural Relocation Fair",
+      "ja": "2026釜山食品博覧会＆オーガニック・農業就業・農村移住博覧会",
+      "zh-CN": "2026釜山食品博览会暨有机产品、返乡务农及乡村移居博览会",
+      "zh-TW": "2026釜山食品博覽會暨有機產品、返鄉務農及鄉村移居博覽會"
+    }
+  },
+  {
+    "source": "부산 벡스코 제1전시장",
+    "before": null,
+    "after": {
+      "en": "BEXCO Exhibition Center 1, Busan",
+      "ja": "釜山BEXCO第1展示場",
+      "zh-CN": "釜山BEXCO第一展馆",
+      "zh-TW": "釜山BEXCO第一展館"
+    }
+  },
+  {
+    "source": "사전등록 본인 무료 입장.",
+    "before": null,
+    "after": {
+      "en": "Free admission for the person who registered in advance.",
+      "ja": "事前登録した本人は入場無料です。",
+      "zh-CN": "提前登记者本人可免费入场。",
+      "zh-TW": "提前登記者本人可免費入場。"
+    }
+  },
+  {
+    "source": "이벤트 전날 카카오톡 QR 발송.",
+    "before": null,
+    "after": {
+      "en": "A QR code is sent via KakaoTalk the day before the event.",
+      "ja": "イベント前日にKakaoTalkでQRコードが送信されます。",
+      "zh-CN": "活动前一天通过KakaoTalk发送二维码。",
+      "zh-TW": "活動前一天透過KakaoTalk傳送QR Code。"
+    }
+  },
+  {
+    "source": "현장 5,000원 (카드만 가능)",
+    "before": null,
+    "after": {
+      "en": "On-site admission: KRW 5,000 (card payment only)",
+      "ja": "当日入場5,000ウォン（カード決済のみ）",
+      "zh-CN": "现场入场5,000韩元（仅限刷卡）",
+      "zh-TW": "現場入場5,000韓元（僅限刷卡）"
+    }
+  },
+  {
+    "source": "유기농전 사전등록 마감: 2026-11-23 12:00. 외국 번호 알림톡 수신은 미확인.",
+    "before": null,
+    "after": {
+      "en": "Advance registration for the organic products fair closes at 2026-11-23 12:00. Delivery of KakaoTalk notification messages to overseas phone numbers is unconfirmed.",
+      "ja": "オーガニック博覧会の事前登録締切：2026-11-23 12:00。海外の電話番号へのKakaoTalk通知の受信可否は未確認です。",
+      "zh-CN": "有机产品展提前登记截止：2026-11-23 12:00。海外号码能否接收KakaoTalk通知未确认。",
+      "zh-TW": "有機產品展提前登記截止：2026-11-23 12:00。海外號碼能否接收KakaoTalk通知未確認。"
+    }
+  },
+  {
+    "source": "동시 개최전 입장 범위",
+    "before": null,
+    "after": {
+      "en": "Admission coverage for concurrent fairs",
+      "ja": "同時開催展の入場範囲",
+      "zh-CN": "同期展会入场范围",
+      "zh-TW": "同期展會入場範圍"
+    }
+  },
+  {
+    "source": "하나의 등록으로 동시 개최 모든 박람회에 입장할 수 있다고 단정할 수 없습니다.",
+    "before": null,
+    "after": {
+      "en": "Do not assume that one registration grants admission to every concurrent fair.",
+      "ja": "1件の登録で同時開催の全博覧会に入場できるとは断定できません。",
+      "zh-CN": "不能认定登记一次即可进入所有同期展会。",
+      "zh-TW": "不能認定登記一次即可進入所有同期展會。"
+    }
+  },
+  {
+    "source": "식품전 10:00–18:00",
+    "before": null,
+    "after": {
+      "en": "Food fair: 10:00–18:00",
+      "ja": "食品展10:00–18:00",
+      "zh-CN": "食品展10:00–18:00",
+      "zh-TW": "食品展10:00–18:00"
+    }
+  },
+  {
+    "source": "입장 마감 17:30. 유기농전 운영시간은 별도 확인.",
+    "before": null,
+    "after": {
+      "en": "Last entry 17:30. Confirm the organic products fair’s hours separately.",
+      "ja": "最終入場17:30。オーガニック博覧会の営業時間は別途ご確認ください。",
+      "zh-CN": "最后入场17:30。有机产品展开放时间须另行确认。",
+      "zh-TW": "最後入場17:30。有機產品展開放時間須另行確認。"
+    }
+  },
+  {
+    "source": "벡스코에서 열리는 식품·유기농·귀농귀촌 복합 박람회. 사전등록 시 무료 입장.",
+    "before": null,
+    "after": {
+      "en": "A combined food, organic products and rural relocation fair at BEXCO. Advance registration provides free admission.",
+      "ja": "BEXCOで開催される食品・オーガニック・農業就業・農村移住の複合博覧会です。事前登録で入場無料です。",
+      "zh-CN": "在BEXCO举行的食品、有机产品、返乡务农及乡村移居综合展会，提前登记可免费入场。",
+      "zh-TW": "在BEXCO舉行的食品、有機產品、返鄉務農及鄉村移居綜合展會，提前登記可免費入場。"
+    }
+  },
+  {
+    "source": "사전등록 안내",
+    "before": null,
+    "after": {
+      "en": "Advance registration information",
+      "ja": "事前登録のご案内",
+      "zh-CN": "提前登记说明",
+      "zh-TW": "提前登記說明"
+    }
+  },
+  {
+    "source": "사전등록 본인은 무료 입장. 이벤트 전날 카카오톡 QR 발송. 유기농전 사전등록 마감: 2026-11-23 12:00. 귀어 상담 완료 시 1만원 상당 커피 쿠폰 선착순 증정 (530번 부스, 조기 마감 가능).",
+    "before": null,
+    "after": {
+      "en": "The person who registered in advance receives free admission. A QR code is sent via KakaoTalk the day before the event. Organic products fair registration closes at 2026-11-23 12:00. Complete a consultation about starting a fishing career to receive a coffee voucher worth KRW 10,000, first come, first served (booth 530; the offer may end early).",
+      "ja": "事前登録した本人は入場無料。イベント前日にKakaoTalkでQRコードを送信します。オーガニック博覧会の事前登録締切：2026-11-23 12:00。漁業への就業相談を完了すると、10,000ウォン相当のコーヒークーポンを先着順で進呈（530番ブース、早期終了の場合あり）。",
+      "zh-CN": "提前登记者本人免费入场，活动前一天通过KakaoTalk发送二维码。有机产品展提前登记截止：2026-11-23 12:00。完成渔业从业咨询可按先到先得顺序获赠价值10,000韩元的咖啡券（530号展位，可能提前结束）。",
+      "zh-TW": "提前登記者本人免費入場，活動前一天透過KakaoTalk傳送QR Code。有機產品展提前登記截止：2026-11-23 12:00。完成漁業從業諮詢可按先到先得順序獲贈價值10,000韓元的咖啡券（530號展位，可能提前結束）。"
+    }
+  },
+  {
+    "source": "부산식품박람회 공식 ↗",
+    "before": null,
+    "after": {
+      "en": "Official Busan Food Fair information ↗",
+      "ja": "釜山食品博覧会公式案内 ↗",
+      "zh-CN": "釜山食品博览会官方说明 ↗",
+      "zh-TW": "釜山食品博覽會官方說明 ↗"
+    }
+  },
+  {
+    "source": "성인만 입장",
+    "before": null,
+    "after": {
+      "en": "Adults only",
+      "ja": "成人のみ入場可",
+      "zh-CN": "仅限成人入场",
+      "zh-TW": "僅限成人入場"
+    }
+  },
+  {
+    "source": "미성년자는 입장할 수 없으며 신분증을 지참해야 합니다.",
+    "before": null,
+    "after": {
+      "en": "Minors are not admitted. Bring identification for entry.",
+      "ja": "未成年者は入場できません。身分証明書を持参してください。",
+      "zh-CN": "未成年人不可入场，入场须携带身份证件。",
+      "zh-TW": "未成年人不可入場，入場須攜帶身分證件。"
+    }
+  },
+  {
+    "source": "단체 사전예약",
+    "before": null,
+    "after": {
+      "en": "Advance reservation for groups",
+      "ja": "団体は事前予約",
+      "zh-CN": "团体提前预约",
+      "zh-TW": "團體提前預約"
+    }
+  },
+  {
+    "source": "학교 등 단체는 미술관 일반 규정에 따라 사전예약이 필요합니다.",
+    "before": null,
+    "after": {
+      "en": "School groups and other groups must reserve in advance under the museum’s general rules.",
+      "ja": "学校などの団体は、美術館の一般規定に従い事前予約が必要です。",
+      "zh-CN": "学校等团体须按美术馆一般规定提前预约。",
+      "zh-TW": "學校等團體須按美術館一般規定提前預約。"
+    }
+  }
+]

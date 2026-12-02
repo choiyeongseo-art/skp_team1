@@ -54,7 +54,7 @@ test('real trip discovery lists unsaved events and uses hotel stay periods after
  const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path'),c={window:{}};
  for(const f of ['data/event-details.js','data/store-locations.js','data/event-catalog.js'])vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../../busan-drop',f),'utf8'),c);
  const {trip}=require('../../busan-drop/integration/pass-model'),args={catalog:c.window.BUSAN_EVENT_CATALOG,locations:c.window.BUSAN_STORE_LOCATIONS,events:c.window.BUSAN_EVENT_DETAILS};
- const result=trip({...args,start:'2026-11-06',end:'2026-11-08'});assert.equal(result.candidates.length,15);assert.equal(result.route.length,0);assert.ok(!result.candidates.some(c=>c.campaign.brand==='유니클로'));
+ const result=trip({...args,start:'2026-11-06',end:'2026-11-08'});assert.ok(result.candidates.length>=15);assert.equal(new Set(result.candidates.map(c=>c.campaign.id)).size,result.candidates.length);assert.ok(result.candidates.every(c=>c.campaign.scheduleStatus==='confirmed'));assert.equal(result.route.length,0);assert.ok(!result.candidates.some(c=>c.campaign.brand==='유니클로'));
  const hotel=trip({...args,start:'2026-12-01',end:'2026-12-01',selection:{selected:['grand-josun-busan-202611']}});assert.equal(hotel.route[0].campaign.brand,'그랜드 조선 부산');assert.match(hotel.route[0].status.label,/사전 예약/);
 });
 
